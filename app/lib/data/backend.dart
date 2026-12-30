@@ -1,6 +1,6 @@
 import 'models.dart';
 
-enum BackendError { wrongDetails, duplicateSchool, notAllowed, notFound, hasSubmissions, offline }
+enum BackendError { wrongDetails, duplicateSchool, notAllowed, notFound, hasSubmissions, phoneNumber, offline }
 
 class BackendException implements Exception {
   const BackendException(this.error);
@@ -63,4 +63,18 @@ abstract interface class Backend {
   // Homework, for the signed-in student.
   Future<List<StudentHomework>> myHomework();
   Future<void> saveAnswer(String homeworkId, String answer, {required bool submit});
+
+  // Questions. A student sees their own, a teacher those sent to them, and the
+  // school administrator every conversation in the school, to read only.
+  Future<List<SubjectTeacher>> myTeachers();
+  Future<List<Question>> questions();
+  Future<Question> question(String id);
+
+  /// Both refuse a message that holds a mobile number.
+  Future<void> askQuestion(SubjectTeacher teacher, String text);
+  Future<void> replyToQuestion(String id, String text);
+
+  /// Goes to the school administrator. The other person is not told.
+  Future<void> reportQuestion(String id, String reason);
+  Future<void> closeReport(String id);
 }

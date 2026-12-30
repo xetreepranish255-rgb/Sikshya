@@ -10,10 +10,11 @@ import '../lesson_plans/plan_screen.dart';
 import 'period_list.dart';
 
 class TeacherHome extends StatelessWidget {
-  const TeacherHome({super.key, required this.session, required this.openHomework});
+  const TeacherHome({super.key, required this.session, required this.openHomework, required this.openQuestions});
 
   final Session session;
   final VoidCallback openHomework;
+  final VoidCallback openQuestions;
 
   @override
   Widget build(BuildContext context) {
@@ -55,7 +56,12 @@ class TeacherHome extends StatelessWidget {
                   trailing: Tag(s.n(data.toReview)),
                   onTap: openHomework,
                 ),
-                InfoRow(title: s.studentQuestions, trailing: Tag(s.n(data.openQuestions))),
+                InfoRow(
+                  key: const Key('open-questions'),
+                  title: s.studentQuestions,
+                  trailing: Tag(s.n(data.openQuestions)),
+                  onTap: openQuestions,
+                ),
                 InfoRow(
                   title: s.diary,
                   trailing: data.diaryFilled

@@ -104,6 +104,7 @@ insert into questions (id, school_id, student_id, teacher_id, section_id, subjec
 select t.denied(format('insert into questions (school_id, student_id, teacher_id, section_id, subject_id, body) values (%L, %L, %L, %L, %L, ''Hello maths'')', :'a', t.u(13), t.u(12), t.u(301), t.u(311)), 'student cannot ask a teacher outside their subject');
 select t.denied(format('insert into questions (school_id, student_id, teacher_id, section_id, subject_id, body) values (%L, %L, %L, %L, %L, ''Hello other'')', :'a', t.u(13), t.u(21), t.u(301), t.u(311)), 'student cannot ask a teacher of another school');
 select t.denied(format('update questions set status = ''answered'' where id = %L', t.u(701)), 'student cannot change question status');
+select t.denied(format('insert into questions (school_id, student_id, teacher_id, section_id, subject_id, body) values (%L, %L, %L, %L, %L, ''Call me 98 1234-5678'')', :'a', t.u(13), t.u(11), t.u(301), t.u(311)), 'mobile number in a question is refused');
 
 select t.login(14);
 select t.ok((select count(*) from submissions) + (select count(*) from questions) = 0, 'classmate sees neither the work nor the question');
@@ -117,6 +118,9 @@ select t.ok((select count(*) from submissions) + (select count(*) from questions
 select t.login(11);
 select t.ok((select count(*) from submissions) = 1, 'subject teacher sees the submission');
 insert into question_replies (school_id, question_id, author_id, body) values (:'a', t.u(701), t.u(11), 'Inertia.');
+select t.denied(format('insert into question_replies (school_id, question_id, author_id, body) values (%L, %L, %L, ''९८१२३४५६७८ मा फोन गर'')', :'a', t.u(701), t.u(11)), 'mobile number in Nepali digits is refused');
+insert into question_replies (school_id, question_id, author_id, body) values (:'a', t.u(701), t.u(11), 'Light travels 299792458 m in one second.');
+select t.ok((select count(*) from question_replies) = 2, 'ordinary large numbers are allowed');
 select t.ok((select status = 'answered' from questions where id = t.u(701)), 'reply marks the question answered');
 select t.denied(format('insert into submission_reviews (submission_id, school_id, teacher_id, result) values (%L, %L, %L, ''redo'')', t.u(601), :'a', t.u(11)), 'redo without feedback is refused');
 insert into submission_reviews (submission_id, school_id, teacher_id, result, feedback) values (t.u(601), :'a', t.u(11), 'redo', 'Add two more');
@@ -133,9 +137,21 @@ select t.login(13);
 select t.ok((select result = 'understood' from submission_reviews), 'student sees the feedback');
 select t.denied(format('update submissions set answer = ''changed'' where id = %L', t.u(601)), 'student cannot change reviewed work');
 
+-- Reports go to the school office only
+select t.login(14);
+select t.denied(format('insert into safety_reports (school_id, question_id, reporter_id, reason) values (%L, %L, %L, ''spam'')', :'a', t.u(701), t.u(14)), 'an outsider cannot report a conversation');
+select t.login(13);
+insert into safety_reports (school_id, question_id, reporter_id, reason) values (:'a', t.u(701), t.u(13), 'Rude reply');
+select t.login(11);
+select t.ok((select count(*) from safety_reports) = 0, 'a teacher cannot see that they were reported');
+select t.login(10);
+update safety_reports set resolved_by = t.u(10), resolved_at = now();
+select t.ok((select resolved_at is not null from safety_reports), 'the head can see and close a report');
+select t.denied(format('insert into question_replies (school_id, question_id, author_id, body) values (%L, %L, %L, ''hi'')', :'a', t.u(701), t.u(10)), 'the head reads conversations but does not write in them');
+
 -- Supervision and separation
 select t.login(10);
-select t.ok((select count(*) from questions) = 1 and (select count(*) from question_replies) = 1, 'head can supervise conversations');
+select t.ok((select count(*) from questions) = 1 and (select count(*) from question_replies) = 2, 'head can supervise conversations');
 select t.login(20);
 select t.ok((select count(*) from schools) = 1, 'head B sees only school B');
 select t.ok((select count(*) from questions) + (select count(*) from submissions) + (select count(*) from homework) + (select count(*) from lesson_plans)

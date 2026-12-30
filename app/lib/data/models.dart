@@ -175,6 +175,7 @@ class SchoolDashboard {
     required this.sections,
     required this.consentMissing,
     required this.unassignedSubjects,
+    this.reports = 0,
   });
 
   final int students;
@@ -182,6 +183,9 @@ class SchoolDashboard {
   final int sections;
   final int consentMissing;
   final int unassignedSubjects;
+
+  /// Conversations someone asked the school to look at.
+  final int reports;
 }
 
 enum PlanKind { daily, weekly, annual, practical }
@@ -385,4 +389,56 @@ class HomeworkProgress {
 
   int get waiting => submissions.where((s) => s.waiting).length;
   int get total => submissions.length + missing.length;
+}
+
+/// A teacher the signed-in student may ask, with the class and subject.
+class SubjectTeacher {
+  const SubjectTeacher({
+    required this.teacherId,
+    required this.name,
+    required this.nameNe,
+    required this.taughtClass,
+  });
+
+  final String teacherId;
+  final String name;
+  final String nameNe;
+  final TaughtClass taughtClass;
+}
+
+class QuestionMessage {
+  const QuestionMessage({
+    required this.fromStudent,
+    required this.text,
+    required this.sentOn,
+  });
+
+  final bool fromStudent;
+  final String text;
+  final DateTime sentOn;
+}
+
+class Question {
+  const Question({
+    required this.id,
+    required this.studentId,
+    required this.studentName,
+    required this.studentNameNe,
+    required this.teacher,
+    required this.messages,
+    this.reportReason,
+  });
+
+  final String id;
+  final String studentId;
+  final String studentName;
+  final String studentNameNe;
+  final SubjectTeacher teacher;
+  final List<QuestionMessage> messages;
+
+  /// An open report. Filled in only for the school administrator.
+  final String? reportReason;
+
+  /// The teacher wrote last. A new message from the student opens it again.
+  bool get answered => !messages.last.fromStudent;
 }

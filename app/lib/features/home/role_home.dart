@@ -8,6 +8,7 @@ import '../../shared/widgets.dart';
 import '../homework/student_homework_tab.dart';
 import '../homework/teacher_homework_tab.dart';
 import '../lesson_plans/plans_tab.dart';
+import '../questions/questions_tab.dart';
 import 'school_admin_home.dart';
 import 'student_home.dart';
 import 'super_admin_home.dart';
@@ -31,9 +32,9 @@ class _RoleHomeState extends State<RoleHome> {
   Widget build(BuildContext context) {
     final s = S.of(context);
     final session = widget.session;
-    // Questions join this bar next.
     final teacher = session.role == AppRole.teacher;
     final student = session.role == AppRole.student;
+    final asks = session.role != AppRole.superAdmin;
     return Scaffold(
       body: IndexedStack(
         index: _index,
@@ -42,14 +43,19 @@ class _RoleHomeState extends State<RoleHome> {
             AppRole.teacher => TeacherHome(
                 session: session,
                 openHomework: () => setState(() => _index = 2),
+                openQuestions: () => setState(() => _index = 3),
               ),
             AppRole.student => StudentHome(session: session),
-            AppRole.schoolAdmin => SchoolAdminHome(session: session),
+            AppRole.schoolAdmin => SchoolAdminHome(
+                session: session,
+                openQuestions: () => setState(() => _index = 1),
+              ),
             AppRole.superAdmin => const SuperAdminHome(),
           },
           if (teacher) const PlansTab(),
           if (teacher) const TeacherHomeworkTab(),
           if (student) const StudentHomeworkTab(),
+          if (asks) QuestionsTab(role: session.role),
           _ProfileTab(session: session),
         ],
       ),
@@ -65,6 +71,9 @@ class _RoleHomeState extends State<RoleHome> {
           if (teacher || student)
             NavigationDestination(
                 icon: const Icon(Icons.assignment_outlined), label: s.homework),
+          if (asks)
+            NavigationDestination(
+                icon: const Icon(Icons.forum_outlined), label: s.questions),
           NavigationDestination(icon: const Icon(Icons.person_outline), label: s.profile),
         ],
       ),

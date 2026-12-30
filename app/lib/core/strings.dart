@@ -224,6 +224,35 @@ class S {
       _t('बुझाउनुअघि उत्तर लेख्नुहोस्।', 'Write an answer before handing it in.');
   String get noHomeworkYet => _t('अहिलेसम्म गृहकार्य छैन।', 'No homework yet.');
 
+  // Questions
+  String get questions => _t('प्रश्न', 'Questions');
+  String get askTeacher => _t('शिक्षकलाई सोध्नुहोस्', 'Ask a teacher');
+  String get whichTeacher => _t('कुन विषय?', 'Which subject?');
+  String get yourQuestion => _t('तपाईंको प्रश्न', 'Your question');
+  String get sendQuestion => _t('प्रश्न पठाउनुहोस्', 'Send question');
+  String get questionPrivacy => _t(
+      'तपाईंको प्रश्न शिक्षक र विद्यालय प्रशासनले मात्र देख्छन्। फोन नम्बर वा ठेगाना नलेख्नुहोस्।',
+      'Only your teacher and the school office can see your question. Do not write a phone number or address.');
+  String get supervised => _t('यो कुराकानी विद्यालय प्रशासनले हेर्न सक्छ।',
+      'The school office can read this conversation.');
+  String get noPhoneNumbers => _t('सुरक्षाका लागि फोन नम्बर पठाउन मिल्दैन।',
+      'For safety, phone numbers cannot be sent.');
+  String get noQuestions => _t('अहिलेसम्म प्रश्न छैन।', 'No questions yet.');
+  String get waitingForYou => _t('उत्तर दिन बाँकी', 'Waiting for your answer');
+  String get waitingForTeacher => _t('उत्तरको प्रतीक्षामा', 'Waiting for an answer');
+  String get answered => _t('उत्तर आएको', 'Answered');
+  String get reported => _t('हेर्न भनिएका', 'Reported');
+  String get allConversations => _t('सबै कुराकानी', 'All conversations');
+  String get writeReply => _t('सन्देश लेख्नुहोस्', 'Write a message');
+  String get send => _t('पठाउनुहोस्', 'Send');
+  String get report => _t('विद्यालयलाई जानकारी दिनुहोस्', 'Tell the school office');
+  String get reportReason => _t('के भयो?', 'What happened?');
+  String get reportSent => _t('विद्यालय प्रशासनलाई पठाइयो। अर्को व्यक्तिलाई थाहा दिइँदैन।',
+      'Sent to the school office. The other person is not told.');
+  String get closeReport => _t('हेरें, बन्द गर्नुहोस्', 'Checked, close report');
+  String get reportedConversations =>
+      _t('रिपोर्ट गरिएको कुराकानी', 'Reported conversations');
+
   // Administrators
   String get students => _t('विद्यार्थी', 'Students');
   String get teachers => _t('शिक्षक', 'Teachers');

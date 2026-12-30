@@ -207,4 +207,41 @@ void main() {
     await tap(tester, 'give-homework');
     expect(find.text('नयाँ अभ्यास'), findsOneWidget);
   });
+
+  testWidgets('a question goes to the teacher, is answered and can be reported',
+      (tester) async {
+    await open(tester);
+    await tap(tester, 'demo-student');
+    await tester.tap(find.byIcon(Icons.forum_outlined));
+    await tester.pumpAndSettle();
+    await tap(tester, 'ask');
+    await type(tester, 'question-text', 'मलाई ९८१२३४५६७८ मा फोन गर्नुहोस्');
+    await tap(tester, 'send-question');
+    expect(find.text('सुरक्षाका लागि फोन नम्बर पठाउन मिल्दैन।'), findsOneWidget);
+    await type(tester, 'question-text', 'आकाश किन नीलो देखिन्छ?');
+    await tap(tester, 'send-question');
+    expect(find.text('आकाश किन नीलो देखिन्छ?'), findsOneWidget);
+
+    await switchTo(tester, 'demo-teacher');
+    await tap(tester, 'open-questions');
+    await tester.tap(find.text('आकाश किन नीलो देखिन्छ?'));
+    await tester.pumpAndSettle();
+    await type(tester, 'reply-text', 'हावाले नीलो प्रकाश बढी छर्छ।');
+    await tap(tester, 'send-reply');
+    expect(find.text('हावाले नीलो प्रकाश बढी छर्छ।'), findsOneWidget);
+    await tap(tester, 'report');
+    await type(tester, 'reason', 'जाँच्नका लागि');
+    await tap(tester, 'dialog-yes');
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+
+    await switchTo(tester, 'demo-schoolAdmin');
+    await tap(tester, 'open-reports');
+    await tester.tap(find.text('आकाश किन नीलो देखिन्छ?').first);
+    await tester.pumpAndSettle();
+    expect(find.text('जाँच्नका लागि'), findsOneWidget);
+    expect(find.byKey(const Key('reply-text')), findsNothing);
+    await tap(tester, 'close-report');
+    expect(find.text('जाँच्नका लागि'), findsNothing);
+  });
 }

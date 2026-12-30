@@ -66,7 +66,8 @@ class _SuperAdminHomeState extends State<SuperAdminHome> {
   Future<void> _reject(PendingRegistration r) async {
     final reason = await showDialog<String>(
       context: context,
-      builder: (_) => const _RejectDialog(),
+      builder: (context) => ReasonDialog(
+          title: S.of(context).rejectReason, yes: S.of(context).reject),
     );
     if (reason == null) return;
     await _run(() => _backend.rejectSchool(r.id, reason));
@@ -134,51 +135,4 @@ class _SuperAdminHomeState extends State<SuperAdminHome> {
           ],
         ),
       );
-}
-
-class _RejectDialog extends StatefulWidget {
-  const _RejectDialog();
-
-  @override
-  State<_RejectDialog> createState() => _RejectDialogState();
-}
-
-class _RejectDialogState extends State<_RejectDialog> {
-  final _form = GlobalKey<FormState>();
-  final _reason = TextEditingController();
-
-  @override
-  void dispose() {
-    _reason.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final s = S.of(context);
-    return AlertDialog(
-      title: Text(s.rejectReason),
-      content: Form(
-        key: _form,
-        child: TextFormField(
-          controller: _reason,
-          maxLines: 3,
-          autofocus: true,
-          validator: (v) => (v ?? '').trim().isEmpty ? s.needed : null,
-        ),
-      ),
-      actions: [
-        TextButton(
-            onPressed: () => Navigator.of(context).pop(), child: Text(s.cancel)),
-        TextButton(
-          onPressed: () {
-            if (_form.currentState!.validate()) {
-              Navigator.of(context).pop(_reason.text.trim());
-            }
-          },
-          child: Text(s.reject),
-        ),
-      ],
-    );
-  }
 }

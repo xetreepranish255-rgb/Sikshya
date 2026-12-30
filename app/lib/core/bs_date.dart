@@ -86,6 +86,10 @@ String toNepaliDigits(String text) => text.replaceAllMapped(
       (m) => _devanagari[int.parse(m[0]!)],
     );
 
+/// Matches the rule in the database: a Nepali mobile number in either script.
+bool hasMobileNumber(String text) =>
+    RegExp('9[ -]?[678]([ -]?[0-9]){8}').hasMatch(toAsciiDigits(text));
+
 /// Lets people type ९८ or 98 in any number field.
 String toAsciiDigits(String text) => text.replaceAllMapped(
       RegExp('[०-९]'),

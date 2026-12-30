@@ -2,6 +2,7 @@ import '../core/bs_date.dart';
 import 'backend.dart';
 import 'mock_homework.dart';
 import 'mock_plans.dart';
+import 'mock_questions.dart';
 import 'models.dart';
 
 class _Account {
@@ -30,6 +31,7 @@ class MockBackend implements Backend {
     registrationsSeed.forEach(_addRegistration);
     // Created now, so its due dates count from the day the app was opened.
     _homework = HomeworkStore(today: () => _today, science: _classes);
+    _questions = QuestionStore(today: () => _today, science: _classes);
     // Every class except 9 B starts with an approved plan for today.
     for (final (c, topic) in [
       (_classes[0], 'g9-inertia'),
@@ -90,6 +92,7 @@ class MockBackend implements Backend {
   final DateTime Function() _clock;
   final List<LessonPlan> _plans = [];
   late final HomeworkStore _homework;
+  late final QuestionStore _questions;
 
   DateTime get _today => dayOf(nepalTime(_clock()));
   final List<_Registration> _pending = [];
@@ -262,7 +265,8 @@ class MockBackend implements Backend {
       toReview: _homework
           .forTeacher(session.userId)
           .fold(0, (sum, h) => sum + h.waiting),
-      openQuestions: 3,
+      openQuestions:
+          _questions.visibleTo(session).where((q) => !q.answered).length,
       diaryFilled: false,
     );
   }
@@ -325,12 +329,16 @@ class MockBackend implements Backend {
         unassignedSubjects: 0,
       );
     }
-    return const SchoolDashboard(
+    return SchoolDashboard(
       students: 412,
       teachers: 23,
       sections: 14,
       consentMissing: 18,
       unassignedSubjects: 1,
+      reports: _questions
+          .visibleTo(session)
+          .where((q) => q.reportReason != null)
+          .length,
     );
   }
 
@@ -478,5 +486,56 @@ class MockBackend implements Backend {
   Future<void> saveAnswer(String homeworkId, String answer, {required bool submit}) async {
     await _wait();
     _homework.answer(homeworkId, _require(AppRole.student), answer, submit: submit);
+  }
+
+  // ---------- Questions ----------
+
+  Session _signedIn() {
+    final session = _current;
+    if (session == null) throw const BackendException(BackendError.notAllowed);
+    return session;
+  }
+
+  @override
+  Future<List<SubjectTeacher>> myTeachers() async {
+    await _wait();
+    return _questions.teachersOf(_require(AppRole.student).userId);
+  }
+
+  @override
+  Future<List<Question>> questions() async {
+    await _wait();
+    return _questions.visibleTo(_signedIn());
+  }
+
+  @override
+  Future<Question> question(String id) async {
+    await _wait();
+    return _questions.open(id, _signedIn());
+  }
+
+  @override
+  Future<void> askQuestion(SubjectTeacher teacher, String text) async {
+    await _wait();
+    _questions.ask(_require(AppRole.student), teacher, text,
+        id: 'question-${_nextId++}');
+  }
+
+  @override
+  Future<void> replyToQuestion(String id, String text) async {
+    await _wait();
+    _questions.reply(id, _signedIn(), text);
+  }
+
+  @override
+  Future<void> reportQuestion(String id, String reason) async {
+    await _wait();
+    _questions.report(id, _signedIn(), reason);
+  }
+
+  @override
+  Future<void> closeReport(String id) async {
+    await _wait();
+    _questions.closeReport(id, _require(AppRole.schoolAdmin));
   }
 }

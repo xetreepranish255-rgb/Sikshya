@@ -7,14 +7,16 @@ import '../../data/models.dart';
 import '../../shared/widgets.dart';
 
 class SchoolAdminHome extends StatelessWidget {
-  const SchoolAdminHome({super.key, required this.session});
+  const SchoolAdminHome({super.key, required this.session, required this.openQuestions});
 
   final Session session;
+  final VoidCallback openQuestions;
 
   @override
   Widget build(BuildContext context) {
     final s = S.of(context);
-    final backend = AppScope.of(context).backend;
+    final app = AppScope.of(context);
+    final backend = app.backend;
     final holidays = session.weeklyHolidays.toList()..sort();
     return ListView(
       primary: false,
@@ -24,6 +26,7 @@ class SchoolAdminHome extends StatelessWidget {
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           child: AsyncView<SchoolDashboard>(
+            key: ValueKey(app.dataVersion),
             load: backend.schoolDashboard,
             builder: (context, data) => Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -36,8 +39,15 @@ class SchoolAdminHome extends StatelessWidget {
                   title: s.weeklyHoliday,
                   detail: holidays.map(s.weekday).join(', '),
                 ),
-                if (data.consentMissing + data.unassignedSubjects > 0)
+                if (data.consentMissing + data.unassignedSubjects + data.reports > 0)
                   SectionTitle(s.attention),
+                if (data.reports > 0)
+                  InfoRow(
+                    key: const Key('open-reports'),
+                    title: s.reportedConversations,
+                    trailing: Tag(s.n(data.reports), color: AppColors.marigold),
+                    onTap: openQuestions,
+                  ),
                 if (data.consentMissing > 0)
                   InfoRow(
                     title: s.consentMissing,

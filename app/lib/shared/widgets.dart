@@ -375,3 +375,56 @@ Future<bool> askFirst(
   );
   return answer ?? false;
 }
+
+/// Asks for a short written reason. Returns null when cancelled.
+class ReasonDialog extends StatefulWidget {
+  const ReasonDialog({super.key, required this.title, required this.yes});
+
+  final String title;
+  final String yes;
+
+  @override
+  State<ReasonDialog> createState() => _ReasonDialogState();
+}
+
+class _ReasonDialogState extends State<ReasonDialog> {
+  final _form = GlobalKey<FormState>();
+  final _reason = TextEditingController();
+
+  @override
+  void dispose() {
+    _reason.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final s = S.of(context);
+    return AlertDialog(
+      title: Text(widget.title),
+      content: Form(
+        key: _form,
+        child: TextFormField(
+          key: const Key('reason'),
+          controller: _reason,
+          maxLines: 3,
+          autofocus: true,
+          validator: (v) => (v ?? '').trim().length < 3 ? s.needed : null,
+        ),
+      ),
+      actions: [
+        TextButton(
+            onPressed: () => Navigator.of(context).pop(), child: Text(s.cancel)),
+        TextButton(
+          key: const Key('dialog-yes'),
+          onPressed: () {
+            if (_form.currentState!.validate()) {
+              Navigator.of(context).pop(_reason.text.trim());
+            }
+          },
+          child: Text(widget.yes),
+        ),
+      ],
+    );
+  }
+}
