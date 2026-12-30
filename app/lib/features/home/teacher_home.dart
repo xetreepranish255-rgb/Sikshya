@@ -5,6 +5,8 @@ import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import '../lesson_plans/new_plan_screen.dart';
+import '../lesson_plans/plan_screen.dart';
 import 'period_list.dart';
 
 class TeacherHome extends StatelessWidget {
@@ -15,7 +17,8 @@ class TeacherHome extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = S.of(context);
-    final backend = AppScope.of(context).backend;
+    final app = AppScope.of(context);
+    final backend = app.backend;
     return ListView(
       primary: false,
       padding: EdgeInsets.zero,
@@ -24,6 +27,7 @@ class TeacherHome extends StatelessWidget {
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           child: AsyncView<TeacherDashboard>(
+            key: ValueKey(app.dataVersion),
             load: backend.teacherDashboard,
             builder: (context, data) => Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -35,6 +39,13 @@ class TeacherHome extends StatelessWidget {
                   title: (p) =>
                       '${s.ne ? p.subjectNe : p.subject}, ${s.className(p.grade, p.section)}',
                   detail: (p) => p.hasPlan ? s.planReady : s.planMissing,
+                  onTap: (p) => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => p.planId == null
+                          ? NewPlanScreen(sectionId: p.sectionId)
+                          : PlanScreen(planId: p.planId!),
+                    ),
+                  ),
                 ),
                 SectionTitle(s.waiting),
                 InfoRow(title: s.homeworkToReview, trailing: Tag(s.n(data.toReview))),

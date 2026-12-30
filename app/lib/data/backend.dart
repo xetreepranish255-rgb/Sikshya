@@ -32,4 +32,17 @@ abstract interface class Backend {
   Future<TeacherDashboard> teacherDashboard();
   Future<StudentDashboard> studentDashboard();
   Future<SchoolDashboard> schoolDashboard();
+
+  Future<List<TaughtClass>> taughtClasses();
+  Future<List<CurriculumTopic>> topics(TaughtClass taughtClass);
+  Future<List<LessonPlan>> lessonPlans();
+  Future<LessonPlan> lessonPlan(String id);
+
+  /// Creates and stores a draft. A draft is never shown as ready.
+  Future<LessonPlan> draftPlan(PlanRequest request);
+
+  /// Any change turns an approved plan back into a draft.
+  Future<LessonPlan> savePlan(LessonPlan plan);
+  Future<LessonPlan> approvePlan(String id);
+  Future<void> deletePlan(String id);
 }

@@ -17,6 +17,14 @@ class AppState extends ChangeNotifier {
 
   DateTime get now => nepalTime(_clock());
 
+  /// Goes up when saved data changes, so open screens load it again.
+  int dataVersion = 0;
+
+  void dataChanged() {
+    dataVersion++;
+    notifyListeners();
+  }
+
   void setNepali(bool value) {
     if (value == isNepali) return;
     isNepali = value;

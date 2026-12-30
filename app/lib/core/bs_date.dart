@@ -65,6 +65,20 @@ class BsDate {
 DateTime nepalTime(DateTime instant) =>
     instant.toUtc().add(const Duration(hours: 5, minutes: 45));
 
+/// The calendar day of [time], ignoring the clock.
+DateTime dayOf(DateTime time) => DateTime.utc(time.year, time.month, time.day);
+
+/// The next [count] teaching days from [from], skipping weekly holidays.
+List<DateTime> teachingDays(DateTime from, Set<int> weeklyHolidays, int count) {
+  final days = <DateTime>[];
+  // The limit also ends the search if every weekday were marked as a holiday.
+  for (var i = 0; i < count * 7 && days.length < count; i++) {
+    final day = dayOf(from).add(Duration(days: i));
+    if (!weeklyHolidays.contains(day.weekday)) days.add(day);
+  }
+  return days;
+}
+
 const _devanagari = '०१२३४५६७८९';
 
 String toNepaliDigits(String text) => text.replaceAllMapped(

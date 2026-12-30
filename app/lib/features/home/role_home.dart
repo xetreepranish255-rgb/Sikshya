@@ -5,6 +5,7 @@ import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import '../lesson_plans/plans_tab.dart';
 import 'school_admin_home.dart';
 import 'student_home.dart';
 import 'super_admin_home.dart';
@@ -28,7 +29,8 @@ class _RoleHomeState extends State<RoleHome> {
   Widget build(BuildContext context) {
     final s = S.of(context);
     final session = widget.session;
-    // Lesson plans, homework and questions join this bar as they are built.
+    // Homework and questions join this bar as they are built.
+    final teacher = session.role == AppRole.teacher;
     return Scaffold(
       body: IndexedStack(
         index: _index,
@@ -39,6 +41,7 @@ class _RoleHomeState extends State<RoleHome> {
             AppRole.schoolAdmin => SchoolAdminHome(session: session),
             AppRole.superAdmin => const SuperAdminHome(),
           },
+          if (teacher) const PlansTab(),
           _ProfileTab(session: session),
         ],
       ),
@@ -49,6 +52,8 @@ class _RoleHomeState extends State<RoleHome> {
         onDestinationSelected: (i) => setState(() => _index = i),
         destinations: [
           NavigationDestination(icon: const Icon(Icons.home_outlined), label: s.home),
+          if (teacher)
+            NavigationDestination(icon: const Icon(Icons.menu_book_outlined), label: s.plans),
           NavigationDestination(icon: const Icon(Icons.person_outline), label: s.profile),
         ],
       ),

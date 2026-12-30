@@ -1,0 +1,384 @@
+import '../core/bs_date.dart';
+import '../core/strings.dart';
+import 'models.dart';
+
+/// Hand-written sample lessons that stand in for the curriculum and the AI.
+/// They are ordinary school science, not text from an official curriculum.
+/// Each pair is (Nepali, English).
+typedef _Text = (String, String);
+
+class _Lesson {
+  const _Lesson({
+    required this.id,
+    required this.grade,
+    required this.title,
+    required this.hours,
+    required this.outcome,
+    required this.opener,
+    required this.concept,
+    required this.materials,
+    required this.activity,
+    required this.observe,
+    required this.safety,
+    required this.example,
+    required this.questions,
+  });
+
+  final String id;
+  final int grade;
+  final _Text title;
+  final int hours;
+  final _Text outcome;
+  final _Text opener;
+  final _Text concept;
+  final _Text materials;
+  final _Text activity;
+  final _Text observe;
+  final _Text safety;
+  final _Text example;
+  final _Text questions;
+}
+
+const _lessons = [
+  _Lesson(
+    id: 'g9-inertia',
+    grade: 9,
+    title: ('जडत्व र न्युटनको पहिलो नियम', "Inertia and Newton's first law"),
+    hours: 4,
+    outcome: (
+      'विद्यार्थीले जडत्व आफ्नै शब्दमा बताउन र दैनिक जीवनका दुई उदाहरण दिन सक्नेछन्।',
+      'Students can explain inertia in their own words and give two everyday examples.'
+    ),
+    opener: (
+      'बस अचानक रोकिँदा यात्रु किन अगाडि झुक्छन्? दुई जनाको अनुमान सुन्नुहोस्।',
+      'Why do passengers lean forward when a bus stops suddenly? Hear two guesses.'
+    ),
+    concept: (
+      'असन्तुलित बल नलागेसम्म स्थिर वस्तु स्थिर रहन्छ र चलिरहेको वस्तु उही वेगमा सिधा चलिरहन्छ। पिण्ड धेरै भए जडत्व पनि धेरै हुन्छ।',
+      'Without an unbalanced force, a body at rest stays at rest and a moving body keeps moving straight at the same speed. More mass means more inertia.'
+    ),
+    materials: ('प्लास्टिकको गिलास, बाक्लो कागज, सिक्का', 'Plastic cup, stiff card, coin'),
+    activity: (
+      'गिलासमाथि कागज र कागजमाथि सिक्का राख्नुहोस्। कागजलाई छिटो तेर्सो हान्नुहोस्। अर्को पटक बिस्तारै तान्नुहोस्।',
+      'Put the card on the cup and the coin on the card. Flick the card away quickly. Next time, pull it slowly.'
+    ),
+    observe: (
+      'छिटो हान्दा सिक्का गिलासमा खस्छ। बिस्तारै तान्दा सिक्का कागजसँगै जान्छ। किन?',
+      'With a quick flick the coin drops into the cup. With a slow pull it moves with the card. Why?'
+    ),
+    safety: (
+      'सिसाको गिलास प्रयोग नगर्नुहोस्। कागज कसैको अनुहारतिर नहान्नुहोस्।',
+      'Do not use a glass cup. Never flick the card towards a face.'
+    ),
+    example: (
+      'खाली र भरिएको ठेलागाडी: कुन सुरु गर्न र रोक्न गाह्रो हुन्छ? पिण्डसँग जोडेर छलफल गर्नुहोस्।',
+      'An empty and a full cart: which is harder to start and to stop? Link the answer to mass.'
+    ),
+    questions: (
+      '१. जडत्व भनेको के हो?\n२. कपडा टकटक्याउँदा धुलो किन झर्छ?\n३. गाडीमा सिट पेटी किन चाहिन्छ?',
+      '1. What is inertia?\n2. Why does dust fall when we beat a carpet?\n3. Why do we need seat belts?'
+    ),
+  ),
+  _Lesson(
+    id: 'g9-force',
+    grade: 9,
+    title: ('बल र त्वरण (F = ma)', 'Force and acceleration (F = ma)'),
+    hours: 5,
+    outcome: (
+      'विद्यार्थीले बल, पिण्ड र त्वरणको सम्बन्ध बताउन र F = ma प्रयोग गर्न सक्नेछन्।',
+      'Students can describe how force, mass and acceleration are related and use F = ma.'
+    ),
+    opener: (
+      'खाली र किताबले भरिएको झोला उस्तै बलले धकेल्दा कुन छिटो चल्छ?',
+      'If you push an empty bag and a bag full of books equally hard, which speeds up more?'
+    ),
+    concept: (
+      'त्वरण बलसँगै बढ्छ र पिण्ड बढ्दा घट्छ। बल = पिण्ड × त्वरण। बलको एकाइ न्युटन (N) हो।',
+      'Acceleration grows with force and falls as mass grows. Force = mass × acceleration. The unit of force is the newton (N).'
+    ),
+    materials: ('खेलौना गाडी, धागो, तीन वटा किताब', 'Toy cart, string, three books'),
+    activity: (
+      'खाली गाडीलाई धागोले तान्नुहोस्। अब किताब थप्दै उस्तै बलले तान्नुहोस् र चाल तुलना गर्नुहोस्।',
+      'Pull the empty cart with the string. Add books one by one, pull equally hard and compare the motion.'
+    ),
+    observe: (
+      'किताब थपिँदै जाँदा गाडीको चाल कसरी बदलियो? तालिकामा लेख्नुहोस्।',
+      'How did the motion change as books were added? Record it in a table.'
+    ),
+    safety: (
+      'किताब खुट्टामा नखसोस्। गाडी भुइँमा मात्र चलाउनुहोस्।',
+      'Keep the books from falling on feet. Use the cart on the floor only.'
+    ),
+    example: (
+      '२ kg को वस्तुलाई 3 m/s² त्वरण दिन कति बल चाहिन्छ? F = 2 × 3 = 6 N.',
+      'What force gives a 2 kg object an acceleration of 3 m/s²? F = 2 × 3 = 6 N.'
+    ),
+    questions: (
+      '१. बलको एकाइ के हो?\n२. ५ kg को वस्तुमा 20 N बल लाग्दा त्वरण कति हुन्छ? (4 m/s²)\n३. भरिएको ट्रक रोक्न किन गाह्रो हुन्छ?',
+      '1. What is the unit of force?\n2. A 20 N force acts on a 5 kg object. What is its acceleration? (4 m/s²)\n3. Why is a loaded truck hard to stop?'
+    ),
+  ),
+  _Lesson(
+    id: 'g9-work',
+    grade: 9,
+    title: ('कार्य र ऊर्जा', 'Work and energy'),
+    hours: 5,
+    outcome: (
+      'विद्यार्थीले वैज्ञानिक अर्थमा कार्य बताउन र कार्य = बल × दूरी प्रयोग गर्न सक्नेछन्।',
+      'Students can explain work in its scientific meaning and use work = force × distance.'
+    ),
+    opener: (
+      'भित्तालाई दस मिनेट धकेल्दा थकाइ लाग्छ। के विज्ञानमा यो कार्य हो?',
+      'Pushing a wall for ten minutes makes you tired. Is it work in science?'
+    ),
+    concept: (
+      'बलले वस्तुलाई बलकै दिशामा सार्दा कार्य हुन्छ। कार्य = बल × दूरी। एकाइ जुल (J) हो। ऊर्जा कार्य गर्ने क्षमता हो।',
+      'Work is done when a force moves an object in the direction of the force. Work = force × distance, measured in joules (J). Energy is the ability to do work.'
+    ),
+    materials: ('गुच्चा, किताब, लामो फुटरुल वा नाली, कागजको कप', 'Marble, books, grooved ruler, paper cup'),
+    activity: (
+      'किताबमा रुल अड्याएर भिरालो बनाउनुहोस्। तल कप राखेर गुच्चा छोड्नुहोस्। किताब थपेर फेरि गर्नुहोस्।',
+      'Lean the ruler on a book to make a slope. Put the cup at the bottom and release the marble. Add books and repeat.'
+    ),
+    observe: (
+      'अग्लो ठाउँबाट छोड्दा कप कति टाढा सर्‍यो? उचाइ र दूरी लेख्नुहोस्।',
+      'How far did the cup move when the marble started higher? Record height and distance.'
+    ),
+    safety: (
+      'गुच्चा भुइँमा नछोड्नुहोस्, कोही चिप्लन सक्छ। गुच्चा मुखमा नराख्नुहोस्।',
+      'Do not leave marbles on the floor, as someone may slip. Keep them out of mouths.'
+    ),
+    example: (
+      '10 N बलले वस्तु 5 m सार्‍यो। कार्य = 10 × 5 = 50 J.',
+      'A 10 N force moves an object 5 m. Work = 10 × 5 = 50 J.'
+    ),
+    questions: (
+      '१. कार्यको एकाइ के हो?\n२. 20 N बलले 3 m सार्दा कति कार्य हुन्छ? (60 J)\n३. भित्ता धकेल्दा कार्य किन शून्य हुन्छ?',
+      '1. What is the unit of work?\n2. How much work is done when 20 N moves something 3 m? (60 J)\n3. Why is the work zero when you push a wall?'
+    ),
+  ),
+  _Lesson(
+    id: 'g10-pressure',
+    grade: 10,
+    title: ('चाप र पास्कलको नियम', "Pressure and Pascal's law"),
+    hours: 5,
+    outcome: (
+      'विद्यार्थीले पास्कलको नियम बताउन र दैनिक जीवनको एउटा प्रयोग पहिचान गर्न सक्नेछन्।',
+      "Students can state Pascal's law and recognise one everyday use."
+    ),
+    opener: (
+      'साइकलको पम्प दबाउँदा के हुन्छ? दुई जनालाई सोध्नुहोस्।',
+      'What happens when you press a bicycle pump? Ask two students.'
+    ),
+    concept: (
+      'चाप = बल ÷ क्षेत्रफल। बन्द भाँडोको तरलमा दिएको चाप सबै दिशामा बराबर सर्छ।',
+      'Pressure = force ÷ area. Pressure applied to an enclosed fluid passes equally in all directions.'
+    ),
+    materials: ('सियो नभएका दुई सिरिन्ज, पाइप, पानी', 'Two syringes without needles, tube, water'),
+    activity: (
+      'फरक साइजका सिरिन्ज पानी भरेको पाइपले जोड्नुहोस्। एउटालाई थिचेर अर्को हेर्नुहोस्।',
+      'Join two syringes of different sizes with a water-filled tube. Press one and watch the other.'
+    ),
+    observe: (
+      'सानो सिरिन्ज थिच्दा ठूलोले कति बल दियो? कुन बढी सर्‍यो?',
+      'When you pressed the small syringe, how strongly did the large one push? Which moved further?'
+    ),
+    safety: (
+      'सियो प्रयोग नगर्नुहोस्। प्रयोग भइसकेका सिरिन्ज नल्याउनुहोस्।',
+      'Never use needles or syringes that have been used before.'
+    ),
+    example: (
+      '100 N बल 2 m² मा लाग्दा चाप = 100 ÷ 2 = 50 Pa.',
+      'A force of 100 N acts on 2 m². Pressure = 100 ÷ 2 = 50 Pa.'
+    ),
+    questions: (
+      '१. चापको एकाइ के हो?\n२. पास्कलको नियम लेख्नुहोस्।\n३. गाडीको ब्रेकमा यो नियम कसरी काम गर्छ?',
+      "1. What is the unit of pressure?\n2. State Pascal's law.\n3. How do vehicle brakes use this law?"
+    ),
+  ),
+  _Lesson(
+    id: 'g8-sound',
+    grade: 8,
+    title: ('ध्वनि र कम्पन', 'Sound and vibration'),
+    hours: 4,
+    outcome: (
+      'विद्यार्थीले कम्पनबाट ध्वनि निस्कने र ध्वनिलाई माध्यम चाहिने कुरा बताउन सक्नेछन्।',
+      'Students can explain that vibration makes sound and that sound needs a medium.'
+    ),
+    opener: (
+      'बोल्दा घाँटी छुनुहोस्। के महसुस हुन्छ?',
+      'Touch your throat while speaking. What do you feel?'
+    ),
+    concept: (
+      'वस्तु कम्पन हुँदा ध्वनि निस्कन्छ। ध्वनि ठोस, तरल र ग्याँसबाट जान्छ, तर शून्यबाट जाँदैन।',
+      'Vibrating objects make sound. Sound travels through solids, liquids and gases, but not through a vacuum.'
+    ),
+    materials: ('कागजका दुई कप, लामो धागो, प्लास्टिकको रुल', 'Two paper cups, long string, plastic ruler'),
+    activity: (
+      'कपको पिँधमा धागो जोडेर टेलिफोन बनाउनुहोस्। धागो तन्काएर र खुकुलो राखेर बोल्नुहोस्।',
+      'Join two cups with string to make a telephone. Speak with the string tight, then loose.'
+    ),
+    observe: (
+      'धागो कहिले राम्रो सुनियो, तन्काउँदा कि खुकुलो हुँदा? किन?',
+      'When did you hear better, with the string tight or loose? Why?'
+    ),
+    safety: (
+      'कपमा प्वाल शिक्षकले पार्नुहोस्। कानमा कराउनु हुँदैन।',
+      'The teacher makes the holes in the cups. Nobody shouts into an ear.'
+    ),
+    example: (
+      'चन्द्रमामा हावा छैन। त्यहाँ दुई जना नजिकै उभिएर बोले सुनिन्छ? छलफल गर्नुहोस्।',
+      'There is no air on the Moon. Could two people standing close hear each other? Discuss.'
+    ),
+    questions: (
+      '१. ध्वनि कसरी निस्कन्छ?\n२. ध्वनि शून्यबाट किन जाँदैन?\n३. कम्पन हुने तीन वस्तु लेख्नुहोस्।',
+      '1. How is sound made?\n2. Why can sound not travel through a vacuum?\n3. Name three things that vibrate.'
+    ),
+  ),
+];
+
+List<CurriculumTopic> sampleTopicsFor(TaughtClass taughtClass) => [
+      for (final l in _lessons)
+        if (l.grade == taughtClass.grade)
+          CurriculumTopic(id: l.id, titleNe: l.title.$1, title: l.title.$2),
+    ];
+
+LessonPlan sampleDraft(
+  PlanRequest r, {
+  required String id,
+  required Set<int> weeklyHolidays,
+}) {
+  final s = S(r.nepali);
+  String pick(_Text t) => r.nepali ? t.$1 : t.$2;
+
+  LessonPlan plan({
+    required String title,
+    required DateTime endsOn,
+    DateTime? startsOn,
+    required String outcomes,
+    String materials = '',
+    String safety = '',
+    required List<PlanStep> steps,
+    required String assessment,
+  }) =>
+      LessonPlan(
+        id: id,
+        kind: r.kind,
+        taughtClass: r.taughtClass,
+        title: title,
+        startsOn: startsOn ?? dayOf(r.startsOn),
+        endsOn: endsOn,
+        outcomes: outcomes,
+        materials: materials,
+        safety: safety,
+        steps: steps,
+        assessment: assessment,
+      );
+
+  if (r.kind == PlanKind.annual) {
+    final lessons = _lessons.where((l) => l.grade == r.taughtClass.grade);
+    String hours(int h) => pick(('${toNepaliDigits('$h')} घण्टा', '$h hours'));
+    final year = BsDate.fromAd(r.startsOn)?.year ?? 2083;
+    final start = BsDate(year, 1, 1).toAd() ?? dayOf(r.startsOn);
+    return plan(
+      title: pick(('वार्षिक योजना', 'Annual plan')),
+      startsOn: start,
+      endsOn: BsDate(year, 12, 30).toAd() ?? start.add(const Duration(days: 364)),
+      outcomes: lessons.map((l) => pick(l.outcome)).join('\n'),
+      steps: [
+        for (final l in lessons)
+          PlanStep(
+              label: hours(l.hours), title: pick(l.title), detail: pick(l.concept)),
+        PlanStep(
+          label: hours(3),
+          title: pick(('पुनरावलोकन', 'Revision')),
+          detail: pick((
+            'कमजोर भएका पाठ दोहोर्‍याउनुहोस् र अभ्यास प्रश्न गराउनुहोस्।',
+            'Go back over weak topics and give practice questions.'
+          )),
+        ),
+      ],
+      assessment: pick((
+        'हरेक पाठपछि छोटो प्रश्न, हरेक त्रैमासमा लिखित र प्रयोगात्मक मूल्याङ्कन।',
+        'Short questions after each topic, with written and practical assessment every term.'
+      )),
+    );
+  }
+
+  final l = _lessons.firstWhere((l) => l.id == r.topicId);
+  final title = pick(l.title);
+  final opener = pick(('सुरुवाती प्रश्न', 'Opening question'));
+  final concept = pick(('मुख्य कुरा', 'Main idea'));
+  final activity = pick(('क्रियाकलाप', 'Activity'));
+  final example = pick(('उदाहरण र छलफल', 'Example and discussion'));
+  final check = pick(('बुझाइ जाँच', 'Check understanding'));
+
+  if (r.kind == PlanKind.weekly) {
+    final week = [
+      for (var i = 0; i < 7; i++) dayOf(r.startsOn).add(Duration(days: i)),
+    ].where((d) => !weeklyHolidays.contains(d.weekday)).toList();
+    final days = [
+      ('$opener, $concept', '${pick(l.opener)}\n${pick(l.concept)}'),
+      (activity, '${pick(l.activity)}\n${pick(l.observe)}'),
+      (example, pick(l.example)),
+      (
+        pick(('समूह कार्य', 'Group work')),
+        pick((
+          'चार जनाको समूहमा घर वा गाउँबाट दुई नयाँ उदाहरण खोजेर प्रस्तुत गर्न लगाउनुहोस्।',
+          'In groups of four, find two new examples from home or the village and present them.'
+        ))
+      ),
+      (check, pick(l.questions)),
+      (
+        pick(('सुधार कक्षा', 'Extra help')),
+        pick((
+          'धेरैले बिराएका प्रश्न फेरि बुझाउनुहोस्।',
+          'Explain again the questions that many students got wrong.'
+        ))
+      ),
+    ];
+    final count = week.length < days.length ? week.length : days.length;
+    return plan(
+      title: title,
+      endsOn: week.isEmpty ? dayOf(r.startsOn) : week[count - 1],
+      outcomes: pick(l.outcome),
+      materials: pick(l.materials),
+      safety: pick(l.safety),
+      steps: [
+        for (var i = 0; i < count; i++)
+          PlanStep(
+              label: s.weekday(week[i].weekday), title: days[i].$1, detail: days[i].$2),
+      ],
+      assessment: pick(l.questions),
+    );
+  }
+
+  // The two long parts get about a third each, rounded down to five minutes.
+  final long = r.minutes ~/ 15 * 5;
+  final last = r.minutes - 5 - 2 * long;
+  PlanStep step(int minutes, String title, _Text detail) =>
+      PlanStep(label: s.minutes(minutes), title: title, detail: pick(detail));
+
+  final practical = r.kind == PlanKind.practical;
+  return plan(
+    title: title,
+    endsOn: dayOf(r.startsOn),
+    outcomes: pick(l.outcome),
+    materials: pick(l.materials),
+    safety: pick(l.safety),
+    steps: practical
+        ? [
+            step(5, pick(('तयारी र सुरक्षा', 'Preparation and safety')), l.safety),
+            step(long, pick(('प्रयोग', 'Experiment')), l.activity),
+            step(long, pick(('अवलोकन', 'Observation')), l.observe),
+            step(last, pick(('निष्कर्ष', 'Conclusion')), l.concept),
+          ]
+        : [
+            step(5, opener, l.opener),
+            step(long, activity, l.activity),
+            step(long, concept, l.concept),
+            step(last, check, l.example),
+          ],
+    assessment: pick(l.questions),
+  );
+}

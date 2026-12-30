@@ -100,7 +100,8 @@ class ClassPeriod {
     required this.grade,
     required this.section,
     required this.room,
-    this.hasPlan = false,
+    this.sectionId = '',
+    this.planId,
   });
 
   final int startMinute;
@@ -110,7 +111,12 @@ class ClassPeriod {
   final int grade;
   final String section;
   final String room;
-  final bool hasPlan;
+  final String sectionId;
+
+  /// The approved plan that covers this class today, if there is one.
+  final String? planId;
+
+  bool get hasPlan => planId != null;
 
   PeriodState stateAt(DateTime time) {
     final minute = time.hour * 60 + time.minute;
@@ -191,4 +197,116 @@ class SchoolDashboard {
   final int sections;
   final int consentMissing;
   final int unassignedSubjects;
+}
+
+enum PlanKind { daily, weekly, annual, practical }
+
+/// One subject taught to one section by the signed-in teacher.
+class TaughtClass {
+  const TaughtClass({
+    required this.sectionId,
+    required this.grade,
+    required this.section,
+    required this.subject,
+    required this.subjectNe,
+  });
+
+  final String sectionId;
+  final int grade;
+  final String section;
+  final String subject;
+  final String subjectNe;
+}
+
+class CurriculumTopic {
+  const CurriculumTopic({required this.id, required this.title, required this.titleNe});
+
+  final String id;
+  final String title;
+  final String titleNe;
+}
+
+class PlanRequest {
+  const PlanRequest({
+    required this.taughtClass,
+    required this.topicId,
+    required this.kind,
+    required this.startsOn,
+    required this.minutes,
+    required this.nepali,
+  });
+
+  final TaughtClass taughtClass;
+
+  /// Not used for an annual plan, which covers every topic.
+  final String? topicId;
+  final PlanKind kind;
+  final DateTime startsOn;
+  final int minutes;
+  final bool nepali;
+}
+
+class PlanStep {
+  const PlanStep({required this.label, required this.title, required this.detail});
+
+  /// Minutes, a weekday or teaching hours, depending on the kind of plan.
+  final String label;
+  final String title;
+  final String detail;
+}
+
+class LessonPlan {
+  const LessonPlan({
+    required this.id,
+    required this.kind,
+    required this.taughtClass,
+    required this.title,
+    required this.startsOn,
+    required this.endsOn,
+    required this.outcomes,
+    required this.materials,
+    required this.safety,
+    required this.steps,
+    required this.assessment,
+    this.approved = false,
+  });
+
+  final String id;
+  final PlanKind kind;
+  final TaughtClass taughtClass;
+  final String title;
+  final DateTime startsOn;
+  final DateTime endsOn;
+  final String outcomes;
+  final String materials;
+  final String safety;
+  final List<PlanStep> steps;
+  final String assessment;
+  final bool approved;
+
+  bool covers(DateTime day) => !day.isBefore(startsOn) && !day.isAfter(endsOn);
+
+  LessonPlan copyWith({
+    String? title,
+    String? outcomes,
+    String? materials,
+    String? safety,
+    List<PlanStep>? steps,
+    String? assessment,
+    bool? approved,
+  }) =>
+      LessonPlan(
+        id: id,
+        kind: kind,
+        taughtClass: taughtClass,
+        startsOn: startsOn,
+        endsOn: endsOn,
+        title: title ?? this.title,
+        outcomes: outcomes ?? this.outcomes,
+        materials: materials ?? this.materials,
+        safety: safety ?? this.safety,
+        steps: steps ?? this.steps,
+        assessment: assessment ?? this.assessment,
+        approved: approved ?? this.approved,
+      );
 }

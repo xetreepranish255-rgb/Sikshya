@@ -67,14 +67,22 @@ class SectionTitle extends StatelessWidget {
 }
 
 class InfoRow extends StatelessWidget {
-  const InfoRow({super.key, required this.title, this.detail, this.trailing});
+  const InfoRow({super.key, required this.title, this.detail, this.trailing, this.onTap});
 
   final String title;
   final String? detail;
   final Widget? trailing;
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
+    return InkWell(
+      onTap: onTap,
+      child: _content(),
+    );
+  }
+
+  Widget _content() {
     return Container(
       constraints: const BoxConstraints(minHeight: 56),
       padding: const EdgeInsets.symmetric(vertical: 8),
@@ -167,6 +175,7 @@ class AppField extends StatelessWidget {
     this.action = TextInputAction.next,
     this.autofillHints,
     this.onSubmitted,
+    this.multiline = false,
   });
 
   final String label;
@@ -177,6 +186,7 @@ class AppField extends StatelessWidget {
   final TextInputAction action;
   final Iterable<String>? autofillHints;
   final VoidCallback? onSubmitted;
+  final bool multiline;
 
   @override
   Widget build(BuildContext context) {
@@ -188,11 +198,13 @@ class AppField extends StatelessWidget {
       padding: const EdgeInsets.only(bottom: 14),
       child: TextFormField(
         controller: controller,
-        keyboardType: keyboardType,
+        keyboardType: multiline ? TextInputType.multiline : keyboardType,
+        minLines: multiline ? 2 : null,
+        maxLines: multiline ? null : 1,
         obscureText: obscure,
         autocorrect: !obscure,
         enableSuggestions: !obscure,
-        textInputAction: action,
+        textInputAction: multiline ? TextInputAction.newline : action,
         autofillHints: autofillHints,
         onFieldSubmitted: onSubmitted == null ? null : (_) => onSubmitted!(),
         validator: validator == null ? null : (v) => validator!((v ?? '').trim()),
@@ -200,6 +212,7 @@ class AppField extends StatelessWidget {
         decoration: InputDecoration(
           labelText: label,
           errorMaxLines: 3,
+          alignLabelWithHint: multiline,
           enabledBorder: border(AppColors.outline, 1.5),
           focusedBorder: border(AppColors.navy, 2),
           errorBorder: border(AppColors.error, 1.5),

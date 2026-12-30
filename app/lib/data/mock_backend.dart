@@ -1,4 +1,6 @@
+import '../core/bs_date.dart';
 import 'backend.dart';
+import 'mock_plans.dart';
 import 'models.dart';
 
 class _Account {
@@ -20,8 +22,26 @@ class _Registration {
 /// In-memory data for the prototype. Everything resets when the app restarts.
 /// All people, schools and codes are invented.
 class MockBackend implements Backend {
-  MockBackend({this.latency = const Duration(milliseconds: 400)}) {
+  MockBackend({
+    this.latency = const Duration(milliseconds: 400),
+    DateTime Function()? clock,
+  }) : _clock = clock ?? DateTime.now {
     registrationsSeed.forEach(_addRegistration);
+    // Every class except 9 B starts with an approved plan for today.
+    for (final (c, topic) in [
+      (_classes[0], 'g9-inertia'),
+      (_classes[1], 'g10-pressure'),
+      (_classes[3], 'g8-sound'),
+    ]) {
+      _plans.add(_build(PlanRequest(
+        taughtClass: c,
+        topicId: topic,
+        kind: PlanKind.daily,
+        startsOn: _today,
+        minutes: 45,
+        nepali: true,
+      ), const {}).copyWith(approved: true));
+    }
   }
 
   static const demoPassword = 'demo1234';
@@ -52,7 +72,22 @@ class MockBackend implements Backend {
     ),
   ];
 
+  static const _classes = [
+    TaughtClass(
+        sectionId: 's-9a', grade: 9, section: 'A', subject: 'Science', subjectNe: 'विज्ञान'),
+    TaughtClass(
+        sectionId: 's-10b', grade: 10, section: 'B', subject: 'Science', subjectNe: 'विज्ञान'),
+    TaughtClass(
+        sectionId: 's-9b', grade: 9, section: 'B', subject: 'Science', subjectNe: 'विज्ञान'),
+    TaughtClass(
+        sectionId: 's-8a', grade: 8, section: 'A', subject: 'Science', subjectNe: 'विज्ञान'),
+  ];
+
   final Duration latency;
+  final DateTime Function() _clock;
+  final List<LessonPlan> _plans = [];
+
+  DateTime get _today => dayOf(nepalTime(_clock()));
   final List<_Registration> _pending = [];
   final Set<String> _usedIemis = {'100000001'};
   int _nextId = 1;
@@ -201,23 +236,24 @@ class MockBackend implements Backend {
   Future<TeacherDashboard> teacherDashboard() async {
     await _wait();
     _require(AppRole.teacher);
-    ClassPeriod science(int start, int grade, String section, String room, bool plan) =>
+    ClassPeriod science(int start, TaughtClass c, String room) =>
         ClassPeriod(
           startMinute: start,
           endMinute: start + 45,
-          subject: 'Science',
-          subjectNe: 'विज्ञान',
-          grade: grade,
-          section: section,
+          subject: c.subject,
+          subjectNe: c.subjectNe,
+          grade: c.grade,
+          section: c.section,
           room: room,
-          hasPlan: plan,
+          sectionId: c.sectionId,
+          planId: _readyPlan(c.sectionId),
         );
     return TeacherDashboard(
       periods: [
-        science(615, 9, 'A', '7', true),
-        science(660, 10, 'B', '9', false),
-        science(765, 9, 'B', '8', true),
-        science(855, 8, 'A', '5', true),
+        science(615, _classes[0], '7'),
+        science(660, _classes[1], '9'),
+        science(765, _classes[2], '8'),
+        science(855, _classes[3], '5'),
       ],
       toReview: 12,
       openQuestions: 3,
@@ -302,5 +338,91 @@ class MockBackend implements Backend {
       consentMissing: 18,
       unassignedSubjects: 1,
     );
+  }
+
+  // ---------- Lesson plans ----------
+
+  LessonPlan _build(PlanRequest request, Set<int> holidays) =>
+      sampleDraft(request, id: 'plan-${_nextId++}', weeklyHolidays: holidays);
+
+  /// Annual plans are an overview, so they do not count as a plan for today.
+  String? _readyPlan(String sectionId) {
+    for (final p in _plans.reversed) {
+      if (p.approved &&
+          p.kind != PlanKind.annual &&
+          p.taughtClass.sectionId == sectionId &&
+          p.covers(_today)) {
+        return p.id;
+      }
+    }
+    return null;
+  }
+
+  int _planIndex(String id) {
+    final index = _plans.indexWhere((p) => p.id == id);
+    if (index < 0) throw const BackendException(BackendError.notFound);
+    return index;
+  }
+
+  @override
+  Future<List<TaughtClass>> taughtClasses() async {
+    await _wait();
+    _require(AppRole.teacher);
+    return _classes;
+  }
+
+  @override
+  Future<List<CurriculumTopic>> topics(TaughtClass taughtClass) async {
+    await _wait();
+    _require(AppRole.teacher);
+    return sampleTopicsFor(taughtClass);
+  }
+
+  @override
+  Future<List<LessonPlan>> lessonPlans() async {
+    await _wait();
+    _require(AppRole.teacher);
+    return _plans.reversed.toList();
+  }
+
+  @override
+  Future<LessonPlan> lessonPlan(String id) async {
+    await _wait();
+    _require(AppRole.teacher);
+    return _plans[_planIndex(id)];
+  }
+
+  @override
+  Future<LessonPlan> draftPlan(PlanRequest request) async {
+    await _wait();
+    final session = _require(AppRole.teacher);
+    final teaches =
+        _classes.any((c) => c.sectionId == request.taughtClass.sectionId);
+    if (!teaches) throw const BackendException(BackendError.notAllowed);
+    final plan = _build(request, session.weeklyHolidays);
+    _plans.add(plan);
+    return plan;
+  }
+
+  @override
+  Future<LessonPlan> savePlan(LessonPlan plan) async {
+    await _wait();
+    _require(AppRole.teacher);
+    return _plans[_planIndex(plan.id)] = plan.copyWith(approved: false);
+  }
+
+  @override
+  Future<LessonPlan> approvePlan(String id) async {
+    await _wait();
+    _require(AppRole.teacher);
+    final index = _planIndex(id);
+    return _plans[index] = _plans[index].copyWith(approved: true);
+  }
+
+  @override
+  Future<void> deletePlan(String id) async {
+    await _wait();
+    _require(AppRole.teacher);
+    _plans.removeAt(_planIndex(id));
   }
 }

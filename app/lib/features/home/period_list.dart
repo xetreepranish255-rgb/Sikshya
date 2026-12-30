@@ -14,12 +14,14 @@ class PeriodList extends StatelessWidget {
     required this.weeklyHolidays,
     required this.title,
     required this.detail,
+    this.onTap,
   });
 
   final List<ClassPeriod> periods;
   final Set<int> weeklyHolidays;
   final String Function(ClassPeriod) title;
   final String Function(ClassPeriod) detail;
+  final void Function(ClassPeriod)? onTap;
 
   @override
   Widget build(BuildContext context) {
@@ -34,7 +36,7 @@ class PeriodList extends StatelessWidget {
   Widget _row(S s, ClassPeriod p, PeriodState state) {
     final current = state == PeriodState.now;
     final quiet = current ? AppColors.navy : AppColors.muted;
-    return Container(
+    final row = Container(
       constraints: const BoxConstraints(minHeight: 54),
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       decoration: BoxDecoration(
@@ -70,8 +72,16 @@ class PeriodList extends StatelessWidget {
               ),
             ),
           ],
+          if (onTap != null) Icon(Icons.chevron_right, color: quiet),
         ],
       ),
+    );
+    if (onTap == null) return row;
+    return InkWell(
+      key: Key('period-${p.startMinute}'),
+      borderRadius: BorderRadius.circular(10),
+      onTap: () => onTap!(p),
+      child: row,
     );
   }
 }

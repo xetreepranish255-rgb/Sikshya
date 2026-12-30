@@ -14,7 +14,10 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     await tester.pumpWidget(ShikshaSetuApp(
-      state: AppState(MockBackend(latency: Duration.zero), clock: () => at ?? classTime),
+      state: AppState(
+        MockBackend(latency: Duration.zero, clock: () => at ?? classTime),
+        clock: () => at ?? classTime,
+      ),
     ));
     await tester.pumpAndSettle();
   }
@@ -95,5 +98,58 @@ void main() {
     await tester.pumpAndSettle();
     await tap(tester, 'sign-out');
     expect(find.byKey(const Key('sign-in')), findsOneWidget);
+  });
+
+  testWidgets('teacher drafts, edits and approves a plan for the class without one',
+      (tester) async {
+    await open(tester);
+    await tap(tester, 'demo-teacher');
+    expect(find.text('पाठ योजना तयार छैन'), findsOneWidget);
+
+    await tap(tester, 'period-765'); // 9 B has no plan
+    await tap(tester, 'create-draft');
+    expect(find.text('पहिले पाठ छान्नुहोस्।'), findsOneWidget);
+    await tap(tester, 'topic-g9-work');
+    await tap(tester, 'create-draft');
+    expect(find.textContaining('यो मस्यौदा हो'), findsOneWidget);
+
+    await tap(tester, 'edit-plan');
+    await type(tester, 'plan-title', 'मेरो आफ्नै शीर्षक');
+    await tap(tester, 'save-plan');
+    expect(find.text('मेरो आफ्नै शीर्षक'), findsOneWidget);
+
+    await tap(tester, 'approve-plan');
+    expect(find.textContaining('यो योजना स्वीकृत छ'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('पाठ योजना तयार छैन'), findsNothing);
+  });
+
+  testWidgets('leaving the editor with changes asks first', (tester) async {
+    await open(tester);
+    await tap(tester, 'demo-teacher');
+    await tap(tester, 'period-615');
+    await tap(tester, 'edit-plan');
+    await type(tester, 'plan-title', 'x');
+    await tester.pump();
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('सुरक्षित नगरी बाहिर जाने?'), findsOneWidget);
+    await tap(tester, 'keep-editing');
+    expect(find.byKey(const Key('save-plan')), findsOneWidget);
+  });
+
+  testWidgets('a plan can be deleted from the plans list', (tester) async {
+    await open(tester);
+    await tap(tester, 'demo-teacher');
+    await tester.tap(find.byIcon(Icons.menu_book_outlined));
+    await tester.pumpAndSettle();
+    final plan = find.textContaining('ध्वनि');
+    expect(plan, findsOneWidget);
+    await tester.tap(plan);
+    await tester.pumpAndSettle();
+    await tap(tester, 'delete-plan');
+    await tap(tester, 'confirm-delete');
+    expect(find.textContaining('ध्वनि'), findsNothing);
   });
 }

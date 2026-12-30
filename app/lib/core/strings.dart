@@ -118,6 +118,61 @@ class S {
   String get resources => _t('पढ्ने सामग्री', 'Learning materials');
   String sizeMb(int mb) => '${n(mb)} MB';
 
+  // Lesson plans
+  String get plans => _t('पाठ योजना', 'Lesson plans');
+  String get newPlan => _t('नयाँ पाठ योजना', 'New lesson plan');
+  String get noPlans => _t('अहिलेसम्म पाठ योजना छैन। नयाँ बनाएर सुरु गर्नुहोस्।',
+      'No lesson plans yet. Create one to begin.');
+  String get drafts => _t('जाँच्न बाँकी मस्यौदा', 'Drafts to check');
+  String get approvedPlans => _t('स्वीकृत योजना', 'Approved plans');
+  String get chooseClass => _t('कक्षा', 'Class');
+  String get choosePlanKind => _t('कस्तो योजना?', 'What kind of plan?');
+  String get chooseTopic => _t('पाठ', 'Topic');
+  String get chooseDay => _t('कहिले पढाउने?', 'When will you teach it?');
+  String get chooseWeek => _t('कहिलेदेखि सुरु?', 'Starting when?');
+  String get chooseLength => _t('कक्षाको समय', 'Length of the class');
+  String minutes(int m) => _t('${n(m)} मिनेट', '$m minutes');
+  String get chooseTopicFirst => _t('पहिले पाठ छान्नुहोस्।', 'Choose a topic first.');
+  String get noTopics =>
+      _t('यो कक्षाको पाठ अझै थपिएको छैन।', 'No topics have been added for this class yet.');
+  String get sampleTopics => _t(
+      'अहिले पाठ र मस्यौदा नमुना मात्र हुन्। सरकारी पाठ्यक्रम र AI पछि जोडिनेछ।',
+      'Topics and drafts are samples for now. The official curriculum and AI will be added later.');
+  String get createDraft => _t('मस्यौदा बनाउनुहोस्', 'Create draft');
+  String planKind(PlanKind k) => switch (k) {
+        PlanKind.daily => _t('दैनिक', 'Daily'),
+        PlanKind.weekly => _t('साप्ताहिक', 'Weekly'),
+        PlanKind.annual => _t('वार्षिक', 'Annual'),
+        PlanKind.practical => _t('प्रयोगात्मक', 'Practical'),
+      };
+  String get draft => _t('मस्यौदा', 'Draft');
+  String get approved => _t('स्वीकृत', 'Approved');
+  String get draftNotice => _t('यो मस्यौदा हो। पढाउनुअघि जाँचेर स्वीकृत गर्नुहोस्।',
+      'This is a draft. Check it and approve it before teaching.');
+  String get approvedNotice => _t('यो योजना स्वीकृत छ। सम्पादन गरे फेरि मस्यौदा हुन्छ।',
+      'This plan is approved. Editing it turns it back into a draft.');
+  String get planTitle => _t('शीर्षक', 'Title');
+  String get outcomes => _t('सिकाइ उपलब्धि', 'Learning outcomes');
+  String get materials => _t('आवश्यक सामग्री', 'Materials');
+  String get safety => _t('सुरक्षा', 'Safety');
+  String get lessonSteps => _t('क्रियाकलाप', 'Activities');
+  String get assessment => _t('मूल्याङ्कन', 'Assessment');
+  String get stepTime => _t('समय वा दिन', 'Time or day');
+  String get stepTitle => _t('क्रियाकलापको नाम', 'Activity name');
+  String get stepDetail => _t('के गर्ने', 'What to do');
+  String get addStep => _t('क्रियाकलाप थप्नुहोस्', 'Add an activity');
+  String get removeStep => _t('यो क्रियाकलाप हटाउनुहोस्', 'Remove this activity');
+  String get edit => _t('सम्पादन', 'Edit');
+  String get save => _t('सुरक्षित गर्नुहोस्', 'Save');
+  String get approvePlan => _t('जाँचें, स्वीकृत गर्छु', 'Checked, approve');
+  String get delete => _t('हटाउनुहोस्', 'Delete');
+  String get deletePlanQuestion =>
+      _t('यो पाठ योजना हटाउने? यसलाई फिर्ता ल्याउन सकिँदैन।',
+          'Delete this lesson plan? This cannot be undone.');
+  String get discardQuestion =>
+      _t('सुरक्षित नगरी बाहिर जाने?', 'Leave without saving your changes?');
+  String get discard => _t('बाहिर जानुहोस्', 'Leave');
+
   // Administrators
   String get students => _t('विद्यार्थी', 'Students');
   String get teachers => _t('शिक्षक', 'Teachers');
@@ -173,6 +228,22 @@ class S {
     if (bs == null) return englishDate(date);
     final month = (ne ? _bsNe : _bsEn)[bs.month - 1];
     return '${weekday(date.weekday)}, ${n(bs.day)} $month ${n(bs.year)}';
+  }
+
+  /// Without the year, for example Wednesday, 15 Poush.
+  String shortDate(DateTime date) {
+    final bs = BsDate.fromAd(date);
+    if (bs == null) return englishDate(date);
+    return '${weekday(date.weekday)}, ${n(bs.day)} ${(ne ? _bsNe : _bsEn)[bs.month - 1]}';
+  }
+
+  String planDates(LessonPlan plan) {
+    if (plan.startsOn == plan.endsOn) return mainDate(plan.startsOn);
+    if (plan.kind == PlanKind.annual) {
+      final bs = BsDate.fromAd(plan.startsOn);
+      if (bs != null) return _t('शैक्षिक वर्ष ${n(bs.year)}', 'Academic year ${bs.year}');
+    }
+    return '${shortDate(plan.startsOn)} - ${shortDate(plan.endsOn)}';
   }
 
   String englishDate(DateTime date) =>
