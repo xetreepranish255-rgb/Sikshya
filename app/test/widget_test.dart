@@ -29,8 +29,11 @@ void main() {
     await tester.pumpAndSettle();
   }
 
-  Future<void> type(WidgetTester tester, String key, String text) =>
-      tester.enterText(find.byKey(Key(key)), text);
+  Future<void> type(WidgetTester tester, String key, String text) async {
+    await tester.enterText(find.byKey(Key(key)), text);
+    // Let the field finish scrolling itself into view.
+    await tester.pumpAndSettle();
+  }
 
   testWidgets('teacher sees today and the current class', (tester) async {
     await open(tester);
