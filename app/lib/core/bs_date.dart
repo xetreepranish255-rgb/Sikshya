@@ -35,6 +35,9 @@ class BsDate {
     return null;
   }
 
+  /// Null for a year without a checked calendar.
+  static int? daysInMonth(int year, int month) => _years[year]?.$2[month - 1];
+
   DateTime? toAd() {
     final entry = _years[year];
     if (entry == null || month < 1 || month > 12) return null;

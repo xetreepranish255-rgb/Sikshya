@@ -171,7 +171,7 @@ class _QuestionScreenState extends State<QuestionScreen> {
           margin: const EdgeInsets.only(top: 14),
           padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 12),
           decoration: BoxDecoration(
-            color: m.fromStudent ? AppColors.sky : AppColors.paleSky,
+            color: m.fromStudent ? AppColors.tint : AppColors.pale,
             borderRadius: BorderRadius.circular(14),
           ),
           child: Column(

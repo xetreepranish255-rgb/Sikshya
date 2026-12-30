@@ -112,7 +112,7 @@ class _EditPlanScreenState extends State<EditPlanScreen> {
       },
       child: Scaffold(
         appBar: AppBar(
-          backgroundColor: AppColors.sky,
+          backgroundColor: AppColors.tint,
           surfaceTintColor: Colors.transparent,
           title: Text(s.edit,
               style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),

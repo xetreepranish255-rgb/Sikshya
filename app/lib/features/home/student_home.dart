@@ -6,6 +6,7 @@ import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import '../homework/student_homework_tab.dart';
+import 'home_header.dart';
 import 'period_list.dart';
 
 class StudentHome extends StatelessWidget {
@@ -20,9 +21,12 @@ class StudentHome extends StatelessWidget {
     final backend = app.backend;
     return ListView(
       primary: false,
-      padding: EdgeInsets.zero,
+      padding: const EdgeInsets.fromLTRB(0, 8, 0, 0),
       children: [
-        PageHero(greeting: s.hello(session.displayName(s.ne))),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16),
+          child: HomeHeader(session: session),
+        ),
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           child: AsyncView<StudentDashboard>(
@@ -46,7 +50,7 @@ class StudentHome extends StatelessWidget {
                   InfoRow(
                     title: s.ne ? r.titleNe : r.title,
                     detail: s.ne ? r.subjectNe : r.subject,
-                    trailing: Tag(s.sizeMb(r.sizeMb), color: AppColors.paleSky),
+                    trailing: Tag(s.sizeMb(r.sizeMb), color: AppColors.pale),
                   ),
               ],
             ),

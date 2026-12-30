@@ -5,7 +5,7 @@ school registration and approval, a home screen for each role, lesson planning, 
 Lesson planning uses the official Grade 9 and 10 units and teaching hours (2078 curriculum).
 
 - Design, database and roadmap: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
-- Mobile app: `app/`
+- Mobile app: `app/` (pictures in `app/assets` are cut from the owner's own design)
 - Database and access rules: `supabase/`
 
 ## Run the app on a computer
@@ -31,7 +31,7 @@ Building for iPhone needs a Mac with Xcode.
 
 ## Demo accounts
 
-The buttons under the sign-in form fill these in. Every password is `demo1234`.
+**Explore as Guest** on the first screen opens these. Every password is `demo1234`.
 
 | Role | School code | ID number |
 |---|---|---|

@@ -3,12 +3,9 @@ import 'package:flutter/material.dart';
 import '../../core/app_state.dart';
 import '../../core/bs_date.dart';
 import '../../core/strings.dart';
-import '../../core/theme.dart';
 import '../../data/backend.dart';
-import '../../data/mock_backend.dart';
+import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
-import '../registration/register_school_screen.dart';
-import 'bridge_picture.dart';
 
 class SignInScreen extends StatefulWidget {
   const SignInScreen({super.key});
@@ -46,8 +43,12 @@ class _SignInScreenState extends State<SignInScreen> {
     } on BackendException catch (e) {
       error = e.error;
     }
-    // A successful sign-in replaces this screen.
     if (!mounted) return;
+    if (error == null) {
+      // The home screen is now underneath.
+      Navigator.of(context).popUntil((route) => route.isFirst);
+      return;
+    }
     setState(() {
       _busy = false;
       _error = error;
@@ -59,41 +60,14 @@ class _SignInScreenState extends State<SignInScreen> {
     final s = S.of(context);
     String? needed(String v) => v.isEmpty ? s.needed : null;
     return Scaffold(
+      appBar: appBar(s.signIn),
       body: SingleChildScrollView(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            ColoredBox(
-              color: AppColors.sky,
-              child: SafeArea(
-                bottom: false,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    const Padding(
-                      padding: EdgeInsets.fromLTRB(20, 12, 20, 0),
-                      child: Align(
-                          alignment: Alignment.centerRight, child: LanguageSwitch()),
-                    ),
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(24, 4, 24, 8),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Semantics(
-                            header: true,
-                            child: const Text('शिक्षा सेतु',
-                                style: TextStyle(
-                                    fontSize: 44, height: 1.3, fontWeight: FontWeight.w800)),
-                          ),
-                          Text(s.tagline, style: const TextStyle(fontSize: 17)),
-                        ],
-                      ),
-                    ),
-                    const BridgePicture(),
-                  ],
-                ),
-              ),
+            const Padding(
+              padding: EdgeInsets.only(top: 24),
+              child: Center(child: BrandLockup(size: 120)),
             ),
             Padding(
               padding: const EdgeInsets.all(24),
@@ -132,23 +106,6 @@ class _SignInScreenState extends State<SignInScreen> {
                       onPressed: _busy ? null : _submit,
                       child: Text(s.signIn),
                     ),
-                    const SizedBox(height: 8),
-                    TextButton(
-                      key: const Key('register'),
-                      onPressed: () => Navigator.of(context).push(
-                        MaterialPageRoute<void>(
-                            builder: (_) => const RegisterSchoolScreen()),
-                      ),
-                      child: Text(s.registerSchool, textAlign: TextAlign.center),
-                    ),
-                    _DemoAccounts(
-                      onPick: (code, id) {
-                        _code.text = code;
-                        _id.text = id;
-                        _password.text = MockBackend.demoPassword;
-                        _submit();
-                      },
-                    ),
                   ],
                 ),
               ),
@@ -156,38 +113,6 @@ class _SignInScreenState extends State<SignInScreen> {
           ],
         ),
       ),
-    );
-  }
-}
-
-/// Prototype only. It disappears by itself once a real backend is used.
-class _DemoAccounts extends StatelessWidget {
-  const _DemoAccounts({required this.onPick});
-
-  final void Function(String code, String id) onPick;
-
-  @override
-  Widget build(BuildContext context) {
-    if (AppScope.of(context).backend is! MockBackend) return const SizedBox.shrink();
-    final s = S.of(context);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        SectionTitle(s.demoAccounts),
-        Wrap(
-          spacing: 8,
-          runSpacing: 8,
-          children: [
-            for (final MapEntry(key: role, value: (code, id))
-                in MockBackend.demoLogins.entries)
-              ActionChip(
-                key: Key('demo-${role.name}'),
-                label: Text(s.role(role)),
-                onPressed: () => onPick(code, id),
-              ),
-          ],
-        ),
-      ],
     );
   }
 }

@@ -15,6 +15,11 @@ class AppState extends ChangeNotifier {
   bool isNepali;
   Session? session;
 
+  /// True while someone looks around with the sample accounts. Only then does
+  /// the home screen offer to change role: a real account has one role, set by
+  /// its school.
+  bool exploring = false;
+
   DateTime get now => nepalTime(_clock());
 
   /// Goes up when saved data changes, so open screens load it again.
@@ -37,12 +42,22 @@ class AppState extends ChangeNotifier {
       loginId: loginId,
       password: password,
     );
+    exploring = false;
+    notifyListeners();
+  }
+
+  /// Opens a sample account. Prototype only.
+  Future<void> explore(String schoolCode, String loginId, String password) async {
+    session = await backend.signIn(
+        schoolCode: schoolCode, loginId: loginId, password: password);
+    exploring = true;
     notifyListeners();
   }
 
   Future<void> signOut() async {
     await backend.signOut();
     session = null;
+    exploring = false;
     notifyListeners();
   }
 }

@@ -94,7 +94,7 @@ class _RegisterSchoolScreenState extends State<RegisterSchoolScreen> {
       },
       child: Scaffold(
         appBar: AppBar(
-          backgroundColor: AppColors.sky,
+          backgroundColor: AppColors.tint,
           surfaceTintColor: Colors.transparent,
           title: Text(s.registration,
               style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),

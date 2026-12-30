@@ -5,6 +5,7 @@ import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import 'home_header.dart';
 
 class SchoolAdminHome extends StatelessWidget {
   const SchoolAdminHome({super.key, required this.session, required this.openQuestions});
@@ -20,9 +21,12 @@ class SchoolAdminHome extends StatelessWidget {
     final holidays = session.weeklyHolidays.toList()..sort();
     return ListView(
       primary: false,
-      padding: EdgeInsets.zero,
+      padding: const EdgeInsets.fromLTRB(0, 8, 0, 0),
       children: [
-        PageHero(greeting: session.displaySchool(s.ne)),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16),
+          child: HomeHeader(session: session),
+        ),
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           child: AsyncView<SchoolDashboard>(

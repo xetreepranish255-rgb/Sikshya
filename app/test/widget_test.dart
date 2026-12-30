@@ -35,11 +35,17 @@ void main() {
     await tester.pumpAndSettle();
   }
 
+  Future<void> demo(WidgetTester tester, String account) async {
+    await tap(tester, 'guest');
+    await tap(tester, account);
+  }
+
   testWidgets('teacher sees today and the current class', (tester) async {
     await open(tester);
-    await tap(tester, 'demo-teacher');
+    await demo(tester, 'demo-teacher');
     expect(find.text('नमस्ते, सरिता अधिकारी'), findsOneWidget);
     expect(find.text('बुधबार, १५ पुस २०८३'), findsOneWidget);
+    await tap(tester, 'nav-classes');
     expect(find.text('अहिले'), findsOneWidget);
   });
 
@@ -47,20 +53,22 @@ void main() {
     await open(tester);
     await tester.tap(find.byKey(const ValueKey('language-English')));
     await tester.pumpAndSettle();
-    await tap(tester, 'demo-student');
+    await demo(tester, 'demo-student');
     expect(find.textContaining('Due tomorrow'), findsOneWidget);
     expect(find.text('Wednesday, 15 Poush 2083'), findsOneWidget);
   });
 
   testWidgets('no classes are shown on the weekly holiday', (tester) async {
     await open(tester, at: DateTime.utc(2027, 1, 2, 5, 30)); // Saturday
-    await tap(tester, 'demo-teacher');
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'nav-classes');
     expect(find.text('आज कक्षा छैन। साप्ताहिक बिदा।'), findsOneWidget);
     expect(find.text('अहिले'), findsNothing);
   });
 
   testWidgets('empty and wrong sign-in details are explained', (tester) async {
     await open(tester);
+    await tap(tester, 'login');
     await tap(tester, 'sign-in');
     expect(find.text('यो विवरण चाहिन्छ'), findsNWidgets(3));
     await type(tester, 'school-code', 'NAMUNA01');
@@ -68,6 +76,11 @@ void main() {
     await type(tester, 'password', 'wrong');
     await tap(tester, 'sign-in');
     expect(find.textContaining('विवरण मिलेन'), findsOneWidget);
+    await type(tester, 'password', 'demo1234');
+    await tap(tester, 'sign-in');
+    expect(find.text('नमस्ते, सरिता अधिकारी'), findsOneWidget);
+    // A real sign-in never offers to change role.
+    expect(find.byKey(const Key('role-student')), findsNothing);
   });
 
   testWidgets('a school registers in Nepali digits and is approved', (tester) async {
@@ -88,7 +101,7 @@ void main() {
     expect(find.text('दर्ता पठाइयो'), findsOneWidget);
     await tap(tester, 'done');
 
-    await tap(tester, 'demo-superAdmin');
+    await demo(tester, 'demo-superAdmin');
     expect(find.text('परीक्षण विद्यालय'), findsOneWidget);
     await tap(tester, 'approve-30000003');
     expect(find.text('विद्यालय स्वीकृत भयो'), findsOneWidget);
@@ -98,17 +111,18 @@ void main() {
 
   testWidgets('signing out returns to the sign-in screen', (tester) async {
     await open(tester);
-    await tap(tester, 'demo-schoolAdmin');
-    await tester.tap(find.byIcon(Icons.person_outline));
-    await tester.pumpAndSettle();
+    await demo(tester, 'demo-schoolAdmin');
+    await tap(tester, 'menu');
     await tap(tester, 'sign-out');
-    expect(find.byKey(const Key('sign-in')), findsOneWidget);
+    expect(find.byKey(const Key('login')), findsOneWidget);
   });
 
   testWidgets('teacher drafts, edits and approves a plan for the class without one',
       (tester) async {
     await open(tester);
-    await tap(tester, 'demo-teacher');
+    await demo(tester, 'demo-teacher');
+    expect(find.byKey(const Key('task-plan-s-9b')), findsOneWidget);
+    await tap(tester, 'nav-classes');
     expect(find.text('पाठ योजना तयार छैन'), findsOneWidget);
 
     await tap(tester, 'period-765'); // 9 B has no plan
@@ -133,7 +147,8 @@ void main() {
 
   testWidgets('leaving the editor with changes asks first', (tester) async {
     await open(tester);
-    await tap(tester, 'demo-teacher');
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'nav-classes');
     await tap(tester, 'period-615');
     await tap(tester, 'edit-plan');
     await type(tester, 'plan-title', 'x');
@@ -147,9 +162,8 @@ void main() {
 
   testWidgets('a plan can be deleted from the plans list', (tester) async {
     await open(tester);
-    await tap(tester, 'demo-teacher');
-    await tester.tap(find.byIcon(Icons.menu_book_outlined));
-    await tester.pumpAndSettle();
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-lesson-plan');
     final plan = find.textContaining('ध्वनि');
     expect(plan, findsOneWidget);
     await tester.tap(plan);
@@ -159,16 +173,20 @@ void main() {
     expect(find.textContaining('ध्वनि'), findsNothing);
   });
 
-  Future<void> switchTo(WidgetTester tester, String demo) async {
-    await tester.tap(find.byIcon(Icons.person_outline));
+  Future<void> back(WidgetTester tester) async {
+    await tester.tap(find.byType(BackButton));
     await tester.pumpAndSettle();
+  }
+
+  Future<void> switchTo(WidgetTester tester, String account) async {
+    await tap(tester, 'menu');
     await tap(tester, 'sign-out');
-    await tap(tester, demo);
+    await demo(tester, account);
   }
 
   testWidgets('homework goes from student to teacher and back', (tester) async {
     await open(tester);
-    await tap(tester, 'demo-student');
+    await demo(tester, 'demo-student');
     await tap(tester, 'homework-inertia');
     await tap(tester, 'hand-in');
     expect(find.text('बुझाउनुअघि उत्तर लेख्नुहोस्।'), findsOneWidget);
@@ -187,8 +205,8 @@ void main() {
     expect(find.text('के सुधार्ने भनेर लेख्नुहोस्।'), findsOneWidget);
     await type(tester, 'feedback', 'दुई उदाहरण थप्नुहोस्');
     await tap(tester, 'send-feedback');
-    await tester.tap(find.byType(BackButton));
-    await tester.pumpAndSettle();
+    await back(tester);
+    await back(tester);
 
     await switchTo(tester, 'demo-student');
     await tap(tester, 'homework-inertia');
@@ -198,7 +216,7 @@ void main() {
 
   testWidgets('teacher sets homework for a class', (tester) async {
     await open(tester);
-    await tap(tester, 'demo-teacher');
+    await demo(tester, 'demo-teacher');
     await tap(tester, 'open-homework');
     await tap(tester, 'new-homework');
     await tap(tester, 'give-homework');
@@ -212,9 +230,8 @@ void main() {
   testWidgets('a question goes to the teacher, is answered and can be reported',
       (tester) async {
     await open(tester);
-    await tap(tester, 'demo-student');
-    await tester.tap(find.byIcon(Icons.forum_outlined));
-    await tester.pumpAndSettle();
+    await demo(tester, 'demo-student');
+    await tap(tester, 'nav-messages');
     await tap(tester, 'ask');
     await type(tester, 'question-text', 'मलाई ९८१२३४५६७८ मा फोन गर्नुहोस्');
     await tap(tester, 'send-question');
@@ -244,5 +261,50 @@ void main() {
     expect(find.byKey(const Key('reply-text')), findsNothing);
     await tap(tester, 'close-report');
     expect(find.text('जाँच्नका लागि'), findsNothing);
+  });
+
+  testWidgets('a guest changes role from the home screen', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'role-student');
+    expect(find.byKey(const Key('homework-inertia')), findsOneWidget);
+    await tap(tester, 'role-parent');
+    expect(find.textContaining('पछि थपिनेछ'), findsOneWidget);
+    await tap(tester, 'role-schoolAdmin');
+    expect(find.text('४१२'), findsOneWidget);
+  });
+
+  testWidgets('home buttons open their part or say it comes later', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-video');
+    expect(find.textContaining('पछि थपिनेछ'), findsOneWidget);
+    await tap(tester, 'tile-practical');
+    expect(tester.widget<ChoiceChip>(find.byKey(const Key('kind-practical'))).selected, isTrue);
+    await back(tester);
+    await tap(tester, 'tile-progress');
+    expect(find.byType(LinearProgressIndicator), findsWidgets);
+  });
+
+  testWidgets('the calendar starts at this month and stops at the known year',
+      (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-calendar');
+    expect(find.text('पुस २०८३'), findsOneWidget);
+    expect(find.text('३०'), findsOneWidget); // Poush 2083 has 30 days
+    for (var i = 0; i < 3; i++) {
+      await tap(tester, 'next-month');
+    }
+    expect(find.text('चैत २०८३'), findsOneWidget);
+    expect(tester.widget<IconButton>(find.byKey(const Key('next-month'))).onPressed, isNull);
+  });
+
+  testWidgets('the welcome and home screens fit a small phone', (tester) async {
+    await open(tester);
+    tester.view.physicalSize = const Size(320, 568);
+    await tester.pumpAndSettle();
+    await demo(tester, 'demo-teacher');
+    expect(tester.takeException(), isNull);
   });
 }

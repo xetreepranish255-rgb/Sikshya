@@ -10,10 +10,11 @@ import '../../shared/widgets.dart';
 import 'plan_screen.dart';
 
 class NewPlanScreen extends StatelessWidget {
-  const NewPlanScreen({super.key, this.sectionId});
+  const NewPlanScreen({super.key, this.sectionId, this.kind = PlanKind.daily});
 
   /// Chosen in advance when the teacher taps a class on the home screen.
   final String? sectionId;
+  final PlanKind kind;
 
   @override
   Widget build(BuildContext context) {
@@ -26,7 +27,7 @@ class NewPlanScreen extends StatelessWidget {
           child: AsyncView<List<TaughtClass>>(
             load: AppScope.read(context).backend.taughtClasses,
             builder: (context, classes) =>
-                _PlanForm(classes: classes, sectionId: sectionId),
+                _PlanForm(classes: classes, sectionId: sectionId, kind: kind),
           ),
         ),
       ),
@@ -35,10 +36,11 @@ class NewPlanScreen extends StatelessWidget {
 }
 
 class _PlanForm extends StatefulWidget {
-  const _PlanForm({required this.classes, this.sectionId});
+  const _PlanForm({required this.classes, required this.kind, this.sectionId});
 
   final List<TaughtClass> classes;
   final String? sectionId;
+  final PlanKind kind;
 
   @override
   State<_PlanForm> createState() => _PlanFormState();
@@ -51,7 +53,7 @@ class _PlanFormState extends State<_PlanForm> {
   );
   late final List<DateTime> _days;
   late DateTime _day;
-  PlanKind _kind = PlanKind.daily;
+  late PlanKind _kind = widget.kind;
   String? _topicId;
   int _part = 0;
   int _minutes = 45;

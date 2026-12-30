@@ -3,7 +3,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'core/app_state.dart';
 import 'core/theme.dart';
-import 'features/auth/sign_in_screen.dart';
+import 'features/auth/welcome_screen.dart';
 import 'features/home/role_home.dart';
 
 class ShikshaSetuApp extends StatelessWidget {
@@ -27,7 +27,7 @@ class ShikshaSetuApp extends StatelessWidget {
             supportedLocales: const [Locale('ne'), Locale('en')],
             localizationsDelegates: GlobalMaterialLocalizations.delegates,
             home: session == null
-                ? const SignInScreen()
+                ? const WelcomeScreen()
                 : RoleHome(key: ValueKey(session.userId), session: session),
           );
         },

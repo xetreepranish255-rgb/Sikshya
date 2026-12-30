@@ -15,11 +15,12 @@ class PlansTab extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = S.of(context);
     final app = AppScope.of(context);
-    return ListView(
+    return Scaffold(
+      appBar: appBar(s.plans),
+      body: ListView(
       primary: false,
       padding: EdgeInsets.zero,
       children: [
-        PageHero(greeting: s.mainDate(app.now), title: s.plans),
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 20, 20, 24),
           child: Column(
@@ -59,7 +60,7 @@ class PlansTab extends StatelessWidget {
           ),
         ),
       ],
-    );
+    ));
   }
 
   Widget _row(BuildContext context, S s, LessonPlan p) => InfoRow(

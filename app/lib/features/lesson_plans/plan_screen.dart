@@ -64,7 +64,7 @@ class _PlanScreenState extends State<PlanScreen> {
     final app = AppScope.of(context);
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: AppColors.sky,
+        backgroundColor: AppColors.tint,
         surfaceTintColor: Colors.transparent,
         title: Text(s.plans,
             style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),

@@ -4,7 +4,7 @@ import '../core/app_state.dart';
 import '../core/strings.dart';
 import '../core/theme.dart';
 
-/// Sky-blue band at the top of every home screen, led by today's date.
+/// Light band at the top of a tab, led by today's date.
 class PageHero extends StatelessWidget {
   const PageHero({super.key, required this.greeting, this.title, this.subtitle, this.child});
 
@@ -20,7 +20,7 @@ class PageHero extends StatelessWidget {
     final s = S.of(context);
     final now = AppScope.of(context).now;
     return ColoredBox(
-      color: AppColors.sky,
+      color: AppColors.tint,
       child: SafeArea(
         bottom: false,
         child: Padding(
@@ -113,7 +113,7 @@ class InfoRow extends StatelessWidget {
 }
 
 class Tag extends StatelessWidget {
-  const Tag(this.text, {super.key, this.color = AppColors.sky});
+  const Tag(this.text, {super.key, this.color = AppColors.tint});
 
   final String text;
   final Color color;
@@ -132,7 +132,7 @@ class Tag extends StatelessWidget {
 
 /// A calm box for something the person should know. Not an error.
 class Notice extends StatelessWidget {
-  const Notice(this.text, {super.key, this.color = AppColors.paleSky});
+  const Notice(this.text, {super.key, this.color = AppColors.pale});
 
   final String text;
   final Color color;
@@ -218,7 +218,7 @@ class AppField extends StatelessWidget {
           errorMaxLines: 3,
           alignLabelWithHint: multiline,
           enabledBorder: border(AppColors.outline, 1.5),
-          focusedBorder: border(AppColors.navy, 2),
+          focusedBorder: border(AppColors.ink, 2),
           errorBorder: border(AppColors.error, 1.5),
           focusedErrorBorder: border(AppColors.error, 2),
         ),
@@ -293,12 +293,12 @@ class LanguageSwitch extends StatelessWidget {
             label: Text(label),
             selected: app.isNepali == nepali,
             showCheckmark: false,
-            selectedColor: AppColors.navy,
+            selectedColor: AppColors.green,
             backgroundColor: Colors.white,
             labelStyle: TextStyle(
               fontSize: 15,
               fontWeight: FontWeight.w600,
-              color: app.isNepali == nepali ? Colors.white : AppColors.navy,
+              color: app.isNepali == nepali ? Colors.white : AppColors.ink,
             ),
             onSelected: (_) => app.setNepali(nepali),
           ),
@@ -307,9 +307,9 @@ class LanguageSwitch extends StatelessWidget {
   }
 }
 
-/// Sky-blue bar for every screen opened on top of the tabs.
+/// Light green bar for every screen opened on top of the tabs.
 AppBar appBar(String title, {List<Widget>? actions}) => AppBar(
-      backgroundColor: AppColors.sky,
+      backgroundColor: AppColors.tint,
       surfaceTintColor: Colors.transparent,
       title: Text(title,
           style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),
@@ -343,7 +343,7 @@ class ChoiceWrap<T> extends StatelessWidget {
               key: Key(id(option)),
               label: Text(label(option)),
               selected: option == selected,
-              selectedColor: AppColors.sky,
+              selectedColor: AppColors.tint,
               backgroundColor: Colors.white,
               onSelected: (_) => onPick(option),
             ),

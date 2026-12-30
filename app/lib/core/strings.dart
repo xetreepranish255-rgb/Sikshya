@@ -19,15 +19,10 @@ class S {
   String n(Object value) => ne ? toNepaliDigits('$value') : '$value';
 
   // Sign in
-  String get tagline => _t('विद्यालय, शिक्षक र विद्यार्थी जोड्ने पुल',
-      'A bridge between school, teacher and student');
   String get schoolCode => _t('विद्यालय कोड', 'School code');
   String get loginId => _t('परिचय नम्बर', 'ID number');
   String get password => _t('पासवर्ड वा पिन', 'Password or PIN');
   String get signIn => _t('साइन इन गर्नुहोस्', 'Sign in');
-  String get registerSchool =>
-      _t('नयाँ विद्यालय दर्ता गर्नुहोस्', 'Register a new school');
-  String get demoAccounts => _t('नमुना खाता', 'Demo accounts');
   String get wrongDetails => _t(
       'विवरण मिलेन। विद्यालय कोड, परिचय नम्बर र पासवर्ड फेरि जाँच्नुहोस्।',
       'Those details do not match. Check the school code, ID number and password.');
@@ -101,12 +96,6 @@ class S {
   String get finished => _t('सकियो', 'Finished');
   String get planReady => _t('पाठ योजना तयार छ', 'Lesson plan ready');
   String get planMissing => _t('पाठ योजना तयार छैन', 'No lesson plan yet');
-  String get waiting => _t('तपाईंलाई पर्खिरहेका', 'Waiting for you');
-  String get homeworkToReview => _t('गृहकार्य जाँच', 'Homework to review');
-  String get studentQuestions => _t('विद्यार्थीका प्रश्न', 'Student questions');
-  String get diary => _t('आजको शिक्षण डायरी', "Today's teaching diary");
-  String get notFilled => _t('बाँकी', 'Not filled');
-  String get filled => _t('भरियो', 'Filled');
   String get homework => _t('गृहकार्य', 'Homework');
   String get noHomework => _t('अहिले बुझाउन बाँकी गृहकार्य छैन।',
       'You have no homework to hand in right now.');
@@ -119,6 +108,55 @@ class S {
   String room(String r) => _t('कोठा ${n(r)}', 'Room $r');
   String get resources => _t('पढ्ने सामग्री', 'Learning materials');
   String sizeMb(int mb) => '${n(mb)} MB';
+
+  // Welcome
+  String get connecting => _t('शिक्षक, विद्यार्थी र ज्ञान जोड्दै',
+      'Connecting Teachers, Students and Knowledge');
+  String get featurePlan => _t('योजना\nशिक्षण', 'Plan\nTeach');
+  String get featureLearn => _t('सिकाइ\nअभ्यास', 'Learn\nPractice');
+  String get featureTrack => _t('प्रगति\nहेर्ने', 'Track\nProgress');
+  String get featureOrganise => _t('व्यवस्थित\nरहने', 'Stay\nOrganized');
+  String get login => _t('लगइन', 'Login');
+  String get createSchool => _t('विद्यालय खाता बनाउनुहोस्', 'Create School Account');
+  String get exploreGuest => _t('पाहुनाको रूपमा हेर्नुहोस्', 'Explore as Guest');
+  String get exploreAs => _t('कसको रूपमा हेर्ने?', 'Look around as');
+  String get exploreNote => _t('यी नमुना खाता हुन्। नाम र विवरण काल्पनिक हुन्।',
+      'These are sample accounts. Names and details are made up.');
+
+  // Home design
+  String get menu => _t('मेनु', 'Menu');
+  String get classes => _t('कक्षाहरू', 'Classes');
+  String get messages => _t('सन्देश', 'Messages');
+  String get calendar => _t('पात्रो', 'Calendar');
+  String get reports => _t('प्रतिवेदन', 'Reports');
+  String get parent => _t('अभिभावक', 'Parent');
+  String get soon => _t('छिट्टै', 'Soon');
+  String comingSoon(String what) =>
+      _t('$what पछि थपिनेछ।', '$what will be added later.');
+  String get prepareTitle => _t('आजको कक्षा तयारी', "Today's class preparation");
+  String get prepareBody => _t('पाठ योजना, गृहकार्य र कक्षा गतिविधि सजिलै बनाउनुहोस्।',
+      'Make lesson plans, homework and class activities easily.');
+  String get todaysTasks => _t('आजका कार्यहरू', "Today's tasks");
+  String get viewAll => _t('सबै हेर्नुहोस्', 'View all');
+  String makePlanFor(String lesson) =>
+      _t('$lesson: पाठ योजना बनाउने', '$lesson: make a lesson plan');
+  String get plansReady => _t('आजका पाठ योजना तयार', "Today's lesson plans are ready");
+  String checkHomework(int c) => c == 0
+      ? _t('गृहकार्य जाँचिसकियो', 'Homework is checked')
+      : _t('${n(c)} गृहकार्य जाँचेर प्रतिक्रिया दिने', 'Check $c homework and give feedback');
+  String answerQuestions(int c) => c == 0
+      ? _t('सबै प्रश्नको उत्तर दिइयो', 'All questions are answered')
+      : _t('विद्यार्थीका ${n(c)} प्रश्नको उत्तर दिने',
+          c == 1 ? 'Answer 1 student question' : 'Answer $c student questions');
+  String monthName(int year, int month) => '${(ne ? _bsNe : _bsEn)[month - 1]} ${n(year)}';
+  String get previousMonth => _t('अघिल्लो महिना', 'Previous month');
+  String get nextMonth => _t('अर्को महिना', 'Next month');
+  String get noCalendar => _t('यो वर्षको पात्रो अझै थपिएको छैन।',
+      'The calendar for this year has not been added yet.');
+  String get calendarNote => _t(
+      'रातो दिन साप्ताहिक बिदा हुन्। राष्ट्रिय बिदा सरकारी सूचना जाँचेपछि थपिनेछ।',
+      'Red days are weekly holidays. National holidays will be added once checked against an official notice.');
+  String get handInReport => _t('गृहकार्य बुझाएको', 'Homework handed in');
 
   // Lesson plans
   String get plans => _t('पाठ योजना', 'Lesson plans');
@@ -324,6 +362,11 @@ class S {
 
   String weekday(int isoWeekday) =>
       (ne ? _weekdaysNe : _weekdaysEn)[isoWeekday - 1];
+
+  /// Two or three letters for the head of a calendar column.
+  String weekdayShort(int isoWeekday) => ne
+      ? const ['सोम', 'मंगल', 'बुध', 'बिही', 'शुक्र', 'शनि', 'आइत'][isoWeekday - 1]
+      : _weekdaysEn[isoWeekday - 1].substring(0, 3);
 
   /// Bikram Sambat when the year is known, otherwise the Gregorian date.
   String mainDate(DateTime date) {

@@ -35,7 +35,7 @@ class PeriodList extends StatelessWidget {
 
   Widget _row(S s, ClassPeriod p, PeriodState state) {
     final current = state == PeriodState.now;
-    final quiet = current ? AppColors.navy : AppColors.muted;
+    final quiet = current ? AppColors.ink : AppColors.muted;
     final row = Container(
       constraints: const BoxConstraints(minHeight: 54),
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),

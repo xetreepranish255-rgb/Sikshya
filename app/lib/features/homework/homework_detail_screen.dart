@@ -87,7 +87,7 @@ class HomeworkDetailScreen extends StatelessWidget {
           child: LinearProgressIndicator(
             value: p.total == 0 ? 0 : p.submissions.length / p.total,
             minHeight: 10,
-            color: AppColors.navy,
+            color: AppColors.ink,
             backgroundColor: AppColors.line,
             borderRadius: BorderRadius.circular(5),
           ),
@@ -128,7 +128,7 @@ class ResultTag extends StatelessWidget {
         S.of(context).result(result),
         color: switch (result) {
           ReviewResult.understood => AppColors.mint,
-          ReviewResult.needsImprovement => AppColors.sky,
+          ReviewResult.needsImprovement => AppColors.tint,
           ReviewResult.redo => AppColors.marigold,
         },
       );

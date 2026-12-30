@@ -1,0 +1,82 @@
+import 'package:flutter/material.dart';
+
+import '../../core/app_state.dart';
+import '../../core/strings.dart';
+import '../../core/theme.dart';
+import '../../data/models.dart';
+import '../../shared/brand.dart';
+import '../../shared/widgets.dart';
+import '../homework/homework_detail_screen.dart';
+
+/// How many students handed in each homework.
+class ReportsTab extends StatelessWidget {
+  const ReportsTab({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final s = S.of(context);
+    final app = AppScope.of(context);
+    return ListView(
+      primary: false,
+      padding: EdgeInsets.zero,
+      children: [
+        PageHero(greeting: s.reports),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
+          child: AsyncView<List<HomeworkProgress>>(
+            key: ValueKey(app.dataVersion),
+            load: app.backend.homeworkList,
+            builder: (context, list) => Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                SectionTitle(s.handInReport),
+                if (list.isEmpty) Notice(s.noHomeworkSet),
+                for (final p in list) _card(context, s, p),
+              ],
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+
+  Widget _card(BuildContext context, S s, HomeworkProgress p) {
+    final h = p.homework;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: SoftCard(
+        padding: EdgeInsets.zero,
+        child: InkWell(
+          key: Key('report-${h.id}'),
+          borderRadius: BorderRadius.circular(18),
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => HomeworkDetailScreen(homeworkId: h.id)),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.all(14),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(h.title,
+                    style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700)),
+                Text(
+                  '${s.className(h.taughtClass.grade, h.taughtClass.section)}, '
+                  '${s.handedIn(p.submissions.length, p.total)}',
+                  style: const TextStyle(fontSize: 15, height: 1.5, color: AppColors.muted),
+                ),
+                const SizedBox(height: 8),
+                LinearProgressIndicator(
+                  value: p.total == 0 ? 0 : p.submissions.length / p.total,
+                  minHeight: 10,
+                  borderRadius: BorderRadius.circular(5),
+                  color: AppColors.green,
+                  backgroundColor: AppColors.tint,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

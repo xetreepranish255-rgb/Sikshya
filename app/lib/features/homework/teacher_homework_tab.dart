@@ -15,11 +15,12 @@ class TeacherHomeworkTab extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = S.of(context);
     final app = AppScope.of(context);
-    return ListView(
+    return Scaffold(
+      appBar: appBar(s.homework),
+      body: ListView(
       primary: false,
       padding: EdgeInsets.zero,
       children: [
-        PageHero(greeting: s.mainDate(app.now), title: s.homework),
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 20, 20, 24),
           child: Column(
@@ -49,7 +50,7 @@ class TeacherHomeworkTab extends StatelessWidget {
           ),
         ),
       ],
-    );
+    ));
   }
 
   Widget _row(BuildContext context, S s, HomeworkProgress p) {

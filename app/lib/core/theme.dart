@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 
-/// Taken from the sky-blue shirt and navy of the Nepali school uniform.
+/// Taken from the owner's design: deep green, gold and ink on a pale page.
 abstract final class AppColors {
-  static const navy = Color(0xFF12284C);
-  static const sky = Color(0xFFBFE0F5);
-  static const paleSky = Color(0xFFEEF6FC);
+  static const green = Color(0xFF024F45);
+  static const ink = Color(0xFF0E2A3D);
+  static const tint = Color(0xFFD5ECE6);
+  static const pale = Color(0xFFEAF3F7);
+  static const page = Color(0xFFF5F9FC);
   static const marigold = Color(0xFFF2A31B);
   static const muted = Color(0xFF475A7A);
   static const line = Color(0xFFD5DEEA);
@@ -16,19 +18,19 @@ abstract final class AppColors {
 
 ThemeData buildTheme() {
   final scheme = ColorScheme.fromSeed(
-    seedColor: AppColors.navy,
-    primary: AppColors.navy,
+    seedColor: AppColors.green,
+    primary: AppColors.green,
     onPrimary: Colors.white,
     surface: Colors.white,
-    onSurface: AppColors.navy,
+    onSurface: AppColors.ink,
     error: AppColors.error,
   );
-  final shape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(10));
+  final shape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(16));
   const label = TextStyle(fontSize: 17, fontWeight: FontWeight.w700);
   return ThemeData(
     useMaterial3: true,
     colorScheme: scheme,
-    scaffoldBackgroundColor: Colors.white,
+    scaffoldBackgroundColor: AppColors.page,
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
         minimumSize: const Size(64, 50),
@@ -40,7 +42,7 @@ ThemeData buildTheme() {
       style: OutlinedButton.styleFrom(
         minimumSize: const Size(64, 50),
         shape: shape,
-        side: const BorderSide(color: AppColors.navy, width: 1.5),
+        side: const BorderSide(color: AppColors.green, width: 1.5),
         textStyle: label,
       ),
     ),
