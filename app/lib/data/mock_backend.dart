@@ -28,6 +28,8 @@ class MockBackend implements Backend {
     DateTime Function()? clock,
   }) : _clock = clock ?? DateTime.now {
     registrationsSeed.forEach(_addRegistration);
+    // Created now, so its due dates count from the day the app was opened.
+    _homework = HomeworkStore(today: () => _today, science: _classes);
     // Every class except 9 B starts with an approved plan for today.
     for (final (c, topic) in [
       (_classes[0], 'g9-inertia'),
@@ -87,7 +89,7 @@ class MockBackend implements Backend {
   final Duration latency;
   final DateTime Function() _clock;
   final List<LessonPlan> _plans = [];
-  late final _homework = HomeworkStore(today: () => _today, science: _classes);
+  late final HomeworkStore _homework;
 
   DateTime get _today => dayOf(nepalTime(_clock()));
   final List<_Registration> _pending = [];
