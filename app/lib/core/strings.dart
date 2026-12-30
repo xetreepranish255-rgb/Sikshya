@@ -156,6 +156,7 @@ class S {
   String get calendarNote => _t(
       'रातो दिन साप्ताहिक बिदा हुन्। राष्ट्रिय बिदा सरकारी सूचना जाँचेपछि थपिनेछ।',
       'Red days are weekly holidays. National holidays will be added once checked against an official notice.');
+  String get homeworkToReview => _t('गृहकार्य जाँच', 'Homework to review');
   String get handInReport => _t('गृहकार्य बुझाएको', 'Homework handed in');
 
   // Lesson plans
