@@ -1,0 +1,173 @@
+-- Two schools, real roles, every important rule tried from both sides.
+\set ON_ERROR_STOP on
+\set QUIET on
+create schema t;
+grant usage on schema t to authenticated, anon;
+create sequence t.passed;
+grant usage on sequence t.passed to authenticated, anon;
+
+create function t.u(n int) returns uuid language sql immutable as
+  $$ select ('00000000-0000-4000-8000-' || lpad(n::text, 12, '0'))::uuid $$;
+create function t.ok(cond boolean, label text) returns void language plpgsql as $$
+begin
+  if cond is not true then raise exception 'FAILED: %', label; end if;
+  perform nextval('t.passed'); raise notice 'ok  %', label;
+end $$;
+create function t.denied(cmd text, label text) returns void language plpgsql as $$
+declare n bigint;
+begin
+  begin execute cmd; get diagnostics n = row_count;
+  exception when insufficient_privilege or foreign_key_violation or check_violation or unique_violation then
+    perform t.ok(true, label || ' [' || sqlstate || ']'); return;
+  end;
+  perform t.ok(n = 0, label || ' [0 rows]');
+end $$;
+create function t.login(n int) returns void language sql as
+  $$ select set_config('request.jwt.claim.sub', t.u(n)::text, false) $$;
+grant execute on all functions in schema t to authenticated, anon;
+
+-- 1 super | 10 head A, 11 teacher A science, 12 teacher A maths, 13 student 9A, 14 student 9A, 15 student 10A
+-- 20 head B, 21 teacher B, 23 student B
+insert into auth.users select t.u(n), jsonb_build_object('full_name', 'User ' || n)
+from unnest(array[1,10,11,12,13,14,15,20,21,23]) n;
+insert into platform_admins values (t.u(1));
+
+-- Registration and approval, through the real API path
+set role authenticated;
+select t.login(10);
+insert into school_registrations (id, applicant_id, name_en, name_ne, kind, iemis_code, province, district, municipality, ward, contact_phone)
+values (t.u(100), t.u(10), 'Namuna School', 'नमुना विद्यालय', 'community', '100000001', 'Koshi', 'Jhapa', 'Shivasatakshi', 5, '9800000001');
+select t.denied(format('select decide_school_registration(%L, true, %L)', t.u(100), 'NAMUNA01'), 'applicant cannot approve own school');
+select t.denied(format('update school_registrations set status = ''approved'' where id = %L', t.u(100)), 'applicant cannot edit status');
+select t.denied(format('insert into school_registrations (applicant_id, name_en, name_ne, kind, iemis_code, province, district, municipality, ward, contact_phone)
+  values (%L, ''Copy'', ''Copy'', ''private'', ''100000001'', ''x'', ''x'', ''x'', 1, ''9800000001'')', t.u(10)), 'duplicate pending IEMIS code');
+select t.login(20);
+select t.ok((select count(*) from school_registrations) = 0, 'other applicants cannot see the registration');
+insert into school_registrations (id, applicant_id, name_en, name_ne, kind, iemis_code, province, district, municipality, ward, contact_phone)
+values (t.u(200), t.u(20), 'Udaharan Academy', 'उदाहरण एकेडेमी', 'private', '200000002', 'Koshi', 'Ilam', 'Ilam', 2, '9800000002');
+select t.login(1);
+select t.ok(decide_school_registration(t.u(100), true, 'NAMUNA01') is not null, 'super admin approves school A');
+select t.ok(decide_school_registration(t.u(200), true, 'UDAHARAN') is not null, 'super admin approves school B');
+reset role;
+select id as a from schools where code = 'NAMUNA01' \gset
+select id as b from schools where code = 'UDAHARAN' \gset
+insert into memberships (school_id, user_id, role, login_id) values
+ (:'a', t.u(11), 'teacher', 'T-1'), (:'a', t.u(12), 'teacher', 'T-2'),
+ (:'a', t.u(13), 'student', 'S-1'), (:'a', t.u(14), 'student', 'S-2'), (:'a', t.u(15), 'student', 'S-3'),
+ (:'b', t.u(21), 'teacher', 'T-1'), (:'b', t.u(23), 'student', 'S-1');
+
+-- Heads set up classes
+set role authenticated;
+select t.login(10);
+insert into academic_years (id, school_id, bs_year, starts_on, ends_on, is_current) values (t.u(300), :'a', 2083, '2026-04-14', '2027-04-13', true);
+insert into sections (id, school_id, academic_year_id, grade, name) values (t.u(301), :'a', t.u(300), 9, 'A'), (t.u(302), :'a', t.u(300), 10, 'A');
+insert into subjects (id, school_id, name_en, name_ne) values (t.u(311), :'a', 'Science', 'विज्ञान'), (t.u(312), :'a', 'Mathematics', 'गणित');
+insert into enrollments (school_id, section_id, student_id) values (:'a', t.u(301), t.u(13)), (:'a', t.u(301), t.u(14)), (:'a', t.u(302), t.u(15));
+insert into teaching_assignments (school_id, section_id, subject_id, teacher_id) values (:'a', t.u(301), t.u(311), t.u(11)), (:'a', t.u(301), t.u(312), t.u(12));
+insert into student_records (school_id, student_id, date_of_birth) values (:'a', t.u(13), '2012-01-01');
+insert into guardian_consents (school_id, student_id, kind, guardian_name, guardian_relation, recorded_by) values (:'a', t.u(13), 'account', 'G', 'mother', t.u(10));
+select t.denied(format('insert into enrollments (school_id, section_id, student_id) values (%L, %L, %L)', :'a', t.u(301), t.u(23)), 'cannot enrol a student of another school');
+select t.denied(format('insert into teaching_assignments (school_id, section_id, subject_id, teacher_id) values (%L, %L, %L, %L)', :'a', t.u(302), t.u(311), t.u(13)), 'cannot assign a student as teacher');
+select t.denied(format('insert into sections (school_id, academic_year_id, grade, name) values (%L, %L, 9, ''Z'')', :'b', t.u(300)), 'head A cannot create a class in school B');
+select t.denied(format('insert into memberships (school_id, user_id, role, login_id) values (%L, %L, ''school_admin'', ''X'')', :'b', t.u(10)), 'no one can create memberships from the app');
+select t.denied(format('update schools set status = ''active'', code = ''HACK1'' where id = %L', :'a'), 'head cannot change school code or status');
+update schools set weekly_holidays = '{6,7}' where id = :'a';
+select t.ok((select weekly_holidays = '{6,7}' from schools where id = :'a'), 'head can set weekly holidays');
+select t.login(20);
+insert into academic_years (id, school_id, bs_year, starts_on, ends_on) values (t.u(400), :'b', 2083, '2026-04-14', '2027-04-13');
+insert into sections (id, school_id, academic_year_id, grade, name) values (t.u(401), :'b', t.u(400), 9, 'A');
+insert into subjects (id, school_id, name_en, name_ne) values (t.u(411), :'b', 'Science', 'विज्ञान');
+insert into enrollments (school_id, section_id, student_id) values (:'b', t.u(401), t.u(23));
+insert into teaching_assignments (school_id, section_id, subject_id, teacher_id) values (:'b', t.u(401), t.u(411), t.u(21));
+
+-- Teacher
+select t.login(11);
+insert into lesson_plans (school_id, teacher_id, section_id, subject_id, title, starts_on, ends_on, ai_generated) values (:'a', t.u(11), t.u(301), t.u(311), 'Pressure', '2026-12-30', '2026-12-30', true);
+insert into homework (id, school_id, teacher_id, section_id, subject_id, title, instructions, due_at, status) values
+ (t.u(501), :'a', t.u(11), t.u(301), t.u(311), 'Inertia', 'Three examples', '2026-12-31', 'published'),
+ (t.u(502), :'a', t.u(11), t.u(301), t.u(311), 'Unfinished', 'Not ready', '2027-01-05', 'draft');
+select t.denied(format('insert into homework (school_id, teacher_id, section_id, subject_id, title, instructions, due_at) values (%L, %L, %L, %L, ''Wrong'', ''x'', now())', :'a', t.u(11), t.u(301), t.u(312)), 'teacher cannot set homework for a subject they do not teach');
+select t.ok((select count(*) from profiles where id in (t.u(13), t.u(14))) = 2, 'teacher sees names of students they teach');
+select t.ok((select count(*) from profiles where id in (t.u(15), t.u(23))) = 0, 'teacher does not see other classes or schools');
+select t.ok((select count(*) from student_records) = 0, 'teacher does not see dates of birth');
+
+-- Student
+select t.login(13);
+select t.ok((select count(*) from homework) = 1, 'student sees published homework only');
+select t.ok((select count(*) from lesson_plans) = 0, 'student cannot read lesson plans');
+select t.ok((select array_agg(id order by id) from profiles) = array[t.u(11), t.u(12), t.u(13)], 'student sees self and own teachers, not classmates');
+insert into submissions (id, school_id, homework_id, student_id, answer, status) values (t.u(601), :'a', t.u(501), t.u(13), 'Dust on cloth', 'submitted');
+select t.denied(format('insert into submissions (id, school_id, homework_id, student_id, answer) values (%L, %L, %L, %L, ''again'')', t.u(601), :'a', t.u(501), t.u(13)), 'offline retry does not duplicate a submission');
+select t.denied(format('insert into submissions (school_id, homework_id, student_id) values (%L, %L, %L)', :'a', t.u(501), t.u(14)), 'student cannot submit as a classmate');
+select t.denied(format('insert into submission_reviews (submission_id, school_id, teacher_id, result) values (%L, %L, %L, ''understood'')', t.u(601), :'a', t.u(13)), 'student cannot review own work');
+insert into questions (id, school_id, student_id, teacher_id, section_id, subject_id, body) values (t.u(701), :'a', t.u(13), t.u(11), t.u(301), t.u(311), 'Why do we lean forward?');
+select t.denied(format('insert into questions (school_id, student_id, teacher_id, section_id, subject_id, body) values (%L, %L, %L, %L, %L, ''Hello maths'')', :'a', t.u(13), t.u(12), t.u(301), t.u(311)), 'student cannot ask a teacher outside their subject');
+select t.denied(format('insert into questions (school_id, student_id, teacher_id, section_id, subject_id, body) values (%L, %L, %L, %L, %L, ''Hello other'')', :'a', t.u(13), t.u(21), t.u(301), t.u(311)), 'student cannot ask a teacher of another school');
+select t.denied(format('update questions set status = ''answered'' where id = %L', t.u(701)), 'student cannot change question status');
+
+select t.login(14);
+select t.ok((select count(*) from submissions) + (select count(*) from questions) = 0, 'classmate sees neither the work nor the question');
+select t.denied(format('insert into question_replies (school_id, question_id, author_id, body) values (%L, %L, %L, ''hi'')', :'a', t.u(701), t.u(14)), 'classmate cannot join the conversation');
+select t.login(15);
+select t.ok((select count(*) from homework) = 0, 'student of another class sees no homework');
+select t.login(12);
+select t.ok((select count(*) from submissions) + (select count(*) from questions) = 0, 'another subject teacher sees neither');
+
+-- Review and reply
+select t.login(11);
+select t.ok((select count(*) from submissions) = 1, 'subject teacher sees the submission');
+insert into question_replies (school_id, question_id, author_id, body) values (:'a', t.u(701), t.u(11), 'Inertia.');
+select t.ok((select status = 'answered' from questions where id = t.u(701)), 'reply marks the question answered');
+insert into submission_reviews (submission_id, school_id, teacher_id, result, feedback) values (t.u(601), :'a', t.u(11), 'redo', 'Add two more');
+select t.login(13);
+update submissions set answer = 'Dust, bus, coin', status = 'submitted' where id = t.u(601);
+select t.ok((select answer from submissions where id = t.u(601)) = 'Dust, bus, coin', 'redo reopens the work for the student');
+select t.login(11);
+update submission_reviews set result = 'understood' where submission_id = t.u(601);
+select t.login(13);
+select t.ok((select result = 'understood' from submission_reviews), 'student sees the feedback');
+select t.denied(format('update submissions set answer = ''changed'' where id = %L', t.u(601)), 'student cannot change reviewed work');
+
+-- Supervision and separation
+select t.login(10);
+select t.ok((select count(*) from questions) = 1 and (select count(*) from question_replies) = 1, 'head can supervise conversations');
+select t.login(20);
+select t.ok((select count(*) from schools) = 1, 'head B sees only school B');
+select t.ok((select count(*) from questions) + (select count(*) from submissions) + (select count(*) from homework) + (select count(*) from lesson_plans)
+  + (select count(*) from guardian_consents) + (select count(*) from student_records) = 0, 'head B sees nothing from school A');
+select t.login(1);
+select t.ok((select count(*) from questions) + (select count(*) from submissions) + (select count(*) from student_records) = 0, 'super admin cannot read children''s work');
+select t.denied(format('insert into calendar_events (kind, title_en, title_ne, starts_on, ends_on, created_by) values (''holiday'', ''Rumour'', ''x'', ''2027-01-15'', ''2027-01-15'', %L)', t.u(1)), 'national holiday without a source is refused');
+insert into calendar_events (kind, title_en, title_ne, starts_on, ends_on, created_by, source_url, verified_by, verified_at)
+values ('holiday', 'Sample holiday', 'नमुना बिदा', '2027-01-15', '2027-01-15', t.u(1), 'https://example.org/notice', t.u(1), now());
+select t.login(23);
+select t.ok((select count(*) from calendar_events) = 1, 'every school sees a verified national holiday');
+select t.ok((select sum(days) = 365 and max(starts_on + days) = '2027-04-14' from bs_months where bs_year = 2083), 'BS 2083 has 365 days and ends 13 April 2027');
+select t.ok((select starts_on from bs_months where bs_year = 2083 and bs_month = 9) = '2026-12-16', '1 Poush 2083 is 16 December 2026');
+
+-- Teacher leaves the class: history stays, access ends
+select t.login(10);
+select t.denied(format('delete from teaching_assignments where teacher_id = %L', t.u(11)), 'assignment with past questions cannot be deleted');
+update teaching_assignments set active = false where teacher_id = t.u(11);
+select t.login(11);
+select t.ok((select count(*) from questions) + (select count(*) from submissions) = 0, 'former teacher loses access');
+select t.login(13);
+select t.ok((select count(*) from questions) = 1, 'student keeps past questions');
+select t.denied(format('insert into questions (school_id, student_id, teacher_id, section_id, subject_id, body) values (%L, %L, %L, %L, %L, ''Hello again'')', :'a', t.u(13), t.u(11), t.u(301), t.u(311)), 'former teacher cannot be asked');
+
+-- Suspended school loses access at once
+reset role;
+update schools set status = 'suspended' where id = :'a';
+set role authenticated;
+select t.login(13);
+select t.ok((select count(*) from homework) + (select count(*) from submissions) + (select count(*) from questions) = 0, 'suspended school loses access');
+
+-- Signed out
+reset role; set role anon;
+select set_config('request.jwt.claim.sub', '', false);
+select t.denied('select * from schools', 'signed-out visitor cannot read schools');
+select t.denied('select * from profiles', 'signed-out visitor cannot read profiles');
+reset role;
+select t.ok((select bool_and(relrowsecurity) from pg_class where relnamespace = 'public'::regnamespace and relkind = 'r'), 'every table has row level security');
+\echo
+select 'ALL ' || last_value || ' ACCESS CHECKS PASSED' as result from t.passed;

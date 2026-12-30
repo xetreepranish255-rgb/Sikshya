@@ -1,0 +1,55 @@
+import 'package:flutter/material.dart';
+
+import '../../core/app_state.dart';
+import '../../core/strings.dart';
+import '../../core/theme.dart';
+import '../../data/models.dart';
+import '../../shared/widgets.dart';
+import 'period_list.dart';
+
+class TeacherHome extends StatelessWidget {
+  const TeacherHome({super.key, required this.session});
+
+  final Session session;
+
+  @override
+  Widget build(BuildContext context) {
+    final s = S.of(context);
+    final backend = AppScope.of(context).backend;
+    return ListView(
+      primary: false,
+      padding: EdgeInsets.zero,
+      children: [
+        PageHero(greeting: s.hello(session.displayName(s.ne))),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
+          child: AsyncView<TeacherDashboard>(
+            load: backend.teacherDashboard,
+            builder: (context, data) => Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                SectionTitle(s.todaysClasses),
+                PeriodList(
+                  periods: data.periods,
+                  weeklyHolidays: session.weeklyHolidays,
+                  title: (p) =>
+                      '${s.ne ? p.subjectNe : p.subject}, ${s.className(p.grade, p.section)}',
+                  detail: (p) => p.hasPlan ? s.planReady : s.planMissing,
+                ),
+                SectionTitle(s.waiting),
+                InfoRow(title: s.homeworkToReview, trailing: Tag(s.n(data.toReview))),
+                InfoRow(title: s.studentQuestions, trailing: Tag(s.n(data.openQuestions))),
+                InfoRow(
+                  title: s.diary,
+                  trailing: data.diaryFilled
+                      ? Tag(s.filled, color: AppColors.mint)
+                      : Tag(s.notFilled, color: AppColors.marigold),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}

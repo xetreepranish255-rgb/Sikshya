@@ -1,0 +1,99 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shiksha_setu/app.dart';
+import 'package:shiksha_setu/core/app_state.dart';
+import 'package:shiksha_setu/data/mock_backend.dart';
+
+void main() {
+  // 11:15 on Wednesday 30 December 2026 in Nepal.
+  final classTime = DateTime.utc(2026, 12, 30, 5, 30);
+
+  Future<void> open(WidgetTester tester, {DateTime? at}) async {
+    // Tall enough that nothing needs scrolling.
+    tester.view.physicalSize = const Size(400, 2000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(ShikshaSetuApp(
+      state: AppState(MockBackend(latency: Duration.zero), clock: () => at ?? classTime),
+    ));
+    await tester.pumpAndSettle();
+  }
+
+  Future<void> tap(WidgetTester tester, String key) async {
+    await tester.tap(find.byKey(Key(key)));
+    await tester.pumpAndSettle();
+  }
+
+  Future<void> type(WidgetTester tester, String key, String text) =>
+      tester.enterText(find.byKey(Key(key)), text);
+
+  testWidgets('teacher sees today and the current class', (tester) async {
+    await open(tester);
+    await tap(tester, 'demo-teacher');
+    expect(find.text('नमस्ते, सरिता अधिकारी'), findsOneWidget);
+    expect(find.text('बुधबार, १५ पुस २०८३'), findsOneWidget);
+    expect(find.text('अहिले'), findsOneWidget);
+  });
+
+  testWidgets('student sees homework in English after switching', (tester) async {
+    await open(tester);
+    await tester.tap(find.byKey(const ValueKey('language-English')));
+    await tester.pumpAndSettle();
+    await tap(tester, 'demo-student');
+    expect(find.text('Three examples of inertia'), findsOneWidget);
+    expect(find.text('Wednesday, 15 Poush 2083'), findsOneWidget);
+  });
+
+  testWidgets('no classes are shown on the weekly holiday', (tester) async {
+    await open(tester, at: DateTime.utc(2027, 1, 2, 5, 30)); // Saturday
+    await tap(tester, 'demo-teacher');
+    expect(find.text('आज कक्षा छैन। साप्ताहिक बिदा।'), findsOneWidget);
+    expect(find.text('अहिले'), findsNothing);
+  });
+
+  testWidgets('empty and wrong sign-in details are explained', (tester) async {
+    await open(tester);
+    await tap(tester, 'sign-in');
+    expect(find.text('यो विवरण चाहिन्छ'), findsNWidgets(3));
+    await type(tester, 'school-code', 'NAMUNA01');
+    await type(tester, 'login-id', 'T-014');
+    await type(tester, 'password', 'wrong');
+    await tap(tester, 'sign-in');
+    expect(find.textContaining('विवरण मिलेन'), findsOneWidget);
+  });
+
+  testWidgets('a school registers in Nepali digits and is approved', (tester) async {
+    await open(tester);
+    await tap(tester, 'register');
+    await type(tester, 'name-ne', 'परीक्षण विद्यालय');
+    await type(tester, 'name-en', 'Test School');
+    await type(tester, 'iemis', '३००००००३');
+    await type(tester, 'province', 'Koshi');
+    await type(tester, 'district', 'Jhapa');
+    await type(tester, 'municipality', 'Shivasatakshi');
+    await type(tester, 'ward', '५');
+    await tap(tester, 'next');
+    await type(tester, 'head-name', 'Test Head');
+    await type(tester, 'phone', '९८००००००३');
+    await type(tester, 'new-password', 'long-enough');
+    await tap(tester, 'submit-registration');
+    expect(find.text('दर्ता पठाइयो'), findsOneWidget);
+    await tap(tester, 'done');
+
+    await tap(tester, 'demo-superAdmin');
+    expect(find.text('परीक्षण विद्यालय'), findsOneWidget);
+    await tap(tester, 'approve-30000003');
+    expect(find.text('विद्यालय स्वीकृत भयो'), findsOneWidget);
+    await tap(tester, 'close-approved');
+    expect(find.text('परीक्षण विद्यालय'), findsNothing);
+  });
+
+  testWidgets('signing out returns to the sign-in screen', (tester) async {
+    await open(tester);
+    await tap(tester, 'demo-schoolAdmin');
+    await tester.tap(find.byIcon(Icons.person_outline));
+    await tester.pumpAndSettle();
+    await tap(tester, 'sign-out');
+    expect(find.byKey(const Key('sign-in')), findsOneWidget);
+  });
+}
