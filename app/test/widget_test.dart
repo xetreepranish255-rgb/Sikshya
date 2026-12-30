@@ -23,6 +23,8 @@ void main() {
   }
 
   Future<void> tap(WidgetTester tester, String key) async {
+    await tester.ensureVisible(find.byKey(Key(key)));
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(Key(key)));
     await tester.pumpAndSettle();
   }
@@ -120,7 +122,7 @@ void main() {
 
     await tap(tester, 'approve-plan');
     expect(find.textContaining('यो योजना स्वीकृत छ'), findsOneWidget);
-    await tester.pageBack();
+    await tester.tap(find.byType(BackButton));
     await tester.pumpAndSettle();
     expect(find.text('पाठ योजना तयार छैन'), findsNothing);
   });
@@ -132,7 +134,7 @@ void main() {
     await tap(tester, 'edit-plan');
     await type(tester, 'plan-title', 'x');
     await tester.pump();
-    await tester.pageBack();
+    await tester.tap(find.byType(BackButton));
     await tester.pumpAndSettle();
     expect(find.text('सुरक्षित नगरी बाहिर जाने?'), findsOneWidget);
     await tap(tester, 'keep-editing');
