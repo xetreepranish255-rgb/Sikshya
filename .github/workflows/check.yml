@@ -21,7 +21,15 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
-      - run: flutter build web
+      - name: Name the web page and keep it out of search engines
+        run: |
+          sed -i 's|<title>[^<]*</title>|<title>Shiksha Setu</title><meta name="robots" content="noindex">|; s|\(apple-mobile-web-app-title" content="\)[^"]*|\1Shiksha Setu|' web/index.html
+          grep -q 'noindex' web/index.html
+      - run: flutter build web --base-href "/${{ github.event.repository.name }}/"
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: app/build/web
       - run: flutter build apk --debug
       - uses: actions/upload-artifact@v4
         with:
@@ -40,3 +48,18 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: bash supabase/tests/run.sh
+
+  # Puts the sample app on GitHub Pages, only from main and only when every test passes.
+  publish:
+    needs: [app, database]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
