@@ -139,22 +139,6 @@ class TeacherDashboard {
   final bool diaryFilled;
 }
 
-class HomeworkSummary {
-  const HomeworkSummary({
-    required this.title,
-    required this.titleNe,
-    required this.subject,
-    required this.subjectNe,
-    required this.dueInDays,
-  });
-
-  final String title;
-  final String titleNe;
-  final String subject;
-  final String subjectNe;
-  final int dueInDays;
-}
-
 class LearningResource {
   const LearningResource({
     required this.title,
@@ -179,7 +163,8 @@ class StudentDashboard {
   });
 
   final List<ClassPeriod> periods;
-  final List<HomeworkSummary> homework;
+  /// Work that still has to be handed in, soonest first.
+  final List<StudentHomework> homework;
   final List<LearningResource> resources;
 }
 
@@ -309,4 +294,95 @@ class LessonPlan {
         assessment: assessment ?? this.assessment,
         approved: approved ?? this.approved,
       );
+}
+
+enum ReviewResult { understood, needsImprovement, redo }
+
+class Homework {
+  const Homework({
+    required this.id,
+    required this.teacherId,
+    required this.taughtClass,
+    required this.title,
+    required this.instructions,
+    required this.dueOn,
+  });
+
+  final String id;
+  final String teacherId;
+  final TaughtClass taughtClass;
+  final String title;
+  final String instructions;
+  final DateTime dueOn;
+}
+
+class Submission {
+  const Submission({
+    required this.id,
+    required this.homeworkId,
+    required this.studentId,
+    required this.studentName,
+    required this.studentNameNe,
+    required this.answer,
+    this.submittedOn,
+    this.result,
+    this.feedback = '',
+    this.waiting = false,
+  });
+
+  final String id;
+  final String homeworkId;
+  final String studentId;
+  final String studentName;
+  final String studentNameNe;
+  final String answer;
+
+  /// Null while the student is still writing.
+  final DateTime? submittedOn;
+
+  /// The latest review. It stays visible while a student does the work again.
+  final ReviewResult? result;
+  final String feedback;
+
+  /// Handed in and not reviewed since.
+  final bool waiting;
+
+  bool get submitted => submittedOn != null;
+
+  /// Reviewed for good. Only "redo" lets the student write again.
+  bool get finished => !waiting && result != null && result != ReviewResult.redo;
+
+  bool isLate(Homework homework) => submittedOn?.isAfter(homework.dueOn) ?? false;
+}
+
+class StudentHomework {
+  const StudentHomework({required this.homework, this.submission});
+
+  final Homework homework;
+  final Submission? submission;
+
+  bool get toDo {
+    final s = submission;
+    return s == null || (!s.waiting && !s.finished);
+  }
+}
+
+/// One homework as its teacher sees it.
+class HomeworkProgress {
+  const HomeworkProgress({
+    required this.homework,
+    required this.submissions,
+    required this.missing,
+  });
+
+  final Homework homework;
+
+  /// Handed-in work only. Unfinished answers stay private to the student.
+  final List<Submission> submissions;
+
+  /// (English, Nepali) names of students who have not handed in yet.
+  final List<(String, String)> missing;
+
+  int get waiting => submissions.where((s) => s.waiting).length;
+  int get total => submissions.length + missing.length;
 }

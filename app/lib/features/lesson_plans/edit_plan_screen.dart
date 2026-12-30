@@ -95,25 +95,10 @@ class _EditPlanScreenState extends State<EditPlanScreen> {
 
   Future<void> _askToLeave() async {
     final navigator = Navigator.of(context);
-    final leave = await showDialog<bool>(
-      context: context,
-      builder: (context) {
-        final s = S.of(context);
-        return AlertDialog(
-          content: Text(s.discardQuestion),
-          actions: [
-            TextButton(
-                key: const Key('keep-editing'),
-                onPressed: () => Navigator.of(context).pop(false),
-                child: Text(s.cancel)),
-            TextButton(
-                onPressed: () => Navigator.of(context).pop(true),
-                child: Text(s.discard)),
-          ],
-        );
-      },
-    );
-    if (leave == true && mounted) navigator.pop();
+    final s = S(AppScope.read(context).isNepali);
+    final leave =
+        await askFirst(context, question: s.discardQuestion, yes: s.discard);
+    if (leave && mounted) navigator.pop();
   }
 
   @override

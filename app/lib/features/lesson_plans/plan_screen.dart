@@ -47,25 +47,10 @@ class _PlanScreenState extends State<PlanScreen> {
   Future<void> _delete() async {
     final app = AppScope.read(context);
     final navigator = Navigator.of(context);
-    final sure = await showDialog<bool>(
-      context: context,
-      builder: (context) {
-        final s = S.of(context);
-        return AlertDialog(
-          content: Text(s.deletePlanQuestion),
-          actions: [
-            TextButton(
-                onPressed: () => Navigator.of(context).pop(false),
-                child: Text(s.cancel)),
-            TextButton(
-                key: const Key('confirm-delete'),
-                onPressed: () => Navigator.of(context).pop(true),
-                child: Text(s.delete)),
-          ],
-        );
-      },
-    );
-    if (sure != true || !mounted) return;
+    final s = S(app.isNepali);
+    final sure =
+        await askFirst(context, question: s.deletePlanQuestion, yes: s.delete);
+    if (!sure || !mounted) return;
     if (await _run((b) => b.deletePlan(widget.planId))) {
       // Leave first, so this screen does not look for the deleted plan.
       if (mounted) navigator.pop();

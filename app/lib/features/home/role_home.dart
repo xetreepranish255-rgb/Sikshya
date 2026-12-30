@@ -5,6 +5,8 @@ import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import '../homework/student_homework_tab.dart';
+import '../homework/teacher_homework_tab.dart';
 import '../lesson_plans/plans_tab.dart';
 import 'school_admin_home.dart';
 import 'student_home.dart';
@@ -29,19 +31,25 @@ class _RoleHomeState extends State<RoleHome> {
   Widget build(BuildContext context) {
     final s = S.of(context);
     final session = widget.session;
-    // Homework and questions join this bar as they are built.
+    // Questions join this bar next.
     final teacher = session.role == AppRole.teacher;
+    final student = session.role == AppRole.student;
     return Scaffold(
       body: IndexedStack(
         index: _index,
         children: [
           switch (session.role) {
-            AppRole.teacher => TeacherHome(session: session),
+            AppRole.teacher => TeacherHome(
+                session: session,
+                openHomework: () => setState(() => _index = 2),
+              ),
             AppRole.student => StudentHome(session: session),
             AppRole.schoolAdmin => SchoolAdminHome(session: session),
             AppRole.superAdmin => const SuperAdminHome(),
           },
           if (teacher) const PlansTab(),
+          if (teacher) const TeacherHomeworkTab(),
+          if (student) const StudentHomeworkTab(),
           _ProfileTab(session: session),
         ],
       ),
@@ -54,6 +62,9 @@ class _RoleHomeState extends State<RoleHome> {
           NavigationDestination(icon: const Icon(Icons.home_outlined), label: s.home),
           if (teacher)
             NavigationDestination(icon: const Icon(Icons.menu_book_outlined), label: s.plans),
+          if (teacher || student)
+            NavigationDestination(
+                icon: const Icon(Icons.assignment_outlined), label: s.homework),
           NavigationDestination(icon: const Icon(Icons.person_outline), label: s.profile),
         ],
       ),

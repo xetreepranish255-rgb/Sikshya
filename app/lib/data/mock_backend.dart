@@ -1,5 +1,6 @@
 import '../core/bs_date.dart';
 import 'backend.dart';
+import 'mock_homework.dart';
 import 'mock_plans.dart';
 import 'models.dart';
 
@@ -86,6 +87,7 @@ class MockBackend implements Backend {
   final Duration latency;
   final DateTime Function() _clock;
   final List<LessonPlan> _plans = [];
+  late final _homework = HomeworkStore(today: () => _today, science: _classes);
 
   DateTime get _today => dayOf(nepalTime(_clock()));
   final List<_Registration> _pending = [];
@@ -235,7 +237,7 @@ class MockBackend implements Backend {
   @override
   Future<TeacherDashboard> teacherDashboard() async {
     await _wait();
-    _require(AppRole.teacher);
+    final session = _require(AppRole.teacher);
     ClassPeriod science(int start, TaughtClass c, String room) =>
         ClassPeriod(
           startMinute: start,
@@ -255,7 +257,9 @@ class MockBackend implements Backend {
         science(765, _classes[2], '8'),
         science(855, _classes[3], '5'),
       ],
-      toReview: 12,
+      toReview: _homework
+          .forTeacher(session.userId)
+          .fold(0, (sum, h) => sum + h.waiting),
       openQuestions: 3,
       diaryFilled: false,
     );
@@ -264,7 +268,7 @@ class MockBackend implements Backend {
   @override
   Future<StudentDashboard> studentDashboard() async {
     await _wait();
-    _require(AppRole.student);
+    final session = _require(AppRole.student);
     ClassPeriod period(int start, String subject, String subjectNe) => ClassPeriod(
           startMinute: start,
           endMinute: start + 45,
@@ -282,22 +286,10 @@ class MockBackend implements Backend {
         period(765, 'Nepali', 'नेपाली'),
         period(810, 'Social Studies', 'सामाजिक अध्ययन'),
       ],
-      homework: const [
-        HomeworkSummary(
-          title: 'Three examples of inertia',
-          titleNe: 'जडत्वका तीन उदाहरण',
-          subject: 'Science',
-          subjectNe: 'विज्ञान',
-          dueInDays: 1,
-        ),
-        HomeworkSummary(
-          title: 'Exercise 5.2, questions 1 to 6',
-          titleNe: 'अभ्यास ५.२, प्रश्न १ देखि ६',
-          subject: 'Mathematics',
-          subjectNe: 'गणित',
-          dueInDays: 3,
-        ),
-      ],
+      homework: _homework
+          .forStudent(session.userId)
+          .where((h) => h.toDo)
+          .toList(),
       resources: const [
         LearningResource(
           title: 'Force and motion: notes',
@@ -424,5 +416,65 @@ class MockBackend implements Backend {
     await _wait();
     _require(AppRole.teacher);
     _plans.removeAt(_planIndex(id));
+  }
+
+  // ---------- Homework ----------
+
+  @override
+  Future<List<HomeworkProgress>> homeworkList() async {
+    await _wait();
+    return _homework.forTeacher(_require(AppRole.teacher).userId);
+  }
+
+  @override
+  Future<HomeworkProgress> homeworkProgress(String id) async {
+    await _wait();
+    return _homework.progress(id, _require(AppRole.teacher).userId);
+  }
+
+  @override
+  Future<Homework> createHomework({
+    required TaughtClass taughtClass,
+    required String title,
+    required String instructions,
+    required DateTime dueOn,
+  }) async {
+    await _wait();
+    final session = _require(AppRole.teacher);
+    if (!_classes.any((c) => c.sectionId == taughtClass.sectionId)) {
+      throw const BackendException(BackendError.notAllowed);
+    }
+    return _homework.add(Homework(
+      id: 'homework-${_nextId++}',
+      teacherId: session.userId,
+      taughtClass: taughtClass,
+      title: title,
+      instructions: instructions,
+      dueOn: dayOf(dueOn),
+    ));
+  }
+
+  @override
+  Future<void> deleteHomework(String id) async {
+    await _wait();
+    _homework.delete(id, _require(AppRole.teacher).userId);
+  }
+
+  @override
+  Future<void> reviewSubmission(String id, ReviewResult result, String feedback) async {
+    await _wait();
+    _homework.review(id, _require(AppRole.teacher).userId, result, feedback);
+  }
+
+  @override
+  Future<List<StudentHomework>> myHomework() async {
+    await _wait();
+    return _homework.forStudent(_require(AppRole.student).userId);
+  }
+
+  @override
+  Future<void> saveAnswer(String homeworkId, String answer, {required bool submit}) async {
+    await _wait();
+    _homework.answer(homeworkId, _require(AppRole.student), answer, submit: submit);
   }
 }

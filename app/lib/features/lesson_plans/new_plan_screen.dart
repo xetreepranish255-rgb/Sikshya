@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import '../../core/app_state.dart';
 import '../../core/bs_date.dart';
 import '../../core/strings.dart';
-import '../../core/theme.dart';
 import '../../data/backend.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
@@ -19,12 +18,7 @@ class NewPlanScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = S.of(context);
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: AppColors.sky,
-        surfaceTintColor: Colors.transparent,
-        title: Text(s.newPlan,
-            style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),
-      ),
+      appBar: appBar(s.newPlan),
       body: SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
@@ -112,23 +106,15 @@ class _PlanFormState extends State<_PlanForm> {
     required String Function(T) id,
     required void Function(T) onPick,
   }) =>
-      Wrap(
-        spacing: 8,
-        runSpacing: 8,
-        children: [
-          for (final option in options)
-            ChoiceChip(
-              key: Key(id(option)),
-              label: Text(label(option)),
-              selected: option == selected,
-              selectedColor: AppColors.sky,
-              backgroundColor: Colors.white,
-              onSelected: (_) => setState(() {
-                _error = null;
-                onPick(option);
-              }),
-            ),
-        ],
+      ChoiceWrap<T>(
+        options: options,
+        selected: selected,
+        label: label,
+        id: id,
+        onPick: (option) => setState(() {
+          _error = null;
+          onPick(option);
+        }),
       );
 
   @override

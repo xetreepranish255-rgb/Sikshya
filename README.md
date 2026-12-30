@@ -1,7 +1,7 @@
 # Shiksha Setu (शिक्षा सेतु)
 
-A learning app for community and private schools in Nepal. This is **step 2** of the MVP: sign-in,
-school registration and approval, a home screen for each role, and lesson planning for teachers, on mock data.
+A learning app for community and private schools in Nepal. This is **step 3** of the MVP: sign-in,
+school registration and approval, a home screen for each role, lesson planning, and homework with feedback, on mock data.
 
 - Design, database and roadmap: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 - Mobile app: `app/`

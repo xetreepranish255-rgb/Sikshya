@@ -5,6 +5,7 @@ import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import '../homework/student_homework_tab.dart';
 import 'period_list.dart';
 
 class StudentHome extends StatelessWidget {
@@ -15,7 +16,8 @@ class StudentHome extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = S.of(context);
-    final backend = AppScope.of(context).backend;
+    final app = AppScope.of(context);
+    final backend = app.backend;
     return ListView(
       primary: false,
       padding: EdgeInsets.zero,
@@ -24,20 +26,14 @@ class StudentHome extends StatelessWidget {
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           child: AsyncView<StudentDashboard>(
+            key: ValueKey(app.dataVersion),
             load: backend.studentDashboard,
             builder: (context, data) => Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 SectionTitle(s.homework),
                 if (data.homework.isEmpty) Notice(s.noHomework),
-                for (final h in data.homework)
-                  InfoRow(
-                    title: s.ne ? h.titleNe : h.title,
-                    detail: '${s.ne ? h.subjectNe : h.subject}, ${s.dueIn(h.dueInDays)}',
-                    trailing: h.dueInDays <= 1
-                        ? const Icon(Icons.schedule, color: AppColors.error)
-                        : null,
-                  ),
+                for (final h in data.homework) StudentHomeworkRow(h),
                 SectionTitle(s.todaysClasses),
                 PeriodList(
                   periods: data.periods,

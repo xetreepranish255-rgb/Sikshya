@@ -48,7 +48,7 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('language-English')));
     await tester.pumpAndSettle();
     await tap(tester, 'demo-student');
-    expect(find.text('Three examples of inertia'), findsOneWidget);
+    expect(find.textContaining('Due tomorrow'), findsOneWidget);
     expect(find.text('Wednesday, 15 Poush 2083'), findsOneWidget);
   });
 
@@ -140,7 +140,7 @@ void main() {
     await tester.tap(find.byType(BackButton));
     await tester.pumpAndSettle();
     expect(find.text('सुरक्षित नगरी बाहिर जाने?'), findsOneWidget);
-    await tap(tester, 'keep-editing');
+    await tap(tester, 'dialog-no');
     expect(find.byKey(const Key('save-plan')), findsOneWidget);
   });
 
@@ -154,7 +154,57 @@ void main() {
     await tester.tap(plan);
     await tester.pumpAndSettle();
     await tap(tester, 'delete-plan');
-    await tap(tester, 'confirm-delete');
+    await tap(tester, 'dialog-yes');
     expect(find.textContaining('ध्वनि'), findsNothing);
+  });
+
+  Future<void> switchTo(WidgetTester tester, String demo) async {
+    await tester.tap(find.byIcon(Icons.person_outline));
+    await tester.pumpAndSettle();
+    await tap(tester, 'sign-out');
+    await tap(tester, demo);
+  }
+
+  testWidgets('homework goes from student to teacher and back', (tester) async {
+    await open(tester);
+    await tap(tester, 'demo-student');
+    await tap(tester, 'homework-inertia');
+    await tap(tester, 'hand-in');
+    expect(find.text('बुझाउनुअघि उत्तर लेख्नुहोस्।'), findsOneWidget);
+    await type(tester, 'answer', 'मेरो उत्तर');
+    await tap(tester, 'hand-in');
+    expect(find.byKey(const Key('homework-inertia')), findsNothing);
+
+    await switchTo(tester, 'demo-teacher');
+    await tap(tester, 'open-homework');
+    await tap(tester, 'homework-inertia');
+    await tester.tap(find.text('आरव राई'));
+    await tester.pumpAndSettle();
+    expect(find.text('मेरो उत्तर'), findsOneWidget);
+    await tap(tester, 'result-redo');
+    await tap(tester, 'send-feedback');
+    expect(find.text('के सुधार्ने भनेर लेख्नुहोस्।'), findsOneWidget);
+    await type(tester, 'feedback', 'दुई उदाहरण थप्नुहोस्');
+    await tap(tester, 'send-feedback');
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+
+    await switchTo(tester, 'demo-student');
+    await tap(tester, 'homework-inertia');
+    expect(find.text('दुई उदाहरण थप्नुहोस्'), findsOneWidget);
+    expect(find.text('मेरो उत्तर'), findsOneWidget);
+  });
+
+  testWidgets('teacher sets homework for a class', (tester) async {
+    await open(tester);
+    await tap(tester, 'demo-teacher');
+    await tap(tester, 'open-homework');
+    await tap(tester, 'new-homework');
+    await tap(tester, 'give-homework');
+    expect(find.text('अलि प्रस्ट लेख्नुहोस्'), findsNWidgets(2));
+    await type(tester, 'homework-title', 'नयाँ अभ्यास');
+    await type(tester, 'homework-instructions', 'पाँच प्रश्न हल गर्नुहोस्');
+    await tap(tester, 'give-homework');
+    expect(find.text('नयाँ अभ्यास'), findsOneWidget);
   });
 }

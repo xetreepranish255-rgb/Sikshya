@@ -176,6 +176,7 @@ class AppField extends StatelessWidget {
     this.autofillHints,
     this.onSubmitted,
     this.multiline = false,
+    this.lines = 2,
   });
 
   final String label;
@@ -188,6 +189,9 @@ class AppField extends StatelessWidget {
   final VoidCallback? onSubmitted;
   final bool multiline;
 
+  /// Height of a multiline field before it grows.
+  final int lines;
+
   @override
   Widget build(BuildContext context) {
     OutlineInputBorder border(Color color, double width) => OutlineInputBorder(
@@ -199,7 +203,7 @@ class AppField extends StatelessWidget {
       child: TextFormField(
         controller: controller,
         keyboardType: multiline ? TextInputType.multiline : keyboardType,
-        minLines: multiline ? 2 : null,
+        minLines: multiline ? lines : null,
         maxLines: multiline ? null : 1,
         obscureText: obscure,
         autocorrect: !obscure,
@@ -301,4 +305,73 @@ class LanguageSwitch extends StatelessWidget {
       ],
     );
   }
+}
+
+/// Sky-blue bar for every screen opened on top of the tabs.
+AppBar appBar(String title, {List<Widget>? actions}) => AppBar(
+      backgroundColor: AppColors.sky,
+      surfaceTintColor: Colors.transparent,
+      title: Text(title,
+          style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700)),
+      actions: actions,
+    );
+
+/// A group of options where one is chosen.
+class ChoiceWrap<T> extends StatelessWidget {
+  const ChoiceWrap({
+    super.key,
+    required this.options,
+    required this.selected,
+    required this.label,
+    required this.id,
+    required this.onPick,
+  });
+
+  final List<T> options;
+  final T? selected;
+  final String Function(T) label;
+  final String Function(T) id;
+  final void Function(T) onPick;
+
+  @override
+  Widget build(BuildContext context) => Wrap(
+        spacing: 8,
+        runSpacing: 8,
+        children: [
+          for (final option in options)
+            ChoiceChip(
+              key: Key(id(option)),
+              label: Text(label(option)),
+              selected: option == selected,
+              selectedColor: AppColors.sky,
+              backgroundColor: Colors.white,
+              onSelected: (_) => onPick(option),
+            ),
+        ],
+      );
+}
+
+/// Asks before something that cannot be undone. False unless [yes] is tapped.
+Future<bool> askFirst(
+  BuildContext context, {
+  required String question,
+  required String yes,
+}) async {
+  final answer = await showDialog<bool>(
+    context: context,
+    builder: (context) => AlertDialog(
+      content: Text(question),
+      actions: [
+        TextButton(
+            key: const Key('dialog-no'),
+            onPressed: () => Navigator.of(context).pop(false),
+            child: Text(S.of(context).cancel)),
+        TextButton(
+            key: const Key('dialog-yes'),
+            onPressed: () => Navigator.of(context).pop(true),
+            child: Text(yes)),
+      ],
+    ),
+  );
+  return answer ?? false;
 }

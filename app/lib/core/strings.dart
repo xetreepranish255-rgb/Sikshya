@@ -110,7 +110,8 @@ class S {
   String get noHomework => _t('अहिले बुझाउन बाँकी गृहकार्य छैन।',
       'You have no homework to hand in right now.');
   String dueIn(int days) => switch (days) {
-        <= 0 => _t('आज बुझाउने', 'Due today'),
+        < 0 => _t('म्याद सकियो', 'Overdue'),
+        0 => _t('आज बुझाउने', 'Due today'),
         1 => _t('भोलि बुझाउने', 'Due tomorrow'),
         _ => _t('${n(days)} दिनमा बुझाउने', 'Due in $days days'),
       };
@@ -172,6 +173,56 @@ class S {
   String get discardQuestion =>
       _t('सुरक्षित नगरी बाहिर जाने?', 'Leave without saving your changes?');
   String get discard => _t('बाहिर जानुहोस्', 'Leave');
+
+  // Homework
+  String get newHomework => _t('नयाँ गृहकार्य', 'New homework');
+  String get noHomeworkSet => _t('अहिलेसम्म गृहकार्य दिइएको छैन।', 'No homework set yet.');
+  String get homeworkTitle => _t('गृहकार्यको नाम', 'Homework title');
+  String get instructions => _t('के गर्ने?', 'What should students do?');
+  String get tooShort => _t('अलि प्रस्ट लेख्नुहोस्', 'Please write a little more');
+  String get dueWhen => _t('कहिलेसम्म बुझाउने?', 'When is it due?');
+  String get giveHomework => _t('विद्यार्थीलाई दिनुहोस्', 'Give to students');
+  String dueDate(DateTime d) =>
+      _t('${shortDate(d)} सम्म', 'Due ${shortDate(d)}');
+  String toCheck(int c) => _t('${n(c)} जाँच्न बाँकी', '$c to check');
+  String handedIn(int c, int total) =>
+      _t('${n(total)} मध्ये ${n(c)} ले बुझाए', '$c of $total handed in');
+  String get waitingReview => _t('जाँच्न बाँकी', 'To check');
+  String get reviewedWork => _t('जाँचिसकेको', 'Checked');
+  String get notHandedIn => _t('नबुझाएका विद्यार्थी', 'Not handed in');
+  String get onTime => _t('समयमै', 'On time');
+  String get late => _t('ढिलो', 'Late');
+  String get deleteHomeworkQuestion => _t(
+      'यो गृहकार्य हटाउने? यसलाई फिर्ता ल्याउन सकिँदैन।',
+      'Delete this homework? This cannot be undone.');
+  String get cannotDeleteHomework => _t(
+      'विद्यार्थीले काम सुरु गरिसकेकाले यो गृहकार्य हटाउन मिल्दैन।',
+      'Students have already started, so this homework cannot be deleted.');
+  String get studentAnswer => _t('विद्यार्थीको उत्तर', "Student's answer");
+  String get howWasIt => _t('काम कस्तो छ?', 'How is the work?');
+  String result(ReviewResult r) => switch (r) {
+        ReviewResult.understood => _t('राम्रो बुझेको', 'Understood'),
+        ReviewResult.needsImprovement => _t('केही सुधार', 'Needs improvement'),
+        ReviewResult.redo => _t('फेरि गर्ने', 'Do it again'),
+      };
+  String get feedback => _t('प्रतिक्रिया', 'Feedback');
+  String get sendFeedback => _t('प्रतिक्रिया पठाउनुहोस्', 'Send feedback');
+  String get chooseResult => _t('पहिले नतिजा छान्नुहोस्।', 'Choose a result first.');
+  String get redoNeedsFeedback =>
+      _t('के सुधार्ने भनेर लेख्नुहोस्।', 'Write what the student should change.');
+  String get toDo => _t('गर्न बाँकी', 'To do');
+  String get handedInWaiting => _t('शिक्षकले जाँच्दै', 'Waiting for your teacher');
+  String get teacherFeedback => _t('शिक्षकको प्रतिक्रिया', "Your teacher's feedback");
+  String get yourAnswer => _t('तपाईंको उत्तर', 'Your answer');
+  String get saveForLater => _t('पछि गर्न राख्नुहोस्', 'Save for later');
+  String get handIn => _t('बुझाउनुहोस्', 'Hand in');
+  String get handInAgain => _t('फेरि बुझाउनुहोस्', 'Hand in again');
+  String get canStillChange => _t(
+      'बुझाइसक्नुभयो। शिक्षकले नजाँचेसम्म बदल्न मिल्छ।',
+      'Handed in. You can still change it until your teacher checks it.');
+  String get writeAnswerFirst =>
+      _t('बुझाउनुअघि उत्तर लेख्नुहोस्।', 'Write an answer before handing it in.');
+  String get noHomeworkYet => _t('अहिलेसम्म गृहकार्य छैन।', 'No homework yet.');
 
   // Administrators
   String get students => _t('विद्यार्थी', 'Students');
