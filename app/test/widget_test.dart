@@ -113,8 +113,9 @@ void main() {
 
     await tap(tester, 'period-765'); // 9 B has no plan
     await tap(tester, 'create-draft');
-    expect(find.text('पहिले पाठ छान्नुहोस्।'), findsOneWidget);
-    await tap(tester, 'topic-g9-work');
+    expect(find.text('पहिले एकाइ छान्नुहोस्।'), findsOneWidget);
+    await tap(tester, 'topic-g9-science-5');
+    await tap(tester, 'part-2');
     await tap(tester, 'create-draft');
     expect(find.textContaining('यो मस्यौदा हो'), findsOneWidget);
 

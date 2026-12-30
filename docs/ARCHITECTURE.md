@@ -161,7 +161,10 @@ attempts are limited on the server.
 - Weekly holidays are set per school. In 2083 the federal decision was Saturday and Sunday, but some local
   governments have run Sunday classes, so one national setting would be wrong.
 - A national holiday cannot be saved without a source link and a named verifier.
-- Curriculum units also need a source. They must be entered from Curriculum Development Centre documents.
+- Curriculum units also need a source. Grades 9 and 10 (Nepali, English, Mathematics, Science, Social Studies)
+  come from the 2078 curriculum: edit `tools/curriculum/units_2078.txt`, then run `tools/curriculum/build.py`,
+  which rebuilds the app's list and migration 0006 and checks the hours. Once 0006 has been applied to a real
+  database, put later corrections in a new migration. Suggested weeks are ours, not official.
   Ask the CDC for permission before storing textbook text.
 
 ## 11. Steps

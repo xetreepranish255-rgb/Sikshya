@@ -1,6 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shiksha_setu/core/bs_date.dart';
 import 'package:shiksha_setu/data/backend.dart';
+import 'package:shiksha_setu/data/curriculum.dart';
+import 'package:shiksha_setu/data/curriculum_2078.dart';
 import 'package:shiksha_setu/data/mock_backend.dart';
 import 'package:shiksha_setu/data/models.dart';
 
@@ -22,10 +24,17 @@ void main() {
     classes = await backend.taughtClasses();
   });
 
-  PlanRequest request(PlanKind kind, {int classIndex = 2, int minutes = 45, bool nepali = false}) =>
+  PlanRequest request(PlanKind kind, {
+    int classIndex = 2,
+    int minutes = 45,
+    bool nepali = false,
+    String topicId = 'g9-science-7',
+    int part = 3,
+  }) =>
       PlanRequest(
         taughtClass: classes[classIndex],
-        topicId: 'g9-force',
+        topicId: topicId,
+        part: part,
         kind: kind,
         startsOn: today,
         minutes: minutes,
@@ -74,9 +83,10 @@ void main() {
 
   test('a weekly plan skips the school\'s weekly holidays', () async {
     final plan = await backend.draftPlan(request(PlanKind.weekly));
-    expect(plan.steps.map((s) => s.label),
-        ['Wednesday', 'Thursday', 'Friday', 'Monday', 'Tuesday']);
-    expect(plan.endsOn, DateTime.utc(2027, 1, 5));
+    // Newton's second and third laws, elasticity, then a check.
+    expect(plan.steps.map((s) => s.label), ['Wednesday', 'Thursday', 'Friday', 'Monday']);
+    expect(plan.steps.first.title, "Newton's second law");
+    expect(plan.endsOn, DateTime.utc(2027, 1, 4));
   });
 
   test('an annual plan covers BS 2083 but not today\'s lesson', () async {
@@ -85,6 +95,48 @@ void main() {
     expect(plan.endsOn, DateTime.utc(2027, 4, 13));
     await backend.approvePlan(plan.id);
     expect(await missing(), 1);
+  });
+
+  test('official hours add up to the printed totals', () {
+    const expected = {
+      'Nepali': (160, 162), 'English': (160, 160), 'Mathematics': (160, 160), //
+      'Science': (160, 160), 'Social Studies': (128, 128),
+    };
+    expect(curriculum2078.length, 10);
+    curriculum2078.forEach((key, units) {
+      final (nine, ten) = expected[key.$2]!;
+      expect(units.fold(0, (sum, u) => sum + u.hours), key.$1 == 9 ? nine : ten, reason: '$key');
+      expect(units.map((u) => u.number), [for (var i = 1; i <= units.length; i++) i]);
+      expect(units.every((u) => u.official && u.parts.isNotEmpty), isTrue);
+      final weeks = suggestedWeeks(units);
+      expect(weeks.first.first, 1);
+      expect(weeks.last.last, teachingWeeks);
+      expect(weeks.last.lastMonth, 11); // Falgun, before the final exams
+    });
+  });
+
+  test('an annual plan lists every official unit with its hours', () async {
+    final plan = await backend.draftPlan(request(PlanKind.annual));
+    expect(plan.steps.length, 19);
+    expect(plan.steps[6].label, '11 hours');
+    expect(plan.steps[6].title, '7. Force and motion');
+    expect(plan.steps[6].detail, startsWith('Suggested: weeks 10–12, Shrawan'));
+    expect(plan.outcomes, contains('160'));
+  });
+
+  test('every part of every unit makes a daily, weekly and practical draft', () async {
+    for (final c in [classes[0], classes[1]]) {
+      for (final u in curriculumFor(c)) {
+        for (var i = 0; i < u.parts.length; i++) {
+          for (final kind in [PlanKind.daily, PlanKind.weekly, PlanKind.practical]) {
+            final plan = await backend.draftPlan(
+                request(kind, classIndex: classes.indexOf(c), topicId: u.id, part: i));
+            expect(plan.steps, isNotEmpty);
+            expect(plan.safety, isNotEmpty);
+          }
+        }
+      }
+    }
   });
 
   test('a practical always includes safety', () async {

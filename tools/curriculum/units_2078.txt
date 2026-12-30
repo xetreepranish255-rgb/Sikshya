@@ -1,0 +1,154 @@
+# Secondary Education Curriculum (Grades 9-10), 2078. Curriculum Development Centre, Nepal.
+# Titles and hours follow the printed tables. Contents are shortened, not copied.
+# [grade subject total] then: hours | title ne | title en | parts ne | parts en
+# For English and Nepali: hours | title ne | title en | speaking or spelling | grammar
+[9 Science 160]
+7|वैज्ञानिक अध्ययन|Scientific study|विज्ञानका क्षेत्र र पेसा;प्रयोगशालाको सुरक्षा;वैज्ञानिक सङ्केतन र मेट्रिक उपसर्ग;न्यूनतम नाप र औसत|Branches of science and careers;Lab safety;Scientific notation and metric prefixes;Least count and average
+6|जीवहरूको वर्गीकरण|Classification of living things|द्विपद नामकरण;पाँच जगत् प्रणाली;मोनेरा, प्रोटिस्टा र फन्जाई|Two-part scientific names;Five kingdom system;Monera, Protista and Fungi
+5|जीवन चक्र|Life cycle|च्याउको महत्त्व;खाने र विषालु च्याउ;च्याउको जीवन चक्र|Importance of mushrooms;Safe and poisonous mushrooms;Life cycle of a mushroom
+6|क्रम विकास|Evolution|क्रम विकासका प्रमाण;लेमार्क र डार्विनका सिद्धान्त;उत्परिवर्तन र परिवृत्ति|Evidence of evolution;Theories of Lamarck and Darwin;Mutation and variation
+16|शारीरिक संरचना र जीवन प्रक्रिया|Body structure and life processes|वनस्पति तन्तु;जन्तु तन्तु;स्नायु प्रणाली;ग्रन्थि र मानव हर्मोन;वनस्पति हर्मोन|Plant tissue;Animal tissue;Nervous system;Glands and human hormones;Plant hormones
+6|प्रकृति र वातावरण|Nature and environment|पारिस्थितिक पद्धति;खाद्य चक्र र खाद्य जाल;जीवहरूबिचको अन्तरक्रिया|Ecosystems;Food chains and food webs;Relationships between living things
+11|बल र चाल|Force and motion|सिधा रेखीय चालका समीकरण;चालका ग्राफ;जडत्व र न्युटनको पहिलो नियम;न्युटनको दोस्रो नियम;न्युटनको तेस्रो नियम;इलास्टिसिटी र प्लास्टिसिटी|Equations of straight-line motion;Motion graphs;Inertia and Newton's first law;Newton's second law;Newton's third law;Elasticity and plasticity
+5|यन्त्र|Machines|छड्के सतह, घिर्नी, पाङ्ग्रा र बिँड;यान्त्रिक फाइदा, गति अनुपात र कार्यक्षमता;जटिल यन्त्र|Inclined plane, pulley, wheel and axle;Mechanical advantage, velocity ratio and efficiency;Compound machines
+8|ऊर्जा|Energy|सूर्यबाट आउने ऊर्जा;सौर्य ऊर्जा प्रविधि;जैविक इन्धन, ब्रिकेट र बायोग्याँस;नेपालका वैकल्पिक ऊर्जा|Energy from the sun;Solar technology;Biofuel, briquettes and biogas;Alternative energy in Nepal
+16|तरङ्ग|Waves|यान्त्रिक र विकिरण तरङ्ग;विकिरण वर्णपट;एक्सरे र सिटिस्क्यान;ध्वनिको परावर्तन र प्रतिध्वनि;अल्ट्रासोनोग्राफी|Mechanical and electromagnetic waves;Electromagnetic spectrum;X-ray and CT scan;Reflection of sound and echo;Ultrasonography
+12|विद्युत्|Electricity|विद्युत् धारा;विद्युत् वाहक बल र विभवान्तर;अवरोध;श्रेणीक्रम र समानान्तर जडान;विद्युतीय सामर्थ्य;विद्युत् खपत र महसुल|Electric current;EMF and potential difference;Resistance;Series and parallel circuits;Electric power;Electricity use and bills
+5|ब्रह्माण्ड|The universe|आकाशीय दुरीका एकाइ;नेबुला र ब्ल्याकहोल;ताराको जीवनी;खगोल अध्ययन गर्ने संस्था|Units of distance in space;Nebulae and black holes;Life of a star;Space research organisations
+14|सूचना तथा सञ्चार प्रविधि|Information and communication technology|दूरसञ्चार प्रविधि;कृत्रिम भूउपग्रह;इन्टरनेटमा सामग्री खोज;अनलाइन सुरक्षा|Telecommunication;Artificial satellites;Searching the internet;Online safety
+13|परमाणु संरचना र रासायनिक बन्ड|Atomic structure and chemical bond|परमाणुको बनावट;रेडियोधर्मिता, फिसन र फ्युजन;संयुज्यता र आयोन;रासायनिक बन्ड;अणुसूत्र र आणविक भार|Structure of the atom;Radioactivity, fission and fusion;Valency and ions;Chemical bonds;Molecular formula and molecular weight
+6|रासायनिक प्रतिक्रिया|Chemical reaction|रासायनिक समीकरण;समीकरण सन्तुलन;तापदायक र तापशोषक प्रतिक्रिया|Chemical equations;Balancing equations;Reactions that give out or take in heat
+6|ग्याँसहरू|Gases|हाइड्रोजन;अक्सिजन;नाइट्रोजन;ओजोन तह|Hydrogen;Oxygen;Nitrogen;Ozone layer
+5|धातु र अधातु|Metals and non-metals|धातु र अधातुका गुण;स्वास्थ्यका लागि खनिज;पारो र सिसाको असर|Properties of metals and non-metals;Minerals for health;Effects of mercury and lead
+6|कार्बन र यसका यौगिकहरू|Carbon and its compounds|कार्बनका स्रोत र गुण;प्राङ्गारिक र अप्राङ्गारिक यौगिक|Sources and properties of carbon;Organic and inorganic compounds
+7|दैनिक जीवनमा प्रयोग हुने रसायनहरू|Chemicals in daily life|बिरुवालाई चाहिने पोषक तत्त्व;प्राङ्गारिक मल;रासायनिक मल र कीटनाशक|Nutrients that plants need;Organic manure;Chemical fertilisers and pesticides
+[10 Science 160]
+5|वैज्ञानिक अध्ययन|Scientific study|वैज्ञानिक अनुसन्धानका चर;आधारभूत र तत्जन्य एकाइ|Variables in a scientific study;Basic and derived units
+9|सजीवहरूको वर्गीकरण|Classification of living things|वनस्पति जगत्;जन्तु जगत्;वर्गीकरण र क्रम विकास|Plant kingdom;Animal kingdom;Classification and evolution
+4|जीवन चक्र|Life cycle|मौरीको जीवन चक्र;मौरीको उपयोगिता|Life cycle of the honeybee;Uses of honeybees
+16|वंशाणुक्रम|Heredity|माइटोसिस र मियोसिस;क्रोमोजोम, डिएनए र आरएनए;लिङ्ग निर्धारण;मेन्डलका नियम;जेनेटिक प्रविधि|Mitosis and meiosis;Chromosomes, DNA and RNA;Sex determination;Mendel's laws;Genetic technology
+12|शारीरिक संरचना र जीवन प्रक्रिया|Body structure and life processes|मुटु, रगत र रक्तनली;रक्त सञ्चार;रक्त समूह;ब्लडप्रेसर, ब्लड सुगर र युरिक एसिड;हृदयघात|Heart, blood and blood vessels;Blood circulation;Blood groups;Blood pressure, blood sugar and uric acid;Heart attack
+7|प्रकृति र वातावरण|Nature and environment|जलवायु परिवर्तनका कारण र प्रभाव;जलवायु परिवर्तन न्यूनीकरण;नेपालका लोपोन्मुख जीव;जडीबुटी|Causes and effects of climate change;Reducing climate change;Endangered species of Nepal;Medicinal herbs
+10|चाल र बल|Motion and force|गुरुत्वाकर्षण;गुरुत्वबल, तौल र गुरुत्व प्रवेग;स्वतन्त्र खसाइ;हावाको अवरोध|Gravitation;Gravity, weight and acceleration due to gravity;Free fall;Air resistance
+5|चाप|Pressure|पास्कलको नियम;ऊर्ध्वचाप;आर्किमिडिजको सिद्धान्त|Pascal's law;Upthrust;Archimedes' principle
+10|ताप शक्ति|Heat|ताप र तापक्रम;पानीको असाधारण प्रसार;विशिष्ट तापधारण क्षमता;थर्मोमिटर|Heat and temperature;Anomalous expansion of water;Specific heat capacity;Thermometers
+15|तरङ्ग|Waves|प्रकाशको आवर्तन;पूर्ण आन्तरिक परावर्तन;प्रकाश विच्छेदन;लेन्स र आकृति;मानव आँखा;दृष्टिदोष|Refraction;Total internal reflection;Dispersion of light;Lenses and images;The human eye;Defects of vision
+12|विद्युत् तथा चुम्बकत्व|Electricity and magnetism|एसी र डिसी;धाराको चुम्बकीय असर;मोटर असर;विद्युत् चुम्बकीय उपपादन र जेनेरेटर;ट्रान्सफर्मर|AC and DC;Magnetic effect of current;Motor effect;Electromagnetic induction and the generator;Transformer
+5|ब्रह्माण्ड|The universe|ब्रह्माण्डमा गुरुत्वाकर्षण;बिग ब्याङ सिद्धान्त;ब्रह्माण्डको भविष्य|Gravity in the universe;Big Bang theory;Future of the universe
+10|सूचना तथा सञ्चार प्रविधि|Information and communication technology|डिजिटल सिग्नल;डिजिटल प्रविधिका प्रभाव;डिजिटल आरोग्यता र अनलाइन प्रतिष्ठा;श्रव्यदृश्य सामग्री निर्माण|Digital signals;Effects of digital technology;Digital wellbeing and online reputation;Making audio and video
+9|तत्त्वहरूको वर्गीकरण|Classification of elements|आधुनिक पेरियोडिक तालिका;इलेक्ट्रोन विन्यास;ग्रुप र पिरियडमा गुणको परिवर्तन|Modern periodic table;Electron arrangement;Trends in groups and periods
+6|रासायनिक प्रतिक्रिया|Chemical reaction|रासायनिक प्रतिक्रियाका प्रकार;प्रतिक्रियाको दर|Types of chemical reaction;Rate of reaction
+8|ग्याँसहरू|Gases|कार्बन डाइअक्साइड;एमोनिया;हरितगृह प्रभाव;अम्ल वर्षा|Carbon dioxide;Ammonia;Greenhouse effect;Acid rain
+5|धातु|Metals|खनिज र धाउ;धातु प्रशोधन|Minerals and ores;Getting metal from ore
+6|हाइड्रोकार्बन र यसका यौगिकहरू|Hydrocarbons and their compounds|संतृप्त र असंतृप्त हाइड्रोकार्बन;IUPAC नाम;अल्कोहल|Saturated and unsaturated hydrocarbons;IUPAC names;Alcohols
+6|दैनिक जीवनमा प्रयोग हुने रसायनहरू|Chemicals in daily life|फुड प्रिजरभेटिभ्स;सरसफाइका रसायन;विषादीको सुरक्षित प्रयोग;रासायनिक प्रदूषण|Food preservatives;Cleaning chemicals;Safe use of pesticides;Chemical pollution
+[9 Mathematics 160]
+12|समूह|Sets|संयोजन र प्रतिच्छेदन;फरक र पूरक समूह;समूहको गणनात्मकता|Union and intersection;Difference and complement;Number of members in a set
+28|अङ्कगणित|Arithmetic|आयकर;मूल्य अभिवृद्धि कर;कमिसन र लाभांश;घरायसी अङ्कगणित|Income tax;Value added tax;Commission and dividend;Household bills
+28|क्षेत्रमिति|Mensuration|विषमबाहु त्रिभुज र जग्गाको क्षेत्रफल;चार भित्ता, भुइँ र सिलिङ;प्रिज्म;बेलना र गोला;लागत अनुमान|Area of scalene triangles and land;Four walls, floor and ceiling;Prisms;Cylinders and spheres;Estimating cost
+32|बीजगणित|Algebra|अनुक्रम र श्रेणी;खण्डीकरण;म.स. र ल.स.;युगपत् रेखीय समीकरण;घाताङ्क|Sequences and series;Factorisation;HCF and LCM;Simultaneous linear equations;Indices
+28|ज्यामिति|Geometry|त्रिभुज;समरूप त्रिभुज;समानान्तर चतुर्भुज;चतुर्भुजको रचना;वृत्त र जीवा|Triangles;Similar triangles;Parallelograms;Drawing quadrilaterals;Circles and chords
+24|तथ्याङ्कशास्त्र र सम्भाव्यता|Statistics and probability|बारम्बारता तालिका र ग्राफ;मध्यक, मध्यिका, रीत र चतुर्थांश;सम्भाव्यता|Frequency tables and graphs;Mean, median, mode and quartiles;Probability
+8|त्रिकोणमिति|Trigonometry|त्रिकोणमितीय अनुपात;प्रमाणिक कोणहरू|Trigonometric ratios;Standard angles
+[10 Mathematics 160]
+12|समूह|Sets|भेनचित्र;तीन समूहसम्मका शाब्दिक समस्या|Venn diagrams;Word problems with up to three sets
+28|अङ्कगणित|Arithmetic|चक्रीय ब्याज;वृद्धि र ह्रास;मुद्रा र विनिमय दर|Compound interest;Growth and depreciation;Money and exchange rates
+28|क्षेत्रमिति|Mensuration|पिरामिड;सोली;संयुक्त ठोस वस्तु;लागत अनुमान|Pyramids;Cones;Combined solids;Estimating cost
+32|बीजगणित|Algebra|समानान्तर र गुणोत्तर श्रेणी;वर्ग समीकरण;बीजीय भिन्न;घाताङ्कीय समीकरण|Arithmetic and geometric series;Quadratic equations;Algebraic fractions;Exponential equations
+28|ज्यामिति|Geometry|त्रिभुज र समानान्तर चतुर्भुजको क्षेत्रफल;बराबर क्षेत्रफलका आकृतिको रचना;वृत्तका कोण;चक्रीय चतुर्भुज|Areas of triangles and parallelograms;Drawing figures of equal area;Angles in a circle;Cyclic quadrilaterals
+24|तथ्याङ्कशास्त्र र सम्भाव्यता|Statistics and probability|वर्गीकृत तथ्याङ्कको मध्यक, मध्यिका, रीत र चतुर्थांश;सम्भाव्यताको जोड र गुणन नियम;वृक्षचित्र|Mean, median, mode and quartiles of grouped data;Addition and multiplication laws of probability;Tree diagrams
+8|त्रिकोणमिति|Trigonometry|उन्नतांश र अवनति कोण;उचाइ र दुरी|Angles of elevation and depression;Height and distance
+[9 Social Studies 128]
+8|हामी र हाम्रो समाज|We and our society|समाज विकासको अवधारणा;समाज विकासका चरण;समाजका प्रकार;समाजका आधारभूत तत्त्व|Idea of society;Stages of society;Types of society;Basic elements of society
+10|विकास र विकासका पूर्वाधार|Development and its foundations|विकासका पूर्वसर्त;विकासका पूर्वाधार;परम्परागत ज्ञान, सिप र प्रविधि;स्थानीय विकास योजना|Conditions for development;Foundations of development;Traditional knowledge, skills and technology;Local development planning
+14|हाम्रा सामाजिक मूल्यमान्यता|Our social values|परम्परा र मानव मूल्य;धार्मिक सहिष्णुता;परम्परागत कला;समानुभूति, सहयोग र शान्ति;राष्ट्रिय विभूति|Traditions and human values;Religious tolerance;Traditional art;Empathy, cooperation and peace;National figures
+12|सामाजिक समस्या र समाधान|Social problems and solutions|सामाजिक समस्या र विकृति;सुधारमा सङ्घसंस्थाको योगदान;गुठी, पर्म जस्ता मौलिक अभ्यास|Social problems;Role of organisations;Local practices such as guthi and parma
+18|नागरिक चेतना|Civic awareness|नेपालको संवैधानिक विकासक्रम;मौलिक हक;नागरिक पहिचान र कर्तव्य;सुशासन र लोकतान्त्रिक आचरण;नागरिक समाज;राष्ट्र र राष्ट्रियता|History of Nepal's constitutions;Fundamental rights;Citizenship and duties;Good governance and democratic conduct;Civil society;Nation and nationality
+18|हाम्रो पृथ्वी|Our earth|अक्षांश र देशान्तर;नेपालको धरातल र हावापानी;खनिज र जलस्रोत;विपत् व्यवस्थापन;एसिया, युरोप र अस्ट्रेलिया;नक्सा कार्य|Latitude and longitude;Land and climate of Nepal;Minerals and water resources;Disaster management;Asia, Europe and Australia;Map work
+14|हाम्रो विगत|Our past|ऐतिहासिक स्रोत;कपिलवस्तु र शाक्यवंश;नेपालको एकीकरण;नेपाल अङ्ग्रेज युद्ध;राणाशासन|Historical sources;Kapilvastu and the Shakyas;Unification of Nepal;Nepal–British war;Rana rule
+15|हाम्रा आर्थिक क्रियाकलाप|Our economic activities|कृषि;उद्योग;व्यापार;श्रम, रोजगार र उद्यमशीलता|Farming;Industry;Trade;Work, employment and enterprise
+11|हाम्रो अन्तर्राष्ट्रिय सम्बन्ध र सहयोग|International relations and cooperation|मित्रराष्ट्र र सहयोग;संयुक्त राष्ट्रसङ्घ र नेपाल;क्षेत्रीय सङ्गठन;सूचना तथा सञ्चार प्रविधि;समसामयिक घटना|Friendly countries and cooperation;United Nations and Nepal;Regional organisations;Information and communication technology;Current events
+8|जनसङ्ख्या र यसको व्यवस्थापन|Population and its management|जनसाङ्ख्यिक तत्त्व;बसाइँसराइ;जनसङ्ख्या वृद्धि र व्यवस्थापन;पारिवारिक स्वास्थ्य|Birth, death and migration;Migration in Nepal;Population growth and management;Family health
+[10 Social Studies 128]
+8|हामी र हाम्रो समाज|We and our society|सामाजिकीकरण;पहिचान र विविधता;राष्ट्रिय गौरव|Socialisation;Identity and diversity;National pride
+10|विकास र विकासका पूर्वाधार|Development and its foundations|मानव विकास सूचकाङ्क;दिगो विकास;सङ्घीय नेपाल र विकास;राष्ट्रिय गौरवका आयोजना|Human Development Index;Sustainable development;Federal Nepal and development;National pride projects
+14|हाम्रा सामाजिक मूल्यमान्यता|Our social values|हाम्रा सम्पदा;लोक तथा शास्त्रीय कला;राष्ट्रिय दिवस;अन्तर्राष्ट्रिय व्यक्तित्व;विश्वबन्धुत्व र मानवता;जेष्ठ नागरिक र अपाङ्गता भएका व्यक्तिप्रति दायित्व|Our heritage;Folk and classical art;National days;International figures;Humanity;Care for elders and people with disabilities
+12|सामाजिक समस्या र समाधान|Social problems and solutions|सामाजिक समस्या पहिचान र असर;समस्या समाधान सिप;अन्तर्राष्ट्रिय संस्थाको भूमिका|Social problems and their effects;Problem-solving skills;Role of international organisations
+18|नागरिक चेतना|Civic awareness|राज्यका तीन अङ्ग;राजनीतिक दल;निर्वाचन र नागरिक;मानव अधिकार;उपभोक्ता अधिकार|Three organs of the state;Political parties;Elections and citizens;Human rights;Consumer rights
+18|हाम्रो पृथ्वी|Our earth|विश्वको हावापानी;उत्तर अमेरिका, दक्षिण अमेरिका र अफ्रिका;भूकम्प;नक्सा कार्य, जिआइएस र जिपिएस|World climate;North America, South America and Africa;Earthquakes;Map work, GIS and GPS
+14|हाम्रो विगत|Our past|२००७ सालको क्रान्ति;२००७ देखि २०१७ साल;२०१७ सालदेखि हालसम्म;दुई विश्वयुद्ध;स्थानीय ऐतिहासिक स्थल|Revolution of 2007 BS;2007 to 2017 BS;2017 BS to the present;The two World Wars;Local historical places
+15|हाम्रा आर्थिक क्रियाकलाप|Our economic activities|ऊर्जा र आर्थिक समृद्धि;पर्यटन;रोजगारी;वित्तीय शिक्षा;कर;आवधिक योजना|Energy and the economy;Tourism;Employment;Financial education;Tax;Periodic plans
+11|हाम्रो अन्तर्राष्ट्रिय सम्बन्ध र सहयोग|International relations and cooperation|परराष्ट्र नीति र पञ्चशील;संयुक्त राष्ट्रसङ्घ;स्थानीयकरण र विश्वव्यापीकरण;सामाजिक सञ्जाल;समसामयिक घटना|Foreign policy and Panchsheel;United Nations;Localisation and globalisation;Social media;Current events
+8|जनसङ्ख्या र यसको व्यवस्थापन|Population and its management|नेपालको जनसङ्ख्या;पारिवारिक योजना र गुणस्तरीय जीवन;जनसङ्ख्या र वातावरण;विश्वको जनसङ्ख्या|Population of Nepal;Family planning and quality of life;Population and environment;World population
+[9 English 160]
+10|Travel and holidays|Travel and holidays|Making plans|Present continuous, going to, future forms
+10|Health and hygiene|Health and hygiene|Suggesting and advising|Should, ought to, had better; conditionals 2 and 3
+8|Family, market and public place|Family, market and public place|Making requests|Would, could, can
+8|Life and death|Life and death|Giving condolences|Present simple, subject–verb agreement
+8|Ethics, norms and values|Ethics, norms and values|Apologising|Present continuous
+8|Custom and culture|Custom and culture|Asking permission|Yes/no questions, with reported speech
+8|Ecology and environment|Ecology and environment|Making and answering offers|Conditional 1
+10|Science and technology|Science and technology|Describing people, places and objects|Relative clauses
+8|Work and leisure|Work and leisure|Getting things done|Causative verbs, passive
+9|The earth and the space|The earth and the space|Locating places|Prepositions
+9|Gadgets and instruments|Gadgets and instruments|Giving instructions|Reported statements and commands
+8|People and places|People and places|Giving directions|Articles
+9|Organization profile and authority|Organization profile and authority|Describing purpose and function|Connectives
+10|History and civilization|History and civilization|Telling past events|Past tenses, used to
+9|People and lifestyle|People and lifestyle|Past actions that matter now|Present perfect, present perfect continuous
+9|Games and sports|Games and sports|Expressing ability|Question tags, negation
+10|Global warming and climate change|Global warming and climate change|Saying how certain you are|Future forms, wh-questions
+9|Transportation and communication|Transportation and communication|Comparing|Adjectives and adverbs
+[10 English 160]
+8|Current affairs and issues|Current affairs and issues|Reporting statements|Reported statements
+8|Festivals and celebrations|Festivals and celebrations|Reporting questions|Reported questions
+8|Health and wellness|Health and wellness|Reporting commands|Reported commands
+9|Work and leisure|Work and leisure|Giving and refusing permission|May, can, could, will, would, imperatives
+10|Science and experiment|Science and experiment|Expressing conditions|Conditional sentences
+10|Food and cuisine|Food and cuisine|Asking for and giving reasons|Present continuous, connectives of reason and purpose
+8|Cyber security|Cyber security|Criticising|Should, ought to, must, articles
+9|Hobbies and interests|Hobbies and interests|Likes, dislikes and preferences|Present simple, passive
+10|History and culture|History and culture|Telling past events|Past tenses
+10|Games and sports|Games and sports|Past actions that matter now|Present perfect forms, voice
+8|Ethics and morality|Ethics and morality|Agreeing and disagreeing|Negation, subject–verb agreement
+10|Nature and development|Nature and development|Probability and certainty|Future forms
+8|Population and migration|Population and migration|Interpreting information|Although, however, in spite of, despite
+9|Travel and adventure|Travel and adventure|Confirming and denying|Question tags
+9|People and places|People and places|Describing people and places|Relative clauses, prepositions
+8|Success and celebration|Success and celebration|Congratulating|Prepositions
+10|Countries and town|Countries and town|Comparing and contrasting|Comparatives, superlatives, connectives
+8|Media and entertainment|Media and entertainment|Giving opinions|Questions, causatives
+[9 Nepali 160]
+11|कविता (प्रकृति)|Poem: nature|ह्रस्व इकार|नाम, सर्वनाम, विशेषण
+11|कथा (सामाजिक)|Story: social|दीर्घ ईकार|धातु, सकर्मक र अकर्मक क्रिया
+10|निबन्ध (कृषि)|Essay: farming|ह्रस्व उकार|क्रियायोगी, नामयोगी, संयोजक, निपात
+9|व्यावहारिक लेखन (निवेदन)|Practical writing: application|दीर्घ ऊकार|तत्सम, तद्भव, आगन्तुक शब्द
+10|जीवनी (राष्ट्रिय)|Biography: national|चन्द्रबिन्दु र शिरबिन्दु|उपसर्ग र प्रत्यय
+9|संवाद (वाणिज्य/पर्यावरण)|Dialogue: commerce or environment|पञ्चम वर्ण|समस्त र द्वित्व शब्द
+11|कथा (लोक)|Story: folk tale|ब/व|काल र पक्ष
+10|कविता (गीति, देशप्रेम)|Song-poem: love of country|हलन्त र अजन्त|क्रियाको भाव, पदक्रम
+10|नियात्रा|Travel writing|य/ए|कारक, विभक्ति, उद्देश्य र विधेय
+9|वक्तृता|Speech|श, ष, स|लिङ्ग, वचन, पुरुष र आदर
+11|कथा (सामाजिक)|Story: social|पदयोग|प्रेरणार्थक क्रिया, लेख्य चिह्न
+10|जीवनी (अन्तर्राष्ट्रिय)|Biography: international|पदवियोग|सरल, संयुक्त र मिश्र वाक्य
+8|व्यावहारिक लेखन (कार्यालयीय चिठी)|Practical writing: official letter|छ्य/क्ष|वाक्य संश्लेषण र विश्लेषण
+10|निबन्ध (संस्कृति)|Essay: culture|ग्यँ/ज्ञ|करण र अकरण
+10|गद्य कविता (समाज/श्रम)|Prose poem: society or labour|रि/ऋ|कर्तृवाच्य र भाववाच्य
+11|कथा (बाल मनोविज्ञान)|Story: child psychology|र का विभिन्न रूप|कर्मवाच्य, वाच्य परिवर्तन
+[10 Nepali 162]
+11|कविता (नीतिचेतना)|Poem: moral|ह्रस्व इकार|पदवर्ग
+11|कथा (ऐतिहासिक/पौराणिक)|Story: historical or mythical|दीर्घ ईकार|धातु, सकर्मक र अकर्मक क्रिया
+10|निबन्ध (वस्तुपरक, चिकित्सा)|Essay: medicine|ह्रस्व उकार|उपसर्ग, प्रत्यय, कृदन्त र तद्धितान्त
+9|मनोवाद|Monologue|दीर्घ ऊकार|समास र विग्रह, द्वित्व शब्द
+10|जीवनी (राष्ट्रिय)|Biography: national|छ्य/क्ष|कारक र विभक्ति
+9|वादविवाद|Debate|पदयोग|काल र पक्ष
+11|कथा (मनोवैज्ञानिक)|Story: psychological|पदवियोग|क्रियाको भाव
+11|कविता (गीति, श्रम/संस्कृति)|Song-poem: labour or culture|श, ष, स|उद्देश्य र विधेय, वाक्यका प्रकार
+10|निबन्ध (आत्मपरक, कानुन/शिक्षा)|Personal essay: law or education|य/ए|वाच्य र वाच्य परिवर्तन
+8|व्यावहारिक लेखन (व्यावसायिक चिठी)|Practical writing: business letter|ब/व|करण र अकरण
+11|कथा (सामाजिक)|Story: social|रि/ऋ|नाम धातु, प्रेरणार्थक वाक्य
+10|जीवनी (अन्तर्राष्ट्रिय)|Biography: international|ग्यँ/ज्ञ|प्रत्यक्ष र अप्रत्यक्ष कथन
+10|निबन्ध (हास्यव्यङ्ग्य)|Humorous essay|हलन्त र अजन्त|पदसङ्गति
+9|एकाङ्की (सांस्कृतिक/सामाजिक)|One-act play|चन्द्रबिन्दु र शिरबिन्दु|वाक्यान्तरण
+11|कविता (गद्य, समाज/मानवमूल्य)|Prose poem: society and human values|पञ्चम वर्ण|पदक्रम
+11|कथा (सामाजिक)|Story: social|र का विभिन्न रूप|वाक्य संश्लेषण र विश्लेषण, लेख्य चिह्न

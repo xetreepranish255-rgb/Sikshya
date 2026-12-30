@@ -1,18 +1,18 @@
 import '../core/bs_date.dart';
 import '../core/strings.dart';
+import 'curriculum.dart';
 import 'models.dart';
 
-/// Hand-written sample lessons that stand in for the curriculum and the AI.
-/// They are ordinary school science, not text from an official curriculum.
+/// Hand-written sample lessons that stand in for the AI. They are ordinary
+/// school science, not text from an official curriculum. Every other part of a
+/// unit gets the general outline in [_outline].
 /// Each pair is (Nepali, English).
 typedef _Text = (String, String);
 
 class _Lesson {
   const _Lesson({
     required this.id,
-    required this.grade,
     required this.title,
-    required this.hours,
     required this.outcome,
     required this.opener,
     required this.concept,
@@ -24,10 +24,9 @@ class _Lesson {
     required this.questions,
   });
 
+  /// The unit and the part of it that this lesson teaches.
   final String id;
-  final int grade;
   final _Text title;
-  final int hours;
   final _Text outcome;
   final _Text opener;
   final _Text concept;
@@ -41,10 +40,8 @@ class _Lesson {
 
 const _lessons = [
   _Lesson(
-    id: 'g9-inertia',
-    grade: 9,
+    id: 'g9-science-7/2',
     title: ('जडत्व र न्युटनको पहिलो नियम', "Inertia and Newton's first law"),
-    hours: 4,
     outcome: (
       'विद्यार्थीले जडत्व आफ्नै शब्दमा बताउन र दैनिक जीवनका दुई उदाहरण दिन सक्नेछन्।',
       'Students can explain inertia in their own words and give two everyday examples.'
@@ -80,10 +77,8 @@ const _lessons = [
     ),
   ),
   _Lesson(
-    id: 'g9-force',
-    grade: 9,
+    id: 'g9-science-7/3',
     title: ('बल र त्वरण (F = ma)', 'Force and acceleration (F = ma)'),
-    hours: 5,
     outcome: (
       'विद्यार्थीले बल, पिण्ड र त्वरणको सम्बन्ध बताउन र F = ma प्रयोग गर्न सक्नेछन्।',
       'Students can describe how force, mass and acceleration are related and use F = ma.'
@@ -119,49 +114,8 @@ const _lessons = [
     ),
   ),
   _Lesson(
-    id: 'g9-work',
-    grade: 9,
-    title: ('कार्य र ऊर्जा', 'Work and energy'),
-    hours: 5,
-    outcome: (
-      'विद्यार्थीले वैज्ञानिक अर्थमा कार्य बताउन र कार्य = बल × दूरी प्रयोग गर्न सक्नेछन्।',
-      'Students can explain work in its scientific meaning and use work = force × distance.'
-    ),
-    opener: (
-      'भित्तालाई दस मिनेट धकेल्दा थकाइ लाग्छ। के विज्ञानमा यो कार्य हो?',
-      'Pushing a wall for ten minutes makes you tired. Is it work in science?'
-    ),
-    concept: (
-      'बलले वस्तुलाई बलकै दिशामा सार्दा कार्य हुन्छ। कार्य = बल × दूरी। एकाइ जुल (J) हो। ऊर्जा कार्य गर्ने क्षमता हो।',
-      'Work is done when a force moves an object in the direction of the force. Work = force × distance, measured in joules (J). Energy is the ability to do work.'
-    ),
-    materials: ('गुच्चा, किताब, लामो फुटरुल वा नाली, कागजको कप', 'Marble, books, grooved ruler, paper cup'),
-    activity: (
-      'किताबमा रुल अड्याएर भिरालो बनाउनुहोस्। तल कप राखेर गुच्चा छोड्नुहोस्। किताब थपेर फेरि गर्नुहोस्।',
-      'Lean the ruler on a book to make a slope. Put the cup at the bottom and release the marble. Add books and repeat.'
-    ),
-    observe: (
-      'अग्लो ठाउँबाट छोड्दा कप कति टाढा सर्‍यो? उचाइ र दूरी लेख्नुहोस्।',
-      'How far did the cup move when the marble started higher? Record height and distance.'
-    ),
-    safety: (
-      'गुच्चा भुइँमा नछोड्नुहोस्, कोही चिप्लन सक्छ। गुच्चा मुखमा नराख्नुहोस्।',
-      'Do not leave marbles on the floor, as someone may slip. Keep them out of mouths.'
-    ),
-    example: (
-      '10 N बलले वस्तु 5 m सार्‍यो। कार्य = 10 × 5 = 50 J.',
-      'A 10 N force moves an object 5 m. Work = 10 × 5 = 50 J.'
-    ),
-    questions: (
-      '१. कार्यको एकाइ के हो?\n२. 20 N बलले 3 m सार्दा कति कार्य हुन्छ? (60 J)\n३. भित्ता धकेल्दा कार्य किन शून्य हुन्छ?',
-      '1. What is the unit of work?\n2. How much work is done when 20 N moves something 3 m? (60 J)\n3. Why is the work zero when you push a wall?'
-    ),
-  ),
-  _Lesson(
-    id: 'g10-pressure',
-    grade: 10,
+    id: 'g10-science-8/0',
     title: ('चाप र पास्कलको नियम', "Pressure and Pascal's law"),
-    hours: 5,
     outcome: (
       'विद्यार्थीले पास्कलको नियम बताउन र दैनिक जीवनको एउटा प्रयोग पहिचान गर्न सक्नेछन्।',
       "Students can state Pascal's law and recognise one everyday use."
@@ -197,10 +151,8 @@ const _lessons = [
     ),
   ),
   _Lesson(
-    id: 'g8-sound',
-    grade: 8,
+    id: 'g8-science-1/0',
     title: ('ध्वनि र कम्पन', 'Sound and vibration'),
-    hours: 4,
     outcome: (
       'विद्यार्थीले कम्पनबाट ध्वनि निस्कने र ध्वनिलाई माध्यम चाहिने कुरा बताउन सक्नेछन्।',
       'Students can explain that vibration makes sound and that sound needs a medium.'
@@ -237,11 +189,59 @@ const _lessons = [
   ),
 ];
 
-List<CurriculumTopic> sampleTopicsFor(TaughtClass taughtClass) => [
-      for (final l in _lessons)
-        if (l.grade == taughtClass.grade)
-          CurriculumTopic(id: l.id, titleNe: l.title.$1, title: l.title.$2),
-    ];
+_Lesson _lessonFor(CurriculumTopic unit, int part) {
+  final id = '${unit.id}/$part';
+  for (final l in _lessons) {
+    if (l.id == id) return l;
+  }
+  return _outline(unit, unit.parts[part], id);
+}
+
+/// A plain outline the teacher completes. It names the part to teach but states
+/// no facts about it, because nobody has written or checked any yet.
+_Lesson _outline(CurriculumTopic unit, _Text part, String id) {
+  final (ne, en) = part;
+  return _Lesson(
+    id: id,
+    title: ('${unit.titleNe}: $ne', '${unit.title}: $en'),
+    outcome: (
+      'विद्यार्थीले "$ne" आफ्नै शब्दमा बताउन र एउटा उदाहरण दिन सक्नेछन्।',
+      'Students can explain "$en" in their own words and give one example.'
+    ),
+    opener: (
+      '"$ne" बारे विद्यार्थीलाई पहिले नै के थाहा छ? दुई तीन जवाफ पाटीमा लेख्नुहोस्।',
+      'What do students already know about "$en"? Write two or three answers on the board.'
+    ),
+    concept: (
+      'पाठ्यपुस्तकको सहायताले "$ne" का मुख्य कुरा बुझाउनुहोस्। यहाँ आफ्ना बुँदा लेख्नुहोस्।',
+      'Explain the main points of "$en" with the textbook. Write your own points here.'
+    ),
+    materials: (
+      'पाठ्यपुस्तक, पाटी, कापी। अरू चाहिने सामग्री थप्नुहोस्।',
+      'Textbook, board, exercise books. Add anything else you need.'
+    ),
+    activity: (
+      'तीन चार जनाको समूहमा "$ne" सम्बन्धी एउटा काम गराउनुहोस्। कुन काम हो, यहाँ लेख्नुहोस्।',
+      'Give groups of three or four one task on "$en". Write the task here.'
+    ),
+    observe: (
+      'हरेक समूहले देखेको वा भेटेको कुरा कापीमा लेखेर कक्षालाई सुनाओस्।',
+      'Each group writes down what it saw or found and tells the class.'
+    ),
+    safety: (
+      'शिक्षकले पहिले आफैँ गरेर हेर्नुहोस्। जोखिम हुने सामग्री विद्यार्थीलाई नदिनुहोस्।',
+      'Try the activity yourself first. Do not give students anything that could hurt them.'
+    ),
+    example: (
+      'घर वा गाउँ-सहरबाट "$ne" को एउटा उदाहरण खोजेर छलफल गराउनुहोस्।',
+      'Find one example of "$en" from home or the community and discuss it.'
+    ),
+    questions: (
+      '१. आज के सिक्नुभयो?\n२. "$ne" को एउटा उदाहरण दिनुहोस्।\n३. कुन कुरा अझै गाह्रो लाग्यो?',
+      '1. What did you learn today?\n2. Give one example of "$en".\n3. What is still difficult?'
+    ),
+  );
+}
 
 LessonPlan sampleDraft(
   PlanRequest r, {
@@ -275,37 +275,43 @@ LessonPlan sampleDraft(
         assessment: assessment,
       );
 
+  final units = curriculumFor(r.taughtClass);
+
   if (r.kind == PlanKind.annual) {
-    final lessons = _lessons.where((l) => l.grade == r.taughtClass.grade);
-    String hours(int h) => pick(('${toNepaliDigits('$h')} घण्टा', '$h hours'));
     final year = BsDate.fromAd(r.startsOn)?.year ?? 2083;
     final start = BsDate(year, 1, 1).toAd() ?? dayOf(r.startsOn);
+    final hours = units.fold(0, (sum, u) => sum + u.hours);
+    final weeks = suggestedWeeks(units);
     return plan(
       title: pick(('वार्षिक योजना', 'Annual plan')),
       startsOn: start,
       endsOn: BsDate(year, 12, 30).toAd() ?? start.add(const Duration(days: 364)),
-      outcomes: lessons.map((l) => pick(l.outcome)).join('\n'),
+      outcomes: s.yearlyGoal(units.length, hours),
       steps: [
-        for (final l in lessons)
+        for (final (i, u) in units.indexed)
           PlanStep(
-              label: hours(l.hours), title: pick(l.title), detail: pick(l.concept)),
-        PlanStep(
-          label: hours(3),
-          title: pick(('पुनरावलोकन', 'Revision')),
-          detail: pick((
-            'कमजोर भएका पाठ दोहोर्‍याउनुहोस् र अभ्यास प्रश्न गराउनुहोस्।',
-            'Go back over weak topics and give practice questions.'
-          )),
-        ),
+            label: s.hours(u.hours),
+            title: '${s.n(u.number)}. ${r.nepali ? u.titleNe : u.title}',
+            detail: [
+              if (u.official) s.teachingWeeks(weeks[i]),
+              u.parts.map(pick).join('; '),
+            ].join('\n'),
+          ),
       ],
-      assessment: pick((
-        'हरेक पाठपछि छोटो प्रश्न, हरेक त्रैमासमा लिखित र प्रयोगात्मक मूल्याङ्कन।',
-        'Short questions after each topic, with written and practical assessment every term.'
-      )),
+      assessment: units.every((u) => u.official)
+          ? pick((
+              'आन्तरिक मूल्याङ्कन २५ प्रतिशत, अन्तिम लिखित परीक्षा ७५ प्रतिशत।',
+              'Internal assessment 25%, final written exam 75%.'
+            ))
+          : pick((
+              'हरेक पाठपछि छोटो प्रश्न, हरेक त्रैमासमा लिखित र प्रयोगात्मक मूल्याङ्कन।',
+              'Short questions after each topic, with written and practical assessment every term.'
+            )),
     );
   }
 
-  final l = _lessons.firstWhere((l) => l.id == r.topicId);
+  final unit = units.firstWhere((u) => u.id == r.topicId);
+  final l = _lessonFor(unit, r.part);
   final title = pick(l.title);
   final opener = pick(('सुरुवाती प्रश्न', 'Opening question'));
   final concept = pick(('मुख्य कुरा', 'Main idea'));
@@ -317,29 +323,41 @@ LessonPlan sampleDraft(
     final week = [
       for (var i = 0; i < 7; i++) dayOf(r.startsOn).add(Duration(days: i)),
     ].where((d) => !weeklyHolidays.contains(d.weekday)).toList();
-    final days = [
-      ('$opener, $concept', '${pick(l.opener)}\n${pick(l.concept)}'),
-      (activity, '${pick(l.activity)}\n${pick(l.observe)}'),
-      (example, pick(l.example)),
-      (
-        pick(('समूह कार्य', 'Group work')),
-        pick((
-          'चार जनाको समूहमा घर वा गाउँबाट दुई नयाँ उदाहरण खोजेर प्रस्तुत गर्न लगाउनुहोस्।',
-          'In groups of four, find two new examples from home or the village and present them.'
-        ))
-      ),
-      (check, pick(l.questions)),
-      (
-        pick(('सुधार कक्षा', 'Extra help')),
-        pick((
-          'धेरैले बिराएका प्रश्न फेरि बुझाउनुहोस्।',
-          'Explain again the questions that many students got wrong.'
-        ))
-      ),
-    ];
+    // A week carries on through the parts of the unit. A single-part unit
+    // spreads its one lesson over the week instead.
+    final parts = unit.parts.skip(r.part).toList();
+    final days = parts.length > 1
+        ? [
+            for (var i = 0; i < parts.length; i++)
+              () {
+                final lesson = _lessonFor(unit, r.part + i);
+                return (pick(parts[i]), '${pick(lesson.concept)}\n${pick(lesson.activity)}');
+              }(),
+            (check, pick(l.questions)),
+          ]
+        : [
+            ('$opener, $concept', '${pick(l.opener)}\n${pick(l.concept)}'),
+            (activity, '${pick(l.activity)}\n${pick(l.observe)}'),
+            (example, pick(l.example)),
+            (
+              pick(('समूह कार्य', 'Group work')),
+              pick((
+                'चार जनाको समूहमा घर वा गाउँबाट दुई नयाँ उदाहरण खोजेर प्रस्तुत गर्न लगाउनुहोस्।',
+                'In groups of four, find two new examples from home or the village and present them.'
+              ))
+            ),
+            (check, pick(l.questions)),
+            (
+              pick(('सुधार कक्षा', 'Extra help')),
+              pick((
+                'धेरैले बिराएका प्रश्न फेरि बुझाउनुहोस्।',
+                'Explain again the questions that many students got wrong.'
+              ))
+            ),
+          ];
     final count = week.length < days.length ? week.length : days.length;
     return plan(
-      title: title,
+      title: pick((unit.titleNe, unit.title)),
       endsOn: week.isEmpty ? dayOf(r.startsOn) : week[count - 1],
       outcomes: pick(l.outcome),
       materials: pick(l.materials),

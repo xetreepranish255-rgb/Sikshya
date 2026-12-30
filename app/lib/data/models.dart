@@ -207,12 +207,29 @@ class TaughtClass {
   final String subjectNe;
 }
 
+/// One unit of a subject.
 class CurriculumTopic {
-  const CurriculumTopic({required this.id, required this.title, required this.titleNe});
+  const CurriculumTopic({
+    required this.id,
+    required this.number,
+    required this.title,
+    required this.titleNe,
+    required this.hours,
+    required this.parts,
+    this.official = false,
+  });
 
   final String id;
+  final int number;
   final String title;
   final String titleNe;
+  final int hours;
+
+  /// What the unit covers, as (Nepali, English). Never empty.
+  final List<(String, String)> parts;
+
+  /// Title and hours come from the published curriculum, not from us.
+  final bool official;
 }
 
 class PlanRequest {
@@ -223,12 +240,16 @@ class PlanRequest {
     required this.startsOn,
     required this.minutes,
     required this.nepali,
+    this.part = 0,
   });
 
   final TaughtClass taughtClass;
 
   /// Not used for an annual plan, which covers every topic.
   final String? topicId;
+
+  /// Which of the topic's parts to teach, or to start the week with.
+  final int part;
   final PlanKind kind;
   final DateTime startsOn;
   final int minutes;

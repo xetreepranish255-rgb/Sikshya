@@ -166,6 +166,10 @@ select t.ok((select count(*) from calendar_events) = 1, 'every school sees a ver
 select t.ok((select sum(days) = 365 and max(starts_on + days) = '2027-04-14' from bs_months where bs_year = 2083), 'BS 2083 has 365 days and ends 13 April 2027');
 select t.ok((select starts_on from bs_months where bs_year = 2083 and bs_month = 9) = '2026-12-16', '1 Poush 2083 is 16 December 2026');
 
+select t.ok((select count(*) = 140 and count(distinct (grade, subject_name_en)) = 10 from curriculum_units where edition_bs = 2078), 'all 140 official units are loaded');
+select t.ok((select sum(teaching_hours) = 1538 from curriculum_units), 'official teaching hours add up');
+select t.denied('update curriculum_units set teaching_hours = 1 returning 1', 'school users cannot change the curriculum');
+
 -- Teacher leaves the class: history stays, access ends
 select t.login(10);
 select t.denied(format('delete from teaching_assignments where teacher_id = %L', t.u(11)), 'assignment with past questions cannot be deleted');

@@ -4,6 +4,7 @@ import '../../core/app_state.dart';
 import '../../core/bs_date.dart';
 import '../../core/strings.dart';
 import '../../data/backend.dart';
+import '../../data/curriculum.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import 'plan_screen.dart';
@@ -52,6 +53,7 @@ class _PlanFormState extends State<_PlanForm> {
   late DateTime _day;
   PlanKind _kind = PlanKind.daily;
   String? _topicId;
+  int _part = 0;
   int _minutes = 45;
   bool _busy = false;
   String? _error;
@@ -80,6 +82,7 @@ class _PlanFormState extends State<_PlanForm> {
       final plan = await app.backend.draftPlan(PlanRequest(
         taughtClass: _class,
         topicId: _topicId,
+        part: _part,
         kind: _kind,
         startsOn: _day,
         minutes: _minutes,
@@ -124,7 +127,7 @@ class _PlanFormState extends State<_PlanForm> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Notice(s.sampleTopics),
+        Notice(curriculumFor(_class).any((t) => t.official) ? s.officialTopics : s.sampleTopics),
         SectionTitle(s.chooseClass),
         _choices<TaughtClass>(
           options: widget.classes,
@@ -133,7 +136,10 @@ class _PlanFormState extends State<_PlanForm> {
               '${s.className(c.grade, c.section)}, ${s.ne ? c.subjectNe : c.subject}',
           id: (c) => 'class-${c.sectionId}',
           onPick: (c) {
-            if (c.grade != _class.grade) _topicId = null;
+            if (c.grade != _class.grade || c.subject != _class.subject) {
+              _topicId = null;
+              _part = 0;
+            }
             _class = c;
           },
         ),
@@ -148,20 +154,37 @@ class _PlanFormState extends State<_PlanForm> {
         if (_kind != PlanKind.annual) ...[
           SectionTitle(s.chooseTopic),
           AsyncView<List<CurriculumTopic>>(
-            key: ValueKey(_class.grade),
+            key: ValueKey('${_class.grade} ${_class.subject}'),
             load: () => backend.topics(_class),
-            builder: (context, topics) => topics.isEmpty
-                ? Notice(s.noTopics)
-                : _choices<String>(
-                    options: [for (final t in topics) t.id],
-                    selected: _topicId,
-                    label: (id) {
-                      final t = topics.firstWhere((t) => t.id == id);
-                      return s.ne ? t.titleNe : t.title;
+            builder: (context, topics) {
+              if (topics.isEmpty) return Notice(s.noTopics);
+              final chosen = topics.where((t) => t.id == _topicId).firstOrNull;
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  _choices<CurriculumTopic>(
+                    options: topics,
+                    selected: chosen,
+                    label: s.topicName,
+                    id: (t) => 'topic-${t.id}',
+                    onPick: (t) {
+                      if (t.id != _topicId) _part = 0;
+                      _topicId = t.id;
                     },
-                    id: (id) => 'topic-$id',
-                    onPick: (id) => _topicId = id,
                   ),
+                  if (chosen != null && chosen.parts.length > 1) ...[
+                    SectionTitle(s.choosePart),
+                    _choices<int>(
+                      options: [for (var i = 0; i < chosen.parts.length; i++) i],
+                      selected: _part,
+                      label: (i) => s.ne ? chosen.parts[i].$1 : chosen.parts[i].$2,
+                      id: (i) => 'part-$i',
+                      onPick: (i) => _part = i,
+                    ),
+                  ],
+                ],
+              );
+            },
           ),
           SectionTitle(_kind == PlanKind.weekly ? s.chooseWeek : s.chooseDay),
           _choices<DateTime>(

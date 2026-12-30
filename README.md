@@ -2,6 +2,7 @@
 
 A learning app for community and private schools in Nepal. This is **step 4** of the MVP: sign-in,
 school registration and approval, a home screen for each role, lesson planning, homework with feedback, and supervised questions, on mock data.
+Lesson planning uses the official Grade 9 and 10 units and teaching hours (2078 curriculum).
 
 - Design, database and roadmap: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 - Mobile app: `app/`

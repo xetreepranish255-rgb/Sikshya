@@ -1,5 +1,6 @@
 import '../core/bs_date.dart';
 import 'backend.dart';
+import 'curriculum.dart';
 import 'mock_homework.dart';
 import 'mock_plans.dart';
 import 'mock_questions.dart';
@@ -33,14 +34,15 @@ class MockBackend implements Backend {
     _homework = HomeworkStore(today: () => _today, science: _classes);
     _questions = QuestionStore(today: () => _today, science: _classes);
     // Every class except 9 B starts with an approved plan for today.
-    for (final (c, topic) in [
-      (_classes[0], 'g9-inertia'),
-      (_classes[1], 'g10-pressure'),
-      (_classes[3], 'g8-sound'),
+    for (final (c, topic, part) in [
+      (_classes[0], 'g9-science-7', 2),
+      (_classes[1], 'g10-science-8', 0),
+      (_classes[3], 'g8-science-1', 0),
     ]) {
       _plans.add(_build(PlanRequest(
         taughtClass: c,
         topicId: topic,
+        part: part,
         kind: PlanKind.daily,
         startsOn: _today,
         minutes: 45,
@@ -377,7 +379,7 @@ class MockBackend implements Backend {
   Future<List<CurriculumTopic>> topics(TaughtClass taughtClass) async {
     await _wait();
     _require(AppRole.teacher);
-    return sampleTopicsFor(taughtClass);
+    return curriculumFor(taughtClass);
   }
 
   @override
