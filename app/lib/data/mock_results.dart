@@ -38,7 +38,8 @@ class ResultStore {
     // Not finished, so no family may see it.
     add('teacher-14', scienceIn('s-9a'), 'एकाइ ७ परीक्षा / Unit 7 test', 20, 2, [16, 18],
         published: false);
-    const (social, socialNe) = ('Social Studies', 'सामाजिक अध्ययन');
+    const social = 'Social Studies';
+    const socialNe = 'सामाजिक अध्ययन';
     add('teacher-05', inClass9(social, socialNe), terminal, 50, 36, [35, 41, 30, 37, 39]);
     add('teacher-07', inClass8('Mathematics', 'गणित'), terminal, 50, 39, [30, 15, 47]);
     add('teacher-09', inClass8('English', 'अंग्रेजी'), terminal, 50, 38, [41, 25, 44]);

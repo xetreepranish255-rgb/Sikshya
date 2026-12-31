@@ -20,7 +20,7 @@ void main() {
       ]);
 
   test('grades change exactly at the limits of the directive', () {
-    const limits = {
+    final limits = {
       100.0: 'A+', 90.0: 'A+', 89.9: 'A', 80.0: 'A', 79.9: 'B+', 70.0: 'B+', 69.9: 'B', //
       60.0: 'B', 59.9: 'C+', 50.0: 'C+', 49.9: 'C', 40.0: 'C', 39.9: 'D', 35.0: 'D', //
       34.9: 'NG', 0.0: 'NG',

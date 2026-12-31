@@ -8,7 +8,6 @@ import '../../core/app_state.dart';
 import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/grading.dart';
-import '../../data/models.dart';
 import '../../shared/widgets.dart';
 
 /// The marksheet of one student in one exam, which can be saved as a picture.
