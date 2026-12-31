@@ -1,0 +1,111 @@
+# Written for this app. NOT official text. A teacher should check them.
+[8 Mathematics 1]
+E एउटै सदस्य पनि साझा नभए अलग्गिएका समूह र केही साझा भए खप्टिएका समूह हुन्। भेनचित्रमा दुई गोला छुट्टै वा एकअर्कामाथि देखाउनुहोस्।|Sets with no common member are disjoint; sets with some common members overlap. Show two separate circles or two crossing circles in a Venn diagram.
+D A = {1, 2, 3}, B = {3, 4}: साझा 3 भएकाले खप्टिएका। C = {5, 6} चाहिँ A सँग अलग्गिएको।|A = {1, 2, 3}, B = {3, 4}: they share 3, so they overlap. C = {5, 6} is disjoint from A.
+E B का सबै सदस्य A मा भए B, A को उपसमूह हो। A सँग बराबर नभए उचित उपसमूह; A आफैँ अनुचित उपसमूह हो। n सदस्य भए उपसमूह 2ⁿ हुन्छन्।|B is a subset of A if every member of B is in A. If it is not equal to A it is proper; A itself is the improper subset. A set of n members has 2ⁿ subsets.
+D {a, b}: { }, {a}, {b}, {a, b}, जम्मा 2² = 4। खाली समूह बिर्सनु सामान्य गल्ती हो।|{a, b}: { }, {a}, {b}, {a, b}, in all 2² = 4. Forgetting the empty set is a common mistake.
+[8 Mathematics 2]
+E हामी 10 को समूहमा गन्छौँ, कम्प्युटरले 2 को समूहमा। द्विआधारमा 0 र 1 मात्र हुन्छन् र स्थानमान 1, 2, 4, 8, 16 हुन्छ। बदल्न 2 ले भाग गर्दै शेष तलबाट माथि लेखिन्छ।|We count in tens, a computer counts in twos. Binary uses only 0 and 1, with place values 1, 2, 4, 8, 16. To change, divide by 2 and read the remainders from bottom to top.
+D 13 = 8 + 4 + 1 = 1101₂। 16, 8, 4, 2, 1 लेखेका पत्तीले खेलाउनुहोस्।|13 = 8 + 4 + 1 = 1101₂. Play with cards marked 16, 8, 4, 2, 1.
+E पञ्चआधारमा 0 देखि 4 सम्मका अङ्क हुन्छन् र स्थानमान 1, 5, 25, 125 हुन्छ। एक हातका औँलाको समूह बनाएर बुझाउनुहोस्। यसमा 5 अङ्क कहिल्यै आउँदैन।|Base five uses digits 0 to 4 with place values 1, 5, 25, 125. Explain with hands of five fingers. The digit 5 never appears.
+D 38 = 1 × 25 + 2 × 5 + 3 = 123₅
+[8 Mathematics 3]
+E भिन्नमा लेख्न नसकिने सङ्ख्या अनानुपातिक हो। यसको दशमलव कहिल्यै टुङ्गिँदैन र दोहोरिँदैन, जस्तै √2, √3, π। 22/7 π को नजिकको मान मात्र हो।|A number that cannot be written as a fraction is irrational. Its decimal never ends and never repeats, such as √2, √3, π. 22/7 is only close to π.
+D √4, 0.333..., √5, 7 लाई दुई समूहमा राख्नुहोस्: √5 मात्र अनानुपातिक।|Sort √4, 0.333..., √5, 7 into two groups: only √5 is irrational.
+E 1 एकाइ लामो र 1 एकाइ अग्लो समकोण त्रिभुजको कर्ण √2 हुन्छ। कम्पासले त्यो लम्बाइ 0 बाट सङ्ख्या रेखामा सारिन्छ।|A right triangle 1 unit long and 1 unit high has hypotenuse √2. Use a compass to move that length from 0 onto the number line.
+D √2 मा 1 एकाइ लम्ब थपे √3 बन्छ। कापीमा दुवै बनाउनुहोस्।|Add a perpendicular of 1 unit on √2 to get √3. Draw both in the notebook.
+E ठूलो वा सानो सङ्ख्यालाई a × 10ⁿ मा लेखिन्छ, जहाँ a 1 वा बढी र 10 भन्दा कम हुन्छ। दशमलव सारेको पटक नै n हो; सानो सङ्ख्यामा n ऋणात्मक हुन्छ।|Large or small numbers are written as a × 10ⁿ, where a is at least 1 and less than 10. n is the number of steps the point moves; it is negative for small numbers.
+D 45000 = 4.5 × 10⁴, 0.0032 = 3.2 × 10⁻³
+[8 Mathematics 4]
+E अनुपातले उही एकाइका दुई मात्रा तुलना गर्छ। पहिले एकाइ मिलाउने, अनि सानो बनाउने। बाँड्दा सबै भाग जोडेर एक भागको मान निकालिन्छ।|A ratio compares two quantities in the same unit. First make the units the same, then simplify. To share, add the parts and find the value of one part.
+D 50 पैसा : रु. 2 = 50 : 200 = 1 : 4। रु. 500 लाई 2 : 3 मा बाँड्दा रु. 200 र रु. 300।|50 paisa : Rs. 2 = 50 : 200 = 1 : 4. Share Rs. 500 in 2 : 3: Rs. 200 and Rs. 300.
+E दुई अनुपात बराबर हुनु समानुपात हो: a : b = c : d। बाहिरी दुईको गुणन = बिचका दुईको गुणन, यसैले छुटेको सङ्ख्या निकालिन्छ।|Two equal ratios form a proportion: a : b = c : d. Product of the outer two = product of the middle two. Use this to find a missing number.
+D 3 : 5 = x : 20 → 5x = 60 → x = 12
+[8 Mathematics 5]
+E प्रतिशत सधैँ क्रय मूल्यमा निकालिन्छ: नाफा% = नाफा ÷ क्र.मू. × 100। विक्रय मूल्यमा भाग गर्नु सामान्य गल्ती हो।|The per cent is always on the cost price: profit% = profit ÷ CP × 100. Dividing by the selling price is a common mistake.
+D क्र.मू. 800, वि.मू. 920: नाफा 120, 120 ÷ 800 × 100 = 15%।|CP 800, SP 920: profit 120, 120 ÷ 800 × 100 = 15%.
+E छुट अङ्कित मूल्यमा दिइन्छ: वि.मू. = अ.मू. − छुट। छुट दिएर पनि पसलेलाई नाफा हुन सक्छ किनभने अङ्कित मूल्य क्रय मूल्यभन्दा बढी राखिएको हुन्छ।|Discount is taken on the marked price: SP = MP − discount. A shopkeeper can still profit because the marked price is set above cost.
+D अ.मू. 1000, छुट 10%: वि.मू. 900। पसलको छुटको सूचना ल्याई हिसाब गर्नुहोस्।|MP 1000, discount 10%: SP 900. Bring a shop's sale notice and work it out.
+[8 Mathematics 6]
+E एउटा बढ्दा अर्को उही दरले बढ्ने प्रत्यक्ष विचरण हो, जस्तै कापी र मूल्य। पहिले एउटाको मान, अनि चाहिएको मान निकालिन्छ।|In direct variation both rise at the same rate, such as notebooks and price. First find the value of one, then of the number needed.
+D 6 कापी रु. 240 → 1 को 40 → 9 को 360।|6 notebooks cost Rs. 240 → 1 costs 40 → 9 cost 360.
+E एउटा बढ्दा अर्को घट्ने अप्रत्यक्ष विचरण हो, जस्तै मजदुर र दिन। यहाँ एउटाको मान निकाल्न गुणन गरिन्छ। 'बढ्छ कि घट्छ?' पहिले सोध्न लगाउनुहोस्।|In indirect variation one falls as the other rises, such as workers and days. Here multiply to find the value for one. First ask: will it rise or fall?
+D 8 जनाले 15 दिन → 1 जनाले 120 दिन → 10 जनाले 12 दिन।|8 people take 15 days → 1 takes 120 days → 10 take 12 days.
+[8 Mathematics 7]
+E साँवामा मात्र लाग्ने ब्याज साधारण ब्याज हो: I = PTR ÷ 100। समय वर्षमा हुनुपर्छ; महिना भए 12 ले भाग गर्ने।|Simple interest is charged only on the principal: I = PTR ÷ 100. Time must be in years; divide months by 12.
+D रु. 5000, 2 वर्ष, 8%: I = 5000 × 2 × 8 ÷ 100 = रु. 800।|Rs. 5000, 2 years, 8%: I = 5000 × 2 × 8 ÷ 100 = Rs. 800.
+E मिश्रधन A = P + I। सूत्र उल्ट्याएर R = 100I ÷ PT र T = 100I ÷ PR निकालिन्छ। घोकाउनुको सट्टा मूल सूत्रबाट निकाल्न सिकाउनुहोस्।|Amount A = P + I. Rearranging gives R = 100I ÷ PT and T = 100I ÷ PR. Teach students to get these from the main formula, not by rote.
+D P = 4000, I = 960, T = 3: R = 100 × 960 ÷ 12000 = 8%
+[8 Mathematics 8]
+E त्रिभुज समानान्तर चतुर्भुजको आधा हो, त्यसैले ½ × आधार × उचाइ। उचाइ आधारमा लम्ब हुनुपर्छ, छड्के भुजा होइन।|A triangle is half of a parallelogram, so ½ × base × height. The height must be perpendicular to the base, not a slanting side.
+D कागजको आयत विकर्णमा काटी दुई बराबर त्रिभुज देखाउनुहोस्। आधार 8 cm, उचाइ 5 cm: 20 cm²।|Cut a paper rectangle along its diagonal to show two equal triangles. Base 8 cm, height 5 cm: 20 cm².
+E समानान्तर चतुर्भुज = आधार × उचाइ; समलम्ब = ½ × (समानान्तर भुजाको योग) × उचाइ; समबाहु चतुर्भुज र चङ्गा = ½ × विकर्णको गुणन। सबैलाई त्रिभुजमा टुक्र्याएर बुझाउनुहोस्।|Parallelogram = base × height; trapezium = ½ × (sum of parallel sides) × height; rhombus and kite = ½ × product of diagonals. Explain each by cutting it into triangles.
+D समलम्ब 6 cm, 10 cm, उचाइ 4 cm: ½ × 16 × 4 = 32 cm²।|Trapezium 6 cm, 10 cm, height 4 cm: ½ × 16 × 4 = 32 cm².
+E वृत्तलाई साना फाल्सा बनाएर मिलाउँदा आयत जस्तो देखिन्छ: लम्बाइ πr, चौडाइ r, त्यसैले πr²। परिधि 2πr सँग नझुक्किने।|Cut a circle into thin slices and rearrange them to look like a rectangle: length πr, width r, so πr². Do not mix it with circumference 2πr.
+D r = 7 cm: 22/7 × 49 = 154 cm²।|r = 7 cm: 22/7 × 49 = 154 cm².
+[8 Mathematics 9]
+E उही आधार गुणन हुँदा घात जोडिन्छ, भाग हुँदा घट्छ, घातको घातमा गुणन हुन्छ। विस्तार लेखेर देखाए सूत्र आफैँ बुझिन्छ।|With the same base, add powers when multiplying, subtract when dividing, and multiply for a power of a power. Writing it in full makes the rule clear.
+D 2³ × 2² = (2·2·2)(2·2) = 2⁵
+E कुनै पनि सङ्ख्या (0 बाहेक) को घात 0 बराबर 1 हुन्छ। ऋणात्मक घातले उल्टो भिन्न जनाउँछ, ऋणात्मक सङ्ख्या होइन।|Any number except 0 to the power 0 is 1. A negative power means a reciprocal, not a negative number.
+D 3⁻² = 1/9, (x³ × x⁴) ÷ x⁵ = x²
+[8 Mathematics 10]
+E खण्डीकरण गुणनको उल्टो हो। क्रम: साझा खण्ड, वर्गको अन्तर a² − b² = (a + b)(a − b), अनि त्रिपदी। गुणन गरेर उत्तर जाँच्न लगाउनुहोस्।|Factorising is the reverse of multiplying. Order: common factor, difference of squares a² − b² = (a + b)(a − b), then trinomials. Check by multiplying back.
+D x² + 5x + 6: गुणन 6 र योग 5 हुने 2 र 3, त्यसैले (x + 2)(x + 3)।|x² + 5x + 6: 2 and 3 multiply to 6 and add to 5, so (x + 2)(x + 3).
+E पहिले हरेकलाई खण्ड गर्ने। म.स. साझा खण्ड मात्र, ल.स. सबै खण्ड (साझा एक पटक)।|First factorise each. HCF takes only common factors; LCM takes all factors, with common ones once.
+D x² − 4 = (x + 2)(x − 2), x² + 2x = x(x + 2): म.स. x + 2, ल.स. x(x + 2)(x − 2)।|x² − 4 = (x + 2)(x − 2), x² + 2x = x(x + 2): HCF x + 2, LCM x(x + 2)(x − 2).
+E सङ्ख्याको भिन्न जस्तै नियम: जोड्दा हर समान बनाउने, गुणनमा काट्ने। जोडिएका पद काट्न मिल्दैन, खण्ड मात्र काटिन्छ।|The rules are the same as for number fractions: make denominators equal to add, cancel to multiply. You may cancel factors, never added terms.
+D (x² − 9)/(x + 3) = (x + 3)(x − 3)/(x + 3) = x − 3
+[8 Mathematics 11]
+E दुई समीकरण दुवै मिल्ने एउटै (x, y) खोजिन्छ। ग्राफमा दुई रेखा काटिने बिन्दु नै उत्तर हो। हटाउने विधिमा जोडेर वा घटाएर एउटा चर हटाइन्छ।|We look for one (x, y) that fits both equations. On a graph it is where the lines cross. In elimination, add or subtract to remove one variable.
+D x + y = 7, x − y = 1: जोड्दा 2x = 8, x = 4, y = 3।|x + y = 7, x − y = 1: adding gives 2x = 8, x = 4, y = 3.
+E x² भएको समीकरणका दुई समाधान हुन सक्छन्। एकातिर 0 बनाई खण्ड गर्ने; गुणन 0 भए कुनै एक खण्ड 0 हुन्छ।|An equation with x² can have two solutions. Make one side 0 and factorise; if a product is 0, one factor must be 0.
+D x² − 5x + 6 = 0: (x − 2)(x − 3) = 0, x = 2 वा 3।|x² − 5x + 6 = 0: (x − 2)(x − 3) = 0, x = 2 or 3.
+[8 Mathematics 12]
+E दुई रेखालाई काट्ने रेखा छेदक हो र 8 ओटा कोण बन्छन्। एकान्तर, सङ्गति र क्रमागत भित्री कोणको स्थान रङले देखाउनुहोस्।|A line crossing two lines is a transversal and makes 8 angles. Use colour to show alternate, corresponding and co-interior angles.
+D Z, F र C आकार खोजी तीन प्रकारको कोण चिन्न सिकाउनुहोस्।|Find the shapes Z, F and C to spot the three types.
+E रेखा समानान्तर भए एकान्तर कोण बराबर, सङ्गति कोण बराबर र क्रमागत भित्री कोणको योग 180° हुन्छ। समानान्तर नभए यो लागू हुँदैन।|If the lines are parallel, alternate angles are equal, corresponding angles are equal and co-interior angles add to 180°. This fails if they are not parallel.
+D एउटा सङ्गति कोण 70° भए अर्को 70°, क्रमागत भित्री 110°।|If one corresponding angle is 70°, the other is 70° and the co-interior angle is 110°.
+[8 Mathematics 13]
+E त्रिभुजका भित्री कोणको योग 180° हुन्छ। बाहिरी कोण = टाढाका दुई भित्री कोणको योग। समद्विबाहुमा आधारका कोण बराबर हुन्छन्।|Angles inside a triangle add to 180°. An exterior angle = sum of the two far interior angles. In an isosceles triangle the base angles are equal.
+D कागजको त्रिभुजका तीन कुना च्यातेर एउटै रेखामा जोड्नुहोस्।|Tear off the three corners of a paper triangle and join them on a line.
+E समानान्तर चतुर्भुज, आयत, समबाहु चतुर्भुज र वर्गको सम्बन्ध देखाउनुहोस्: वर्ग आयत पनि हो र समबाहु पनि। रचना गर्दा पहिले कच्चा चित्र बनाउने।|Show how parallelogram, rectangle, rhombus and square are related: a square is both a rectangle and a rhombus. Always make a rough sketch before constructing.
+D भुजा 5 cm र 4 cm, बिचको कोण 60° भएको समानान्तर चतुर्भुज बनाउनुहोस्।|Construct a parallelogram with sides 5 cm and 4 cm and an angle of 60° between them.
+E n भुजाको बहुभुजका भित्री कोणको योग (n − 2) × 180°। सम बहुभुजमा सबै भुजा र कोण बराबर हुन्छन्। बाहिरी कोणको योग सधैँ 360°।|The interior angles of an n-sided polygon add to (n − 2) × 180°. A regular polygon has equal sides and angles. Exterior angles always add to 360°.
+D षड्भुज: 4 × 180° = 720°, एउटा कोण 120°। मौरीको चाकासँग जोड्नुहोस्।|Hexagon: 4 × 180° = 720°, each angle 120°. Link it to a honeycomb.
+[8 Mathematics 14]
+E आकार र नाप दुवै मिल्ने त्रिभुज अनुरूप हुन्। तथ्य SSS, SAS, ASA, RHS हुन्। तीन कोण मात्र मिलेर अनुरूप हुँदैन, नाप फरक हुन सक्छ।|Triangles equal in shape and size are congruent. The tests are SSS, SAS, ASA and RHS. Three equal angles are not enough, as sizes may differ.
+D कागज दोहोर्‍याई काटेका दुई त्रिभुज एकमाथि अर्को राखी देखाउनुहोस्।|Cut two triangles from folded paper and place one on the other.
+E आकार उस्तै तर नाप फरक हुने समरूप हुन्। सङ्गति कोण बराबर र सङ्गति भुजा समानुपातमा हुन्छन्, जस्तै सानो र ठूलो फोटो।|Similar figures have the same shape but different sizes. Matching angles are equal and matching sides are in proportion, like a small and a large photo.
+D 3, 4, 5 र 6, 8, 10 का त्रिभुज: अनुपात 1 : 2।|Triangles 3, 4, 5 and 6, 8, 10: ratio 1 : 2.
+[8 Mathematics 15]
+E प्रिज्मका दुई छेउ उस्तै र समानान्तर हुन्छन्। पिरामिडको एउटा आधार र एउटा शीर्ष हुन्छ। सतह + कुना = किनारा + 2 (F + V = E + 2)।|A prism has two equal, parallel ends. A pyramid has one base and one top point. Faces + corners = edges + 2 (F + V = E + 2).
+D बाकसमा गन्नुहोस्: 6 + 8 = 12 + 2।|Count on a box: 6 + 8 = 12 + 2.
+E ठोस वस्तुलाई खोलेर समतल बनाएको आकार जालो हो। जालोबाट सतहको क्षेत्रफल निकाल्न सजिलो हुन्छ।|A net is a solid opened flat. It makes surface area easy to find.
+D खाली सलाई वा बिस्कुटको बट्टा खोली जालो बनाउनुहोस् र फेरि जोड्नुहोस्।|Open an empty matchbox or biscuit box to see its net, then fold it back.
+[8 Mathematics 16]
+E समकोण त्रिभुजमा कर्णको वर्ग = बाँकी दुई भुजाका वर्गको योग: h² = p² + b²। कर्ण समकोणको अगाडिको सबैभन्दा लामो भुजा हो।|In a right triangle, hypotenuse² = sum of the squares of the other two sides: h² = p² + b². The hypotenuse is opposite the right angle and is the longest.
+D 6 र 8: 36 + 64 = 100, h = 10। ग्राफ कागजमा वर्ग गनेर देखाउनुहोस्।|6 and 8: 36 + 64 = 100, h = 10. Show it by counting squares on graph paper.
+E दुई बिन्दुबिच तेर्सो र ठाडो फरकले समकोण त्रिभुज बन्छ, त्यसैले d = √((x₂ − x₁)² + (y₂ − y₁)²)। यो पाइथागोरस नै हो।|The horizontal and vertical gaps between two points make a right triangle, so d = √((x₂ − x₁)² + (y₂ − y₁)²). It is Pythagoras again.
+D (1, 2) र (4, 6): √(3² + 4²) = 5।|(1, 2) and (4, 6): √(3² + 4²) = 5.
+[8 Mathematics 17]
+E पट्याउँदा दुवै भाग मिले रेखीय सममिति, घुमाउँदा उस्तै देखिए घुमाइ सममिति हो। वर्गका 4 सममिति रेखा र घुमाइको क्रम 4 हुन्छ।|If both halves match on folding, it has line symmetry; if it looks the same on turning, it has rotational symmetry. A square has 4 lines and order 4.
+D अङ्ग्रेजी अक्षर A, H, N, S को सममिति पत्ता लगाउनुहोस्।|Find the symmetry of the letters A, H, N, S.
+E खाली ठाउँ र खप्ट्याइ नराखी आकारले सतह ढाक्नु टेसेलेसन हो। सम बहुभुजमध्ये त्रिभुज, वर्ग र षड्भुजले मात्र एक्लै ढाक्छन्, किनभने कोणले 360° पुग्छ।|Tessellation covers a surface with shapes, without gaps or overlaps. Of regular polygons only triangle, square and hexagon do it alone, because their angles make 360°.
+D ढाका कपडा वा टायलको ढाँचा हेरी आफ्नै डिजाइन बनाउनुहोस्।|Look at dhaka cloth or floor tiles and make your own design.
+[8 Mathematics 18]
+E परावर्तन ऐना जस्तै हो: दूरी उत्ति नै, दिशा उल्टो। x-अक्षमा (x, y) → (x, −y), y-अक्षमा (x, y) → (−x, y)।|Reflection works like a mirror: same distance, opposite side. In the x-axis (x, y) → (x, −y); in the y-axis (x, y) → (−x, y).
+D (3, 2) x-अक्षमा (3, −2), y-अक्षमा (−3, 2)।|(3, 2) becomes (3, −2) in the x-axis and (−3, 2) in the y-axis.
+E विस्थापनमा आकृति नघुमी सर्छ। सबै बिन्दु उही दिशामा उत्ति नै सर्छन्: (x, y) → (x + a, y + b)।|In translation a figure slides without turning. Every point moves the same way: (x, y) → (x + a, y + b).
+D कोठाको भुइँका टायलमा 3 दायाँ, 2 अघि सर्ने खेल खेलाउनुहोस्।|Play "3 right, 2 forward" on the floor tiles.
+E परिक्रमणका लागि केन्द्र, कोण र दिशा चाहिन्छ। उद्गम बिन्दुमा धनात्मक 90° (घडीको उल्टो): (x, y) → (−y, x); 180°: (−x, −y)।|Rotation needs a centre, an angle and a direction. About the origin, +90° (anticlockwise): (x, y) → (−y, x); 180°: (−x, −y).
+D पारदर्शी कागजमा त्रिभुज कोरी कलमको टुप्पोमा घुमाउनुहोस्।|Trace a triangle on thin paper and turn it about a pencil point.
+[8 Mathematics 19]
+E दिशास्थिति उत्तरबाट घडीको दिशामा नापिन्छ र तीन अङ्कमा लेखिन्छ: 045°, 180°। A बाट B र B बाट A को फरक 180° हुन्छ।|Bearing is measured clockwise from north and written with three digits: 045°, 180°. The bearing of B from A and of A from B differ by 180°.
+D A बाट B 060° भए B बाट A 240°। विद्यालयबाट मन्दिरको दिशास्थिति अनुमान गर्नुहोस्।|If B is 060° from A, A is 240° from B. Estimate the bearing of a temple from the school.
+E स्केल 1 : 1000 भनेको कागजको 1 cm जमिनको 1000 cm (10 m) हो। वास्तविक दूरी = कागजको नाप × स्केल।|A scale of 1 : 1000 means 1 cm on paper is 1000 cm (10 m) on the ground. Real distance = drawing length × scale.
+D कक्षाकोठा नापी 1 : 100 मा नक्सा बनाउनुहोस्।|Measure the classroom and draw it at 1 : 100.
+[8 Mathematics 20]
+E पाइचार्टले पूरामा भाग देखाउँछ। कोण = भाग ÷ जम्मा × 360°। सबै कोणको योग 360° आउनुपर्छ।|A pie chart shows parts of a whole. Angle = part ÷ total × 360°. All angles must add to 360°.
+D 40 मध्ये 10 विद्यार्थी साइकलमा: 10 ÷ 40 × 360° = 90°।|10 of 40 students cycle: 10 ÷ 40 × 360° = 90°.
+E मध्यक = योग ÷ सङ्ख्या; मध्यिका = क्रममा राख्दा बिचको; रीत = धेरै पटक आएको। धेरै ठूलो वा सानो एउटा मानले मध्यक बिगार्छ, मध्यिका कम बिग्रन्छ।|Mean = sum ÷ number; median = middle after ordering; mode = most frequent. One extreme value upsets the mean but hardly the median.
+D 2, 4, 4, 6, 9: मध्यक 5, मध्यिका 4, रीत 4।|2, 4, 4, 6, 9: mean 5, median 4, mode 4.

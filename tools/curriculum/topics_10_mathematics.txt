@@ -1,0 +1,52 @@
+# Written for this app. NOT official text. A teacher should check them.
+[10 Mathematics 1]
+E भेनचित्रले समूहको सम्बन्ध देखाउँछ। तीन समूहमा 8 ओटा भाग बन्छन्। सधैँ बिचको (तीनैमा साझा) भागबाट भर्न सुरु गर्नुहोस्।|A Venn diagram shows how sets relate. Three sets make 8 regions. Always start filling from the middle, the part common to all three.
+D भुइँमा तीन डोरीको गोला बनाई विद्यार्थीलाई मनपर्ने खेलअनुसार उभ्याउनुहोस्।|Make three rope circles on the floor and let students stand by the sports they like.
+E n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(B ∩ C) − n(C ∩ A) + n(A ∩ B ∩ C)। 'मात्र', 'कम्तीमा एउटा' र 'ठ्याक्कै दुई' शब्द ध्यान दिएर पढाउनुहोस्।|n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(B ∩ C) − n(C ∩ A) + n(A ∩ B ∩ C). Read "only", "at least one" and "exactly two" with care.
+D 30, 25, 20, जोडी साझा 10, 8, 7, तीनैमा 5: 75 − 25 + 5 = 55।|30, 25, 20, pairs 10, 8, 7, all three 5: 75 − 25 + 5 = 55.
+[10 Mathematics 2]
+E चक्रीय ब्याजमा ब्याजमा पनि ब्याज लाग्छ: A = P(1 + R/100)ᵀ। अर्धवार्षिक भए दर आधा र समय दोब्बर हुन्छ। पहिलो वर्ष साधारण ब्याजसँग बराबर हुन्छ।|Compound interest also earns interest on interest: A = P(1 + R/100)ᵀ. If half-yearly, halve the rate and double the time. In the first year it equals simple interest.
+D 10,000, 10%, 2 वर्ष: 12,100, ब्याज 2,100 (साधारणमा 2,000)।|10,000, 10%, 2 years: 12,100, interest 2,100 (simple gives 2,000).
+E जनसङ्ख्या जस्तै बढ्ने कुरामा (1 + R/100)ᵀ, मूल्य घट्ने कुरामा (1 − R/100)ᵀ। बसाइँ सरेको सङ्ख्या प्रश्नअनुसार जोड्ने वा घटाउने।|For growth, as in population, use (1 + R/100)ᵀ; for loss of value use (1 − R/100)ᵀ. Add or subtract migration as the question says.
+D रु. 80,000 को मेसिन, वर्षको 10% ह्रास, 2 वर्ष: 64,800।|A machine of Rs. 80,000, 10% depreciation a year, 2 years: 64,800.
+E बैङ्कले विदेशी मुद्रा किन्ने र बेच्ने दर फरक राख्छ; बेच्ने दर बढी हुन्छ। हामीले किन्दा बैङ्कको बेच्ने दर लाग्छ। दर दैनिक बदलिन्छ।|A bank has different buying and selling rates; selling is higher. When we buy foreign money, the bank's selling rate applies. Rates change daily.
+D नमुना दर 1 डलर = रु. 140: 200 डलर किन्न रु. 28,000। नेपाल राष्ट्र बैङ्कको आजको दर हेर्नुहोस्।|Sample rate 1 dollar = Rs. 140: 200 dollars cost Rs. 28,000. Look up today's rate from Nepal Rastra Bank.
+[10 Mathematics 3]
+E पिरामिडको आयतन = 1/3 × आधार × उचाइ। छड्के सतहमा छड्के उचाइ (l) लाग्छ, ठाडो उचाइ (h) होइन। वर्गाकार आधारमा l² = h² + (a/2)²।|Volume of a pyramid = 1/3 × base area × height. Side faces use the slant height (l), not the vertical height (h). For a square base, l² = h² + (a/2)².
+D a = 6, h = 4: l = 5, आयतन 48, छड्के सतह 2 × 6 × 5 = 60।|a = 6, h = 4: l = 5, volume 48, side surface 2 × 6 × 5 = 60.
+E सोली: वक्र सतह πrl, आयतन 1/3 πr²h, l² = r² + h²। उही आधार र उचाइको बेलनामा तीन सोली अट्छ।|Cone: curved surface πrl, volume 1/3 πr²h, l² = r² + h². A cylinder of the same base and height holds three cones.
+D कागजको सोली र बेलनामा बालुवा भरी 3 पटक देखाउनुहोस्।|Fill a paper cylinder with sand from a matching cone: three times.
+E संयुक्त ठोसको आयतन जोडिन्छ, तर सतहमा जोडिएको भाग गनिँदैन। पहिले टुक्रा छुट्याएर चित्र बनाउने।|Add volumes of a combined solid, but do not count the joined faces in surface area. First sketch the parts separately.
+D अर्धगोला माथि सोली: सतह = 2πr² + πrl, बिचको गोलो भाग छोड्ने।|Cone on a hemisphere: surface = 2πr² + πrl; leave out the circle between them.
+E पाल, ट्याङ्की वा पर्खालको खर्च निकाल्न पहिले कुन सतह वा आयतन चाहिएको हो बुझ्ने। 1 m³ = 1000 लिटर।|To cost a tent, tank or wall, first decide which surface or volume is needed. 1 m³ = 1000 litres.
+D 2 m × 1.5 m × 1 m ट्याङ्की = 3 m³ = 3000 लिटर; लिटरको 50 पैसाले रु. 1500।|Tank 2 m × 1.5 m × 1 m = 3 m³ = 3000 litres; at 50 paisa a litre, Rs. 1500.
+[10 Mathematics 4]
+E समानान्तरीय: tₙ = a + (n − 1)d, Sₙ = n/2 (2a + (n − 1)d)। गुणोत्तर: tₙ = arⁿ⁻¹, Sₙ = a(rⁿ − 1)/(r − 1)। पहिले घटाएर र भाग गरेर कुन हो जाँच्ने।|Arithmetic: tₙ = a + (n − 1)d, Sₙ = n/2 (2a + (n − 1)d). Geometric: tₙ = arⁿ⁻¹, Sₙ = a(rⁿ − 1)/(r − 1). First subtract and divide to see which it is.
+D 2 + 4 + 6 + ... 10 पद = 110; 2 + 4 + 8 + ... 5 पद = 62।|2 + 4 + 6 + ... 10 terms = 110; 2 + 4 + 8 + ... 5 terms = 62.
+E ax² + bx + c = 0 लाई खण्डीकरण, वर्ग पूरा गर्ने वा सूत्र x = (−b ± √(b² − 4ac))/2a ले हल गरिन्छ। शाब्दिक समस्यामा असम्भव उत्तर (ऋणात्मक उमेर, लम्बाइ) हटाउने।|Solve ax² + bx + c = 0 by factors, completing the square or x = (−b ± √(b² − 4ac))/2a. In word problems reject impossible answers such as a negative age or length.
+D लम्बाइ चौडाइभन्दा 3 m बढी, क्षेत्रफल 40: x(x + 3) = 40, x = 5, लम्बाइ 8 m।|Length 3 m more than breadth, area 40: x(x + 3) = 40, x = 5, length 8 m.
+E हर खण्ड गरी ल.स. लिने, अंश मिलाउने, अनि सरल गर्ने। (a − b) = −(b − a) को चिह्न परिवर्तन धेरै काम लाग्छ।|Factorise denominators, take the LCM, adjust numerators and simplify. The sign change (a − b) = −(b − a) is often useful.
+D 1/(x − 1) − 1/(x + 1) = 2/(x² − 1)
+E आधार समान बनाई घात बराबर राख्ने। aˣ + 1/aˣ भएकामा aˣ = y मानी वर्ग समीकरण बनाउने।|Make the bases equal and equate powers. When aˣ + 1/aˣ appears, let aˣ = y and form a quadratic.
+D 2ˣ + 1/2ˣ = 5/2: 2y² − 5y + 2 = 0, y = 2 वा 1/2, x = ±1।|2ˣ + 1/2ˣ = 5/2: 2y² − 5y + 2 = 0, y = 2 or 1/2, x = ±1.
+[10 Mathematics 5]
+E एउटै आधार र उही समानान्तर रेखाबिचका समानान्तर चतुर्भुजको क्षेत्रफल बराबर हुन्छ। त्यही अवस्थामा त्रिभुज आधा हुन्छ।|Parallelograms on the same base and between the same parallels are equal in area. A triangle there is half of the parallelogram.
+D दुई समानान्तर रेखाबिच रबर तानेर शीर्ष सार्नुहोस्: आकार बदलिन्छ, क्षेत्रफल बदलिँदैन।|Stretch a rubber band between two parallel lines and slide the top: shape changes, area does not.
+E उही आधार र समानान्तर रेखाको साध्यबाट बराबर क्षेत्रफलको आकृति बनाइन्छ। चतुर्भुजलाई त्रिभुज बनाउन विकर्णसँग समानान्तर रेखा तानिन्छ।|Use the same-base, same-parallels theorem to draw figures of equal area. To turn a quadrilateral into a triangle, draw a line parallel to a diagonal.
+D बनाएपछि दुवैको आधार र उचाइ नापी क्षेत्रफल जाँच्नुहोस्।|After drawing, measure base and height of both and check the areas.
+E उही चापमा केन्द्रको कोण परिधिको कोणको दोब्बर हुन्छ। उही चापका परिधि कोण बराबर हुन्छन्। अर्धवृत्तको कोण 90° हुन्छ।|On the same arc, the angle at the centre is double the angle at the circumference. Angles on the same arc are equal. The angle in a semicircle is 90°.
+D केन्द्रमा 100° भए परिधिमा 50°। किला र धागोले बोर्डमा देखाउनुहोस्।|If 100° at the centre, 50° at the circumference. Show it on a board with nails and thread.
+E चारै शीर्ष वृत्तमा भए चक्रीय चतुर्भुज हो। विपरीत कोणको योग 180° हुन्छ र बाहिरी कोण विपरीत भित्री कोणसँग बराबर हुन्छ।|A cyclic quadrilateral has all four corners on a circle. Opposite angles add to 180° and an exterior angle equals the opposite interior angle.
+D एउटा कोण 75° भए विपरीत कोण 105°। चार कुना काटी जोडेर हेर्नुहोस्।|If one angle is 75°, the opposite is 105°. Cut out the corners and join opposite ones.
+[10 Mathematics 6]
+E मध्यक = Σfm ÷ N। मध्यिका = L + (N/2 − cf)/f × i, Q₁ मा N/4 र Q₃ मा 3N/4। पहिले वर्ग पत्ता लगाउने, अनि सूत्रमा राख्ने। cf अघिल्लो वर्गको हो।|Mean = Σfm ÷ N. Median = L + (N/2 − cf)/f × i; use N/4 for Q₁ and 3N/4 for Q₃. Find the class first, then use the formula. cf is that of the class before.
+D N = 40, वर्ग 20–30, cf = 14, f = 12: 20 + (20 − 14)/12 × 10 = 25।|N = 40, class 20–30, cf = 14, f = 12: 20 + (20 − 14)/12 × 10 = 25.
+E सँगै हुन नसक्ने घटनामा P(A वा B) = P(A) + P(B)। एकले अर्कोलाई असर नगर्ने घटनामा P(A र B) = P(A) × P(B)। 'वा' मा जोड, 'र' मा गुणन।|For events that cannot happen together, P(A or B) = P(A) + P(B). For independent events, P(A and B) = P(A) × P(B). "Or" adds, "and" multiplies.
+D डाइसमा 1 वा 2: 1/3। सिक्कामा H र डाइसमा 6: 1/12।|A die shows 1 or 2: 1/3. Coin H and die 6: 1/12.
+E वृक्ष चित्रले क्रमैसँग हुने घटना देखाउँछ। हाँगामा गुणन, हाँगाबिच जोड। नफर्काई झिक्दा दोस्रो पटक कुल घट्छ।|A tree diagram shows events in order. Multiply along branches and add between them. Without replacement, the total falls the second time.
+D 3 रातो, 2 निलो, नफर्काई दुवै रातो: 3/5 × 2/4 = 3/10।|3 red, 2 blue, no replacement, both red: 3/5 × 2/4 = 3/10.
+[10 Mathematics 7]
+E तेर्सो रेखाबाट माथि हेर्दाको कोण उन्नतांश, तल हेर्दाको अवनति हो। दुवै तेर्सो रेखाबाट नापिन्छ, ठाडो भित्ताबाट होइन।|Looking up from the horizontal is the angle of elevation; looking down is depression. Both are measured from the horizontal, never from the wall.
+D कागज, चाँद र डोरीले क्लिनोमिटर बनाई झन्डाको कोण नाप्नुहोस्।|Make a clinometer from card, a protractor and string, and measure the flagpole's angle.
+E चित्र बनाई थाहा भएको र खोज्ने भुजा हेरेर sin, cos वा tan छान्ने। मानिसको उचाइ जोड्न नबिर्सने।|Draw the figure and choose sin, cos or tan from the known and wanted sides. Remember to add the observer's height.
+D रुखबाट 20 m टाढा 45°, मानिस 1.5 m: रुख 20 + 1.5 = 21.5 m।|20 m from a tree at 45°, eyes at 1.5 m: tree is 20 + 1.5 = 21.5 m.

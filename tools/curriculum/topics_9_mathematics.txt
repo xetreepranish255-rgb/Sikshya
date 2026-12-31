@@ -1,0 +1,62 @@
+# Written for this app. NOT official text. A teacher should check them.
+[9 Mathematics 1]
+E संयोजन (A ∪ B) मा A वा B वा दुवैमा भएका सबै, प्रतिच्छेदन (A ∩ B) मा दुवैमा भएका मात्र पर्छन्। 'वा' र 'र' शब्दसँग जोड्नुहोस्।|Union (A ∪ B) has all members in A or B or both; intersection (A ∩ B) has only those in both. Link them to the words "or" and "and".
+D A = {1, 2, 3}, B = {2, 3, 4}: A ∪ B = {1, 2, 3, 4}, A ∩ B = {2, 3}
+E फरक A − B मा A मा भएका तर B मा नभएका पर्छन्। पूरक A′ मा सर्वव्यापक समूहका A बाहिरका पर्छन्। A − B र B − A एउटै होइनन्।|The difference A − B has members of A that are not in B. The complement A′ has all of the universal set outside A. A − B and B − A are not the same.
+D U = 1 देखि 5, A = {1, 2, 3}, B = {2, 3, 4}: A − B = {1}, A′ = {4, 5}।|U = 1 to 5, A = {1, 2, 3}, B = {2, 3, 4}: A − B = {1}, A′ = {4, 5}.
+E n(A ∪ B) = n(A) + n(B) − n(A ∩ B)। साझालाई दुई पटक गनिएकाले एक पटक घटाइन्छ। भेनचित्र बिचबाट भर्न सुरु गर्नुहोस्।|n(A ∪ B) = n(A) + n(B) − n(A ∩ B). The common part was counted twice, so subtract it once. Fill a Venn diagram from the middle.
+D 40 जनामा 25 चिया, 20 कफी, 10 दुवै: 25 + 20 − 10 = 35, कुनै नपिउने 5।|Of 40 people, 25 take tea, 20 coffee, 10 both: 25 + 20 − 10 = 35, and 5 take neither.
+[9 Mathematics 2]
+E आयकर सबै आम्दानीमा एउटै दरले होइन, तह (स्ल्याब) अनुसार लाग्छ। हरेक तहको रकममा मात्र त्यो तहको दर लगाएर जोडिन्छ। दर हरेक वर्ष बदलिन सक्छ, प्रश्नमा दिएको वा हालको दर प्रयोग गर्ने।|Income tax is charged in slabs, not at one rate on all income. Apply each rate only to the money in that slab and add. Rates can change each year, so use those in the question or the current ones.
+D नमुना दर: पहिलो 5 लाखमा 1%, त्यसपछिको 2 लाखमा 10%। 6 लाखमा कर = 5,000 + 10,000 = रु. 15,000।|Sample rates: 1% on the first 5 lakh, 10% on the next 2 lakh. Tax on 6 lakh = 5,000 + 10,000 = Rs. 15,000.
+E VAT वस्तु र सेवामा लाग्ने कर हो, नेपालमा 13%। छुट घटाएपछिको मूल्यमा VAT थपिन्छ। क्रम: अङ्कित मूल्य → छुट → VAT।|VAT is a tax on goods and services, 13% in Nepal. It is added after the discount. Order: marked price → discount → VAT.
+D 2000 मा 10% छुट = 1800; VAT 234; जम्मा रु. 2034।|2000 less 10% = 1800; VAT 234; total Rs. 2034.
+E बिक्री गराएबापत पाउने रकम कमिसन हो। कम्पनीको नाफाबाट सेयरधनीलाई बाँडिने रकम लाभांश हो। दुवै प्रतिशतकै हिसाब हुन्।|Commission is paid for making a sale. A dividend is the share of company profit given to shareholders. Both are percentage sums.
+D 5 लाखको बिक्रीमा 2% कमिसन = 10,000। 100 सेयरमा प्रति सेयर रु. 15 = रु. 1,500 लाभांश।|2% commission on a sale of 5 lakh = 10,000. 100 shares at Rs. 15 each = Rs. 1,500 dividend.
+E बिजुली, पानी र टेलिफोनको बिलमा न्यूनतम शुल्क, युनिटको दर र जरिवाना वा छुट हुन्छ। हालको मिटर − अघिल्लो मिटर = खपत।|Electricity, water and phone bills have a minimum charge, a rate per unit and a fine or rebate. Present reading − previous reading = units used.
+D मिटर 1250 → 1290: 40 युनिट। वास्तविक बिल ल्याई हरेक शब्द पढ्नुहोस्।|Meter 1250 → 1290: 40 units. Bring a real bill and read every term.
+[9 Mathematics 3]
+E तीन भुजा मात्र थाहा भए हेरोनको सूत्र: s = (a + b + c) ÷ 2, क्षेत्रफल = √(s(s − a)(s − b)(s − c))। बाङ्गोटिङ्गो जग्गालाई त्रिभुजमा टुक्र्याइन्छ।|With only three sides, use Heron's formula: s = (a + b + c) ÷ 2, area = √(s(s − a)(s − b)(s − c)). Split uneven land into triangles.
+D 13, 14, 15: s = 21, √(21 × 8 × 7 × 6) = 84। 1 रोपनी = 16 आना, 1 बिघा = 20 कट्ठा।|13, 14, 15: s = 21, √(21 × 8 × 7 × 6) = 84. 1 ropani = 16 aana, 1 bigha = 20 kattha.
+E चार भित्ता = 2h(l + b), भुइँ वा सिलिङ = lb। रङ लगाउँदा झ्याल–ढोका घटाउन नबिर्सने।|Four walls = 2h(l + b), floor or ceiling = lb. When painting, remember to subtract doors and windows.
+D 5 m × 4 m × 3 m कोठा: भित्ता 2 × 3 × 9 = 54 m², भुइँ 20 m²। आफ्नै कक्षाकोठा नाप्नुहोस्।|Room 5 m × 4 m × 3 m: walls 2 × 3 × 9 = 54 m², floor 20 m². Measure your own classroom.
+E प्रिज्मको आयतन = आधारको क्षेत्रफल × उचाइ। छड्के सतह = आधारको परिमिति × उचाइ। पहिले आधार कुन हो चिन्न लगाउनुहोस्।|Volume of a prism = base area × height. Side surface = perimeter of base × height. First make sure students find the base.
+D त्रिभुजाकार आधार 6 cm², लम्बाइ 10 cm: आयतन 60 cm³।|Triangular base 6 cm², length 10 cm: volume 60 cm³.
+E बेलना: वक्र सतह 2πrh, आयतन πr²h। गोला: सतह 4πr², आयतन 4/3 πr³। बेलनाको बेरिएको कागज खोल्दा आयत बन्छ।|Cylinder: curved surface 2πrh, volume πr²h. Sphere: surface 4πr², volume 4/3 πr³. The wrapper of a tin opens into a rectangle.
+D r = 7, h = 10: वक्र सतह 440 cm², आयतन 1540 cm³।|r = 7, h = 10: curved surface 440 cm², volume 1540 cm³.
+E पहिले नाप, अनि मात्रा, अनि दर। खर्च = क्षेत्रफल (वा आयतन) × दर। इँटा वा टायलको सङ्ख्या = जम्मा ÷ एउटाको नाप। एकाइ मिलाउनु मुख्य कुरा हो।|First size, then quantity, then rate. Cost = area (or volume) × rate. Number of bricks or tiles = total ÷ size of one. Matching units matters most.
+D 20 m² भुइँमा 25 cm × 25 cm टायल: 20 ÷ 0.0625 = 320 ओटा।|25 cm × 25 cm tiles on a 20 m² floor: 20 ÷ 0.0625 = 320 tiles.
+[9 Mathematics 4]
+E निश्चित नियममा चल्ने सङ्ख्याको लहर अनुक्रम हो, जोड्दा श्रेणी बन्छ। nऔँ पद tₙ ले कुनै पनि पद सिधै दिन्छ।|A list of numbers following a rule is a sequence; adding them gives a series. The nth term tₙ gives any term directly.
+D 5, 8, 11, ...: tₙ = 3n + 2, 20औँ पद 62। सलाईका काँटीले ढाँचा बनाउनुहोस्।|5, 8, 11, ...: tₙ = 3n + 2, 20th term 62. Build patterns with matchsticks.
+E मुख्य सूत्र: a² − b², (a ± b)², a³ ± b³ र a⁴ + a²b² + b⁴। पूर्ण वर्ग बनाएर वर्गको अन्तर ल्याउने तरिका सिकाउनुहोस्।|Main forms: a² − b², (a ± b)², a³ ± b³ and a⁴ + a²b² + b⁴. Teach completing a square to reach a difference of squares.
+D x⁴ + x² + 1 = (x² + 1)² − x² = (x² + x + 1)(x² − x + 1)
+E सबै अभिव्यञ्जक खण्ड गरेर मात्र म.स. र ल.स. हेर्ने। दुई अभिव्यञ्जकको गुणन = म.स. × ल.स.।|Factorise everything before looking for HCF and LCM. Product of two expressions = HCF × LCM.
+D a² − b² र a³ − b³: म.स. a − b, ल.स. (a + b)(a³ − b³)।|a² − b² and a³ − b³: HCF a − b, LCM (a + b)(a³ − b³).
+E हटाउने, प्रतिस्थापन र ग्राफ तीन विधि हुन्। शाब्दिक समस्यामा 'के थाहा छैन?' लाई x, y मान्ने र दुई वाक्यबाट दुई समीकरण बनाउने।|There are three methods: elimination, substitution and graph. In word problems, let the unknowns be x and y and make two equations from two sentences.
+D 2 कलम + 1 कापी = 90, 1 कलम + 1 कापी = 60: कलम 30, कापी 30।|2 pens + 1 notebook = 90, 1 pen + 1 notebook = 60: pen 30, notebook 30.
+E भिन्न घातले मूल जनाउँछ: a^(1/n) = ⁿ√a। घाताङ्क समीकरणमा दुवैतिर आधार समान बनाएर घात बराबर राखिन्छ।|A fractional power means a root: a^(1/n) = ⁿ√a. In an exponential equation, make the bases equal and then equate the powers.
+D 8^(2/3) = 4; 3ˣ = 81 → 3ˣ = 3⁴ → x = 4
+[9 Mathematics 5]
+E त्रिभुजका दुई भुजाको योग तेस्रोभन्दा ठूलो हुन्छ। ठूलो कोणअगाडि ठूलो भुजा पर्छ। प्रमाणमा चित्र, दिइएको, सिद्ध गर्नुपर्ने र कारणसहितका कथन लेखिन्छ।|Two sides of a triangle together exceed the third. The larger side faces the larger angle. A proof has figure, given, to prove, and statements with reasons.
+D 3, 4, 8 cm का सिन्काले त्रिभुज किन बन्दैन, जोडेर देखाउनुहोस्।|Show with sticks why 3, 4 and 8 cm do not make a triangle.
+E कोण बराबर भए त्रिभुज समरूप हुन्छन् र भुजा समानुपातमा हुन्छन्। भुजा मिलाउँदा बराबर कोणअगाडिका भुजा जोडी बनाउने।|Triangles with equal angles are similar and their sides are in proportion. Pair the sides that face equal angles.
+D 1 m लट्ठीको छाया 2 m हुँदा रुखको छाया 10 m भए रुख 5 m।|If a 1 m stick has a 2 m shadow, a tree with a 10 m shadow is 5 m high.
+E विपरीत भुजा र कोण बराबर हुन्छन् र विकर्णले एकअर्कालाई आधा गर्छन्। मध्यबिन्दु साध्य: दुई भुजाका मध्यबिन्दु जोड्ने रेखा तेस्रोसँग समानान्तर र आधा हुन्छ।|Opposite sides and angles are equal and diagonals bisect each other. Mid-point theorem: the line joining mid-points of two sides is parallel to the third and half of it.
+D कुनै पनि चतुर्भुजका चार मध्यबिन्दु जोड्नुहोस्, समानान्तर चतुर्भुज बन्छ।|Join the four mid-points of any quadrilateral: a parallelogram appears.
+E पहिले कच्चा चित्रमा दिइएका नाप लेख्ने, अनि एउटा त्रिभुजबाट सुरु गर्ने। समलम्ब, आयत र चङ्गा सबै त्रिभुज जोडेर बनाइन्छ।|Write the given measures on a rough sketch, then start with one triangle. Trapezium, rectangle and kite are all built from triangles.
+D विकर्ण 6 cm र 8 cm भएको समबाहु चतुर्भुज बनाउनुहोस्; भुजा 5 cm आउँछ।|Construct a rhombus with diagonals 6 cm and 8 cm; each side is 5 cm.
+E केन्द्रबाट जीवामा खिचेको लम्बले जीवालाई आधा गर्छ। बराबर जीवा केन्द्रबाट बराबर दूरीमा हुन्छन्। अर्धव्यास, आधा जीवा र लम्बले समकोण त्रिभुज बन्छ।|The perpendicular from the centre bisects a chord. Equal chords are equally far from the centre. Radius, half chord and perpendicular make a right triangle.
+D अर्धव्यास 5, जीवा 8: दूरी √(25 − 16) = 3 cm।|Radius 5, chord 8: distance √(25 − 16) = 3 cm.
+[9 Mathematics 6]
+E धेरै तथ्याङ्कलाई वर्गान्तरमा राखेर बारम्बारता गनिन्छ। हिस्टोग्राममा स्तम्भ जोडिन्छन्, बार ग्राफमा छुट्टै हुन्छन्। सञ्चित बारम्बारताबाट ओजाइभ बनाइन्छ।|Put large data into class intervals and count the frequency. Bars touch in a histogram but not in a bar graph. Cumulative frequency gives an ogive.
+D विद्यार्थीलाई विद्यालय आउन लाग्ने मिनेट जम्मा गरी तालिका बनाउनुहोस्।|Collect the minutes each student takes to reach school and make a table.
+E बारम्बारता भएको मध्यक = Σfx ÷ N। मध्यिका (N + 1)/2 औँ, Q₁ (N + 1)/4 औँ र Q₃ 3(N + 1)/4 औँ पद। पहिले क्रममा राख्ने।|Mean with frequency = Σfx ÷ N. Median is the (N + 1)/2 th, Q₁ the (N + 1)/4 th and Q₃ the 3(N + 1)/4 th item. Always put data in order first.
+D 3, 5, 7, 8, 9, 11, 13: Q₁ = 5, मध्यिका 8, Q₃ = 11।|3, 5, 7, 8, 9, 11, 13: Q₁ = 5, median 8, Q₃ = 11.
+E सम्भाव्यता = चाहेको परिणाम ÷ कुल परिणाम, 0 देखि 1 सम्म। सैद्धान्तिक मान र प्रयोगबाट आएको मान धेरै पटक गर्दा नजिकिन्छ।|Probability = wanted outcomes ÷ all outcomes, from 0 to 1. The theoretical and experimental values come closer with many trials.
+D डाइसमा जोर आउने 3/6 = 1/2। 50 पटक फालेर तुलना गर्नुहोस्।|Even number on a die: 3/6 = 1/2. Throw it 50 times and compare.
+[9 Mathematics 7]
+E समकोण त्रिभुजमा हेरिने कोणबाट भुजाको नाम तय हुन्छ: अगाडिको लम्ब (p), छेउको आधार (b), कर्ण (h)। sin = p/h, cos = b/h, tan = p/b।|In a right triangle, names depend on the angle used: opposite (p), adjacent (b), hypotenuse (h). sin = p/h, cos = b/h, tan = p/b.
+D 3, 4, 5 त्रिभुज, p = 3: sin = 3/5, cos = 4/5, tan = 3/4।|Triangle 3, 4, 5 with p = 3: sin = 3/5, cos = 4/5, tan = 3/4.
+E 0°, 30°, 45°, 60°, 90° को sin: √0/2, √1/2, √2/2, √3/2, √4/2। cos उल्टो क्रममा हुन्छ। tan = sin ÷ cos, 90° मा परिभाषित हुँदैन।|sin of 0°, 30°, 45°, 60°, 90°: √0/2, √1/2, √2/2, √3/2, √4/2. cos is in reverse order. tan = sin ÷ cos and is not defined at 90°.
+D हातका पाँच औँलालाई पाँच कोण मानी याद गर्ने तरिका सिकाउनुहोस्।|Teach the five-finger trick with one finger for each angle.
