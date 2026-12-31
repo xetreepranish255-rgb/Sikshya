@@ -6,6 +6,7 @@ import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import '../homework/student_homework_tab.dart';
+import '../notices/notices_screen.dart';
 import '../textbooks/textbooks_screen.dart';
 import 'home_header.dart';
 import 'period_list.dart';
@@ -36,6 +37,8 @@ class StudentHome extends StatelessWidget {
             builder: (context, data) => Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                SectionTitle(s.notices),
+                const LatestNotice(),
                 SectionTitle(s.homework),
                 if (data.homework.isEmpty) Notice(s.noHomework),
                 for (final h in data.homework) StudentHomeworkRow(h),

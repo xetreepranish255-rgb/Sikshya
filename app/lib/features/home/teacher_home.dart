@@ -11,6 +11,7 @@ import '../homework/teacher_homework_tab.dart';
 import '../lesson_plans/new_plan_screen.dart';
 import '../lesson_plans/plans_tab.dart';
 import '../notes/notes_screen.dart';
+import '../notices/notices_screen.dart';
 import '../textbooks/textbooks_screen.dart';
 import 'home_header.dart';
 
@@ -67,8 +68,9 @@ class TeacherHome extends StatelessWidget {
           _Tile('calendar', Icons.event_note_outlined, 'Academic Calendar', 'शैक्षिक पात्रो',
               const Color(0xFF1D86C0), const Color(0xFF02629A),
               () => tab(TeacherTab.calendar)),
-          const _Tile('notices', Icons.campaign_outlined, 'Notices & Updates',
-              'सूचना / अपडेट', Color(0xFFD25A20), Color(0xFF96381F), null),
+          _Tile('notices', Icons.campaign_outlined, 'Notices & Updates',
+              'सूचना / अपडेट', const Color(0xFFD25A20), const Color(0xFF96381F),
+              () => open(const NoticesScreen())),
           _Tile('library', Icons.folder_outlined, 'Resource Library', 'स्रोत सामग्री',
               const Color(0xFF1A89C4), const Color(0xFF01609F),
               () => open(const TextbooksScreen())),

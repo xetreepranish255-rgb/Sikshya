@@ -366,6 +366,45 @@ void main() {
     expect(find.byKey(const Key('book-en')), findsNothing);
   });
 
+  testWidgets('the school posts a notice, a student reads it, the school deletes it',
+      (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-schoolAdmin');
+    await tap(tester, 'home-write-notice');
+    await tap(tester, 'post-notice');
+    expect(find.text('यो विवरण चाहिन्छ'), findsNWidgets(2));
+    await type(tester, 'notice-title', 'भोलि खेलकुद');
+    await type(tester, 'notice-text', 'जुत्ता ल्याउनुहोस्।');
+    await tap(tester, 'post-notice');
+    expect(find.text('भोलि खेलकुद'), findsOneWidget);
+
+    await tap(tester, 'role-student');
+    expect(find.text('भोलि खेलकुद'), findsOneWidget);
+    await tap(tester, 'open-notices');
+    expect(find.text('जुत्ता ल्याउनुहोस्।'), findsOneWidget);
+    expect(find.text('शिक्षक बैठक'), findsNothing);
+    expect(find.byKey(const Key('write-notice')), findsNothing);
+    expect(find.text('हटाउनुहोस्'), findsNothing);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+
+    await tap(tester, 'role-schoolAdmin');
+    await tap(tester, 'open-notices');
+    await tester.tap(find.text('हटाउनुहोस्').first);
+    await tester.pumpAndSettle();
+    await tap(tester, 'dialog-yes');
+    expect(find.text('भोलि खेलकुद'), findsNothing);
+    expect(find.text('शिक्षक बैठक'), findsOneWidget);
+  });
+
+  testWidgets('teacher opens notices', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-notices');
+    expect(find.text('शिक्षक बैठक'), findsOneWidget);
+    expect(find.byKey(const Key('write-notice')), findsNothing);
+  });
+
   testWidgets('teacher makes a test paper, changes a question and copies it', (tester) async {
     String? copied;
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(SystemChannels.platform,

@@ -205,6 +205,30 @@ class SchoolDashboard {
   final int reports;
 }
 
+enum NoticeAudience { everyone, teachers, students }
+
+/// News from the school office, in the words the school wrote.
+class SchoolNotice {
+  const SchoolNotice({
+    required this.id,
+    required this.schoolId,
+    required this.audience,
+    required this.title,
+    required this.text,
+    required this.postedOn,
+  });
+
+  static const longestTitle = 120;
+  static const longestText = 3000;
+
+  final String id;
+  final String schoolId;
+  final NoticeAudience audience;
+  final String title;
+  final String text;
+  final DateTime postedOn;
+}
+
 enum PlanKind { daily, weekly, annual, practical }
 
 /// One subject taught to one section by the signed-in teacher.

@@ -36,6 +36,30 @@ class MockBackend implements Backend {
     // Created now, so its due dates count from the day the app was opened.
     _homework = HomeworkStore(today: () => _today, science: _classes);
     _questions = QuestionStore(today: () => _today, science: _classes);
+    // Oldest first, as they are added.
+    for (final (days, audience, title, text) in const [
+      (
+        6,
+        NoticeAudience.everyone,
+        'पुस्तकालय बिहान ९ बजेदेखि खुल्छ',
+        'अबदेखि पुस्तकालय बिहान ९ बजे खुल्छ। पुस्तक लिन आफ्नो परिचयपत्र ल्याउनुहोस्।'
+      ),
+      (
+        3,
+        NoticeAudience.teachers,
+        'शिक्षक बैठक',
+        'शुक्रबार दिउँसो ३ बजे शिक्षक कोठामा बैठक छ। आफ्नो पाठ योजना साथमा ल्याउनुहोस्।'
+      ),
+      (
+        1,
+        NoticeAudience.everyone,
+        'Science exhibition / विज्ञान प्रदर्शनी',
+        'Classes 8, 9 and 10 can show a project. Tell your science teacher your idea by Friday.\n\n'
+            'कक्षा ८, ९ र १० ले परियोजना देखाउन सक्छन्। शुक्रबारसम्म विज्ञान शिक्षकलाई आफ्नो विचार भन्नुहोस्।'
+      ),
+    ]) {
+      _addNotice('school-1', audience, title, text, _today.subtract(Duration(days: days)));
+    }
     // Every class except 9 B starts with an approved plan for today.
     for (final (c, topic, part) in [
       (_classes[0], 'g9-science-7', 2),
@@ -97,6 +121,7 @@ class MockBackend implements Backend {
   final DateTime Function() _clock;
   final List<LessonPlan> _plans = [];
   final List<OwnNote> _notes = [];
+  final List<SchoolNotice> _notices = [];
   late final HomeworkStore _homework;
   late final QuestionStore _questions;
 
@@ -500,6 +525,62 @@ class MockBackend implements Backend {
   Future<void> deleteNote(String id) async {
     await _wait();
     _notes.removeAt(_ownNote(id, _require(AppRole.teacher)));
+  }
+
+  // ---------- Notices ----------
+
+  void _addNotice(
+          String schoolId, NoticeAudience audience, String title, String text, DateTime day) =>
+      _notices.add(SchoolNotice(
+        id: 'notice-${_nextId++}',
+        schoolId: schoolId,
+        audience: audience,
+        title: title,
+        text: text,
+        postedOn: day,
+      ));
+
+  @override
+  Future<List<SchoolNotice>> notices() async {
+    await _wait();
+    final session = _current;
+    final hidden = switch (session?.role) {
+      AppRole.schoolAdmin => null,
+      AppRole.teacher => NoticeAudience.students,
+      AppRole.student => NoticeAudience.teachers,
+      _ => throw const BackendException(BackendError.notAllowed),
+    };
+    return [
+      for (final n in _notices.reversed)
+        if (n.schoolId == session!.schoolId && n.audience != hidden) n,
+    ];
+  }
+
+  @override
+  Future<void> postNotice({
+    required NoticeAudience audience,
+    required String title,
+    required String text,
+  }) async {
+    await _wait();
+    final session = _require(AppRole.schoolAdmin);
+    final (t, b) = (title.trim(), text.trim());
+    if (t.isEmpty ||
+        b.isEmpty ||
+        t.length > SchoolNotice.longestTitle ||
+        b.length > SchoolNotice.longestText) {
+      throw const BackendException(BackendError.notAllowed);
+    }
+    _addNotice(session.schoolId!, audience, t, b, _today);
+  }
+
+  @override
+  Future<void> deleteNotice(String id) async {
+    await _wait();
+    final session = _require(AppRole.schoolAdmin);
+    final index = _notices.indexWhere((n) => n.id == id && n.schoolId == session.schoolId);
+    if (index < 0) throw const BackendException(BackendError.notFound);
+    _notices.removeAt(index);
   }
 
   // ---------- Homework ----------

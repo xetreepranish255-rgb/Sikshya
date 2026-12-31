@@ -178,6 +178,8 @@ attempts are limited on the server.
   Copying real papers needs written permission from the exam board or municipality.
 - Test papers and quizzes (`app/lib/data/paper.dart`) are made on the device from exam practice and the notes'
   questions. They are not saved, so there is no table for them yet.
+- Notices (`notices`) are written by the school administrator for everyone, teachers or students of that school. The
+  database hides each one from people it is not for. They cannot be edited, only deleted. Phone alerts come with push.
 - Textbooks (`app/lib/data/textbooks.dart`) are links to the Curriculum Development Centre's own files, never copies.
   When a new edition comes out, open the new file, check its class, subject and page count, then change the link.
 

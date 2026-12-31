@@ -193,6 +193,28 @@ select t.denied(format('insert into teaching_notes (school_id, teacher_id, curri
 select t.login(10);
 select t.ok((select count(*) from ready_notes) + (select count(*) from teaching_notes) = 0, 'school administrator cannot read teacher notes');
 
+-- Notices
+select t.login(10);
+insert into notices (school_id, audience, title, body, created_by) values
+ (:'a', 'everyone', 'All', 'x', t.u(10)), (:'a', 'teachers', 'Staff', 'x', t.u(10)), (:'a', 'students', 'Pupils', 'x', t.u(10));
+select t.ok((select count(*) from notices) = 3, 'head sees every notice of the school');
+select t.denied(format('insert into notices (school_id, audience, title, body, created_by) values (%L, ''everyone'', ''x'', ''x'', %L)', :'b', t.u(10)), 'head cannot post in another school');
+select t.denied(format('insert into notices (school_id, audience, title, body, created_by) values (%L, ''everyone'', ''x'', ''x'', %L)', :'a', t.u(11)), 'nobody posts as someone else');
+select t.denied('update notices set body = ''changed''', 'a posted notice cannot be changed');
+select t.login(11);
+select t.ok((select array_agg(title order by title) from notices) = '{All,Staff}', 'teacher sees notices for everyone and teachers');
+select t.denied(format('insert into notices (school_id, audience, title, body, created_by) values (%L, ''everyone'', ''x'', ''x'', %L)', :'a', t.u(11)), 'teacher cannot post a notice');
+select t.denied('delete from notices', 'teacher cannot delete a notice');
+select t.login(13);
+select t.ok((select array_agg(title order by title) from notices) = '{All,Pupils}', 'student sees notices for everyone and students');
+select t.denied(format('insert into notices (school_id, audience, title, body, created_by) values (%L, ''everyone'', ''x'', ''x'', %L)', :'a', t.u(13)), 'student cannot post a notice');
+select t.login(20);
+select t.ok((select count(*) from notices) = 0, 'another school sees none of them');
+select t.denied('delete from notices', 'another school cannot delete them');
+select t.login(10);
+delete from notices where title = 'Staff';
+select t.ok((select count(*) from notices) = 2, 'head deletes a notice');
+
 -- Teacher leaves the class: history stays, access ends
 select t.login(10);
 select t.denied(format('delete from teaching_assignments where teacher_id = %L', t.u(11)), 'assignment with past questions cannot be deleted');
@@ -208,7 +230,7 @@ reset role;
 update schools set status = 'suspended' where id = :'a';
 set role authenticated;
 select t.login(13);
-select t.ok((select count(*) from homework) + (select count(*) from submissions) + (select count(*) from questions) = 0, 'suspended school loses access');
+select t.ok((select count(*) from homework) + (select count(*) from submissions) + (select count(*) from questions) + (select count(*) from notices) = 0, 'suspended school loses access');
 
 -- Signed out
 reset role; set role anon;

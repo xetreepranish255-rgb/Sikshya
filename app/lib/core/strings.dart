@@ -205,6 +205,25 @@ class S {
       'छाप्न: कपी गरी Word, Google Docs वा Notes मा टाँस्नुहोस्। यो प्रश्नपत्र एपमा सुरक्षित हुँदैन। विद्यार्थीलाई दिनुअघि प्रश्न र उत्तर जाँच्नुहोस्।',
       'To print: copy, then paste into Word, Google Docs or Notes. The paper is not saved in the app. Check the questions and answers before giving them to students.');
 
+  // Notices
+  String get notices => _t('सूचना र अपडेट', 'Notices and updates');
+  String get noNotices => _t('अहिले कुनै सूचना छैन।', 'No notices yet.');
+  String get writeNotice => _t('सूचना लेख्नुहोस्', 'Write a notice');
+  String get whoReads => _t('कसका लागि?', 'Who is it for?');
+  String audience(NoticeAudience a) => switch (a) {
+        NoticeAudience.everyone => _t('सबैका लागि', 'Everyone'),
+        NoticeAudience.teachers => _t('शिक्षक मात्र', 'Teachers only'),
+        NoticeAudience.students => _t('विद्यार्थी मात्र', 'Students only'),
+      };
+  String get noticeTitle => _t('शीर्षक', 'Title');
+  String get noticeText => _t('सूचना', 'Notice');
+  String get postNotice => _t('सूचना पठाउनुहोस्', 'Post the notice');
+  String get deleteNoticeQuestion => _t('यो सूचना हटाउने? यो सबैको एपबाट हट्छ।',
+      'Delete this notice? It will be removed for everyone.');
+  String get newTag => _t('नयाँ', 'New');
+  String tooLong(int m) =>
+      _t('${n(m)} अक्षरभन्दा छोटो बनाउनुहोस्।', 'Please keep this under $m characters.');
+
   // Textbooks
   String get textbooks => _t('पाठ्यपुस्तक', 'Textbooks');
   String get textbooksDetail => _t('कक्षा ८, ९ र १० का सरकारी किताब', 'Official books for Classes 8, 9 and 10');

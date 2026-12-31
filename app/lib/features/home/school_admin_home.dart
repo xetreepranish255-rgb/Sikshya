@@ -5,6 +5,8 @@ import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import '../notices/new_notice_screen.dart';
+import '../notices/notices_screen.dart';
 import 'home_header.dart';
 
 class SchoolAdminHome extends StatelessWidget {
@@ -35,6 +37,15 @@ class SchoolAdminHome extends StatelessWidget {
             builder: (context, data) => Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                SectionTitle(s.notices),
+                const LatestNotice(),
+                const SizedBox(height: 12),
+                FilledButton(
+                  key: const Key('home-write-notice'),
+                  onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(builder: (_) => const NewNoticeScreen())),
+                  child: Text(s.writeNotice),
+                ),
                 SectionTitle(s.school),
                 InfoRow(title: s.students, trailing: _count(s, data.students)),
                 InfoRow(title: s.teachers, trailing: _count(s, data.teachers)),

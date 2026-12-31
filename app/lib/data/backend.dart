@@ -33,6 +33,16 @@ abstract interface class Backend {
   Future<StudentDashboard> studentDashboard();
   Future<SchoolDashboard> schoolDashboard();
 
+  /// Notices for the signed-in person, newest first. The school administrator
+  /// sees them all, and is the only one who may post or delete.
+  Future<List<SchoolNotice>> notices();
+  Future<void> postNotice({
+    required NoticeAudience audience,
+    required String title,
+    required String text,
+  });
+  Future<void> deleteNotice(String id);
+
   Future<List<TaughtClass>> taughtClasses();
   Future<List<CurriculumTopic>> topics(int grade, String subject);
   Future<List<LessonPlan>> lessonPlans();
