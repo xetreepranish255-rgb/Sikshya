@@ -14,7 +14,7 @@ class SubjectStore {
   /// Invented teachers of the sample school. The first is the demo account.
   static const teachers = [
     Person(id: 'teacher-14', name: 'Sarita Adhikari', nameNe: 'सरिता अधिकारी'),
-    Person(id: 'teacher-07', name: 'Ramesh Khatiwada', nameNe: 'रमेश खतिवडा'),
+    Person(id: 'teacher-07', name: 'Ramesh Khanal', nameNe: 'रमेश खनाल'),
     Person(id: 'teacher-09', name: 'Anju Shrestha', nameNe: 'अञ्जु श्रेष्ठ'),
     Person(id: 'teacher-11', name: 'Dilip Ghimire', nameNe: 'दिलीप घिमिरे'),
     Person(id: 'teacher-05', name: 'Kabita Limbu', nameNe: 'कविता लिम्बू'),

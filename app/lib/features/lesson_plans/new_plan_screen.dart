@@ -4,6 +4,7 @@ import '../../core/app_state.dart';
 import '../../core/bs_date.dart';
 import '../../core/strings.dart';
 import '../../data/backend.dart';
+import '../../data/curriculum.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import 'plan_screen.dart';
