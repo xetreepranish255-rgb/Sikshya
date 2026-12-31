@@ -365,6 +365,18 @@ void main() {
     expect(find.byKey(const Key('book-en')), findsNothing);
   });
 
+  testWidgets('teacher opens the explanation of one topic', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-notes');
+    await tap(tester, 'unit-g9-science-7');
+    expect(find.text('यसरी बुझाउनुहोस्'), findsNothing);
+    await tap(tester, 'topic-3');
+    expect(find.text('यसरी बुझाउनुहोस्'), findsOneWidget);
+    expect(find.textContaining('F = ma'), findsWidgets);
+    expect(find.textContaining('15 N'), findsOneWidget);
+  });
+
   testWidgets('teacher opens exam practice for a language', (tester) async {
     await open(tester);
     await demo(tester, 'demo-teacher');

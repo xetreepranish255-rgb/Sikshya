@@ -70,6 +70,19 @@ class UnitNotesScreen extends StatelessWidget {
                         children: [for (final p in ready.points) _Point(pick(p))],
                       ),
                     ),
+                    if (notes.topics.length == unit.parts.length) ...[
+                      SectionTitle(s.topicByTopic),
+                      Text(s.tapTopic,
+                          style: const TextStyle(fontSize: 14, color: AppColors.muted)),
+                      const SizedBox(height: 8),
+                      for (final (i, t) in notes.topics.indexed)
+                        _TopicCard(
+                          key: Key('topic-$i'),
+                          title: '${s.n(i + 1)}. ${pick(unit.parts[i])}',
+                          explain: pick(t.explain),
+                          activity: t.activity == null ? null : pick(t.activity!),
+                        ),
+                    ],
                     SectionTitle(s.questionsAnswers),
                     Text(s.tapForAnswer,
                         style: const TextStyle(fontSize: 14, color: AppColors.muted)),
@@ -182,6 +195,49 @@ class _Point extends StatelessWidget {
 }
 
 /// The answer stays closed, so the page can be open while the class thinks.
+class _TopicCard extends StatelessWidget {
+  const _TopicCard({super.key, required this.title, required this.explain, this.activity});
+
+  final String title;
+  final String explain;
+  final String? activity;
+
+  @override
+  Widget build(BuildContext context) {
+    final s = S.of(context);
+    Widget label(String text) => Padding(
+          padding: const EdgeInsets.only(bottom: 4),
+          child: Text(text,
+              style: const TextStyle(
+                  fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.green)),
+        );
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: SoftCard(
+        padding: EdgeInsets.zero,
+        child: ExpansionTile(
+          shape: const Border(),
+          collapsedShape: const Border(),
+          tilePadding: const EdgeInsets.symmetric(horizontal: 14),
+          childrenPadding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
+          expandedCrossAxisAlignment: CrossAxisAlignment.stretch,
+          title: Text(title,
+              style: const TextStyle(fontSize: 16, height: 1.45, fontWeight: FontWeight.w600)),
+          children: [
+            label(s.howToExplain),
+            Text(explain, style: const TextStyle(fontSize: 16, height: 1.6)),
+            if (activity != null) ...[
+              const SizedBox(height: 12),
+              label(s.exampleActivity),
+              Notice(activity!, color: AppColors.tint),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 class _QuestionCard extends StatelessWidget {
   const _QuestionCard(
       {super.key, required this.question, required this.answer, this.detail = ''});

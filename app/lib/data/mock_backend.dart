@@ -7,6 +7,7 @@ import 'mock_plans.dart';
 import 'mock_questions.dart';
 import 'models.dart';
 import 'ready_notes.dart';
+import 'topic_notes.dart';
 
 class _Account {
   const _Account(this.schoolCode, this.loginId, this.password, this.session);
@@ -448,6 +449,7 @@ class MockBackend implements Backend {
     final session = _require(AppRole.teacher);
     return UnitNotes(
       ready: readyNotes[unitId],
+      topics: topicNotes[unitId] ?? const [],
       exam: examPractice[unitId] ?? const [],
       own: _notes
           .where((n) => n.unitId == unitId && n.teacherId == session.userId)

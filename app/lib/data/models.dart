@@ -253,6 +253,16 @@ class ReadyNotes {
   final List<({(String, String) question, (String, String) answer})> questions;
 }
 
+/// How to explain one topic of a unit in class, as (Nepali, English).
+class TopicNote {
+  const TopicNote({required this.explain, this.activity});
+
+  final (String, String) explain;
+
+  /// An example, sum or activity.
+  final (String, String)? activity;
+}
+
 /// A question in the style of the final exams, in our own words, with a marked answer.
 class ExamQuestion {
   const ExamQuestion({
@@ -290,12 +300,20 @@ class OwnNote {
 }
 
 class UnitNotes {
-  const UnitNotes({required this.ready, required this.own, this.exam = const []});
+  const UnitNotes({
+    required this.ready,
+    required this.own,
+    this.exam = const [],
+    this.topics = const [],
+  });
 
   /// Null for a unit nobody has written notes for yet.
   final ReadyNotes? ready;
   final List<OwnNote> own;
   final List<ExamQuestion> exam;
+
+  /// One for each of [CurriculumTopic.parts], in the same order.
+  final List<TopicNote> topics;
 }
 
 class PlanRequest {

@@ -133,6 +133,10 @@ class S {
       'These notes are not official. Check them against the textbook before you teach.');
   String get chooseUnit => _t('एकाइ छान्नुहोस्', 'Choose a unit');
   String get mainPoints => _t('मुख्य बुँदा', 'Main points');
+  String get topicByTopic => _t('हरेक विषय कसरी बुझाउने', 'How to explain each topic');
+  String get tapTopic => _t('व्याख्या हेर्न विषय छुनुहोस्।', 'Tap a topic to see how to explain it.');
+  String get howToExplain => _t('यसरी बुझाउनुहोस्', 'Explain it like this');
+  String get exampleActivity => _t('उदाहरण वा क्रियाकलाप', 'Example or activity');
   String get questionsAnswers => _t('प्रश्न र उत्तर', 'Questions and answers');
   String get tapForAnswer => _t('उत्तर हेर्न प्रश्न छुनुहोस्।', 'Tap a question to see its answer.');
   String get examPractice => _t('परीक्षा अभ्यास', 'Exam practice');

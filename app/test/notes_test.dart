@@ -36,6 +36,20 @@ void main() {
     expect(count, 216);
   });
 
+  test('every topic of every unit has an explanation', () async {
+    var count = 0;
+    for (final units in officialUnits.values) {
+      for (final u in units) {
+        final topics = (await backend.unitNotes(u.id)).topics;
+        expect(topics.length, u.parts.length, reason: u.id);
+        expect(topics.every((t) => t.explain.$1.length > 40 && t.explain.$2.length > 40), isTrue,
+            reason: u.id);
+        count += topics.length;
+      }
+    }
+    expect(count, 830);
+  });
+
   test('every unit of every subject has exam practice', () async {
     var count = 0;
     for (final MapEntry(:key, value: units) in officialUnits.entries) {

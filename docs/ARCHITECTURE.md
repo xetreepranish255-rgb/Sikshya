@@ -171,6 +171,8 @@ attempts are limited on the server.
 - Teaching notes with answers (`ready_notes`, `teaching_notes`) are readable by teachers only. Ready notes are our
   own text in `tools/curriculum/notes_*.txt`, not official, until a named teacher verifies them. In the
   prototype they are inside the app file, so the screens hide them but a real server is needed to keep them secret.
+- Topic explanations (`tools/curriculum/topics_*.txt`, `ready_notes.topics`) follow the order of the unit's topics.
+  Figures that change (tax, bills, exchange rates, office holders) are left for the teacher to look up.
 - Exam practice (`tools/curriculum/exam_*.txt`, `ready_notes.exam`) is our own wording in the style of the exams, for
   every unit. In Nepali and English a paper is named for a question type, not for a story or poem. A paper is named only if we read it and it asked about that topic.
   Copying real papers needs written permission from the exam board or municipality.

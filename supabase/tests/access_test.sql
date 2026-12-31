@@ -176,6 +176,8 @@ select id as unit from curriculum_units where grade = 9 and subject_name_en = 'S
 select t.login(11);
 select t.ok((select count(*) = 216 from ready_notes), 'teacher reads the notes of all 216 units');
 select t.ok((select count(*) = 216 from ready_notes where jsonb_array_length(exam) > 0), 'exam practice is loaded for all 216 units');
+select t.ok((select sum(jsonb_array_length(topics)) = 830 and bool_and(jsonb_array_length(topics) = jsonb_array_length(u.contents))
+  from ready_notes r join curriculum_units u on u.id = r.curriculum_unit_id), 'every topic of every unit is explained');
 insert into teaching_notes (id, school_id, teacher_id, curriculum_unit_id, question, body)
 values (t.u(700), :'a', t.u(11), :'unit', 'What is inertia?', 'My answer');
 update teaching_notes set body = 'Better answer' where id = t.u(700);
