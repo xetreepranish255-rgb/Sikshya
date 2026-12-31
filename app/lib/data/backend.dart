@@ -50,6 +50,9 @@ abstract interface class Backend {
   // nobody sees what another teacher wrote.
   Future<UnitNotes> unitNotes(String unitId);
 
+  /// Questions with answers for a paper. A [quiz] has short ones, one mark each.
+  Future<List<BankQuestion>> questionBank(int grade, String subject, {required bool quiz});
+
   /// Adds a note, or changes the one with [id].
   Future<void> saveNote({
     String? id,

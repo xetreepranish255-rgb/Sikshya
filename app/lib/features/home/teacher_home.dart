@@ -6,6 +6,7 @@ import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
+import '../exams/exam_screen.dart';
 import '../homework/teacher_homework_tab.dart';
 import '../lesson_plans/new_plan_screen.dart';
 import '../lesson_plans/plans_tab.dart';
@@ -57,8 +58,9 @@ class TeacherHome extends StatelessWidget {
               () => open(const NewPlanScreen(kind: PlanKind.practical))),
           const _Tile('video', Icons.smart_display_outlined, 'Video Lessons',
               'शैक्षिक भिडियो', Color(0xFF7348D4), Color(0xFF372F99), null),
-          const _Tile('exam', Icons.quiz_outlined, 'Exam & Quiz', 'परीक्षा / क्विज',
-              Color(0xFF8D70E8), Color(0xFF5647CF), null),
+          _Tile('exam', Icons.quiz_outlined, 'Exam & Quiz', 'परीक्षा / क्विज',
+              const Color(0xFF8D70E8), const Color(0xFF5647CF),
+              () => open(const ExamScreen())),
           _Tile('progress', Icons.bar_chart, 'Student Progress', 'विद्यार्थी प्रगति',
               const Color(0xFF4F9A1C), const Color(0xFF237D32),
               () => tab(TeacherTab.reports)),

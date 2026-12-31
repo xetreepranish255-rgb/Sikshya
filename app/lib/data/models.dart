@@ -280,6 +280,22 @@ class ExamQuestion {
   final (String, String) answer;
 }
 
+/// One question a teacher can put in a paper.
+class BankQuestion {
+  const BankQuestion({
+    required this.unit,
+    required this.marks,
+    required this.question,
+    required this.answer,
+  });
+
+  /// Number of the unit in the book.
+  final int unit;
+  final int marks;
+  final (String, String) question;
+  final (String, String) answer;
+}
+
 /// Something a teacher wrote for themselves about a unit.
 class OwnNote {
   const OwnNote({

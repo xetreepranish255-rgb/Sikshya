@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shiksha_setu/app.dart';
 import 'package:shiksha_setu/core/app_state.dart';
@@ -363,6 +364,57 @@ void main() {
     await tap(tester, 'books-Nepali');
     expect(find.byKey(const Key('book-ne')), findsOneWidget);
     expect(find.byKey(const Key('book-en')), findsNothing);
+  });
+
+  testWidgets('teacher makes a test paper, changes a question and copies it', (tester) async {
+    String? copied;
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(SystemChannels.platform,
+        (call) async {
+      if (call.method == 'Clipboard.setData') copied = (call.arguments as Map)['text'] as String;
+      return null;
+    });
+    String firstQuestion() => (tester
+            .widgetList<Text>(find.descendant(
+                of: find.byKey(const Key('paper-question-0')), matching: find.byType(Text)))
+            .first)
+        .data!;
+
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-exam');
+    await tap(tester, 'paper-10');
+    await tap(tester, 'marks-30');
+    await tap(tester, 'make-paper');
+    expect(find.text('पूर्णाङ्क: ३०'), findsOneWidget);
+
+    final before = firstQuestion();
+    await tap(tester, 'swap-0');
+    expect(firstQuestion(), isNot(before));
+    expect(find.text('पूर्णाङ्क: ३०'), findsOneWidget);
+
+    await tap(tester, 'paper-in-english');
+    expect(find.text('Full marks: 30'), findsOneWidget);
+    await tap(tester, 'copy-paper');
+    expect(copied, contains('Grade 10, Science'));
+    expect(copied, contains(firstQuestion()));
+    expect(copied, isNot(contains('Answer key')));
+    await tap(tester, 'copy-answers');
+    expect(copied, contains('Answer key'));
+  });
+
+  testWidgets('a paper needs a unit, and says when there are too few questions', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-exam');
+    await tap(tester, 'kind-quiz');
+    await tap(tester, 'count-20');
+    await tap(tester, 'all-units');
+    expect(tester.widget<FilledButton>(find.byKey(const Key('make-paper'))).onPressed, isNull);
+    await tap(tester, 'unit-4');
+    await tap(tester, 'make-paper');
+    expect(find.textContaining('मात्र प्रश्न छन्'), findsOneWidget);
+    expect(find.textContaining('एकाइ ४'), findsWidgets);
+    expect(find.textContaining('एकाइ ५'), findsNothing);
   });
 
   testWidgets('teacher opens the explanation of one topic', (tester) async {

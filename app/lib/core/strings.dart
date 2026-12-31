@@ -159,6 +159,52 @@ class S {
   String get deleteNoteQuestion => _t('यो नोट हटाउने? यसलाई फिर्ता ल्याउन सकिँदैन।',
       'Delete this note? This cannot be undone.');
 
+  // Exam and quiz
+  String get examAndQuiz => _t('परीक्षा र क्विज', 'Exam and quiz');
+  String get testPaper => _t('परीक्षा', 'Test paper');
+  String get quickQuiz => _t('छोटो क्विज', 'Quick quiz');
+  String get testPaperNote => _t('परीक्षा शैलीका प्रश्न, अङ्क र उत्तर कुञ्जीसहित।',
+      'Exam-style questions with marks and an answer key.');
+  String get quickQuizNote => _t('छोटा प्रश्न, हरेकको एक अङ्क। पाठ सकिएपछि कक्षामा सोध्न मिल्छ।',
+      'Short questions, one mark each. Good for the end of a lesson.');
+  String get fullMarks => _t('पूर्णाङ्क', 'Full marks');
+  String get howManyQuestions => _t('कति ओटा प्रश्न?', 'How many questions?');
+  String get chooseUnits => _t('कुन कुन एकाइ?', 'Which units?');
+  String get allUnits => _t('सबै एकाइ', 'All units');
+  String get chooseOneUnit =>
+      _t('कम्तीमा एउटा एकाइ छान्नुहोस्।', 'Choose at least one unit.');
+  String marksAvailable(int m) => _t('छानिएका एकाइमा जम्मा ${n(m)} अङ्कका प्रश्न छन्।',
+      'The units you chose have questions worth $m marks in all.');
+  String questionsAvailable(int c) => _t('छानिएका एकाइमा जम्मा ${n(c)} ओटा प्रश्न छन्।',
+      'The units you chose have $c questions in all.');
+  String get makePaper => _t('परीक्षा बनाउनुहोस्', 'Make the test paper');
+  String get makeQuiz => _t('क्विज बनाउनुहोस्', 'Make the quiz');
+  String fewerMarks(int m) => _t(
+      'छानिएका एकाइमा यति मात्र प्रश्न पुगे: ${n(m)} अङ्क। बढी चाहिए थप एकाइ छान्नुहोस्।',
+      'The units you chose could only make $m marks. Choose more units for a longer paper.');
+  String fewerQuestions(int c) => _t(
+      'छानिएका एकाइमा ${n(c)} ओटा मात्र प्रश्न छन्। बढी चाहिए थप एकाइ छान्नुहोस्।',
+      'The units you chose have only $c questions. Choose more units for a longer quiz.');
+  String get paperLanguage => _t('प्रश्नको भाषा', 'Language of the questions');
+  String get showAnswers => _t('उत्तर देखाउनुहोस्', 'Show answers');
+  String unitNumber(int u) => _t('एकाइ ${n(u)}', 'Unit $u');
+  String get changeQuestion => _t('अर्को प्रश्न', 'Change');
+  String get copyPaper => _t('प्रश्नपत्र कपी गर्नुहोस्', 'Copy the questions');
+  String get copyAnswers => _t('उत्तर कुञ्जी कपी गर्नुहोस्', 'Copy the answer key');
+  String get newQuestions => _t('सबै प्रश्न फेर्नुहोस्', 'Choose new questions');
+  String get paperCopied =>
+      _t('प्रश्न कपी भयो। अब अर्को एपमा टाँस्नुहोस्।', 'Questions copied. Now paste them in another app.');
+  String get answersCopied =>
+      _t('उत्तर कपी भयो। अब अर्को एपमा टाँस्नुहोस्।', 'Answers copied. Now paste them in another app.');
+  String get cannotCopy => _t('कपी भएन। फेरि प्रयास गर्नुहोस्।', 'Could not copy. Please try again.');
+  String get answerKey => _t('उत्तर कुञ्जी', 'Answer key');
+  String get time => _t('समय', 'Time');
+  String get studentName => _t('नाम', 'Name');
+  String get roll => _t('क्रमाङ्क', 'Roll no.');
+  String get paperNote => _t(
+      'छाप्न: कपी गरी Word, Google Docs वा Notes मा टाँस्नुहोस्। यो प्रश्नपत्र एपमा सुरक्षित हुँदैन। विद्यार्थीलाई दिनुअघि प्रश्न र उत्तर जाँच्नुहोस्।',
+      'To print: copy, then paste into Word, Google Docs or Notes. The paper is not saved in the app. Check the questions and answers before giving them to students.');
+
   // Textbooks
   String get textbooks => _t('पाठ्यपुस्तक', 'Textbooks');
   String get textbooksDetail => _t('कक्षा ८, ९ र १० का सरकारी किताब', 'Official books for Classes 8, 9 and 10');

@@ -458,6 +458,21 @@ class MockBackend implements Backend {
   }
 
   @override
+  Future<List<BankQuestion>> questionBank(int grade, String subject, {required bool quiz}) async {
+    await _wait();
+    _require(AppRole.teacher);
+    return [
+      for (final u in curriculumFor(grade, subject))
+        if (quiz)
+          for (final q in readyNotes[u.id]?.questions ?? const [])
+            BankQuestion(unit: u.number, marks: 1, question: q.question, answer: q.answer)
+        else
+          for (final q in examPractice[u.id] ?? const <ExamQuestion>[])
+            BankQuestion(unit: u.number, marks: q.marks, question: q.question, answer: q.answer),
+    ];
+  }
+
+  @override
   Future<void> saveNote({
     String? id,
     required String unitId,

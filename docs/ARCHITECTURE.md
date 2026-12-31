@@ -176,6 +176,8 @@ attempts are limited on the server.
 - Exam practice (`tools/curriculum/exam_*.txt`, `ready_notes.exam`) is our own wording in the style of the exams, for
   every unit. In Nepali and English a paper is named for a question type, not for a story or poem. A paper is named only if we read it and it asked about that topic.
   Copying real papers needs written permission from the exam board or municipality.
+- Test papers and quizzes (`app/lib/data/paper.dart`) are made on the device from exam practice and the notes'
+  questions. They are not saved, so there is no table for them yet.
 - Textbooks (`app/lib/data/textbooks.dart`) are links to the Curriculum Development Centre's own files, never copies.
   When a new edition comes out, open the new file, check its class, subject and page count, then change the link.
 
