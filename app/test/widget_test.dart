@@ -408,12 +408,36 @@ void main() {
   testWidgets('a parent sees the results of each child', (tester) async {
     await open(tester);
     await demo(tester, 'demo-parent');
-    expect(find.text('३८ / ५०'), findsOneWidget);
-    expect(find.text('७६%'), findsOneWidget);
+    expect(find.text('३८ / ५०, ७६%'), findsOneWidget);
+    expect(find.text('B+'), findsWidgets);
     expect(find.textContaining('Unit 7 test'), findsNothing);
     await tap(tester, 'child-student-0815');
-    expect(find.text('१८.५ / २०'), findsOneWidget);
-    expect(find.text('३८ / ५०'), findsNothing);
+    expect(find.textContaining('१८.५ / २०'), findsOneWidget);
+    expect(find.textContaining('३८ / ५०'), findsNothing);
+  });
+
+  testWidgets('a parent opens the marksheet of a child', (tester) async {
+    await open(tester);
+    tester.view.physicalSize = const Size(320, 2400);
+    await demo(tester, 'demo-parent');
+    await tap(tester, 'marksheet-firstTerminal');
+    expect(tester.takeException(), isNull);
+    expect(find.textContaining('आरव राई'), findsOneWidget);
+    expect(find.text('३८ / ५०'), findsOneWidget);
+    // B+ 5, B 5, B+ 4, A 5, A 5 credit hours: 78.8 / 24.
+    expect(find.text('GPA: ३.२८'), findsOneWidget);
+    expect(find.text('नमुना मात्र'), findsOneWidget);
+  });
+
+  testWidgets('the school opens a marksheet with NG, which has no GPA', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-schoolAdmin');
+    await tap(tester, 'open-marksheets');
+    await tap(tester, 'open-student-0809');
+    expect(find.textContaining('अवर्गीकृत'), findsOneWidget);
+    await tap(tester, 'marksheet-firstTerminal');
+    expect(find.text('NG'), findsOneWidget);
+    expect(find.textContaining('GPA छैन'), findsOneWidget);
   });
 
   testWidgets('teacher finishes a draft and the family sees it', (tester) async {
@@ -436,10 +460,10 @@ void main() {
 
     await tap(tester, 'nav-home');
     await tap(tester, 'role-parent');
-    expect(find.text('१६ / २०'), findsOneWidget);
+    expect(find.textContaining('१६ / २०'), findsOneWidget);
     await tap(tester, 'role-student');
     await tap(tester, 'my-results');
-    expect(find.text('१६ / २०'), findsOneWidget);
+    expect(find.textContaining('१६ / २०'), findsOneWidget);
   });
 
   testWidgets('teacher enters marks for a new test', (tester) async {
@@ -447,7 +471,11 @@ void main() {
     await demo(tester, 'demo-teacher');
     await tap(tester, 'tile-progress');
     await tap(tester, 'enter-marks');
+    await type(tester, 'mark-student-0904', '30');
+    await tap(tester, 'save-marks');
+    expect(find.textContaining('पहिले नै छ'), findsOneWidget);
     await tap(tester, 'marks-class-s-10b');
+    await tap(tester, 'exam-classTest');
     await type(tester, 'test-title', 'कक्षा परीक्षा');
     await type(tester, 'mark-student-1003', '30');
     await tap(tester, 'save-marks');

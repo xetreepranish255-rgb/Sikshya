@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 import '../data/curriculum.dart';
+import '../data/grading.dart';
 import '../data/models.dart';
 import 'app_state.dart';
 import 'bs_date.dart';
@@ -252,7 +253,55 @@ class S {
       'एक अभिभावकले अर्को विद्यार्थीको अङ्क देख्दैनन्। मस्यौदा तपाईंले मात्र देख्नुहुन्छ।',
       'Parents never see the marks of other students. Only you can see a draft.');
   String marksOf(double marks, int full) => '${n(markText(marks))} / ${n(full)}';
-  String percent(int p) => '${n(p)}%';
+  String percent(double p) => '${n(markText(p))}%';
+  String get whichExam => _t('कुन परीक्षा?', 'Which exam?');
+  String exam(ExamKind e) => switch (e) {
+        ExamKind.classTest => _t('कक्षा परीक्षा', 'Class test'),
+        ExamKind.firstTerminal => _t('पहिलो त्रैमासिक परीक्षा', 'First terminal exam'),
+        ExamKind.secondTerminal => _t('दोस्रो त्रैमासिक परीक्षा', 'Second terminal exam'),
+        ExamKind.thirdTerminal => _t('तेस्रो त्रैमासिक परीक्षा', 'Third terminal exam'),
+        ExamKind.annual => _t('वार्षिक परीक्षा', 'Annual exam'),
+      };
+  String testName(ExamKind e, String title) => e == ExamKind.classTest ? title : exam(e);
+  String get examExists => _t(
+      'यो कक्षा र विषयमा यो परीक्षा पहिले नै छ। सूचीबाट त्यही खोल्नुहोस्।',
+      'This class already has this exam in this subject. Open it from the list instead.');
+  String points(double p) => _t('ग्रेड ${n(p.toStringAsFixed(1))}', 'GP ${p.toStringAsFixed(1)}');
+  String get marksheet => _t('लब्धाङ्कपत्र', 'Marksheet');
+  String get marksheets => _t('लब्धाङ्कपत्र', 'Marksheets');
+  String get marksheetsDetail =>
+      _t('हरेक विद्यार्थीको ग्रेड र GPA', 'Grades and GPA of each student');
+  String openMarksheet(String exam) => _t('लब्धाङ्कपत्र: $exam', 'Marksheet: $exam');
+  String get noStudents => _t('अहिले कुनै विद्यार्थी छैन।', 'No students yet.');
+  String get subjectWord => _t('विषय', 'Subject');
+  String get creditHour => _t('क्रेडिट घण्टा', 'Credit hours');
+  String get gradeWord => _t('ग्रेड', 'Grade');
+  String get gradePoint => _t('ग्रेड पोइन्ट', 'Grade point');
+  String get gpa => 'GPA';
+  String gpaWaits(String subjects) => _t('GPA पछि देखिनेछ। अङ्क बाँकी विषय: $subjects',
+      'GPA will show when all marks are in. Still waiting for: $subjects');
+  String get noGpa => _t('GPA छैन: कुनै विषयमा NG वा अनुपस्थित छ।',
+      'No GPA: one or more subjects are NG or absent.');
+  String get notGradedMeans => _t(
+      'NG को अर्थ "अवर्गीकृत" हो: ३५% भन्दा कम। यस विषयमा थप सहयोग चाहिन्छ।',
+      'NG means "Not Graded": below 35%. The student needs more help in this subject.');
+  String get gradeKey => [
+        for (final g in Grade.values)
+          g == Grade.notGraded
+              ? _t('NG: ${n(35)}% भन्दा कम', 'NG: below 35%')
+              : '${g.letter}: ${n(g.from)}%+ (${n(g.point!.toStringAsFixed(1))})',
+      ].join('   ');
+  String get classTeacher => _t('कक्षा शिक्षक', 'Class teacher');
+  String get principal => _t('प्रधानाध्यापक', 'Principal');
+  String get sampleOnly => _t('नमुना मात्र', 'SAMPLE ONLY');
+  String get notCertificate => _t(
+      'यो विद्यालयको आन्तरिक परीक्षाको नतिजा हो। यो SEE वा NEB को प्रमाणपत्र होइन।',
+      'This is a result of a school exam. It is not an SEE or NEB certificate.');
+  String get saveMarksheet => _t('तस्बिर बनाएर राख्नुहोस् वा पठाउनुहोस्', 'Save or share as a picture');
+  String get saveMarksheetNote => _t(
+      'तस्बिर छाप्न वा WhatsApp मा पठाउन मिल्छ। यसमा विद्यार्थीको नतिजा छ, त्यसैले परिवारबाहिर नपठाउनुहोस्।',
+      'You can print the picture or send it on WhatsApp. It shows a student\'s marks, so please share it only with the family.');
+  String get cannotSave => _t('तस्बिर बनेन। फेरि प्रयास गर्नुहोस्।', 'Could not make the picture. Please try again.');
   String get myResults => _t('मेरो नतिजा', 'My results');
   String get myResultsDetail => _t('शिक्षकले राखेका परीक्षाका अङ्क', 'Test marks from your teachers');
   String get noResults => _t('अहिले कुनै नतिजा छैन।', 'No results yet.');

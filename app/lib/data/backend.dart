@@ -1,6 +1,6 @@
 import 'models.dart';
 
-enum BackendError { wrongDetails, duplicateSchool, notAllowed, notFound, hasSubmissions, phoneNumber, offline }
+enum BackendError { wrongDetails, duplicateSchool, duplicateExam, notAllowed, notFound, hasSubmissions, phoneNumber, offline }
 
 class BackendException implements Exception {
   const BackendException(this.error);
@@ -77,10 +77,12 @@ abstract interface class Backend {
   Future<List<ClassTest>> classTests();
 
   /// Adds a test, or changes the one with [id]. A published test needs a mark or
-  /// "absent" (null) for every student, and cannot be hidden again.
+  /// "absent" (null) for every student, and cannot be hidden again. A class has
+  /// each school exam once in a subject.
   Future<void> saveTest({
     String? id,
     required TaughtClass taughtClass,
+    required ExamKind exam,
     required String title,
     required int fullMarks,
     required DateTime heldOn,
@@ -90,9 +92,13 @@ abstract interface class Backend {
   Future<void> deleteTest(String id);
 
   /// The children the school has linked to the signed-in parent.
-  Future<List<Child>> myChildren();
+  Future<List<Learner>> myChildren();
 
-  /// Published results of one student: the student themselves or their parent.
+  /// Every student of the school, for the school administrator.
+  Future<List<Learner>> schoolStudents();
+
+  /// Published results of one student, for the student themselves, their parent
+  /// or the school administrator.
   Future<List<TestResult>> results(String studentId);
 
   // Homework, for the teacher who set it.

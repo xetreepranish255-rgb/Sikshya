@@ -41,7 +41,7 @@ class ReportsTab extends StatelessWidget {
                     for (final t in tests)
                       InfoRow(
                         key: Key('open-${t.id}'),
-                        title: t.title,
+                        title: s.testName(t.exam, t.title),
                         detail: '${s.className(t.taughtClass.grade, t.taughtClass.section)}, '
                             '${s.ne ? t.taughtClass.subjectNe : t.taughtClass.subject}, '
                             '${s.shortDate(t.heldOn)}',

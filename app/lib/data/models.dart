@@ -1,3 +1,5 @@
+import 'grading.dart';
+
 enum AppRole { superAdmin, schoolAdmin, teacher, student, parent }
 
 enum SchoolKind { community, private }
@@ -238,9 +240,9 @@ class ClassStudent {
   final String nameNe;
 }
 
-/// A child linked to the signed-in parent by the school.
-class Child {
-  const Child({
+/// A student with their class, for their parent or the school office.
+class Learner {
+  const Learner({
     required this.id,
     required this.name,
     required this.nameNe,
@@ -255,12 +257,16 @@ class Child {
   final String section;
 }
 
+/// The school exams share a marksheet. A class test stands alone.
+enum ExamKind { classTest, firstTerminal, secondTerminal, thirdTerminal, annual }
+
 /// One test taken by one class in one subject. For its teacher only.
 class ClassTest {
   const ClassTest({
     required this.id,
     required this.teacherId,
     required this.taughtClass,
+    required this.exam,
     required this.title,
     required this.fullMarks,
     required this.heldOn,
@@ -274,6 +280,9 @@ class ClassTest {
   final String id;
   final String teacherId;
   final TaughtClass taughtClass;
+  final ExamKind exam;
+
+  /// Written by the teacher for a class test. Empty for a school exam.
   final String title;
   final int fullMarks;
   final DateTime heldOn;
@@ -288,6 +297,7 @@ class ClassTest {
         id: id,
         teacherId: teacherId,
         taughtClass: taughtClass,
+        exam: exam,
         title: title,
         fullMarks: fullMarks,
         heldOn: heldOn,
@@ -303,22 +313,33 @@ String markText(double mark) =>
 /// One published test result of one student.
 class TestResult {
   const TestResult({
+    required this.exam,
     required this.title,
     required this.subject,
     required this.subjectNe,
+    required this.classGrade,
+    required this.section,
     required this.heldOn,
     required this.fullMarks,
     required this.marks,
   });
 
+  final ExamKind exam;
   final String title;
   final String subject;
   final String subjectNe;
+
+  /// The class the student was in, such as 9.
+  final int classGrade;
+  final String section;
   final DateTime heldOn;
   final int fullMarks;
 
   /// Null when the student was absent.
   final double? marks;
+
+  /// Null when the student was absent.
+  Grade? get grade => marks == null ? null : Grade.of(marks!, fullMarks);
 }
 
 enum PlanKind { daily, weekly, annual, practical }

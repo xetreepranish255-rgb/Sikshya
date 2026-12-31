@@ -617,6 +617,7 @@ class MockBackend implements Backend {
   Future<void> saveTest({
     String? id,
     required TaughtClass taughtClass,
+    required ExamKind exam,
     required String title,
     required int fullMarks,
     required DateTime heldOn,
@@ -629,6 +630,7 @@ class MockBackend implements Backend {
       id: id ?? '',
       teacherId: _require(AppRole.teacher).userId,
       taughtClass: taughtClass,
+      exam: exam,
       title: title.trim(),
       fullMarks: fullMarks,
       heldOn: heldOn,
@@ -644,9 +646,17 @@ class MockBackend implements Backend {
   }
 
   @override
-  Future<List<Child>> myChildren() async {
+  Future<List<Learner>> myChildren() async {
     await _wait();
     return _results.childrenOf(_require(AppRole.parent).userId);
+  }
+
+  @override
+  Future<List<Learner>> schoolStudents() async {
+    await _wait();
+    return _require(AppRole.schoolAdmin).schoolId == 'school-1'
+        ? ResultStore.everyStudent()
+        : const [];
   }
 
   @override
@@ -656,6 +666,7 @@ class MockBackend implements Backend {
     final allowed = switch (session?.role) {
       AppRole.student => session!.userId == studentId,
       AppRole.parent => _results.childrenOf(session!.userId).any((c) => c.id == studentId),
+      AppRole.schoolAdmin => session!.schoolId == 'school-1',
       _ => false,
     };
     if (!allowed) throw const BackendException(BackendError.notAllowed);

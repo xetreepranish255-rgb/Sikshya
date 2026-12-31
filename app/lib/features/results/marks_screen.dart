@@ -62,7 +62,8 @@ class _MarksFormState extends State<_MarksForm> {
   /// A draft may have gaps. Published marks may not.
   bool _publishing = false;
   bool _busy = false;
-  bool _failed = false;
+  BackendError? _error;
+  late ExamKind _exam = widget.test?.exam ?? ExamKind.firstTerminal;
   bool _incomplete = false;
 
   bool get _published => widget.test?.published ?? false;
@@ -115,7 +116,7 @@ class _MarksFormState extends State<_MarksForm> {
     final valid = _form.currentState!.validate();
     setState(() {
       _incomplete = !valid;
-      _failed = false;
+      _error = null;
     });
     if (!valid) return;
     final app = AppScope.read(context);
@@ -131,7 +132,8 @@ class _MarksFormState extends State<_MarksForm> {
       await app.backend.saveTest(
         id: widget.test?.id,
         taughtClass: _class,
-        title: _title.text,
+        exam: _exam,
+        title: _exam == ExamKind.classTest ? _title.text : '',
         fullMarks: _fullMarks!,
         heldOn: _heldOn,
         marks: {
@@ -145,11 +147,11 @@ class _MarksFormState extends State<_MarksForm> {
       );
       if (mounted) Navigator.of(context).pop();
       app.dataChanged();
-    } on BackendException {
+    } on BackendException catch (e) {
       if (!mounted) return;
       setState(() {
         _busy = false;
-        _failed = true;
+        _error = e.error;
       });
     }
   }
@@ -164,11 +166,11 @@ class _MarksFormState extends State<_MarksForm> {
       await app.backend.deleteTest(widget.test!.id);
       if (mounted) Navigator.of(context).pop();
       app.dataChanged();
-    } on BackendException {
+    } on BackendException catch (e) {
       if (!mounted) return;
       setState(() {
         _busy = false;
-        _failed = true;
+        _error = e.error;
       });
     }
   }
@@ -190,6 +192,14 @@ class _MarksFormState extends State<_MarksForm> {
             id: (c) => 'marks-class-${c.sectionId}',
             onPick: _pickClass,
           ),
+          SectionTitle(s.whichExam),
+          ChoiceWrap<ExamKind>(
+            options: widget.test == null ? ExamKind.values : [_exam],
+            selected: _exam,
+            label: s.exam,
+            id: (e) => 'exam-${e.name}',
+            onPick: (e) => setState(() => _exam = e),
+          ),
           SectionTitle(s.testDay),
           ChoiceWrap<DateTime>(
             options: _days,
@@ -199,7 +209,8 @@ class _MarksFormState extends State<_MarksForm> {
             onPick: (d) => setState(() => _heldOn = d),
           ),
           const SizedBox(height: 20),
-          AppField(
+          if (_exam == ExamKind.classTest)
+            AppField(
               key: const Key('test-title'),
               label: s.testTitle,
               controller: _title,
@@ -228,7 +239,11 @@ class _MarksFormState extends State<_MarksForm> {
               children: [
                 for (final st in students) _row(s, st),
                 const SizedBox(height: 8),
-                if (_failed) ...[ErrorText(s.noConnection), const SizedBox(height: 12)],
+                if (_error != null) ...[
+                  ErrorText(
+                      _error == BackendError.duplicateExam ? s.examExists : s.noConnection),
+                  const SizedBox(height: 12),
+                ],
                 if (_incomplete) ...[ErrorText(s.checkMarks), const SizedBox(height: 12)],
                 FilledButton(
                   key: const Key('publish-marks'),

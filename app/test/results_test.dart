@@ -15,11 +15,13 @@ void main() {
   Matcher refused(BackendError error) =>
       throwsA(isA<BackendException>().having((e) => e.error, 'error', error));
 
-  Future<void> save(Map<String, double?> marks, {String? id, bool publish = true}) async {
+  Future<void> save(Map<String, double?> marks,
+      {String? id, bool publish = true, ExamKind exam = ExamKind.classTest}) async {
     final class9a = (await backend.taughtClasses()).firstWhere((c) => c.sectionId == 's-9a');
     await backend.saveTest(
       id: id,
       taughtClass: class9a,
+      exam: exam,
       title: 'New test',
       fullMarks: 20,
       heldOn: DateTime.utc(2026, 12, 30),
@@ -51,7 +53,7 @@ void main() {
 
   test('a student sees only their own results', () async {
     await signIn(AppRole.student);
-    expect(await backend.results('student-0904'), hasLength(4));
+    expect(await backend.results('student-0904'), hasLength(5));
     await expectLater(backend.results('student-0815'), refused(BackendError.notAllowed));
     await expectLater(backend.myChildren(), refused(BackendError.notAllowed));
   });
@@ -81,6 +83,30 @@ void main() {
     await expectLater(save({...full, 'student-0802': 5}), refused(BackendError.notAllowed));
     await expectLater(save({'student-0904': 5}), refused(BackendError.notAllowed));
     await save({'student-0904': 5}, publish: false);
+  });
+
+  test('a class has each school exam once in a subject', () async {
+    await signIn(AppRole.teacher);
+    await expectLater(
+        save(full, exam: ExamKind.firstTerminal), refused(BackendError.duplicateExam));
+    await save(full, exam: ExamKind.secondTerminal);
+  });
+
+  test('the school office reaches every student of its own school only', () async {
+    await signIn(AppRole.schoolAdmin);
+    final students = await backend.schoolStudents();
+    expect(students, hasLength(12));
+    expect(await backend.results('student-0901'), isNotEmpty);
+    await signIn(AppRole.superAdmin);
+    await expectLater(backend.results('student-0901'), refused(BackendError.notAllowed));
+    final school =
+        await backend.approveSchool((await backend.pendingRegistrations()).single.id);
+    await backend.signIn(
+        schoolCode: school.schoolCode,
+        loginId: school.adminLoginId,
+        password: MockBackend.demoPassword);
+    expect(await backend.schoolStudents(), isEmpty);
+    await expectLater(backend.results('student-0901'), refused(BackendError.notAllowed));
   });
 
   test('a parent gets notices for everyone, not for teachers', () async {

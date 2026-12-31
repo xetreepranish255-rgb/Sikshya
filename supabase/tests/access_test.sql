@@ -235,6 +235,11 @@ select t.denied(format('update test_marks set marks = 51 where student_id = %L',
 select t.denied('update class_tests set full_marks = 30', 'full marks cannot drop below a given mark');
 select t.denied(format('insert into test_marks (school_id, test_id, student_id, marks) values (%L, %L, %L, 5)', :'a', t.u(801), t.u(15)), 'a student of another class cannot get a mark');
 select t.denied(format('insert into class_tests (school_id, teacher_id, section_id, subject_id, title, full_marks, held_on) values (%L, %L, %L, %L, ''x'', 50, ''2026-12-01'')', :'a', t.u(11), t.u(301), t.u(312)), 'teacher cannot make a test in another subject');
+select t.denied(format('insert into class_tests (school_id, teacher_id, section_id, subject_id, title, full_marks, held_on) values (%L, %L, %L, %L, '' '', 50, ''2026-12-01'')', :'a', t.u(11), t.u(301), t.u(311)), 'a class test needs a name');
+insert into class_tests (id, school_id, teacher_id, section_id, subject_id, exam, full_marks, held_on) values
+ (t.u(802), :'a', t.u(11), t.u(301), t.u(311), 'first_terminal', 50, '2026-12-01');
+select t.denied(format('insert into class_tests (school_id, teacher_id, section_id, subject_id, exam, full_marks, held_on) values (%L, %L, %L, %L, ''first_terminal'', 50, ''2026-12-01'')', :'a', t.u(11), t.u(301), t.u(311)), 'a class cannot have the same exam twice in a subject');
+delete from class_tests where id = t.u(802);
 select t.ok((select count(*) from profiles where id in (t.u(16), t.u(17))) = 0, 'teacher cannot browse parents');
 select t.login(12);
 select t.ok((select count(*) from class_tests) + (select count(*) from test_marks) = 0, 'another teacher cannot see the marks');

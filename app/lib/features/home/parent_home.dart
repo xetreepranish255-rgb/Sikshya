@@ -42,7 +42,7 @@ class _ParentHomeState extends State<ParentHome> {
               SectionTitle(s.notices),
               const LatestNotice(),
               SectionTitle(s.myChildren),
-              AsyncView<List<Child>>(
+              AsyncView<List<Learner>>(
                 load: app.backend.myChildren,
                 builder: (context, children) {
                   if (children.isEmpty) return Notice(s.noChildren);
@@ -51,7 +51,7 @@ class _ParentHomeState extends State<ParentHome> {
                   return Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      ChoiceWrap<Child>(
+                      ChoiceWrap<Learner>(
                         options: children,
                         selected: child,
                         label: (c) => '${s.ne ? c.nameNe : c.name}, '
@@ -60,7 +60,7 @@ class _ParentHomeState extends State<ParentHome> {
                         onPick: (c) => setState(() => _childId = c.id),
                       ),
                       SectionTitle(s.resultsFor(s.ne ? child.nameNe : child.name)),
-                      ResultsList(studentId: child.id),
+                      ResultsList(studentId: child.id, name: child.name, nameNe: child.nameNe),
                       const SizedBox(height: 4),
                       Notice(s.askTeacherAboutMarks),
                     ],

@@ -183,6 +183,9 @@ attempts are limited on the server.
   questions. They are not saved, so there is no table for them yet.
 - Notices (`notices`) are written by the school administrator for everyone, teachers or students of that school. The
   database hides each one from people it is not for. They cannot be edited, only deleted. Phone alerts come with push.
+- Grades (`app/lib/data/grading.dart`) follow the Letter Grading Directive 2078. GPA is weighted by credit hours, which
+  are the official teaching hours divided by 32. There is no GPA while a subject is missing, absent or NG. Theory and
+  internal marks are not kept apart yet, so a marksheet is for school exams only and says so.
 - Textbooks (`app/lib/data/textbooks.dart`) are links to the Curriculum Development Centre's own files, never copies.
   When a new edition comes out, open the new file, check its class, subject and page count, then change the link.
 

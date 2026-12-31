@@ -7,6 +7,7 @@ import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import '../notices/new_notice_screen.dart';
 import '../notices/notices_screen.dart';
+import '../results/school_results_screen.dart';
 import 'home_header.dart';
 
 class SchoolAdminHome extends StatelessWidget {
@@ -45,6 +46,15 @@ class SchoolAdminHome extends StatelessWidget {
                   onPressed: () => Navigator.of(context).push(
                       MaterialPageRoute<void>(builder: (_) => const NewNoticeScreen())),
                   child: Text(s.writeNotice),
+                ),
+                const SizedBox(height: 8),
+                InfoRow(
+                  key: const Key('open-marksheets'),
+                  title: s.marksheets,
+                  detail: s.marksheetsDetail,
+                  trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
+                  onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(builder: (_) => const SchoolResultsScreen())),
                 ),
                 SectionTitle(s.school),
                 InfoRow(title: s.students, trailing: _count(s, data.students)),

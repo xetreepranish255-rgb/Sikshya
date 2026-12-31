@@ -46,7 +46,11 @@ class StudentHome extends StatelessWidget {
                   detail: s.myResultsDetail,
                   trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
                   onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
-                      builder: (_) => MyResultsScreen(studentId: session.userId))),
+                      builder: (_) => ResultsScreen(
+                          title: s.myResults,
+                          studentId: session.userId,
+                          name: session.name,
+                          nameNe: session.nameNe))),
                 ),
                 SectionTitle(s.homework),
                 if (data.homework.isEmpty) Notice(s.noHomework),
