@@ -45,8 +45,11 @@ flowchart LR
 | Dates of birth, consent | None | Manage | None | Own consent |
 | Curriculum, national calendar | Manage with a source | Read | Read | Read |
 
-The super administrator deliberately cannot read children's work. The parent portal later adds a
-`guardian` role and a guardian-to-student link; no existing table needs to change.
+The super administrator deliberately cannot read children's work. 
+
+A parent has the `parent` role and sees only children the school office linked to them (`guardians`), their class,
+their published test marks and notices for everyone. Marks (`class_tests`, `test_marks`) belong to the teacher of
+the class and subject. A draft is hidden from families, and published marks can be corrected but not hidden again.
 
 ## 3. Database
 
@@ -194,4 +197,4 @@ attempts are limited on the server.
 | 5 | Supabase, offline outbox, real AI, push | Same tests pass against a real project |
 | 6 | Pilot in one school | Consent collected, legal review complete |
 
-Later: class setup screens, timetable editor, quizzes, progress reports, video library, parent portal.
+Later: class setup screens, timetable editor, quizzes, progress reports, video library.

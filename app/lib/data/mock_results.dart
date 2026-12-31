@@ -1,0 +1,115 @@
+import 'backend.dart';
+import 'mock_homework.dart';
+import 'models.dart';
+
+/// Tests and marks for the prototype, with the same rules as the database:
+/// a teacher reaches only their own tests, and families only published marks.
+class ResultStore {
+  ResultStore({required DateTime today, required List<TaughtClass> science}) {
+    TaughtClass inClass9(String subject, String subjectNe) => TaughtClass(
+        sectionId: 's-9a', grade: 9, section: 'A', subject: subject, subjectNe: subjectNe);
+    TaughtClass scienceIn(String section) => science.firstWhere((c) => c.sectionId == section);
+    void add(String teacher, TaughtClass c, String title, int full, int daysAgo,
+        List<double?> marks, {bool published = true}) {
+      final students = studentsIn(c.sectionId);
+      _tests.add(ClassTest(
+        id: 'test-${_tests.length + 1}',
+        teacherId: teacher,
+        taughtClass: c,
+        title: title,
+        fullMarks: full,
+        heldOn: today.subtract(Duration(days: daysAgo)),
+        published: published,
+        marks: {for (final (i, m) in marks.indexed) students[i].id: m},
+      ));
+    }
+
+    const terminal = 'पहिलो त्रैमासिक / First terminal';
+    add('teacher-14', scienceIn('s-9a'), terminal, 50, 40, [38, 44, 29, 41, 33.5]);
+    add('teacher-07', inClass9('Mathematics', 'गणित'), terminal, 50, 39, [31, 46, 22, 35, 40]);
+    add('teacher-09', inClass9('English', 'अंग्रेजी'), terminal, 50, 38, [42, 39, 27, 36, null]);
+    add('teacher-11', inClass9('Nepali', 'नेपाली'), terminal, 50, 37, [40, 43, 35, 38, 32]);
+    add('teacher-14', scienceIn('s-8a'), terminal, 50, 40, [36, 28, 45]);
+    add('teacher-14', scienceIn('s-8a'), 'एकाइ परीक्षा / Unit test', 20, 9, [15, null, 18.5]);
+    // Not finished, so no family may see it.
+    add('teacher-14', scienceIn('s-9a'), 'एकाइ ७ परीक्षा / Unit 7 test', 20, 2, [16, 18],
+        published: false);
+  }
+
+  /// Which children each parent account may see. A real school sets this after
+  /// checking who the guardian is.
+  static const _children = {
+    'parent-0904': ['student-0904', 'student-0815'],
+  };
+
+  final List<ClassTest> _tests = [];
+  int _nextId = 1;
+
+  static List<ClassStudent> studentsIn(String sectionId) => [
+        for (final s in mockStudents)
+          if (s.sectionId == sectionId) ClassStudent(id: s.id, name: s.name, nameNe: s.nameNe),
+      ];
+
+  // ---------- Teacher ----------
+
+  List<ClassTest> forTeacher(String teacherId) =>
+      _tests.where((t) => t.teacherId == teacherId).toList()
+        ..sort((a, b) => b.heldOn.compareTo(a.heldOn));
+
+  int _own(String id, String teacherId) {
+    final index = _tests.indexWhere((t) => t.id == id && t.teacherId == teacherId);
+    if (index < 0) throw const BackendException(BackendError.notFound);
+    return index;
+  }
+
+  void save(ClassTest test) {
+    final students = studentsIn(test.taughtClass.sectionId).map((s) => s.id).toSet();
+    final valid = test.title.trim().isNotEmpty &&
+        test.fullMarks > 0 &&
+        test.fullMarks <= ClassTest.highestFullMarks &&
+        students.containsAll(test.marks.keys) &&
+        test.marks.values.every((m) => m == null || (m >= 0 && m <= test.fullMarks)) &&
+        (!test.published || test.marks.length == students.length);
+    if (!valid) throw const BackendException(BackendError.notAllowed);
+    if (test.id.isEmpty) {
+      _tests.add(test.withId('new-test-${_nextId++}'));
+    } else {
+      _tests[_own(test.id, test.teacherId)] = test;
+    }
+  }
+
+  void delete(String id, String teacherId) => _tests.removeAt(_own(id, teacherId));
+
+  // ---------- Students and parents ----------
+
+  List<Child> childrenOf(String parentId) => [
+        for (final id in _children[parentId] ?? const <String>[])
+          for (final s in mockStudents)
+            if (s.id == id) _child(s),
+      ];
+
+  static Child _child(MockStudent s) {
+    // 's-9a' is grade 9, section A.
+    final name = s.sectionId.substring(2);
+    return Child(
+      id: s.id,
+      name: s.name,
+      nameNe: s.nameNe,
+      grade: int.parse(name.substring(0, name.length - 1)),
+      section: name.substring(name.length - 1).toUpperCase(),
+    );
+  }
+
+  List<TestResult> resultsOf(String studentId) => [
+        for (final t in _tests)
+          if (t.published && t.marks.containsKey(studentId))
+            TestResult(
+              title: t.title,
+              subject: t.taughtClass.subject,
+              subjectNe: t.taughtClass.subjectNe,
+              heldOn: t.heldOn,
+              fullMarks: t.fullMarks,
+              marks: t.marks[studentId],
+            ),
+      ]..sort((a, b) => b.heldOn.compareTo(a.heldOn));
+}

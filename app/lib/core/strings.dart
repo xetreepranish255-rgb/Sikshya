@@ -88,6 +88,7 @@ class S {
         AppRole.schoolAdmin => _t('विद्यालय प्रशासक', 'School administrator'),
         AppRole.teacher => _t('शिक्षक', 'Teacher'),
         AppRole.student => _t('विद्यार्थी', 'Student'),
+        AppRole.parent => _t('अभिभावक', 'Parent'),
       };
 
   // Teacher and student
@@ -224,6 +225,46 @@ class S {
   String tooLong(int m) =>
       _t('${n(m)} अक्षरभन्दा छोटो बनाउनुहोस्।', 'Please keep this under $m characters.');
 
+  // Tests and results
+  String get noTaughtClass => _t('तपाईंलाई अहिले कुनै कक्षा दिइएको छैन।',
+      'You have not been given a class yet.');
+  String get testMarks => _t('परीक्षाको अङ्क', 'Test marks');
+  String get enterMarks => _t('अङ्क राख्नुहोस्', 'Enter marks');
+  String get changeMarks => _t('अङ्क सच्याउनुहोस्', 'Change marks');
+  String get testDay => _t('परीक्षा कहिले भयो?', 'When was the test?');
+  String get testTitle => _t('परीक्षाको नाम', 'Name of the test');
+  String get marksGot => _t('प्राप्ताङ्क', 'Marks');
+  String get absent => _t('अनुपस्थित', 'Absent');
+  String numberBetween(int low, int high) =>
+      _t('${n(low)} देखि ${n(high)} सम्मको अङ्क लेख्नुहोस्', 'Write a number from $low to $high');
+  String get checkMarks => _t('माथि रातो देखिएको ठाउँ मिलाउनुहोस्।',
+      'Please check the places shown in red above.');
+  String get publish => _t('देखाउनुहोस्', 'Publish');
+  String get publishMarks => _t('अभिभावक र विद्यार्थीलाई देखाउनुहोस्', 'Show to parents and students');
+  String get publishQuestion => _t(
+      'यी अङ्क देखाउने? हरेक विद्यार्थी र अभिभावकले आफ्नो मात्र नतिजा देख्नेछन्।',
+      'Show these marks? Each student and parent will see only their own result.');
+  String get published => _t('देखाइएको', 'Published');
+  String get notPublished => _t('मस्यौदा', 'Draft');
+  String get deleteTestQuestion => _t('यो परीक्षा र यसका सबै अङ्क हटाउने?',
+      'Delete this test and all its marks?');
+  String get marksNote => _t(
+      'एक अभिभावकले अर्को विद्यार्थीको अङ्क देख्दैनन्। मस्यौदा तपाईंले मात्र देख्नुहुन्छ।',
+      'Parents never see the marks of other students. Only you can see a draft.');
+  String marksOf(double marks, int full) => '${n(markText(marks))} / ${n(full)}';
+  String percent(int p) => '${n(p)}%';
+  String get myResults => _t('मेरो नतिजा', 'My results');
+  String get myResultsDetail => _t('शिक्षकले राखेका परीक्षाका अङ्क', 'Test marks from your teachers');
+  String get noResults => _t('अहिले कुनै नतिजा छैन।', 'No results yet.');
+  String get myChildren => _t('मेरा बालबालिका', 'My children');
+  String get noChildren => _t(
+      'तपाईंको खातामा बालबालिका जोडिएका छैनन्। विद्यालयलाई सम्पर्क गर्नुहोस्।',
+      'No child is linked to your account yet. Please contact the school.');
+  String resultsFor(String name) => _t('$name को नतिजा', 'Results of $name');
+  String get askTeacherAboutMarks => _t(
+      'अङ्कबारे प्रश्न भए विद्यालयमा विषय शिक्षकसँग कुरा गर्नुहोस्।',
+      'If you have a question about a mark, please talk to the subject teacher at school.');
+
   // Textbooks
   String get textbooks => _t('पाठ्यपुस्तक', 'Textbooks');
   String get textbooksDetail => _t('कक्षा ८, ९ र १० का सरकारी किताब', 'Official books for Classes 8, 9 and 10');
@@ -242,7 +283,6 @@ class S {
   String get messages => _t('सन्देश', 'Messages');
   String get calendar => _t('पात्रो', 'Calendar');
   String get reports => _t('प्रतिवेदन', 'Reports');
-  String get parent => _t('अभिभावक', 'Parent');
   String get soon => _t('छिट्टै', 'Soon');
   String comingSoon(String what) =>
       _t('$what पछि थपिनेछ।', '$what will be added later.');

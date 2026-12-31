@@ -9,6 +9,7 @@ import '../homework/student_homework_tab.dart';
 import '../questions/questions_tab.dart';
 import 'calendar_tab.dart';
 import 'classes_tab.dart';
+import 'parent_home.dart';
 import 'reports_tab.dart';
 import 'school_admin_home.dart';
 import 'student_home.dart';
@@ -77,6 +78,7 @@ class _RoleHomeState extends State<RoleHome> {
           messages,
           calendar,
         ],
+      AppRole.parent => [home(ParentHome(session: session)), calendar],
       AppRole.superAdmin => [home(const SuperAdminHome()), calendar],
     };
   }

@@ -215,6 +215,55 @@ select t.login(10);
 delete from notices where title = 'Staff';
 select t.ok((select count(*) from notices) = 2, 'head deletes a notice');
 
+-- Parents and results: 16 is the parent of student 13, 17 of student 14, 24 is a parent in school B
+reset role;
+insert into auth.users select t.u(n), jsonb_build_object('full_name', 'Parent ' || n) from unnest(array[16,17,24]) n;
+insert into memberships (school_id, user_id, role, login_id) values
+ (:'a', t.u(16), 'parent', 'P-1'), (:'a', t.u(17), 'parent', 'P-2'), (:'b', t.u(24), 'parent', 'P-1');
+set role authenticated;
+select t.login(10);
+insert into guardians (school_id, parent_id, student_id) values (:'a', t.u(16), t.u(13)), (:'a', t.u(17), t.u(14));
+select t.denied(format('insert into guardians (school_id, parent_id, student_id) values (%L, %L, %L)', :'a', t.u(24), t.u(13)), 'a parent of another school cannot be linked');
+select t.denied(format('insert into guardians (school_id, parent_id, student_id) values (%L, %L, %L)', :'a', t.u(11), t.u(13)), 'a teacher account cannot be linked as a parent');
+select t.login(16);
+select t.denied(format('insert into guardians (school_id, parent_id, student_id) values (%L, %L, %L)', :'a', t.u(16), t.u(14)), 'a parent cannot link themselves to a child');
+select t.login(11);
+insert into class_tests (id, school_id, teacher_id, section_id, subject_id, title, full_marks, held_on) values
+ (t.u(801), :'a', t.u(11), t.u(301), t.u(311), 'Terminal', 50, '2026-12-01');
+insert into test_marks (school_id, test_id, student_id, marks) values (:'a', t.u(801), t.u(13), 38.5), (:'a', t.u(801), t.u(14), null);
+select t.denied(format('update test_marks set marks = 51 where student_id = %L', t.u(13)), 'a mark above full marks is refused');
+select t.denied('update class_tests set full_marks = 30', 'full marks cannot drop below a given mark');
+select t.denied(format('insert into test_marks (school_id, test_id, student_id, marks) values (%L, %L, %L, 5)', :'a', t.u(801), t.u(15)), 'a student of another class cannot get a mark');
+select t.denied(format('insert into class_tests (school_id, teacher_id, section_id, subject_id, title, full_marks, held_on) values (%L, %L, %L, %L, ''x'', 50, ''2026-12-01'')', :'a', t.u(11), t.u(301), t.u(312)), 'teacher cannot make a test in another subject');
+select t.ok((select count(*) from profiles where id in (t.u(16), t.u(17))) = 0, 'teacher cannot browse parents');
+select t.login(12);
+select t.ok((select count(*) from class_tests) + (select count(*) from test_marks) = 0, 'another teacher cannot see the marks');
+select t.login(16);
+select t.ok((select count(*) from class_tests) + (select count(*) from test_marks) = 0, 'parent cannot see a draft');
+select t.login(13);
+select t.ok((select count(*) from class_tests) + (select count(*) from test_marks) = 0, 'student cannot see a draft');
+select t.login(11);
+update class_tests set published = true where id = t.u(801);
+select t.denied('update class_tests set published = false', 'published marks cannot be hidden again');
+select t.login(16);
+select t.ok((select array_agg(marks) from test_marks) = '{38.5}' and (select count(*) from class_tests) = 1, 'parent sees only their own child''s mark');
+select t.ok((select array_agg(id) from profiles where id <> t.u(16)) = array[t.u(13)], 'parent sees only their own child''s name');
+select t.ok((select count(*) from enrollments) = 1 and (select count(*) from guardians) = 1, 'parent sees only their own child''s class');
+select t.ok((select array_agg(title) from notices) = '{All}', 'parent sees notices for everyone only');
+select t.ok((select count(*) from homework) + (select count(*) from submissions) + (select count(*) from questions) + (select count(*) from ready_notes) + (select count(*) from student_records) = 0, 'parent sees no homework, questions, teacher notes or records');
+select t.denied('update test_marks set marks = 50', 'parent cannot change a mark');
+select t.login(17);
+select t.ok((select count(*) from test_marks) = 1 and (select marks is null from test_marks), 'the other parent sees only absent for their child');
+select t.login(13);
+select t.ok((select array_agg(marks) from test_marks) = '{38.5}', 'student sees only their own mark');
+select t.denied('update test_marks set marks = 50', 'student cannot change a mark');
+select t.login(24);
+select t.ok((select count(*) from test_marks) + (select count(*) from class_tests) + (select count(*) from guardians) = 0, 'parent of another school sees nothing');
+select t.login(10);
+delete from guardians where parent_id = t.u(17);
+select t.login(17);
+select t.ok((select count(*) from test_marks) + (select count(*) from class_tests) = 0, 'an unlinked parent loses access at once');
+
 -- Teacher leaves the class: history stays, access ends
 select t.login(10);
 select t.denied(format('delete from teaching_assignments where teacher_id = %L', t.u(11)), 'assignment with past questions cannot be deleted');
@@ -231,6 +280,8 @@ update schools set status = 'suspended' where id = :'a';
 set role authenticated;
 select t.login(13);
 select t.ok((select count(*) from homework) + (select count(*) from submissions) + (select count(*) from questions) + (select count(*) from notices) = 0, 'suspended school loses access');
+select t.login(16);
+select t.ok((select count(*) from test_marks) + (select count(*) from class_tests) + (select count(*) from guardians) = 0, 'parent of a suspended school loses access');
 
 -- Signed out
 reset role; set role anon;

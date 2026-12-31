@@ -7,6 +7,7 @@ import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import '../homework/student_homework_tab.dart';
 import '../notices/notices_screen.dart';
+import '../results/results_list.dart';
 import '../textbooks/textbooks_screen.dart';
 import 'home_header.dart';
 import 'period_list.dart';
@@ -39,6 +40,14 @@ class StudentHome extends StatelessWidget {
               children: [
                 SectionTitle(s.notices),
                 const LatestNotice(),
+                InfoRow(
+                  key: const Key('my-results'),
+                  title: s.myResults,
+                  detail: s.myResultsDetail,
+                  trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
+                  onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                      builder: (_) => MyResultsScreen(studentId: session.userId))),
+                ),
                 SectionTitle(s.homework),
                 if (data.homework.isEmpty) Notice(s.noHomework),
                 for (final h in data.homework) StudentHomeworkRow(h),

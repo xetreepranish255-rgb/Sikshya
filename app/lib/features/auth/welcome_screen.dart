@@ -160,6 +160,7 @@ class _ExploreSheet extends StatelessWidget {
   static const icons = {
     AppRole.teacher: Icons.person_outline,
     AppRole.student: Icons.backpack_outlined,
+    AppRole.parent: Icons.people_outline,
     AppRole.schoolAdmin: Icons.account_balance_outlined,
     AppRole.superAdmin: Icons.verified_user_outlined,
   };

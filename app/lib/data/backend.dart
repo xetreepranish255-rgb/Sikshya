@@ -72,6 +72,29 @@ abstract interface class Backend {
   });
   Future<void> deleteNote(String id);
 
+  // Tests and marks, for the teacher of the class.
+  Future<List<ClassStudent>> studentsIn(String sectionId);
+  Future<List<ClassTest>> classTests();
+
+  /// Adds a test, or changes the one with [id]. A published test needs a mark or
+  /// "absent" (null) for every student, and cannot be hidden again.
+  Future<void> saveTest({
+    String? id,
+    required TaughtClass taughtClass,
+    required String title,
+    required int fullMarks,
+    required DateTime heldOn,
+    required Map<String, double?> marks,
+    required bool publish,
+  });
+  Future<void> deleteTest(String id);
+
+  /// The children the school has linked to the signed-in parent.
+  Future<List<Child>> myChildren();
+
+  /// Published results of one student: the student themselves or their parent.
+  Future<List<TestResult>> results(String studentId);
+
   // Homework, for the teacher who set it.
   Future<List<HomeworkProgress>> homeworkList();
   Future<HomeworkProgress> homeworkProgress(String id);

@@ -7,8 +7,9 @@ import '../../data/models.dart';
 import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
 import '../homework/homework_detail_screen.dart';
+import '../results/marks_screen.dart';
 
-/// How many students handed in each homework.
+/// Test marks, and how many students handed in each homework.
 class ReportsTab extends StatelessWidget {
   const ReportsTab({super.key});
 
@@ -21,6 +22,39 @@ class ReportsTab extends StatelessWidget {
       padding: EdgeInsets.zero,
       children: [
         PageHero(greeting: s.reports),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 0),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              SectionTitle(s.testMarks),
+              FilledButton(
+                key: const Key('enter-marks'),
+                onPressed: () => _open(context, const MarksScreen()),
+                child: Text(s.enterMarks),
+              ),
+              AsyncView<List<ClassTest>>(
+                key: ValueKey('tests ${app.dataVersion}'),
+                load: app.backend.classTests,
+                builder: (context, tests) => Column(
+                  children: [
+                    for (final t in tests)
+                      InfoRow(
+                        key: Key('open-${t.id}'),
+                        title: t.title,
+                        detail: '${s.className(t.taughtClass.grade, t.taughtClass.section)}, '
+                            '${s.ne ? t.taughtClass.subjectNe : t.taughtClass.subject}, '
+                            '${s.shortDate(t.heldOn)}',
+                        trailing: Tag(t.published ? s.published : s.notPublished,
+                            color: t.published ? AppColors.tint : AppColors.marigold),
+                        onTap: () => _open(context, MarksScreen(test: t)),
+                      ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
           child: AsyncView<List<HomeworkProgress>>(
@@ -39,6 +73,9 @@ class ReportsTab extends StatelessWidget {
       ],
     );
   }
+
+  void _open(BuildContext context, Widget screen) =>
+      Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen));
 
   Widget _card(BuildContext context, S s, HomeworkProgress p) {
     final h = p.homework;

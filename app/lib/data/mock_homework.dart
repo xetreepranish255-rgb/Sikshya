@@ -1,8 +1,8 @@
 import 'backend.dart';
 import 'models.dart';
 
-class _Student {
-  const _Student(this.id, this.name, this.nameNe, this.sectionId);
+class MockStudent {
+  const MockStudent(this.id, this.name, this.nameNe, this.sectionId);
 
   final String id;
   final String name;
@@ -11,18 +11,19 @@ class _Student {
 }
 
 /// Invented students. The first one is the demo student account.
-const _students = [
-  _Student('student-0904', 'Aarav Rai', 'आरव राई', 's-9a'),
-  _Student('student-0901', 'Anisha Limbu', 'अनिशा लिम्बू', 's-9a'),
-  _Student('student-0912', 'Bikash Rajbanshi', 'विकास राजवंशी', 's-9a'),
-  _Student('student-0915', 'Puja Karki', 'पूजा कार्की', 's-9a'),
-  _Student('student-0921', 'Sabin Tamang', 'सविन तामाङ', 's-9a'),
-  _Student('student-0951', 'Vivek Thapa', 'विवेक थापा', 's-9b'),
-  _Student('student-0957', 'Rojina Shrestha', 'रोजिना श्रेष्ठ', 's-9b'),
-  _Student('student-1003', 'Manisha Poudel', 'मनिषा पौडेल', 's-10b'),
-  _Student('student-1010', 'Suresh Meche', 'सुरेश मेचे', 's-10b'),
-  _Student('student-0802', 'Sunita Chaudhary', 'सुनिता चौधरी', 's-8a'),
-  _Student('student-0809', 'Kiran Gurung', 'किरण गुरुङ', 's-8a'),
+const mockStudents = [
+  MockStudent('student-0904', 'Aarav Rai', 'आरव राई', 's-9a'),
+  MockStudent('student-0901', 'Anisha Limbu', 'अनिशा लिम्बू', 's-9a'),
+  MockStudent('student-0912', 'Bikash Rajbanshi', 'विकास राजवंशी', 's-9a'),
+  MockStudent('student-0915', 'Puja Karki', 'पूजा कार्की', 's-9a'),
+  MockStudent('student-0921', 'Sabin Tamang', 'सविन तामाङ', 's-9a'),
+  MockStudent('student-0951', 'Vivek Thapa', 'विवेक थापा', 's-9b'),
+  MockStudent('student-0957', 'Rojina Shrestha', 'रोजिना श्रेष्ठ', 's-9b'),
+  MockStudent('student-1003', 'Manisha Poudel', 'मनिषा पौडेल', 's-10b'),
+  MockStudent('student-1010', 'Suresh Meche', 'सुरेश मेचे', 's-10b'),
+  MockStudent('student-0802', 'Sunita Chaudhary', 'सुनिता चौधरी', 's-8a'),
+  MockStudent('student-0809', 'Kiran Gurung', 'किरण गुरुङ', 's-8a'),
+  MockStudent('student-0815', 'Asmita Rai', 'अस्मिता राई', 's-8a'),
 ];
 
 /// Holds homework and answers for the prototype, with the same rules as the
@@ -108,9 +109,9 @@ class HomeworkStore {
   final List<Homework> _homework = [];
   final List<Submission> _submissions = [];
 
-  static _Student _student(String id) => _students.firstWhere((s) => s.id == id);
+  static MockStudent _student(String id) => mockStudents.firstWhere((s) => s.id == id);
 
-  static Submission _submission(String homeworkId, _Student student, String answer,
+  static Submission _submission(String homeworkId, MockStudent student, String answer,
           {DateTime? submittedOn,
           ReviewResult? result,
           String feedback = '',
@@ -156,7 +157,7 @@ class HomeworkStore {
       homework: homework,
       submissions: submitted,
       missing: [
-        for (final s in _students)
+        for (final s in mockStudents)
           if (s.sectionId == homework.taughtClass.sectionId && !done.contains(s.id))
             (s.name, s.nameNe),
       ],

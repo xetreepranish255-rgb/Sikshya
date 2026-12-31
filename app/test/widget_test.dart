@@ -271,7 +271,7 @@ void main() {
     await tap(tester, 'role-student');
     expect(find.byKey(const Key('homework-inertia')), findsOneWidget);
     await tap(tester, 'role-parent');
-    expect(find.textContaining('पछि थपिनेछ'), findsOneWidget);
+    expect(find.text('मेरा बालबालिका'), findsOneWidget);
     await tap(tester, 'role-schoolAdmin');
     expect(find.text('४१२'), findsOneWidget);
   });
@@ -403,6 +403,56 @@ void main() {
     await tap(tester, 'tile-notices');
     expect(find.text('शिक्षक बैठक'), findsOneWidget);
     expect(find.byKey(const Key('write-notice')), findsNothing);
+  });
+
+  testWidgets('a parent sees the results of each child', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-parent');
+    expect(find.text('३८ / ५०'), findsOneWidget);
+    expect(find.text('७६%'), findsOneWidget);
+    expect(find.textContaining('Unit 7 test'), findsNothing);
+    await tap(tester, 'child-student-0815');
+    expect(find.text('१८.५ / २०'), findsOneWidget);
+    expect(find.text('३८ / ५०'), findsNothing);
+  });
+
+  testWidgets('teacher finishes a draft and the family sees it', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-progress');
+    await tap(tester, 'open-test-7');
+    await tap(tester, 'publish-marks');
+    // Three students have no mark yet.
+    expect(find.text('यो विवरण चाहिन्छ'), findsNWidgets(3));
+    await type(tester, 'mark-student-0912', '२५');
+    await type(tester, 'mark-student-0915', '१४.५');
+    await tap(tester, 'absent-student-0921');
+    await tap(tester, 'publish-marks');
+    expect(find.textContaining('सम्मको अङ्क'), findsOneWidget);
+    await type(tester, 'mark-student-0912', '१२');
+    await tap(tester, 'publish-marks');
+    await tap(tester, 'dialog-yes');
+    expect(find.text('मस्यौदा'), findsNothing);
+
+    await tap(tester, 'nav-home');
+    await tap(tester, 'role-parent');
+    expect(find.text('१६ / २०'), findsOneWidget);
+    await tap(tester, 'role-student');
+    await tap(tester, 'my-results');
+    expect(find.text('१६ / २०'), findsOneWidget);
+  });
+
+  testWidgets('teacher enters marks for a new test', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-progress');
+    await tap(tester, 'enter-marks');
+    await tap(tester, 'marks-class-s-10b');
+    await type(tester, 'test-title', 'कक्षा परीक्षा');
+    await type(tester, 'mark-student-1003', '30');
+    await tap(tester, 'save-marks');
+    expect(find.text('कक्षा परीक्षा'), findsOneWidget);
+    expect(find.text('मस्यौदा'), findsNWidgets(2));
   });
 
   testWidgets('teacher makes a test paper, changes a question and copies it', (tester) async {

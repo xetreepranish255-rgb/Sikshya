@@ -1,4 +1,4 @@
-enum AppRole { superAdmin, schoolAdmin, teacher, student }
+enum AppRole { superAdmin, schoolAdmin, teacher, student, parent }
 
 enum SchoolKind { community, private }
 
@@ -227,6 +227,98 @@ class SchoolNotice {
   final String title;
   final String text;
   final DateTime postedOn;
+}
+
+/// A student as their teacher sees them.
+class ClassStudent {
+  const ClassStudent({required this.id, required this.name, required this.nameNe});
+
+  final String id;
+  final String name;
+  final String nameNe;
+}
+
+/// A child linked to the signed-in parent by the school.
+class Child {
+  const Child({
+    required this.id,
+    required this.name,
+    required this.nameNe,
+    required this.grade,
+    required this.section,
+  });
+
+  final String id;
+  final String name;
+  final String nameNe;
+  final int grade;
+  final String section;
+}
+
+/// One test taken by one class in one subject. For its teacher only.
+class ClassTest {
+  const ClassTest({
+    required this.id,
+    required this.teacherId,
+    required this.taughtClass,
+    required this.title,
+    required this.fullMarks,
+    required this.heldOn,
+    required this.published,
+    required this.marks,
+  });
+
+  static const longestTitle = 120;
+  static const highestFullMarks = 100;
+
+  final String id;
+  final String teacherId;
+  final TaughtClass taughtClass;
+  final String title;
+  final int fullMarks;
+  final DateTime heldOn;
+
+  /// Students and parents see marks only after the teacher publishes them.
+  final bool published;
+
+  /// By student id. Null means absent; a missing student has no mark yet.
+  final Map<String, double?> marks;
+
+  ClassTest withId(String id) => ClassTest(
+        id: id,
+        teacherId: teacherId,
+        taughtClass: taughtClass,
+        title: title,
+        fullMarks: fullMarks,
+        heldOn: heldOn,
+        published: published,
+        marks: marks,
+      );
+}
+
+/// A mark without a needless ".0".
+String markText(double mark) =>
+    mark == mark.roundToDouble() ? '${mark.toInt()}' : '$mark';
+
+/// One published test result of one student.
+class TestResult {
+  const TestResult({
+    required this.title,
+    required this.subject,
+    required this.subjectNe,
+    required this.heldOn,
+    required this.fullMarks,
+    required this.marks,
+  });
+
+  final String title;
+  final String subject;
+  final String subjectNe;
+  final DateTime heldOn;
+  final int fullMarks;
+
+  /// Null when the student was absent.
+  final double? marks;
 }
 
 enum PlanKind { daily, weekly, annual, practical }

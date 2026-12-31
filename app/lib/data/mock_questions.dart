@@ -71,7 +71,7 @@ class QuestionStore {
         AppRole.teacher => q.teacher.teacherId == who.userId,
         // All sample conversations belong to the sample school.
         AppRole.schoolAdmin => who.schoolId == 'school-1',
-        AppRole.superAdmin => false,
+        AppRole.superAdmin || AppRole.parent => false,
       };
 
   Question _with(Question q, {List<QuestionMessage>? messages, String? report}) =>

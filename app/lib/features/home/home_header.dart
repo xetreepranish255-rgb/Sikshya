@@ -64,8 +64,7 @@ class _RoleRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final s = S.of(context);
-    Widget button(IconData icon, String ne, String en, AppRole? role) {
+    Widget button(IconData icon, String ne, String en, AppRole role) {
       final on = role == current;
       final color = on ? Colors.white : AppColors.muted;
       return Expanded(
@@ -80,15 +79,11 @@ class _RoleRow extends StatelessWidget {
               shadowColor: const Color(0x55104060),
               borderRadius: BorderRadius.circular(14),
               child: InkWell(
-                key: Key('role-${role?.name ?? 'parent'}'),
+                key: Key('role-${role.name}'),
                 borderRadius: BorderRadius.circular(14),
                 onTap: on
                     ? null
                     : () {
-                        if (role == null) {
-                          showSoon(context, s.parent);
-                          return;
-                        }
                         final (code, id) = MockBackend.demoLogins[role]!;
                         AppScope.read(context).explore(code, id, MockBackend.demoPassword);
                       },
@@ -114,7 +109,7 @@ class _RoleRow extends StatelessWidget {
         button(Icons.person_outline, 'शिक्षक', 'Teacher', AppRole.teacher),
         button(Icons.backpack_outlined, 'विद्यार्थी', 'Student', AppRole.student),
         button(Icons.account_balance_outlined, 'विद्यालय', 'School', AppRole.schoolAdmin),
-        button(Icons.people_outline, 'अभिभावक', 'Parent', null),
+        button(Icons.people_outline, 'अभिभावक', 'Parent', AppRole.parent),
       ],
     );
   }
