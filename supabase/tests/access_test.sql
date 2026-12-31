@@ -175,7 +175,7 @@ select t.denied('update curriculum_units set teaching_hours = 1 returning 1', 's
 select id as unit from curriculum_units where grade = 9 and subject_name_en = 'Science' and unit_no = 7 \gset
 select t.login(11);
 select t.ok((select count(*) = 216 from ready_notes), 'teacher reads the notes of all 216 units');
-select t.ok((select count(*) = 112 from ready_notes where jsonb_array_length(exam) > 0), 'exam practice is loaded for 112 units');
+select t.ok((select count(*) = 216 from ready_notes where jsonb_array_length(exam) > 0), 'exam practice is loaded for all 216 units');
 insert into teaching_notes (id, school_id, teacher_id, curriculum_unit_id, question, body)
 values (t.u(700), :'a', t.u(11), :'unit', 'What is inertia?', 'My answer');
 update teaching_notes set body = 'Better answer' where id = t.u(700);

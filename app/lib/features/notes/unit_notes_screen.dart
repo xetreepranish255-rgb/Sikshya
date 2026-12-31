@@ -10,7 +10,13 @@ import '../../shared/widgets.dart';
 import 'edit_note_screen.dart';
 
 /// Pages where the papers named under the questions can be read.
-String _papersPage(String unitId) => unitId.startsWith('g8-')
+String _papersPage(String unitId) => unitId.startsWith('g8-english-')
+    ? 'ibs.neb.gov.np/mod/resource/view.php?id=25'
+    : unitId.startsWith('g10-english-')
+    ? 'seepapers-com.pages.dev/see/english/question-paper/2080/bagmati'
+    : unitId.startsWith('g10-nepali-')
+    ? 'nebgpacalculator.com/see-2082-compulsory-nepali-question-paper'
+    : unitId.startsWith('g8-')
     ? 'subeshyadav.com.np/blog/ble-past-year-questions-class-8'
     : 'subeshyadav.com.np/blog/see-past-year-question-papers-pdf-download-all-subject';
 

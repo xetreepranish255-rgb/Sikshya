@@ -365,6 +365,18 @@ void main() {
     expect(find.byKey(const Key('book-en')), findsNothing);
   });
 
+  testWidgets('teacher opens exam practice for a language', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-notes');
+    await tap(tester, 'notes-10');
+    await tap(tester, 'notes-Nepali');
+    await tap(tester, 'unit-g10-nepali-9');
+    expect(find.textContaining('SEE 2082'), findsWidgets);
+    await tap(tester, 'exam-0');
+    expect(find.textContaining('न्यायाधीशद्वारा फैसला लेखिन्छ'), findsOneWidget);
+  });
+
   testWidgets('students have no way to the teaching notes', (tester) async {
     await open(tester);
     await demo(tester, 'demo-student');

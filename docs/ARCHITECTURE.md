@@ -172,7 +172,7 @@ attempts are limited on the server.
   own text in `tools/curriculum/notes_*.txt`, not official, until a named teacher verifies them. In the
   prototype they are inside the app file, so the screens hide them but a real server is needed to keep them secret.
 - Exam practice (`tools/curriculum/exam_*.txt`, `ready_notes.exam`) is our own wording in the style of the exams, for
-  Science, Mathematics and Social Studies. A paper is named only if we read it and it asked about that topic.
+  every unit. In Nepali and English a paper is named for a question type, not for a story or poem. A paper is named only if we read it and it asked about that topic.
   Copying real papers needs written permission from the exam board or municipality.
 - Textbooks (`app/lib/data/textbooks.dart`) are links to the Curriculum Development Centre's own files, never copies.
   When a new edition comes out, open the new file, check its class, subject and page count, then change the link.
