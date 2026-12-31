@@ -1231,11 +1231,11 @@ const topicNotes = <String, List<TopicNote>>{
       activity: ('मानिसको हात, चमेरोको पखेटा र ह्वेलको पखेटाको उस्तै हाड एउटै रङले भरी तुलना गर्नुहोस्।', "Colour and compare the matching bones of a human arm, a bat's wing and a whale's flipper."),
     ),
     TopicNote(
-      explain: ('लामार्कले प्रयोगले अङ्ग बढ्छ र त्यो गुण सन्तानमा जान्छ भने, जुन प्रमाणित भएन। डार्विनले फरक गुणमध्ये वातावरणमा मिल्नेहरू बढी बाँच्छन् र सन्तान दिन्छन् भने: प्राकृतिक छनोट।', 'Lamarck said organs grow by use and pass to the young; evidence did not support this. Darwin said that among varied individuals, those that suit the environment survive and breed more: natural selection.'),
+      explain: ('लेमार्कले प्रयोगले अङ्ग बढ्छ र त्यो गुण सन्तानमा जान्छ भने, जुन प्रमाणित भएन। डार्विनले फरक गुणमध्ये वातावरणमा मिल्नेहरू बढी बाँच्छन् र सन्तान दिन्छन् भने: प्राकृतिक छनोट।', 'Lamarck said organs grow by use and pass to the young; evidence did not support this. Darwin said that among varied individuals, those that suit the environment survive and breed more: natural selection.'),
       activity: ('हरियो चउरमा रङ्गीन र हरिया कागज छरी 30 सेकेन्डमा टिप्नुहोस्। कुन बढी बाँचे?', 'Scatter coloured and green papers on grass and pick for 30 seconds. Which survive more?'),
     ),
     TopicNote(
-      explain: ('उही प्रजातिका जीवबिचको फरक भिन्नता हो। डीएनएमा अचानक हुने परिवर्तन उत्परिवर्तन हो। यो सधैँ हानिकारक हुँदैन; कहिले फाइदा, कहिले कुनै असर हुँदैन।', 'Differences within one species are variation. A sudden change in DNA is a mutation. It is not always harmful; it may help or have no effect.'),
+      explain: ('उही प्रजातिका जीवबिचको फरक परिवृत्ति (भिन्नता) हो। डीएनएमा अचानक हुने परिवर्तन उत्परिवर्तन हो। यो सधैँ हानिकारक हुँदैन; कहिले फाइदा, कहिले कुनै असर हुँदैन।', 'Differences within one species are variation. A sudden change in DNA is a mutation. It is not always harmful; it may help or have no effect.'),
       activity: ('कक्षामा सबैको बित्ता नापी भिन्नताको ग्राफ बनाउनुहोस्।', "Measure every student's hand span and make a graph of the variation."),
     ),
   ],
