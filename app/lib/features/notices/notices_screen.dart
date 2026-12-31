@@ -127,7 +127,7 @@ class _NoticeBody extends StatelessWidget {
         Text(notice.title,
             style: const TextStyle(fontSize: 18, height: 1.35, fontWeight: FontWeight.w700)),
         const SizedBox(height: 4),
-        SelectableText(notice.text, style: const TextStyle(fontSize: 16, height: 1.5)),
+        Text(notice.text, style: const TextStyle(fontSize: 16, height: 1.5)),
         if (onDelete != null)
           Align(
             alignment: Alignment.centerRight,
