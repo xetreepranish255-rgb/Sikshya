@@ -1,0 +1,389 @@
+# Written for this app. NOT official text. A teacher should check them.
+# A line without | is the same in both app languages.
+[8 English 1]
+N विनम्र प्रश्नमा वाक्यको क्रम सामान्य हुन्छ: Can you tell me where the bank is?|In a polite indirect question, use normal word order: Can you tell me where the bank is?
+N Could र would ले can भन्दा बढी विनम्र बनाउँछन्।|Could and would are more polite than can.
+Q Make it polite: Where is the bus stop?
+A Could you tell me where the bus stop is?
+Q What do you say when you did not hear something?
+A I'm sorry, could you repeat that, please?
+[8 English 2]
+N अनुमति माग्दा: May I …? / Is it all right if I …? / Do you mind if I …?|Asking permission: May I …? / Is it all right if I …? / Do you mind if I …?
+N Do you mind …? मा No, not at all. को अर्थ अनुमति छ भन्ने हो।|After Do you mind …?, the answer No, not at all means yes, you may.
+Q Ask to open the window, using "mind".
+A Do you mind if I open the window?
+Q Refuse politely: May I borrow your bike?
+A I'm sorry, but I need it today.
+[8 English 3]
+N Would you mind पछि verb + ing आउँछ।|Use verb + ing after Would you mind.
+N हो/होइन प्रश्नलाई reported speech मा if वा whether ले जोडिन्छ।|Join a reported yes/no question with if or whether.
+Q Correct it: Would you mind to help me?
+A Would you mind helping me?
+Q Report it: She said to me, "Do you like tea?"
+A She asked me if I liked tea.
+[8 English 4]
+N अनुभव बताउन present perfect: I have visited Mustang. निश्चित समय भए past simple: I visited it in 2080.|Use the present perfect for an experience: I have visited Mustang. Use the past simple with a finished time: I visited it last year.
+N Ever प्रश्नमा, never नकारात्मक अर्थमा आउँछ।|Ever is used in questions. Never gives a negative meaning.
+Q Choose: I (have seen / saw) him yesterday.
+A saw
+Q Write a question with "ever" and "elephant".
+A Have you ever ridden an elephant?
+[8 English 5]
+N मनाउन: Do help me. / Come on, it will be fun.|Persuading: Do help me. / Come on, it will be fun.
+N आदेशलाई reported speech मा told वा asked + person + to + verb लेखिन्छ।|Report a command with told or asked + person + to + verb.
+Q Report it: Mother said to him, "Wash your hands."
+A Mother told him to wash his hands.
+Q Report it: "Don't be late," the teacher said to us.
+A The teacher told us not to be late.
+[8 English 6]
+N make/have + person + verb र get + person + to + verb|make/have + person + verb, but get + person + to + verb
+N have/get + thing + past participle: I had my hair cut.|have/get + thing + past participle: I had my hair cut.
+Q Fill in: The teacher made us ____ (write) an essay.
+A write
+Q Fill in: I got him ____ (carry) the bag.
+A to carry
+[8 English 7]
+N going to योजना वा प्रमाण भएको अनुमानका लागि, will सामान्य अनुमानका लागि।|Use going to for plans or predictions with evidence, and will for general predictions.
+N Future perfect: भविष्यको कुनै समयअघि सकिने काम। will have + past participle|Future perfect is for action finished before a future time: will have + past participle
+Q Look at those dark clouds! It ____ (rain).
+A is going to rain
+Q By 2090, they ____ (build) the bridge.
+A will have built
+[8 English 8]
+N Past continuous चलिरहेको काम, past simple बिचमा भएको काम।|The past continuous shows an action in progress. The past simple shows one that interrupts it.
+N Used to + verb: पहिलेको बानी जुन अहिले छैन।|Used to + verb is a past habit that has stopped.
+Q When the phone rang, I ____ (have) dinner.
+A was having
+Q Join with past perfect: He sold the cow. Then he bought goats.
+A After he had sold the cow, he bought some goats.
+[8 English 9]
+N दुई चिज तुलना: -er/more … than। धेरैमध्ये एक: the -est/most|Compare two with -er/more … than. Pick one of many with the -est/most.
+N बराबर नभए: not as … as|When things are not equal: not as … as
+Q Fill in: Nepali is ____ (easy) than English for me.
+A easier
+Q Say it with "as": Metal is heavier than wood.
+A Wood is not as heavy as metal.
+[8 English 10]
+N समय: at 5 o'clock, on Saturday, in July|Time: at 5 o'clock, on Saturday, in July
+N सकारात्मक वाक्यमा नकारात्मक question tag आउँछ।|A positive sentence takes a negative question tag.
+Q Fill in: The party is ____ Friday ____ 4 pm.
+A on, at
+Q Add a tag: You are free today, ____?
+A aren't you
+Q Refuse politely: Would you like to come to my birthday?
+A I'd love to, but I have to visit my grandmother.
+[8 English 11]
+N who मानिसका लागि, which वस्तुका लागि, where ठाउँका लागि।|Use who for people, which for things and where for places.
+N पहिलो पटक a/an, दोस्रो पटक the।|Use a/an the first time and the when we already know the thing.
+Q Join: I met a girl. She speaks four languages.
+A I met a girl who speaks four languages.
+Q Fill in: I saw ____ owl. ____ owl was white.
+A an, The
+[8 English 12]
+N enjoy, hate, like पछि verb + ing आउन सक्छ। would like पछि to + verb आउँछ।|Verb + ing can follow enjoy, hate and like. Use to + verb after would like.
+N would rather पछि to बिनाको verb आउँछ।|Use the plain verb after would rather.
+Q Correct it: I enjoy to read.
+A I enjoy reading.
+Q Fill in: I would rather ____ (walk) than take a bus.
+A walk
+[8 English 13]
+N much गन्न नसकिने र many गन्न सकिने नामसँग।|Use much with uncountable nouns and many with countable nouns.
+N some प्रायः सकारात्मक, any प्रायः प्रश्न र नकारात्मक वाक्यमा।|Some is usual in positive sentences and any in questions and negatives.
+Q Fill in: How ____ students like football?
+A many
+Q Begin a sentence about a chart.
+A According to the chart, most students walk to school.
+[8 English 14]
+N Type 1: If it rains, we will stay. Type 2: If I were you, I would go.|Type 1: If it rains, we will stay. Type 2: If I were you, I would go.
+N Type 3: If you had called, I would have come. यो बितेको असम्भव कुरा हो।|Type 3: If you had called, I would have come. It is about a past that did not happen.
+Q Fill in: If Nepal ____ (win), there will be a party.
+A wins
+Q Fill in: If she had studied, she ____ (pass).
+A would have passed
+[8 English 15]
+N कारण: because, since। उद्देश्य: so that, in order to। विरोध: although, but।|Reason: because, since. Purpose: so that, in order to. Contrast: although, but.
+N Although र but एउटै वाक्यमा सँगै लेखिँदैन।|Do not use although and but together in one sentence.
+Q Join with "so that": He saved money. He wanted to buy land.
+A He saved money so that he could buy land.
+Q Join with "although": It was cold. He went out.
+A Although it was cold, he went out.
+[8 English 16]
+N क्रम देखाउने शब्द: First, then, after that, finally|Words for order: First, then, after that, finally
+N पहिले भएको काम past perfect मा र पछिको past simple मा।|The earlier action takes the past perfect and the later one the past simple.
+Q Fill in: The train ____ (leave) before we reached the station.
+A had left
+Q Put in order: finally / first / then
+A first, then, finally
+[8 English 17]
+N प्रस्ताव: Would you like …? / Shall I …? / Let me …|Offering: Would you like …? / Shall I …? / Let me …
+N Passive: be + past participle|Passive: be + past participle
+Q Change to passive: They built this school in 2050.
+A This school was built in 2050.
+Q Accept politely: Shall I carry your bag?
+A Yes, please. That would be very kind.
+[8 English 18]
+N too को अर्थ चाहिनेभन्दा बढी। enough विशेषणपछि र नामअघि आउँछ।|Too means more than is good. Enough comes after an adjective but before a noun.
+N मत दिन: I think … / In my opinion …|Giving an opinion: I think … / In my opinion …
+Q Correct it: She is enough old to vote.
+A She is old enough to vote.
+Q Disagree politely: Homework is useless.
+A I see your point, but I think homework helps us to practise.
+[8 English 19]
+N Reporting verb past मा भए काल पछाडि सर्छ: am → was, will → would|After a past reporting verb the tense moves back: am → was, will → would
+N सधैँ सत्य कुरामा काल नबदले पनि हुन्छ।|For facts that are always true, the tense may stay the same.
+Q Report it: He said, "I am tired."
+A He said that he was tired.
+Q Report it: She said to me, "Why are you excited?"
+A She asked me why I was excited.
+[9 English 1]
+N तय भएको योजना: I am leaving tomorrow. मनसाय: I am going to visit Ilam.|Fixed plan: I am leaving tomorrow. Intention: I am going to visit Ilam.
+N तुरुन्तको निर्णयमा will आउँछ।|Use will for a decision made at the moment of speaking.
+Q We have booked the tickets. We ____ (fly) on Sunday.
+A are flying
+Q The phone is ringing. I ____ (answer) it.
+A will answer
+[9 English 2]
+N सल्लाह: You should … / You had better … / If I were you, I would …|Advice: You should … / You had better … / If I were you, I would …
+N had better र should पछि to आउँदैन, ought पछि to आउँछ।|No to after had better or should. Ought needs to.
+Q Correct it: You had better to see a doctor.
+A You had better see a doctor.
+Q Complete: If you had washed your hands, you ____ (not fall) ill.
+A would not have fallen
+[9 English 3]
+N Would you please …? र Could you …? Can you …? भन्दा विनम्र हुन्छन्।|Would you please …? and Could you …? are more polite than Can you …?
+N अनुरोध अस्वीकार गर्दा माफी र कारण दिनुहोस्।|When refusing a request, say sorry and give a reason.
+Q Make a polite request to a shopkeeper for a smaller size.
+A Could you show me a smaller size, please?
+Q Refuse politely: Can you lend me 500 rupees?
+A I'm sorry, I can't. I haven't got enough money with me.
+[9 English 4]
+N समवेदना: I'm so sorry for your loss. / Please accept my heartfelt condolences.|Condolence: I'm so sorry for your loss. / Please accept my heartfelt condolences.
+N each, every, neither र news एकवचन क्रिया लिन्छन्।|Each, every, neither and news take a singular verb.
+Q Choose: Each of the boys (has / have) a book.
+A has
+Q Choose: The teacher, with her students, (is / are) coming.
+A is
+[9 English 5]
+N माफी: I'm really sorry for being late. जवाफ: That's all right.|Apology: I'm really sorry for being late. Reply: That's all right.
+N know, believe, want जस्ता state verb प्रायः continuous मा आउँदैनन्।|State verbs such as know, believe and want are not usually continuous.
+Q Correct it: I am knowing the answer.
+A I know the answer.
+Q Apologise for breaking a friend's pen.
+A I'm terribly sorry I broke your pen. I'll buy you a new one.
+[9 English 6]
+N Reported yes/no question मा if/whether र सामान्य वाक्यक्रम।|A reported yes/no question takes if/whether and normal word order.
+N do, does, did reported speech मा हट्छन्।|Do, does and did disappear in the reported question.
+Q Report it: "May I come in?" he asked.
+A He asked if he might come in.
+Q Report it: She said to him, "Did you go to the temple?"
+A She asked him if he had gone to the temple.
+[9 English 7]
+N Type 1: If + present, will + verb। सम्भव भविष्य।|Type 1: If + present, will + verb. A possible future.
+N Unless को अर्थ if not हो।|Unless means if not.
+Q Fill in: If we plant trees, the air ____ (become) cleaner.
+A will become
+Q Rewrite with "unless": If you don't hurry, you will be late.
+A Unless you hurry, you will be late.
+[9 English 8]
+N who/which/that कर्ता वा कर्म हुन सक्छन्। whose ले सम्बन्ध देखाउँछ।|Who, which and that can be subject or object. Whose shows belonging.
+N अतिरिक्त जानकारीमा comma राखिन्छ र that आउँदैन।|Extra information takes commas and never that.
+Q Join: This is the scientist. Her invention won a prize.
+A This is the scientist whose invention won a prize.
+Q Join: A thermometer is a tool. It measures temperature.
+A A thermometer is a tool which measures temperature.
+[9 English 9]
+N have + person + verb, get + person + to + verb, make + person + verb|have + person + verb, get + person + to + verb, make + person + verb
+N कामदार भन्नु नपर्दा passive causative: I had my phone repaired.|When the worker is not important: I had my phone repaired.
+Q Fill in: I had the tailor ____ (sew) my shirt.
+A sew
+Q Change to passive: Someone is cleaning the room.
+A The room is being cleaned.
+[9 English 10]
+N at बिन्दु, on सतह, in भित्री ठाउँ|at for a point, on for a surface, in for an enclosed space
+N between दुईबिच, among धेरैबिच।|Between is for two and among for many.
+Q Fill in: The moon moves ____ the earth.
+A around
+Q Fill in: Nepal lies ____ India and China.
+A between
+[9 English 11]
+N निर्देशन: First, plug it in. Then press the button. Don't open the lid.|Instructions: First, plug it in. Then press the button. Don't open the lid.
+N आदेश report गर्दा to वा not to + verb|Report commands with to or not to + verb
+Q Report it: He said to me, "Switch off the computer."
+A He told me to switch off the computer.
+Q Report it: The engineer said, "The machine works well."
+A The engineer said that the machine worked well.
+[9 English 12]
+N बाटो बताउन: Go straight, turn left at the temple, it's on your right.|Giving directions: Go straight, turn left at the temple, it's on your right.
+N an उच्चारणमा स्वर सुनिँदा: an hour, a university।|Use an before a vowel sound: an hour, but a university.
+Q Fill in: ____ honest man lives near ____ Bagmati river.
+A An, the
+Q Fill in "a", "an", "the" or nothing: ____ Mount Everest is ____ highest peak.
+A nothing, the
+[9 English 13]
+N उद्देश्य: It is used for … / It aims to …|Purpose: It is used for … / It aims to …
+N in order to पछि verb, so that पछि पूरा वाक्य|In order to takes a verb. So that takes a full clause.
+Q Join with "so that": The bank opened a branch. Villagers can save money.
+A The bank opened a branch so that villagers can save money.
+Q Fill in: The Red Cross works ____ help people in need.
+A to / in order to
+[9 English 14]
+N used to + verb पहिलेको बानी। be used to + ing बानी परेको।|Used to + verb is a past habit. Be used to + ing means accustomed to.
+N दुई बितेका काममध्ये अघिल्लो past perfect मा।|Of two past actions, the earlier takes the past perfect.
+Q Fill in: People ____ (use, live) in caves long ago.
+A used to live
+Q Fill in: The king died after he ____ (rule) for ten years.
+A had ruled
+[9 English 15]
+N for + अवधि, since + सुरुको समय|for + length of time, since + starting point
+N Present perfect continuous: अहिलेसम्म चलिरहेको काम।|The present perfect continuous is for an action still going on.
+Q Fill in: She ____ (teach) here since 2070.
+A has been teaching
+Q Choose: They have lived here (for / since) five years.
+A for
+[9 English 16]
+N क्षमता: can, could, be able to|Ability: can, could, be able to
+N hardly, never, few भएको वाक्यमा positive tag आउँछ।|A sentence with hardly, never or few takes a positive tag.
+Q Add a tag: He never plays cricket, ____?
+A does he
+Q Make negative: She can swim well.
+A She cannot swim well.
+[9 English 17]
+N पक्का: will, certainly। सम्भव: may, might। असम्भव जस्तो: is unlikely to|Certain: will, certainly. Possible: may, might. Not likely: is unlikely to
+N Wh-प्रश्न: wh-word + auxiliary + subject + verb|Wh-question: wh-word + auxiliary + subject + verb
+Q Show less certainty: The glaciers will melt soon.
+A The glaciers may melt soon.
+Q Make a question for this answer: Ice melts because of heat.
+A Why does ice melt?
+[9 English 18]
+N विशेषणले नाम बताउँछ, adverb ले क्रिया बताउँछ।|An adjective describes a noun. An adverb describes a verb.
+N good → better → best, bad → worse → worst|good → better → best, bad → worse → worst
+Q Choose: He drives (careful / carefully).
+A carefully
+Q Compare a bus and a plane.
+A A plane is faster than a bus, but a bus is cheaper.
+[10 English 1]
+N Reported statement: said (that) र काल पछाडि।|Reported statement: said (that) with the tense moved back.
+N now → then, today → that day, tomorrow → the next day, here → there|now → then, today → that day, tomorrow → the next day, here → there
+Q Report it: Rita said, "I will come tomorrow."
+A Rita said that she would come the next day.
+Q Report it: He said to me, "I have finished my work."
+A He told me that he had finished his work.
+[10 English 2]
+N Wh-प्रश्नमा wh-word नै जोड्ने शब्द हुन्छ।|In a reported wh-question, the wh-word joins the parts.
+N प्रश्नपछि पनि वाक्यक्रम सामान्य र पूर्णविराम हुन्छ।|Use normal word order and a full stop, not a question mark.
+Q Report it: He said to her, "Where do you celebrate Tihar?"
+A He asked her where she celebrated Tihar.
+Q Report it: "Are you coming to the feast?" she said to me.
+A She asked me if I was coming to the feast.
+[10 English 3]
+N आदेश: told/ordered, अनुरोध: requested, सल्लाह: advised + to|Command: told/ordered. Request: requested. Advice: advised. All take to + verb.
+N नकारात्मक: not to + verb|Negative: not to + verb
+Q Report it: The doctor said to him, "Don't smoke."
+A The doctor advised him not to smoke.
+Q Report it: "Please open the door," she said to me.
+A She requested me to open the door.
+[10 English 4]
+N may औपचारिक अनुमति, can अनौपचारिक|May is formal permission and can is informal.
+N नकार्दा कारण दिँदा विनम्र सुनिन्छ।|Giving a reason makes a refusal sound polite.
+Q Ask your manager for a day off.
+A May I take tomorrow off, please?
+Q Refuse: Could I use your laptop?
+A I'm afraid not. I'm using it now.
+[10 English 5]
+N Zero: If you heat ice, it melts. सधैँ सत्य।|Zero: If you heat ice, it melts. Always true.
+N Type 2 काल्पनिक वर्तमान, Type 3 काल्पनिक भूत|Type 2 is an unreal present and type 3 an unreal past.
+Q Fill in: If I ____ (be) a scientist, I would make a cheap medicine.
+A were
+Q Fill in: If they had followed the steps, the experiment ____ (succeed).
+A would have succeeded
+[10 English 6]
+N कारण: because + वाक्य, because of + नाम|Reason: because + clause, because of + noun
+N उद्देश्य: to, in order to, so that|Purpose: to, in order to, so that
+Q Choose: The match stopped (because / because of) rain.
+A because of
+Q Give a reason: Why are you adding salt?
+A I'm adding salt to improve the taste.
+[10 English 7]
+N गरेको गल्तीको आलोचना: should have / shouldn't have + past participle|Criticise a past action: should have / shouldn't have + past participle
+N must बाध्यता, should सल्लाह|Must is strong duty and should is advice.
+Q Criticise: He shared his password.
+A He shouldn't have shared his password.
+Q Fill in: ____ hacker stole data from ____ office.
+A A, an
+[10 English 8]
+N prefer A to B: I prefer tea to coffee.|prefer A to B: I prefer tea to coffee.
+N Present simple passive: is/am/are + past participle|Present simple passive: is/am/are + past participle
+Q Correct it: I prefer reading than writing.
+A I prefer reading to writing.
+Q Change to passive: Many people play football.
+A Football is played by many people.
+[10 English 9]
+N while/when + past continuous, past simple|while/when + past continuous, past simple
+N after + past perfect, past simple|after + past perfect, past simple
+Q Fill in: While they ____ (dig), they found an old coin.
+A were digging
+Q Fill in: Prithvi Narayan Shah ____ (unify) Nepal.
+A unified
+[10 English 10]
+N Present perfect ले बितेको कामको अहिलेको असर देखाउँछ।|The present perfect links a past action to now.
+N Passive: has/have been + past participle|Passive: has/have been + past participle
+Q Change to passive: They have cancelled the match.
+A The match has been cancelled.
+Q Fill in: He is tired. He ____ (run) for an hour.
+A has been running
+[10 English 11]
+N सहमत: I agree. / So do I. असहमत: I'm afraid I don't agree.|Agree: I agree. / So do I. Disagree: I'm afraid I don't agree.
+N either … or र neither … nor मा क्रिया नजिकको कर्तासँग मिल्छ।|With either … or and neither … nor, the verb agrees with the nearer subject.
+Q Choose: Neither the teacher nor the students (was / were) late.
+A were
+Q Make negative: Everybody tells the truth.
+A Nobody tells the truth.
+[10 English 12]
+N पक्का: must be / is sure to। सम्भव: may, might। असम्भव: can't be|Sure: must be / is sure to. Possible: may, might. Impossible: can't be
+N Future continuous: will be + ing|Future continuous: will be + ing
+Q Fill in: This time tomorrow we ____ (plant) trees.
+A will be planting
+Q Say you are almost sure: The road is wet. (rain)
+A It must have rained.
+[10 English 13]
+N although + वाक्य, in spite of/despite + नाम वा ing|although + clause, in spite of/despite + noun or -ing
+N तथ्याङ्क बताउन: rose, fell, stayed the same, twice as many|For data: rose, fell, stayed the same, twice as many
+Q Rewrite with "despite": Although he was ill, he worked.
+A Despite being ill, he worked.
+Q Describe: 2068 – 26 million, 2078 – 29 million
+A The population rose from 26 million in 2068 to 29 million in 2078.
+[10 English 14]
+N Let's → shall we? आदेश → will you?|Let's → shall we? Command → will you?
+N I am → aren't I?|I am → aren't I?
+Q Add a tag: Let's go trekking, ____?
+A shall we
+Q Add a tag: She has reached Pokhara, ____?
+A hasn't she
+[10 English 15]
+N where ठाउँ, when समय, whose सम्बन्ध|where for place, when for time, whose for belonging
+N विशेषणको क्रम: opinion, size, age, colour, origin, material|Order of adjectives: opinion, size, age, colour, origin, material
+Q Join: Lumbini is a holy place. Buddha was born there.
+A Lumbini is a holy place where Buddha was born.
+Q Put in order: a (wooden / beautiful / old) temple
+A a beautiful old wooden temple
+[10 English 16]
+N बधाई: Congratulations on your success! / Well done!|Congratulating: Congratulations on your success! / Well done!
+N congratulate somebody on something, succeed in, proud of|congratulate somebody on something, succeed in, proud of
+Q Fill in: Congratulations ____ passing the exam!
+A on
+Q Fill in: She succeeded ____ winning the race. We are proud ____ her.
+A in, of
+[10 English 17]
+N तुलना: as … as, -er than, the -est। विरोध: whereas, while, but|Comparison: as … as, -er than, the -est. Contrast: whereas, while, but
+N much, far ले तुलनालाई जोड दिन्छन्: much bigger|Much and far make a comparison stronger: much bigger
+Q Contrast a town and a village with "whereas".
+A A town is crowded, whereas a village is quiet.
+Q Change: No city in Nepal is as large as Kathmandu.
+A Kathmandu is the largest city in Nepal.
+[10 English 18]
+N मत: In my view, … / As far as I am concerned, …|Opinion: In my view, … / As far as I am concerned, …
+N कर्ता सोध्ने प्रश्नमा do/does/did आउँदैन: Who made this film?|A question about the subject needs no do/does/did: Who made this film?
+Q Ask about the missing word: ____ directed the film.
+A Who directed the film?
+Q Fill in: The director got the actor ____ (repeat) the scene.
+A to repeat

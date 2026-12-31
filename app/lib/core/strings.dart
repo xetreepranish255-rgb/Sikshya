@@ -192,6 +192,7 @@ class S {
   String get drafts => _t('जाँच्न बाँकी मस्यौदा', 'Drafts to check');
   String get approvedPlans => _t('स्वीकृत योजना', 'Approved plans');
   String get chooseClass => _t('कक्षा', 'Class');
+  String get chooseSubject => _t('विषय', 'Subject');
   String get choosePlanKind => _t('कस्तो योजना?', 'What kind of plan?');
   String get chooseTopic => _t('एकाइ', 'Unit');
   String hours(int h) => _t('${n(h)} घण्टा', '$h hours');
@@ -220,12 +221,9 @@ class S {
   String get chooseTopicFirst => _t('पहिले एकाइ छान्नुहोस्।', 'Choose a unit first.');
   String get noTopics =>
       _t('यो कक्षाको पाठ अझै थपिएको छैन।', 'No topics have been added for this class yet.');
-  String get sampleTopics => _t(
-      'यो कक्षाको एकाइ नमुना मात्र हो। सरकारी पाठ्यक्रम अहिले कक्षा ९ र १० को मात्र छ।',
-      'This class has a sample unit only. The official curriculum covers Grades 9 and 10 for now.');
-  String get officialTopics => _t(
-      'एकाइ र घण्टा सरकारी पाठ्यक्रम २०७८ बाट लिइएका हुन्। मस्यौदा साधारण ढाँचा हो, आफ्नो कक्षाअनुसार मिलाउनुहोस्।',
-      'Units and hours come from the official 2078 curriculum. Drafts are simple outlines to adjust for your class.');
+  String officialTopics(int edition) => _t(
+      'एकाइ र घण्टा सरकारी पाठ्यक्रम ${n(edition)} बाट लिइएका हुन्। मस्यौदा साधारण ढाँचा हो, आफ्नो कक्षाअनुसार मिलाउनुहोस्।',
+      'Units and hours come from the official $edition curriculum. Drafts are simple outlines to adjust for your class.');
   String get createDraft => _t('मस्यौदा बनाउनुहोस्', 'Create draft');
   String planKind(PlanKind k) => switch (k) {
         PlanKind.daily => _t('दैनिक', 'Daily'),

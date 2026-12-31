@@ -2,9 +2,981 @@
 // ignore_for_file: lines_longer_than_80_chars
 import 'models.dart';
 
-/// Secondary Education Curriculum (Grades 9-10), 2078, Curriculum Development
-/// Centre, Nepal. Titles and hours are official. Contents are shortened.
-const curriculum2078 = <(int, String), List<CurriculumTopic>>{
+/// Curriculum Development Centre, Nepal: Basic Education Curriculum (Grades 6-8),
+/// 2077, for Grade 8, and Secondary Education Curriculum (Grades 9-10), 2078.
+/// Titles and hours are official. Contents are shortened.
+const officialUnits = <(int, String), List<CurriculumTopic>>{
+  (8, 'Science'): [
+    CurriculumTopic(
+      id: 'g8-science-1',
+      number: 1,
+      titleNe: 'वैज्ञानिक सिकाइ',
+      title: 'Scientific learning',
+      hours: 10,
+      parts: [
+        ('प्रयोगात्मक कार्य र सुरक्षा', 'Practical work and safety'),
+        ('सरल अनुसन्धानका चरण', 'Steps of a simple investigation'),
+        ('प्रतिवेदन लेखन', 'Writing a report'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-2',
+      number: 2,
+      titleNe: 'सूचना तथा सञ्चार प्रविधि',
+      title: 'Information and communication technology',
+      hours: 30,
+      parts: [
+        ('आइसिटीका साधन', 'ICT devices'),
+        ('सर्च इन्जिन, वेबसाइट र आइएसपी', 'Search engines, websites and ISPs'),
+        ('सोसल नेटवर्किङ', 'Social networking'),
+        ('साइबर अपराध र सुरक्षा', 'Cyber crime and safety'),
+        ('रोबोटिक्स र भर्चुअल वास्तविकता', 'Robotics and virtual reality'),
+        ('आर्टिफिसियल इन्टेलिजेन्स र क्लाउड कम्प्युटिङ', 'Artificial intelligence and cloud computing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-3',
+      number: 3,
+      titleNe: 'जीवहरू र तिनीहरूको बनोट',
+      title: 'Living things and their structure',
+      hours: 12,
+      parts: [
+        ('जन्तु र वनस्पति कोष', 'Animal and plant cells'),
+        ('तन्तु र अङ्ग', 'Tissues and organs'),
+        ('पाँच जगत् प्रणाली', 'Five kingdom system'),
+        ('सूक्ष्म जीव', 'Microorganisms'),
+        ('खाना कुहिन नदिने तरिका', 'Preserving food'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-4',
+      number: 4,
+      titleNe: 'जैविक विविधता र वातावरण',
+      title: 'Biodiversity and environment',
+      hours: 8,
+      parts: [
+        ('जैविक विविधता', 'Biodiversity'),
+        ('ह्रास र संरक्षण', 'Loss and conservation'),
+        ('दिगो विकास', 'Sustainable development'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-5',
+      number: 5,
+      titleNe: 'जीवन प्रक्रिया',
+      title: 'Life processes',
+      hours: 15,
+      parts: [
+        ('अमैथुनिक र मैथुनिक प्रजनन', 'Asexual and sexual reproduction'),
+        ('परागसेचन र गर्भाधान', 'Pollination and fertilisation'),
+        ('भेजिटेटिभ प्रोपागेसन', 'Vegetative propagation'),
+        ('बिउ र अङ्कुरण', 'Seeds and germination'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-6',
+      number: 6,
+      titleNe: 'बल र चाल',
+      title: 'Force and motion',
+      hours: 15,
+      parts: [
+        ('सापेक्षिक चाल र औसत गति', 'Relative motion and average speed'),
+        ('प्रवेग', 'Acceleration'),
+        ('उत्तोलक', 'Levers'),
+        ('चाप', 'Pressure'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-7',
+      number: 7,
+      titleNe: 'दैनिक जीवनमा शक्ति',
+      title: 'Energy in daily life',
+      hours: 20,
+      parts: [
+        ('ताप प्रसारण', 'Transfer of heat'),
+        ('थर्मस र हरितगृह', 'Thermos flask and greenhouse'),
+        ('गोलाकार ऐना', 'Spherical mirrors'),
+        ('ध्वनि', 'Sound'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-8',
+      number: 8,
+      titleNe: 'विद्युत् र चुम्बक',
+      title: 'Electricity and magnetism',
+      hours: 10,
+      parts: [
+        ('चुम्बक र चुम्बकत्वको ह्रास', 'Magnets and loss of magnetism'),
+        ('भूचुम्बक', "Earth's magnetism"),
+        ('घरायसी विद्युत् जडान', 'Electricity at home'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-9',
+      number: 9,
+      titleNe: 'पदार्थ',
+      title: 'Matter',
+      hours: 15,
+      parts: [
+        ('परमाणुको बनोट', 'Structure of the atom'),
+        ('संयुज्यता', 'Valency'),
+        ('पेरियोडिक तालिका', 'Periodic table'),
+        ('अणुसूत्र र आणविक भार', 'Molecular formula and molecular weight'),
+        ('रासायनिक समीकरण', 'Chemical equations'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-10',
+      number: 10,
+      titleNe: 'दैनिक उपयोगका पदार्थहरू',
+      title: 'Materials used in daily life',
+      hours: 15,
+      parts: [
+        ('अम्ल, क्षार र लवण', 'Acids, bases and salts'),
+        ('अम्ल वर्षा', 'Acid rain'),
+        ('पानीको कडापन', 'Hardness of water'),
+        ('मिश्रित धातु', 'Alloys'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-science-11',
+      number: 11,
+      titleNe: 'पृथ्वी र अन्तरिक्ष',
+      title: 'Earth and space',
+      hours: 10,
+      parts: [
+        ('खनिज', 'Minerals'),
+        ('ब्रह्माण्ड र बिग ब्याङ', 'The universe and the Big Bang'),
+        ('शिशुग्रह, पुच्छ्रेतारा र उल्का', 'Asteroids, comets and meteors'),
+        ('पृथ्वीमा जीव विकास', 'History of life on earth'),
+      ],
+    ),
+  ],
+  (8, 'Mathematics'): [
+    CurriculumTopic(
+      id: 'g8-mathematics-1',
+      number: 1,
+      titleNe: 'समूह',
+      title: 'Sets',
+      hours: 10,
+      parts: [
+        ('अलग्गिएका र खप्टिएका समूह', 'Disjoint and overlapping sets'),
+        ('उपयुक्त र अनुपयुक्त उपसमूह', 'Proper and improper subsets'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-2',
+      number: 2,
+      titleNe: 'सङ्ख्या पद्धति',
+      title: 'Number systems',
+      hours: 5,
+      parts: [
+        ('द्विआधार पद्धति', 'Binary system'),
+        ('पञ्चआधार पद्धति', 'Quinary system'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-3',
+      number: 3,
+      titleNe: 'आनुपातिक र अनानुपातिक सङ्ख्या',
+      title: 'Rational and irrational numbers',
+      hours: 12,
+      parts: [
+        ('अनानुपातिक सङ्ख्या', 'Irrational numbers'),
+        ('सङ्ख्या रेखामा √2', '√2 on the number line'),
+        ('वैज्ञानिक सङ्केत', 'Scientific notation'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-4',
+      number: 4,
+      titleNe: 'अनुपात र समानुपात',
+      title: 'Ratio and proportion',
+      hours: 6,
+      parts: [
+        ('अनुपात', 'Ratio'),
+        ('समानुपात', 'Proportion'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-5',
+      number: 5,
+      titleNe: 'नाफा र नोक्सान',
+      title: 'Profit and loss',
+      hours: 6,
+      parts: [
+        ('नाफा र नोक्सान प्रतिशत', 'Profit and loss per cent'),
+        ('छुट', 'Discount'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-6',
+      number: 6,
+      titleNe: 'ऐकिक नियम',
+      title: 'Unitary method',
+      hours: 8,
+      parts: [
+        ('प्रत्यक्ष विचरण', 'Direct variation'),
+        ('अप्रत्यक्ष विचरण', 'Indirect variation'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-7',
+      number: 7,
+      titleNe: 'साधारण ब्याज',
+      title: 'Simple interest',
+      hours: 8,
+      parts: [
+        ('साधारण ब्याज', 'Simple interest'),
+        ('मिश्रधन, दर र समय', 'Amount, rate and time'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-8',
+      number: 8,
+      titleNe: 'क्षेत्रफल र आयतन',
+      title: 'Area and volume',
+      hours: 15,
+      parts: [
+        ('त्रिभुजको क्षेत्रफल', 'Area of triangles'),
+        ('चतुर्भुजको क्षेत्रफल', 'Area of quadrilaterals'),
+        ('वृत्तको क्षेत्रफल', 'Area of a circle'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-9',
+      number: 9,
+      titleNe: 'घाताङ्क',
+      title: 'Indices',
+      hours: 5,
+      parts: [
+        ('घाताङ्कका नियम', 'Laws of indices'),
+        ('सरलीकरण', 'Simplifying'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-10',
+      number: 10,
+      titleNe: 'बीजीय अभिव्यञ्जक',
+      title: 'Algebraic expressions',
+      hours: 15,
+      parts: [
+        ('खण्डीकरण', 'Factorisation'),
+        ('म.स. र ल.स.', 'HCF and LCM'),
+        ('बीजीय भिन्न', 'Algebraic fractions'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-11',
+      number: 11,
+      titleNe: 'समीकरण र लेखाचित्र',
+      title: 'Equations and graphs',
+      hours: 10,
+      parts: [
+        ('युगपत् रेखीय समीकरण', 'Simultaneous linear equations'),
+        ('वर्ग समीकरण', 'Quadratic equations'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-12',
+      number: 12,
+      titleNe: 'रेखा र कोण',
+      title: 'Lines and angles',
+      hours: 6,
+      parts: [
+        ('छेदकले बनाउने कोण', 'Angles made by a transversal'),
+        ('समानान्तर रेखाका कोण', 'Angles with parallel lines'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-13',
+      number: 13,
+      titleNe: 'समतलीय आकृति',
+      title: 'Plane figures',
+      hours: 14,
+      parts: [
+        ('त्रिभुजका गुण', 'Properties of triangles'),
+        ('चतुर्भुजका गुण र रचना', 'Quadrilaterals and their construction'),
+        ('नियमित बहुभुज', 'Regular polygons'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-14',
+      number: 14,
+      titleNe: 'अनुरूपता र समरूपता',
+      title: 'Congruence and similarity',
+      hours: 5,
+      parts: [
+        ('अनुरूप त्रिभुज', 'Congruent triangles'),
+        ('समरूप आकृति', 'Similar figures'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-15',
+      number: 15,
+      titleNe: 'ठोस वस्तु',
+      title: 'Solids',
+      hours: 5,
+      parts: [
+        ('प्रिज्म र पिरामिड', 'Prisms and pyramids'),
+        ('जाली', 'Nets'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-16',
+      number: 16,
+      titleNe: 'निर्देशाङ्क',
+      title: 'Coordinates',
+      hours: 5,
+      parts: [
+        ('पाइथागोरस साध्य', 'Pythagoras theorem'),
+        ('दुई बिन्दुबिचको दुरी', 'Distance between two points'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-17',
+      number: 17,
+      titleNe: 'सममिति र टेसेलेसन',
+      title: 'Symmetry and tessellation',
+      hours: 5,
+      parts: [
+        ('सममिति', 'Symmetry'),
+        ('टेसेलेसन', 'Tessellation'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-18',
+      number: 18,
+      titleNe: 'स्थानान्तरण',
+      title: 'Transformation',
+      hours: 6,
+      parts: [
+        ('परावर्तन', 'Reflection'),
+        ('विस्थापन', 'Translation'),
+        ('परिक्रमण', 'Rotation'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-19',
+      number: 19,
+      titleNe: 'दिशास्थिति र स्केल ड्रइङ',
+      title: 'Bearing and scale drawing',
+      hours: 4,
+      parts: [
+        ('दिशास्थिति', 'Bearing'),
+        ('स्केल ड्रइङ', 'Scale drawing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-mathematics-20',
+      number: 20,
+      titleNe: 'तथ्याङ्कशास्त्र',
+      title: 'Statistics',
+      hours: 10,
+      parts: [
+        ('वृत्तचित्र', 'Pie chart'),
+        ('मध्यक, मध्यिका र रीत', 'Mean, median and mode'),
+      ],
+    ),
+  ],
+  (8, 'Social Studies'): [
+    CurriculumTopic(
+      id: 'g8-social-1',
+      number: 1,
+      titleNe: 'हामी र हाम्रो समाज',
+      title: 'We and our society',
+      hours: 16,
+      parts: [
+        ('विकास', 'Development'),
+        ('विकासका पूर्वाधार', 'Foundations of development'),
+        ('सङ्घीय राज्य', 'The federal state'),
+        ('आफ्नो प्रदेश', 'Our province'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-social-2',
+      number: 2,
+      titleNe: 'हाम्रा मानव मूल्यमान्यता',
+      title: 'Our human values',
+      hours: 20,
+      parts: [
+        ('न्याय, शान्ति र अहिंसा', 'Justice, peace and non-violence'),
+        ('परम्परा र प्रचलन', 'Traditions and practices'),
+        ('विविधता र सद्भाव', 'Diversity and harmony'),
+        ('राष्ट्रिय सम्पदा', 'National heritage'),
+        ('अन्तर्राष्ट्रिय व्यक्तित्व र स्काउट', 'International figures and scouting'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-social-3',
+      number: 3,
+      titleNe: 'नागरिक चेतना',
+      title: 'Civic awareness',
+      hours: 20,
+      parts: [
+        ('संविधान र सङ्घीय संसद्', 'Constitution and federal parliament'),
+        ('सङ्घीय सरकार', 'Federal government'),
+        ('न्यायपालिका', 'Judiciary'),
+        ('समावेशीकरण', 'Inclusion'),
+        ('लोकतन्त्र र सुशासन', 'Democracy and good governance'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-social-4',
+      number: 4,
+      titleNe: 'सामाजिक समस्या, विकृति र समाधान',
+      title: 'Social problems and solutions',
+      hours: 20,
+      parts: [
+        ('सामाजिक समस्या र विकृति', 'Social problems'),
+        ('हटाउने उपाय', 'Ways to reduce them'),
+        ('अन्तर्राष्ट्रिय संस्थाको भूमिका', 'Role of international organisations'),
+        ('द्वन्द्व व्यवस्थापन', 'Managing conflict'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-social-5',
+      number: 5,
+      titleNe: 'हाम्रो विगत',
+      title: 'Our past',
+      hours: 20,
+      parts: [
+        ('नेपाल शब्दको उत्पत्ति', 'Origin of the word Nepal'),
+        ('प्राचीन नेपाल', 'Ancient Nepal'),
+        ('लोकतान्त्रिक गणतन्त्र र सहिद', 'Democratic republic and martyrs'),
+        ('मानव सभ्यता', 'Human civilisations'),
+        ('पुनर्जागरण', 'The Renaissance'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-social-6',
+      number: 6,
+      titleNe: 'हाम्रा आर्थिक क्रियाकलाप',
+      title: 'Our economic activities',
+      hours: 20,
+      parts: [
+        ('मौद्रिक कारोबार र वित्तीय संस्था', 'Money and financial institutions'),
+        ('पर्यटन', 'Tourism'),
+        ('वैदेशिक व्यापार', 'Foreign trade'),
+        ('वैदेशिक रोजगारी', 'Foreign employment'),
+        ('सरकारी आय', 'Government income'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-social-7',
+      number: 7,
+      titleNe: 'हाम्रो पृथ्वी',
+      title: 'Our earth',
+      hours: 20,
+      parts: [
+        ('पृथ्वीका गति र ग्रहण', 'Movements of the earth and eclipses'),
+        ('मौसम र हावापानी', 'Weather and climate'),
+        ('जलवायु परिवर्तन', 'Climate change'),
+        ('छिमेकी देश', 'Neighbouring countries'),
+        ('विपद् व्यवस्थापन', 'Disaster management'),
+        ('नक्सा कार्य', 'Map work'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-social-8',
+      number: 8,
+      titleNe: 'जनसङ्ख्या र यसको व्यवस्थापन',
+      title: 'Population and its management',
+      hours: 12,
+      parts: [
+        ('जनसाङ्ख्यिक परिवर्तन', 'Demographic change'),
+        ('जनसङ्ख्याको बनोट', 'Composition of population'),
+        ('वितरण र जनघनत्व', 'Distribution and density'),
+        ('बसाइँसराइ', 'Migration'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-social-9',
+      number: 9,
+      titleNe: 'हाम्रो अन्तर्राष्ट्रिय सम्बन्ध र सहयोग',
+      title: 'International relations and cooperation',
+      hours: 12,
+      parts: [
+        ('कूटनीतिक नियोग', 'Diplomatic missions'),
+        ('बिमस्टेक', 'BIMSTEC'),
+        ('संयुक्त राष्ट्रसङ्घ', 'United Nations'),
+        ('साइबर अपराध', 'Cyber crime'),
+        ('समसामयिक घटना', 'Current events'),
+      ],
+    ),
+  ],
+  (8, 'English'): [
+    CurriculumTopic(
+      id: 'g8-english-1',
+      number: 1,
+      titleNe: 'Asking for information',
+      title: 'Asking for information',
+      hours: 9,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Asking for information and repetition', 'Speaking: Asking for information and repetition'),
+        ('Grammar: Modal verbs: can, could, would', 'Grammar: Modal verbs: can, could, would'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-2',
+      number: 2,
+      titleNe: 'Permission',
+      title: 'Permission',
+      hours: 9,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Asking for, giving and denying permission', 'Speaking: Asking for, giving and denying permission'),
+        ('Grammar: Yes/no questions', 'Grammar: Yes/no questions'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-3',
+      number: 3,
+      titleNe: 'Requests',
+      title: 'Requests',
+      hours: 9,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Requesting and responding', 'Speaking: Requesting and responding'),
+        ('Grammar: Reported yes/no questions', 'Grammar: Reported yes/no questions'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-4',
+      number: 4,
+      titleNe: 'Personal experiences',
+      title: 'Personal experiences',
+      hours: 9,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Talking about personal experiences', 'Speaking: Talking about personal experiences'),
+        ('Grammar: Present perfect and past simple', 'Grammar: Present perfect and past simple'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-5',
+      number: 5,
+      titleNe: 'Persuading',
+      title: 'Persuading',
+      hours: 8,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Persuading', 'Speaking: Persuading'),
+        ('Grammar: Reported commands', 'Grammar: Reported commands'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-6',
+      number: 6,
+      titleNe: 'Getting things done',
+      title: 'Getting things done',
+      hours: 9,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Getting things done', 'Speaking: Getting things done'),
+        ('Grammar: Causative verbs', 'Grammar: Causative verbs'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-7',
+      number: 7,
+      titleNe: 'Predictions',
+      title: 'Predictions',
+      hours: 8,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Expressing predictions', 'Speaking: Expressing predictions'),
+        ('Grammar: Simple future, going to, future perfect', 'Grammar: Simple future, going to, future perfect'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-8',
+      number: 8,
+      titleNe: 'Talking about the past',
+      title: 'Talking about the past',
+      hours: 8,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Talking about the past', 'Speaking: Talking about the past'),
+        ('Grammar: Past tenses, used to', 'Grammar: Past tenses, used to'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-9',
+      number: 9,
+      titleNe: 'Comparison and contrast',
+      title: 'Comparison and contrast',
+      hours: 9,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Comparing and contrasting', 'Speaking: Comparing and contrasting'),
+        ('Grammar: Comparatives and superlatives', 'Grammar: Comparatives and superlatives'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-10',
+      number: 10,
+      titleNe: 'Invitations',
+      title: 'Invitations',
+      hours: 6,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Inviting and responding', 'Speaking: Inviting and responding'),
+        ('Grammar: Prepositions, question tags', 'Grammar: Prepositions, question tags'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-11',
+      number: 11,
+      titleNe: 'Describing places, people and objects',
+      title: 'Describing places, people and objects',
+      hours: 7,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Describing', 'Speaking: Describing'),
+        ('Grammar: Relative clauses, articles', 'Grammar: Relative clauses, articles'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-12',
+      number: 12,
+      titleNe: 'Likes, dislikes and preferences',
+      title: 'Likes, dislikes and preferences',
+      hours: 8,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Likes, dislikes and preferences', 'Speaking: Likes, dislikes and preferences'),
+        ('Grammar: Yes/no and wh-questions, verb + ing or infinitive', 'Grammar: Yes/no and wh-questions, verb + ing or infinitive'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-13',
+      number: 13,
+      titleNe: 'Charts, graphs and tables',
+      title: 'Charts, graphs and tables',
+      hours: 8,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Interpreting charts and tables', 'Speaking: Interpreting charts and tables'),
+        ('Grammar: Much, many, some, any', 'Grammar: Much, many, some, any'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-14',
+      number: 14,
+      titleNe: 'Conditions',
+      title: 'Conditions',
+      hours: 8,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Expressing conditions', 'Speaking: Expressing conditions'),
+        ('Grammar: Conditionals 1, 2 and 3', 'Grammar: Conditionals 1, 2 and 3'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-15',
+      number: 15,
+      titleNe: 'Explanations',
+      title: 'Explanations',
+      hours: 8,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Giving explanations', 'Speaking: Giving explanations'),
+        ('Grammar: Connectives of reason, purpose and contrast', 'Grammar: Connectives of reason, purpose and contrast'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-16',
+      number: 16,
+      titleNe: 'Sequence of events',
+      title: 'Sequence of events',
+      hours: 9,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Narrating a sequence of events', 'Speaking: Narrating a sequence of events'),
+        ('Grammar: Past tenses', 'Grammar: Past tenses'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-17',
+      number: 17,
+      titleNe: 'Offers',
+      title: 'Offers',
+      hours: 8,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Making and accepting offers', 'Speaking: Making and accepting offers'),
+        ('Grammar: Passive', 'Grammar: Passive'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-18',
+      number: 18,
+      titleNe: 'Opinions',
+      title: 'Opinions',
+      hours: 10,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Asking for and giving opinions', 'Speaking: Asking for and giving opinions'),
+        ('Grammar: Too and enough', 'Grammar: Too and enough'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-english-19',
+      number: 19,
+      titleNe: 'Reporting',
+      title: 'Reporting',
+      hours: 10,
+      parts: [
+        ('Reading and vocabulary', 'Reading and vocabulary'),
+        ('Speaking: Reporting', 'Speaking: Reporting'),
+        ('Grammar: Reported speech', 'Grammar: Reported speech'),
+        ('Writing', 'Writing'),
+      ],
+    ),
+  ],
+  (8, 'Nepali'): [
+    CurriculumTopic(
+      id: 'g8-nepali-1',
+      number: 1,
+      titleNe: 'गीति कविता (देशभक्ति/श्रम)',
+      title: 'Song-poem: love of country or labour',
+      hours: 10,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: नाम, सर्वनाम र सङ्गति', 'Grammar: नाम, सर्वनाम र सङ्गति'),
+        ('वर्णविन्यास: ह्रस्व इकार', 'Spelling: ह्रस्व इकार'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-2',
+      number: 2,
+      titleNe: 'कथा (ऐतिहासिक)',
+      title: 'Story: historical',
+      hours: 10,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: विशेषण, समापक र असमापक क्रिया', 'Grammar: विशेषण, समापक र असमापक क्रिया'),
+        ('वर्णविन्यास: दीर्घ ईकार', 'Spelling: दीर्घ ईकार'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-3',
+      number: 3,
+      titleNe: 'जीवनी (राष्ट्रिय)',
+      title: 'Biography: national',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: लेख्य चिह्न', 'Grammar: लेख्य चिह्न'),
+        ('वर्णविन्यास: ह्रस्व उकार', 'Spelling: ह्रस्व उकार'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-4',
+      number: 4,
+      titleNe: 'व्यावहारिक लेखन (व्यावसायिक चिठी)',
+      title: 'Practical writing: business letter',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: लिङ्ग, वचन, आदर र पुरुषको सङ्गति', 'Grammar: लिङ्ग, वचन, आदर र पुरुषको सङ्गति'),
+        ('वर्णविन्यास: दीर्घ ऊकार', 'Spelling: दीर्घ ऊकार'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-5',
+      number: 5,
+      titleNe: 'निबन्ध (निजात्मक)',
+      title: 'Personal essay',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: वर्तमान, भूत र भविष्यत् काल', 'Grammar: वर्तमान, भूत र भविष्यत् काल'),
+        ('वर्णविन्यास: ब/व/ओ', 'Spelling: ब/व/ओ'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-6',
+      number: 6,
+      titleNe: 'कथा (सामाजिक)',
+      title: 'Story: social',
+      hours: 10,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: अपूर्ण पक्ष, द्वित्व शब्द', 'Grammar: अपूर्ण पक्ष, द्वित्व शब्द'),
+        ('वर्णविन्यास: य/ए', 'Spelling: य/ए'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-7',
+      number: 7,
+      titleNe: 'संवाद',
+      title: 'Dialogue',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: पूर्ण, अज्ञात र अभ्यस्त पक्ष', 'Grammar: पूर्ण, अज्ञात र अभ्यस्त पक्ष'),
+        ('वर्णविन्यास: रि/ऋ', 'Spelling: रि/ऋ'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-8',
+      number: 8,
+      titleNe: 'कविता (सामाजिक)',
+      title: 'Poem: social',
+      hours: 10,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: कारक र विभक्ति', 'Grammar: कारक र विभक्ति'),
+        ('वर्णविन्यास: छ्य/क्ष', 'Spelling: छ्य/क्ष'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-9',
+      number: 9,
+      titleNe: 'प्रबन्ध (वाणिज्य)',
+      title: 'Article: commerce',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: क्रियायोगी र नामयोगी', 'Grammar: क्रियायोगी र नामयोगी'),
+        ('वर्णविन्यास: श, ष, स', 'Spelling: श, ष, स'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-10',
+      number: 10,
+      titleNe: 'मनोवाद',
+      title: 'Monologue',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: संयोजक, विस्मयादिबोधक र निपात', 'Grammar: संयोजक, विस्मयादिबोधक र निपात'),
+        ('वर्णविन्यास: ग्यँ/ज्ञ', 'Spelling: ग्यँ/ज्ञ'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-11',
+      number: 11,
+      titleNe: 'कथा (बाल मनोविज्ञान)',
+      title: 'Story: child psychology',
+      hours: 10,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: लिङ्ग र वचनका आधारमा वाक्य परिवर्तन, समस्त शब्द', 'Grammar: लिङ्ग र वचनका आधारमा वाक्य परिवर्तन, समस्त शब्द'),
+        ('वर्णविन्यास: हलन्त र अजन्त', 'Spelling: हलन्त र अजन्त'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-12',
+      number: 12,
+      titleNe: 'जीवनी (अन्तर्राष्ट्रिय)',
+      title: 'Biography: international',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: पुरुष र आदरका आधारमा वाक्य परिवर्तन, उपसर्ग', 'Grammar: पुरुष र आदरका आधारमा वाक्य परिवर्तन, उपसर्ग'),
+        ('वर्णविन्यास: चन्द्रबिन्दु', 'Spelling: चन्द्रबिन्दु'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-13',
+      number: 13,
+      titleNe: 'कविता (प्रकृतिपरक)',
+      title: 'Poem: nature',
+      hours: 10,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: करण र अकरण, प्रेरणार्थक क्रिया, प्रत्यय', 'Grammar: करण र अकरण, प्रेरणार्थक क्रिया, प्रत्यय'),
+        ('वर्णविन्यास: शिरबिन्दु', 'Spelling: शिरबिन्दु'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-14',
+      number: 14,
+      titleNe: 'दैनिकी',
+      title: 'Diary',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: व्याकरण पुनरावृत्ति', 'Grammar: व्याकरण पुनरावृत्ति'),
+        ('वर्णविन्यास: पञ्चम वर्ण', 'Spelling: पञ्चम वर्ण'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-15',
+      number: 15,
+      titleNe: 'यात्रा वर्णन',
+      title: 'Travel writing',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: सरल, संयुक्त र मिश्र वाक्य', 'Grammar: सरल, संयुक्त र मिश्र वाक्य'),
+        ('वर्णविन्यास: पदयोग', 'Spelling: पदयोग'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-16',
+      number: 16,
+      titleNe: 'व्यावहारिक लेखन (सम्पादकलाई चिठी)',
+      title: 'Practical writing: letter to the editor',
+      hours: 9,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: क्रियाको भाव', 'Grammar: क्रियाको भाव'),
+        ('वर्णविन्यास: पदवियोग', 'Spelling: पदवियोग'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+    CurriculumTopic(
+      id: 'g8-nepali-17',
+      number: 17,
+      titleNe: 'कथा (सामाजिक)',
+      title: 'Story: social',
+      hours: 10,
+      parts: [
+        ('पढाइ र बोध', 'Reading and understanding'),
+        ('व्याकरण: वाच्य परिवर्तन', 'Grammar: वाच्य परिवर्तन'),
+        ('वर्णविन्यास: र का विभिन्न रूप', 'Spelling: र का विभिन्न रूप'),
+        ('स्वतन्त्र लेखन', 'Free writing'),
+      ],
+    ),
+  ],
   (9, 'Science'): [
     CurriculumTopic(
       id: 'g9-science-1',
@@ -12,7 +984,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'वैज्ञानिक अध्ययन',
       title: 'Scientific study',
       hours: 7,
-      official: true,
       parts: [
         ('विज्ञानका क्षेत्र र पेसा', 'Branches of science and careers'),
         ('प्रयोगशालाको सुरक्षा', 'Lab safety'),
@@ -26,7 +997,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'जीवहरूको वर्गीकरण',
       title: 'Classification of living things',
       hours: 6,
-      official: true,
       parts: [
         ('द्विपद नामकरण', 'Two-part scientific names'),
         ('पाँच जगत् प्रणाली', 'Five kingdom system'),
@@ -39,7 +1009,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'जीवन चक्र',
       title: 'Life cycle',
       hours: 5,
-      official: true,
       parts: [
         ('च्याउको महत्त्व', 'Importance of mushrooms'),
         ('खाने र विषालु च्याउ', 'Safe and poisonous mushrooms'),
@@ -52,7 +1021,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'क्रम विकास',
       title: 'Evolution',
       hours: 6,
-      official: true,
       parts: [
         ('क्रम विकासका प्रमाण', 'Evidence of evolution'),
         ('लेमार्क र डार्विनका सिद्धान्त', 'Theories of Lamarck and Darwin'),
@@ -65,7 +1033,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'शारीरिक संरचना र जीवन प्रक्रिया',
       title: 'Body structure and life processes',
       hours: 16,
-      official: true,
       parts: [
         ('वनस्पति तन्तु', 'Plant tissue'),
         ('जन्तु तन्तु', 'Animal tissue'),
@@ -80,7 +1047,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'प्रकृति र वातावरण',
       title: 'Nature and environment',
       hours: 6,
-      official: true,
       parts: [
         ('पारिस्थितिक पद्धति', 'Ecosystems'),
         ('खाद्य चक्र र खाद्य जाल', 'Food chains and food webs'),
@@ -93,7 +1059,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'बल र चाल',
       title: 'Force and motion',
       hours: 11,
-      official: true,
       parts: [
         ('सिधा रेखीय चालका समीकरण', 'Equations of straight-line motion'),
         ('चालका ग्राफ', 'Motion graphs'),
@@ -109,7 +1074,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'यन्त्र',
       title: 'Machines',
       hours: 5,
-      official: true,
       parts: [
         ('छड्के सतह, घिर्नी, पाङ्ग्रा र बिँड', 'Inclined plane, pulley, wheel and axle'),
         ('यान्त्रिक फाइदा, गति अनुपात र कार्यक्षमता', 'Mechanical advantage, velocity ratio and efficiency'),
@@ -122,7 +1086,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'ऊर्जा',
       title: 'Energy',
       hours: 8,
-      official: true,
       parts: [
         ('सूर्यबाट आउने ऊर्जा', 'Energy from the sun'),
         ('सौर्य ऊर्जा प्रविधि', 'Solar technology'),
@@ -136,7 +1099,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'तरङ्ग',
       title: 'Waves',
       hours: 16,
-      official: true,
       parts: [
         ('यान्त्रिक र विकिरण तरङ्ग', 'Mechanical and electromagnetic waves'),
         ('विकिरण वर्णपट', 'Electromagnetic spectrum'),
@@ -151,7 +1113,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'विद्युत्',
       title: 'Electricity',
       hours: 12,
-      official: true,
       parts: [
         ('विद्युत् धारा', 'Electric current'),
         ('विद्युत् वाहक बल र विभवान्तर', 'EMF and potential difference'),
@@ -167,7 +1128,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'ब्रह्माण्ड',
       title: 'The universe',
       hours: 5,
-      official: true,
       parts: [
         ('आकाशीय दुरीका एकाइ', 'Units of distance in space'),
         ('नेबुला र ब्ल्याकहोल', 'Nebulae and black holes'),
@@ -181,7 +1141,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'सूचना तथा सञ्चार प्रविधि',
       title: 'Information and communication technology',
       hours: 14,
-      official: true,
       parts: [
         ('दूरसञ्चार प्रविधि', 'Telecommunication'),
         ('कृत्रिम भूउपग्रह', 'Artificial satellites'),
@@ -195,7 +1154,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'परमाणु संरचना र रासायनिक बन्ड',
       title: 'Atomic structure and chemical bond',
       hours: 13,
-      official: true,
       parts: [
         ('परमाणुको बनावट', 'Structure of the atom'),
         ('रेडियोधर्मिता, फिसन र फ्युजन', 'Radioactivity, fission and fusion'),
@@ -210,7 +1168,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'रासायनिक प्रतिक्रिया',
       title: 'Chemical reaction',
       hours: 6,
-      official: true,
       parts: [
         ('रासायनिक समीकरण', 'Chemical equations'),
         ('समीकरण सन्तुलन', 'Balancing equations'),
@@ -223,7 +1180,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'ग्याँसहरू',
       title: 'Gases',
       hours: 6,
-      official: true,
       parts: [
         ('हाइड्रोजन', 'Hydrogen'),
         ('अक्सिजन', 'Oxygen'),
@@ -237,7 +1193,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'धातु र अधातु',
       title: 'Metals and non-metals',
       hours: 5,
-      official: true,
       parts: [
         ('धातु र अधातुका गुण', 'Properties of metals and non-metals'),
         ('स्वास्थ्यका लागि खनिज', 'Minerals for health'),
@@ -250,7 +1205,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कार्बन र यसका यौगिकहरू',
       title: 'Carbon and its compounds',
       hours: 6,
-      official: true,
       parts: [
         ('कार्बनका स्रोत र गुण', 'Sources and properties of carbon'),
         ('प्राङ्गारिक र अप्राङ्गारिक यौगिक', 'Organic and inorganic compounds'),
@@ -262,7 +1216,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'दैनिक जीवनमा प्रयोग हुने रसायनहरू',
       title: 'Chemicals in daily life',
       hours: 7,
-      official: true,
       parts: [
         ('बिरुवालाई चाहिने पोषक तत्त्व', 'Nutrients that plants need'),
         ('प्राङ्गारिक मल', 'Organic manure'),
@@ -277,7 +1230,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'वैज्ञानिक अध्ययन',
       title: 'Scientific study',
       hours: 5,
-      official: true,
       parts: [
         ('वैज्ञानिक अनुसन्धानका चर', 'Variables in a scientific study'),
         ('आधारभूत र तत्जन्य एकाइ', 'Basic and derived units'),
@@ -289,7 +1241,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'सजीवहरूको वर्गीकरण',
       title: 'Classification of living things',
       hours: 9,
-      official: true,
       parts: [
         ('वनस्पति जगत्', 'Plant kingdom'),
         ('जन्तु जगत्', 'Animal kingdom'),
@@ -302,7 +1253,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'जीवन चक्र',
       title: 'Life cycle',
       hours: 4,
-      official: true,
       parts: [
         ('मौरीको जीवन चक्र', 'Life cycle of the honeybee'),
         ('मौरीको उपयोगिता', 'Uses of honeybees'),
@@ -314,7 +1264,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'वंशाणुक्रम',
       title: 'Heredity',
       hours: 16,
-      official: true,
       parts: [
         ('माइटोसिस र मियोसिस', 'Mitosis and meiosis'),
         ('क्रोमोजोम, डिएनए र आरएनए', 'Chromosomes, DNA and RNA'),
@@ -329,7 +1278,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'शारीरिक संरचना र जीवन प्रक्रिया',
       title: 'Body structure and life processes',
       hours: 12,
-      official: true,
       parts: [
         ('मुटु, रगत र रक्तनली', 'Heart, blood and blood vessels'),
         ('रक्त सञ्चार', 'Blood circulation'),
@@ -344,7 +1292,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'प्रकृति र वातावरण',
       title: 'Nature and environment',
       hours: 7,
-      official: true,
       parts: [
         ('जलवायु परिवर्तनका कारण र प्रभाव', 'Causes and effects of climate change'),
         ('जलवायु परिवर्तन न्यूनीकरण', 'Reducing climate change'),
@@ -358,7 +1305,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'चाल र बल',
       title: 'Motion and force',
       hours: 10,
-      official: true,
       parts: [
         ('गुरुत्वाकर्षण', 'Gravitation'),
         ('गुरुत्वबल, तौल र गुरुत्व प्रवेग', 'Gravity, weight and acceleration due to gravity'),
@@ -372,7 +1318,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'चाप',
       title: 'Pressure',
       hours: 5,
-      official: true,
       parts: [
         ('पास्कलको नियम', "Pascal's law"),
         ('ऊर्ध्वचाप', 'Upthrust'),
@@ -385,7 +1330,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'ताप शक्ति',
       title: 'Heat',
       hours: 10,
-      official: true,
       parts: [
         ('ताप र तापक्रम', 'Heat and temperature'),
         ('पानीको असाधारण प्रसार', 'Anomalous expansion of water'),
@@ -399,7 +1343,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'तरङ्ग',
       title: 'Waves',
       hours: 15,
-      official: true,
       parts: [
         ('प्रकाशको आवर्तन', 'Refraction'),
         ('पूर्ण आन्तरिक परावर्तन', 'Total internal reflection'),
@@ -415,7 +1358,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'विद्युत् तथा चुम्बकत्व',
       title: 'Electricity and magnetism',
       hours: 12,
-      official: true,
       parts: [
         ('एसी र डिसी', 'AC and DC'),
         ('धाराको चुम्बकीय असर', 'Magnetic effect of current'),
@@ -430,7 +1372,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'ब्रह्माण्ड',
       title: 'The universe',
       hours: 5,
-      official: true,
       parts: [
         ('ब्रह्माण्डमा गुरुत्वाकर्षण', 'Gravity in the universe'),
         ('बिग ब्याङ सिद्धान्त', 'Big Bang theory'),
@@ -443,7 +1384,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'सूचना तथा सञ्चार प्रविधि',
       title: 'Information and communication technology',
       hours: 10,
-      official: true,
       parts: [
         ('डिजिटल सिग्नल', 'Digital signals'),
         ('डिजिटल प्रविधिका प्रभाव', 'Effects of digital technology'),
@@ -457,7 +1397,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'तत्त्वहरूको वर्गीकरण',
       title: 'Classification of elements',
       hours: 9,
-      official: true,
       parts: [
         ('आधुनिक पेरियोडिक तालिका', 'Modern periodic table'),
         ('इलेक्ट्रोन विन्यास', 'Electron arrangement'),
@@ -470,7 +1409,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'रासायनिक प्रतिक्रिया',
       title: 'Chemical reaction',
       hours: 6,
-      official: true,
       parts: [
         ('रासायनिक प्रतिक्रियाका प्रकार', 'Types of chemical reaction'),
         ('प्रतिक्रियाको दर', 'Rate of reaction'),
@@ -482,7 +1420,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'ग्याँसहरू',
       title: 'Gases',
       hours: 8,
-      official: true,
       parts: [
         ('कार्बन डाइअक्साइड', 'Carbon dioxide'),
         ('एमोनिया', 'Ammonia'),
@@ -496,7 +1433,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'धातु',
       title: 'Metals',
       hours: 5,
-      official: true,
       parts: [
         ('खनिज र धाउ', 'Minerals and ores'),
         ('धातु प्रशोधन', 'Getting metal from ore'),
@@ -508,7 +1444,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाइड्रोकार्बन र यसका यौगिकहरू',
       title: 'Hydrocarbons and their compounds',
       hours: 6,
-      official: true,
       parts: [
         ('संतृप्त र असंतृप्त हाइड्रोकार्बन', 'Saturated and unsaturated hydrocarbons'),
         ('IUPAC नाम', 'IUPAC names'),
@@ -521,7 +1456,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'दैनिक जीवनमा प्रयोग हुने रसायनहरू',
       title: 'Chemicals in daily life',
       hours: 6,
-      official: true,
       parts: [
         ('फुड प्रिजरभेटिभ्स', 'Food preservatives'),
         ('सरसफाइका रसायन', 'Cleaning chemicals'),
@@ -537,7 +1471,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'समूह',
       title: 'Sets',
       hours: 12,
-      official: true,
       parts: [
         ('संयोजन र प्रतिच्छेदन', 'Union and intersection'),
         ('फरक र पूरक समूह', 'Difference and complement'),
@@ -550,7 +1483,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'अङ्कगणित',
       title: 'Arithmetic',
       hours: 28,
-      official: true,
       parts: [
         ('आयकर', 'Income tax'),
         ('मूल्य अभिवृद्धि कर', 'Value added tax'),
@@ -564,7 +1496,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'क्षेत्रमिति',
       title: 'Mensuration',
       hours: 28,
-      official: true,
       parts: [
         ('विषमबाहु त्रिभुज र जग्गाको क्षेत्रफल', 'Area of scalene triangles and land'),
         ('चार भित्ता, भुइँ र सिलिङ', 'Four walls, floor and ceiling'),
@@ -579,7 +1510,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'बीजगणित',
       title: 'Algebra',
       hours: 32,
-      official: true,
       parts: [
         ('अनुक्रम र श्रेणी', 'Sequences and series'),
         ('खण्डीकरण', 'Factorisation'),
@@ -594,7 +1524,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'ज्यामिति',
       title: 'Geometry',
       hours: 28,
-      official: true,
       parts: [
         ('त्रिभुज', 'Triangles'),
         ('समरूप त्रिभुज', 'Similar triangles'),
@@ -609,7 +1538,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'तथ्याङ्कशास्त्र र सम्भाव्यता',
       title: 'Statistics and probability',
       hours: 24,
-      official: true,
       parts: [
         ('बारम्बारता तालिका र ग्राफ', 'Frequency tables and graphs'),
         ('मध्यक, मध्यिका, रीत र चतुर्थांश', 'Mean, median, mode and quartiles'),
@@ -622,7 +1550,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'त्रिकोणमिति',
       title: 'Trigonometry',
       hours: 8,
-      official: true,
       parts: [
         ('त्रिकोणमितीय अनुपात', 'Trigonometric ratios'),
         ('प्रमाणिक कोणहरू', 'Standard angles'),
@@ -636,7 +1563,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'समूह',
       title: 'Sets',
       hours: 12,
-      official: true,
       parts: [
         ('भेनचित्र', 'Venn diagrams'),
         ('तीन समूहसम्मका शाब्दिक समस्या', 'Word problems with up to three sets'),
@@ -648,7 +1574,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'अङ्कगणित',
       title: 'Arithmetic',
       hours: 28,
-      official: true,
       parts: [
         ('चक्रीय ब्याज', 'Compound interest'),
         ('वृद्धि र ह्रास', 'Growth and depreciation'),
@@ -661,7 +1586,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'क्षेत्रमिति',
       title: 'Mensuration',
       hours: 28,
-      official: true,
       parts: [
         ('पिरामिड', 'Pyramids'),
         ('सोली', 'Cones'),
@@ -675,7 +1599,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'बीजगणित',
       title: 'Algebra',
       hours: 32,
-      official: true,
       parts: [
         ('समानान्तर र गुणोत्तर श्रेणी', 'Arithmetic and geometric series'),
         ('वर्ग समीकरण', 'Quadratic equations'),
@@ -689,7 +1612,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'ज्यामिति',
       title: 'Geometry',
       hours: 28,
-      official: true,
       parts: [
         ('त्रिभुज र समानान्तर चतुर्भुजको क्षेत्रफल', 'Areas of triangles and parallelograms'),
         ('बराबर क्षेत्रफलका आकृतिको रचना', 'Drawing figures of equal area'),
@@ -703,7 +1625,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'तथ्याङ्कशास्त्र र सम्भाव्यता',
       title: 'Statistics and probability',
       hours: 24,
-      official: true,
       parts: [
         ('वर्गीकृत तथ्याङ्कको मध्यक, मध्यिका, रीत र चतुर्थांश', 'Mean, median, mode and quartiles of grouped data'),
         ('सम्भाव्यताको जोड र गुणन नियम', 'Addition and multiplication laws of probability'),
@@ -716,7 +1637,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'त्रिकोणमिति',
       title: 'Trigonometry',
       hours: 8,
-      official: true,
       parts: [
         ('उन्नतांश र अवनति कोण', 'Angles of elevation and depression'),
         ('उचाइ र दुरी', 'Height and distance'),
@@ -730,7 +1650,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हामी र हाम्रो समाज',
       title: 'We and our society',
       hours: 8,
-      official: true,
       parts: [
         ('समाज विकासको अवधारणा', 'Idea of society'),
         ('समाज विकासका चरण', 'Stages of society'),
@@ -744,7 +1663,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'विकास र विकासका पूर्वाधार',
       title: 'Development and its foundations',
       hours: 10,
-      official: true,
       parts: [
         ('विकासका पूर्वसर्त', 'Conditions for development'),
         ('विकासका पूर्वाधार', 'Foundations of development'),
@@ -758,7 +1676,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रा सामाजिक मूल्यमान्यता',
       title: 'Our social values',
       hours: 14,
-      official: true,
       parts: [
         ('परम्परा र मानव मूल्य', 'Traditions and human values'),
         ('धार्मिक सहिष्णुता', 'Religious tolerance'),
@@ -773,7 +1690,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'सामाजिक समस्या र समाधान',
       title: 'Social problems and solutions',
       hours: 12,
-      official: true,
       parts: [
         ('सामाजिक समस्या र विकृति', 'Social problems'),
         ('सुधारमा सङ्घसंस्थाको योगदान', 'Role of organisations'),
@@ -786,7 +1702,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'नागरिक चेतना',
       title: 'Civic awareness',
       hours: 18,
-      official: true,
       parts: [
         ('नेपालको संवैधानिक विकासक्रम', "History of Nepal's constitutions"),
         ('मौलिक हक', 'Fundamental rights'),
@@ -802,7 +1717,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रो पृथ्वी',
       title: 'Our earth',
       hours: 18,
-      official: true,
       parts: [
         ('अक्षांश र देशान्तर', 'Latitude and longitude'),
         ('नेपालको धरातल र हावापानी', 'Land and climate of Nepal'),
@@ -818,7 +1732,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रो विगत',
       title: 'Our past',
       hours: 14,
-      official: true,
       parts: [
         ('ऐतिहासिक स्रोत', 'Historical sources'),
         ('कपिलवस्तु र शाक्यवंश', 'Kapilvastu and the Shakyas'),
@@ -833,7 +1746,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रा आर्थिक क्रियाकलाप',
       title: 'Our economic activities',
       hours: 15,
-      official: true,
       parts: [
         ('कृषि', 'Farming'),
         ('उद्योग', 'Industry'),
@@ -847,7 +1759,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रो अन्तर्राष्ट्रिय सम्बन्ध र सहयोग',
       title: 'International relations and cooperation',
       hours: 11,
-      official: true,
       parts: [
         ('मित्रराष्ट्र र सहयोग', 'Friendly countries and cooperation'),
         ('संयुक्त राष्ट्रसङ्घ र नेपाल', 'United Nations and Nepal'),
@@ -862,7 +1773,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'जनसङ्ख्या र यसको व्यवस्थापन',
       title: 'Population and its management',
       hours: 8,
-      official: true,
       parts: [
         ('जनसाङ्ख्यिक तत्त्व', 'Birth, death and migration'),
         ('बसाइँसराइ', 'Migration in Nepal'),
@@ -878,7 +1788,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हामी र हाम्रो समाज',
       title: 'We and our society',
       hours: 8,
-      official: true,
       parts: [
         ('सामाजिकीकरण', 'Socialisation'),
         ('पहिचान र विविधता', 'Identity and diversity'),
@@ -891,7 +1800,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'विकास र विकासका पूर्वाधार',
       title: 'Development and its foundations',
       hours: 10,
-      official: true,
       parts: [
         ('मानव विकास सूचकाङ्क', 'Human Development Index'),
         ('दिगो विकास', 'Sustainable development'),
@@ -905,7 +1813,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रा सामाजिक मूल्यमान्यता',
       title: 'Our social values',
       hours: 14,
-      official: true,
       parts: [
         ('हाम्रा सम्पदा', 'Our heritage'),
         ('लोक तथा शास्त्रीय कला', 'Folk and classical art'),
@@ -921,7 +1828,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'सामाजिक समस्या र समाधान',
       title: 'Social problems and solutions',
       hours: 12,
-      official: true,
       parts: [
         ('सामाजिक समस्या पहिचान र असर', 'Social problems and their effects'),
         ('समस्या समाधान सिप', 'Problem-solving skills'),
@@ -934,7 +1840,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'नागरिक चेतना',
       title: 'Civic awareness',
       hours: 18,
-      official: true,
       parts: [
         ('राज्यका तीन अङ्ग', 'Three organs of the state'),
         ('राजनीतिक दल', 'Political parties'),
@@ -949,7 +1854,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रो पृथ्वी',
       title: 'Our earth',
       hours: 18,
-      official: true,
       parts: [
         ('विश्वको हावापानी', 'World climate'),
         ('उत्तर अमेरिका, दक्षिण अमेरिका र अफ्रिका', 'North America, South America and Africa'),
@@ -963,7 +1867,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रो विगत',
       title: 'Our past',
       hours: 14,
-      official: true,
       parts: [
         ('२००७ सालको क्रान्ति', 'Revolution of 2007 BS'),
         ('२००७ देखि २०१७ साल', '2007 to 2017 BS'),
@@ -978,7 +1881,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रा आर्थिक क्रियाकलाप',
       title: 'Our economic activities',
       hours: 15,
-      official: true,
       parts: [
         ('ऊर्जा र आर्थिक समृद्धि', 'Energy and the economy'),
         ('पर्यटन', 'Tourism'),
@@ -994,7 +1896,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'हाम्रो अन्तर्राष्ट्रिय सम्बन्ध र सहयोग',
       title: 'International relations and cooperation',
       hours: 11,
-      official: true,
       parts: [
         ('परराष्ट्र नीति र पञ्चशील', 'Foreign policy and Panchsheel'),
         ('संयुक्त राष्ट्रसङ्घ', 'United Nations'),
@@ -1009,7 +1910,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'जनसङ्ख्या र यसको व्यवस्थापन',
       title: 'Population and its management',
       hours: 8,
-      official: true,
       parts: [
         ('नेपालको जनसङ्ख्या', 'Population of Nepal'),
         ('पारिवारिक योजना र गुणस्तरीय जीवन', 'Family planning and quality of life'),
@@ -1025,7 +1925,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Travel and holidays',
       title: 'Travel and holidays',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Making plans', 'Speaking: Making plans'),
@@ -1039,7 +1938,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Health and hygiene',
       title: 'Health and hygiene',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Suggesting and advising', 'Speaking: Suggesting and advising'),
@@ -1053,7 +1951,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Family, market and public place',
       title: 'Family, market and public place',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Making requests', 'Speaking: Making requests'),
@@ -1067,7 +1964,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Life and death',
       title: 'Life and death',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Giving condolences', 'Speaking: Giving condolences'),
@@ -1081,7 +1977,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Ethics, norms and values',
       title: 'Ethics, norms and values',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Apologising', 'Speaking: Apologising'),
@@ -1095,7 +1990,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Custom and culture',
       title: 'Custom and culture',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Asking permission', 'Speaking: Asking permission'),
@@ -1109,7 +2003,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Ecology and environment',
       title: 'Ecology and environment',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Making and answering offers', 'Speaking: Making and answering offers'),
@@ -1123,7 +2016,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Science and technology',
       title: 'Science and technology',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Describing people, places and objects', 'Speaking: Describing people, places and objects'),
@@ -1137,7 +2029,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Work and leisure',
       title: 'Work and leisure',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Getting things done', 'Speaking: Getting things done'),
@@ -1151,7 +2042,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'The earth and the space',
       title: 'The earth and the space',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Locating places', 'Speaking: Locating places'),
@@ -1165,7 +2055,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Gadgets and instruments',
       title: 'Gadgets and instruments',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Giving instructions', 'Speaking: Giving instructions'),
@@ -1179,7 +2068,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'People and places',
       title: 'People and places',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Giving directions', 'Speaking: Giving directions'),
@@ -1193,7 +2081,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Organization profile and authority',
       title: 'Organization profile and authority',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Describing purpose and function', 'Speaking: Describing purpose and function'),
@@ -1207,7 +2094,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'History and civilization',
       title: 'History and civilization',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Telling past events', 'Speaking: Telling past events'),
@@ -1221,7 +2107,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'People and lifestyle',
       title: 'People and lifestyle',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Past actions that matter now', 'Speaking: Past actions that matter now'),
@@ -1235,7 +2120,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Games and sports',
       title: 'Games and sports',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Expressing ability', 'Speaking: Expressing ability'),
@@ -1249,7 +2133,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Global warming and climate change',
       title: 'Global warming and climate change',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Saying how certain you are', 'Speaking: Saying how certain you are'),
@@ -1263,7 +2146,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Transportation and communication',
       title: 'Transportation and communication',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Comparing', 'Speaking: Comparing'),
@@ -1279,7 +2161,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Current affairs and issues',
       title: 'Current affairs and issues',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Reporting statements', 'Speaking: Reporting statements'),
@@ -1293,7 +2174,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Festivals and celebrations',
       title: 'Festivals and celebrations',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Reporting questions', 'Speaking: Reporting questions'),
@@ -1307,7 +2187,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Health and wellness',
       title: 'Health and wellness',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Reporting commands', 'Speaking: Reporting commands'),
@@ -1321,7 +2200,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Work and leisure',
       title: 'Work and leisure',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Giving and refusing permission', 'Speaking: Giving and refusing permission'),
@@ -1335,7 +2213,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Science and experiment',
       title: 'Science and experiment',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Expressing conditions', 'Speaking: Expressing conditions'),
@@ -1349,7 +2226,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Food and cuisine',
       title: 'Food and cuisine',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Asking for and giving reasons', 'Speaking: Asking for and giving reasons'),
@@ -1363,7 +2239,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Cyber security',
       title: 'Cyber security',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Criticising', 'Speaking: Criticising'),
@@ -1377,7 +2252,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Hobbies and interests',
       title: 'Hobbies and interests',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Likes, dislikes and preferences', 'Speaking: Likes, dislikes and preferences'),
@@ -1391,7 +2265,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'History and culture',
       title: 'History and culture',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Telling past events', 'Speaking: Telling past events'),
@@ -1405,7 +2278,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Games and sports',
       title: 'Games and sports',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Past actions that matter now', 'Speaking: Past actions that matter now'),
@@ -1419,7 +2291,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Ethics and morality',
       title: 'Ethics and morality',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Agreeing and disagreeing', 'Speaking: Agreeing and disagreeing'),
@@ -1433,7 +2304,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Nature and development',
       title: 'Nature and development',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Probability and certainty', 'Speaking: Probability and certainty'),
@@ -1447,7 +2317,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Population and migration',
       title: 'Population and migration',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Interpreting information', 'Speaking: Interpreting information'),
@@ -1461,7 +2330,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Travel and adventure',
       title: 'Travel and adventure',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Confirming and denying', 'Speaking: Confirming and denying'),
@@ -1475,7 +2343,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'People and places',
       title: 'People and places',
       hours: 9,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Describing people and places', 'Speaking: Describing people and places'),
@@ -1489,7 +2356,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Success and celebration',
       title: 'Success and celebration',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Congratulating', 'Speaking: Congratulating'),
@@ -1503,7 +2369,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Countries and town',
       title: 'Countries and town',
       hours: 10,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Comparing and contrasting', 'Speaking: Comparing and contrasting'),
@@ -1517,7 +2382,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'Media and entertainment',
       title: 'Media and entertainment',
       hours: 8,
-      official: true,
       parts: [
         ('Reading and vocabulary', 'Reading and vocabulary'),
         ('Speaking: Giving opinions', 'Speaking: Giving opinions'),
@@ -1533,7 +2397,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कविता (प्रकृति)',
       title: 'Poem: nature',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: नाम, सर्वनाम, विशेषण', 'Grammar: नाम, सर्वनाम, विशेषण'),
@@ -1547,7 +2410,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कथा (सामाजिक)',
       title: 'Story: social',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: धातु, सकर्मक र अकर्मक क्रिया', 'Grammar: धातु, सकर्मक र अकर्मक क्रिया'),
@@ -1561,7 +2423,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'निबन्ध (कृषि)',
       title: 'Essay: farming',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: क्रियायोगी, नामयोगी, संयोजक, निपात', 'Grammar: क्रियायोगी, नामयोगी, संयोजक, निपात'),
@@ -1575,7 +2436,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'व्यावहारिक लेखन (निवेदन)',
       title: 'Practical writing: application',
       hours: 9,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: तत्सम, तद्भव, आगन्तुक शब्द', 'Grammar: तत्सम, तद्भव, आगन्तुक शब्द'),
@@ -1589,7 +2449,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'जीवनी (राष्ट्रिय)',
       title: 'Biography: national',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: उपसर्ग र प्रत्यय', 'Grammar: उपसर्ग र प्रत्यय'),
@@ -1603,7 +2462,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'संवाद (वाणिज्य/पर्यावरण)',
       title: 'Dialogue: commerce or environment',
       hours: 9,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: समस्त र द्वित्व शब्द', 'Grammar: समस्त र द्वित्व शब्द'),
@@ -1617,7 +2475,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कथा (लोक)',
       title: 'Story: folk tale',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: काल र पक्ष', 'Grammar: काल र पक्ष'),
@@ -1631,7 +2488,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कविता (गीति, देशप्रेम)',
       title: 'Song-poem: love of country',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: क्रियाको भाव, पदक्रम', 'Grammar: क्रियाको भाव, पदक्रम'),
@@ -1645,7 +2501,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'नियात्रा',
       title: 'Travel writing',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: कारक, विभक्ति, उद्देश्य र विधेय', 'Grammar: कारक, विभक्ति, उद्देश्य र विधेय'),
@@ -1659,7 +2514,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'वक्तृता',
       title: 'Speech',
       hours: 9,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: लिङ्ग, वचन, पुरुष र आदर', 'Grammar: लिङ्ग, वचन, पुरुष र आदर'),
@@ -1673,7 +2527,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कथा (सामाजिक)',
       title: 'Story: social',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: प्रेरणार्थक क्रिया, लेख्य चिह्न', 'Grammar: प्रेरणार्थक क्रिया, लेख्य चिह्न'),
@@ -1687,7 +2540,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'जीवनी (अन्तर्राष्ट्रिय)',
       title: 'Biography: international',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: सरल, संयुक्त र मिश्र वाक्य', 'Grammar: सरल, संयुक्त र मिश्र वाक्य'),
@@ -1701,7 +2553,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'व्यावहारिक लेखन (कार्यालयीय चिठी)',
       title: 'Practical writing: official letter',
       hours: 8,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: वाक्य संश्लेषण र विश्लेषण', 'Grammar: वाक्य संश्लेषण र विश्लेषण'),
@@ -1715,7 +2566,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'निबन्ध (संस्कृति)',
       title: 'Essay: culture',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: करण र अकरण', 'Grammar: करण र अकरण'),
@@ -1729,7 +2579,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'गद्य कविता (समाज/श्रम)',
       title: 'Prose poem: society or labour',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: कर्तृवाच्य र भाववाच्य', 'Grammar: कर्तृवाच्य र भाववाच्य'),
@@ -1743,7 +2592,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कथा (बाल मनोविज्ञान)',
       title: 'Story: child psychology',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: कर्मवाच्य, वाच्य परिवर्तन', 'Grammar: कर्मवाच्य, वाच्य परिवर्तन'),
@@ -1759,7 +2607,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कविता (नीतिचेतना)',
       title: 'Poem: moral',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: पदवर्ग', 'Grammar: पदवर्ग'),
@@ -1773,7 +2620,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कथा (ऐतिहासिक/पौराणिक)',
       title: 'Story: historical or mythical',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: धातु, सकर्मक र अकर्मक क्रिया', 'Grammar: धातु, सकर्मक र अकर्मक क्रिया'),
@@ -1787,7 +2633,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'निबन्ध (वस्तुपरक, चिकित्सा)',
       title: 'Essay: medicine',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: उपसर्ग, प्रत्यय, कृदन्त र तद्धितान्त', 'Grammar: उपसर्ग, प्रत्यय, कृदन्त र तद्धितान्त'),
@@ -1801,7 +2646,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'मनोवाद',
       title: 'Monologue',
       hours: 9,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: समास र विग्रह, द्वित्व शब्द', 'Grammar: समास र विग्रह, द्वित्व शब्द'),
@@ -1815,7 +2659,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'जीवनी (राष्ट्रिय)',
       title: 'Biography: national',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: कारक र विभक्ति', 'Grammar: कारक र विभक्ति'),
@@ -1829,7 +2672,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'वादविवाद',
       title: 'Debate',
       hours: 9,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: काल र पक्ष', 'Grammar: काल र पक्ष'),
@@ -1843,7 +2685,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कथा (मनोवैज्ञानिक)',
       title: 'Story: psychological',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: क्रियाको भाव', 'Grammar: क्रियाको भाव'),
@@ -1857,7 +2698,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कविता (गीति, श्रम/संस्कृति)',
       title: 'Song-poem: labour or culture',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: उद्देश्य र विधेय, वाक्यका प्रकार', 'Grammar: उद्देश्य र विधेय, वाक्यका प्रकार'),
@@ -1871,7 +2711,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'निबन्ध (आत्मपरक, कानुन/शिक्षा)',
       title: 'Personal essay: law or education',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: वाच्य र वाच्य परिवर्तन', 'Grammar: वाच्य र वाच्य परिवर्तन'),
@@ -1885,7 +2724,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'व्यावहारिक लेखन (व्यावसायिक चिठी)',
       title: 'Practical writing: business letter',
       hours: 8,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: करण र अकरण', 'Grammar: करण र अकरण'),
@@ -1899,7 +2737,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कथा (सामाजिक)',
       title: 'Story: social',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: नाम धातु, प्रेरणार्थक वाक्य', 'Grammar: नाम धातु, प्रेरणार्थक वाक्य'),
@@ -1913,7 +2750,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'जीवनी (अन्तर्राष्ट्रिय)',
       title: 'Biography: international',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: प्रत्यक्ष र अप्रत्यक्ष कथन', 'Grammar: प्रत्यक्ष र अप्रत्यक्ष कथन'),
@@ -1927,7 +2763,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'निबन्ध (हास्यव्यङ्ग्य)',
       title: 'Humorous essay',
       hours: 10,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: पदसङ्गति', 'Grammar: पदसङ्गति'),
@@ -1941,7 +2776,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'एकाङ्की (सांस्कृतिक/सामाजिक)',
       title: 'One-act play',
       hours: 9,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: वाक्यान्तरण', 'Grammar: वाक्यान्तरण'),
@@ -1955,7 +2789,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कविता (गद्य, समाज/मानवमूल्य)',
       title: 'Prose poem: society and human values',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: पदक्रम', 'Grammar: पदक्रम'),
@@ -1969,7 +2802,6 @@ const curriculum2078 = <(int, String), List<CurriculumTopic>>{
       titleNe: 'कथा (सामाजिक)',
       title: 'Story: social',
       hours: 11,
-      official: true,
       parts: [
         ('पढाइ र बोध', 'Reading and understanding'),
         ('व्याकरण: वाक्य संश्लेषण र विश्लेषण, लेख्य चिह्न', 'Grammar: वाक्य संश्लेषण र विश्लेषण, लेख्य चिह्न'),

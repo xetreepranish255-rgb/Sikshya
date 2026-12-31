@@ -4,7 +4,6 @@ import '../../core/app_state.dart';
 import '../../core/bs_date.dart';
 import '../../core/strings.dart';
 import '../../data/backend.dart';
-import '../../data/curriculum.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import 'plan_screen.dart';
@@ -129,7 +128,7 @@ class _PlanFormState extends State<_PlanForm> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Notice(curriculumFor(_class).any((t) => t.official) ? s.officialTopics : s.sampleTopics),
+        Notice(s.officialTopics(_class.grade == 8 ? 2077 : 2078)),
         SectionTitle(s.chooseClass),
         _choices<TaughtClass>(
           options: widget.classes,
@@ -157,7 +156,7 @@ class _PlanFormState extends State<_PlanForm> {
           SectionTitle(s.chooseTopic),
           AsyncView<List<CurriculumTopic>>(
             key: ValueKey('${_class.grade} ${_class.subject}'),
-            load: () => backend.topics(_class),
+            load: () => backend.topics(_class.grade, _class.subject),
             builder: (context, topics) {
               if (topics.isEmpty) return Notice(s.noTopics);
               final chosen = topics.where((t) => t.id == _topicId).firstOrNull;

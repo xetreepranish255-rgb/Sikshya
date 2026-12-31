@@ -1,0 +1,263 @@
+# Written for this app. NOT official text. A teacher should check them.
+[8 Mathematics 1]
+N साझा सदस्य नभएका समूह अलग्गिएका हुन्। कम्तीमा एउटा साझा सदस्य भए खप्टिएका हुन्।|Sets with no common member are disjoint. Sets with at least one common member overlap.
+N n सदस्य भएको समूहका 2ⁿ उपसमूह हुन्छन्। समूह आफैँ अनुपयुक्त उपसमूह हो।|A set with n members has 2ⁿ subsets. The set itself is its improper subset.
+Q A = {1, 2, 3} का कति उपसमूह हुन्छन्?|How many subsets does A = {1, 2, 3} have?
+A 2³ = 8 (तीमध्ये 7 उपयुक्त)|2³ = 8 (7 of them are proper)
+Q {जोर सङ्ख्या} र {बिजोर सङ्ख्या} कस्ता समूह हुन्?|What kind of sets are {even numbers} and {odd numbers}?
+A अलग्गिएका, किनकि कुनै सङ्ख्या दुवै हुँदैन।|Disjoint, because no number is both.
+[8 Mathematics 2]
+N द्विआधारमा 0 र 1, पञ्चआधारमा 0 देखि 4 सम्मका अङ्क मात्र हुन्छन्।|Binary uses only 0 and 1. Quinary uses only 0 to 4.
+N दशमलवबाट बदल्न आधारले भाग गर्दै शेषलाई तलबाट माथि लेखिन्छ।|To change from decimal, keep dividing by the base and write the remainders from bottom to top.
+Q 13 लाई द्विआधारमा बदल्नुहोस्।|Change 13 into binary.
+A 1101₂ (8 + 4 + 1)|1101₂ (8 + 4 + 1)
+Q 234₅ लाई दशमलवमा बदल्नुहोस्।|Change 234₅ into decimal.
+A 2 × 25 + 3 × 5 + 4 = 69|2 × 25 + 3 × 5 + 4 = 69
+[8 Mathematics 3]
+N p/q (q ≠ 0) मा लेख्न सकिने सङ्ख्या आनुपातिक हो। √2 र √3 अनानुपातिक हुन्।|A number that can be written as p/q (q ≠ 0) is rational. √2 and √3 are irrational.
+N आनुपातिक सङ्ख्याको दशमलव अन्त्य हुन्छ वा दोहोरिन्छ। अनानुपातिकको दुवै हुँदैन।|The decimal of a rational number ends or repeats. That of an irrational number does neither.
+Q √2 लाई सङ्ख्या रेखामा कसरी देखाइन्छ?|How do we show √2 on the number line?
+A 1 एकाइ भुजा भएको समकोण त्रिभुज बनाउँदा कर्ण √2 हुन्छ। त्यही नाप कम्पासले रेखामा सारिन्छ।|Draw a right triangle with both short sides 1 unit. Its hypotenuse is √2. Move that length to the line with a compass.
+Q 5600000 लाई वैज्ञानिक सङ्केतमा लेख्नुहोस्।|Write 5600000 in scientific notation.
+A 5.6 × 10⁶|5.6 × 10⁶
+[8 Mathematics 4]
+N अनुपातले एउटै एकाइका दुई परिमाण तुलना गर्छ।|A ratio compares two quantities in the same unit.
+N a : b = c : d भए a × d = b × c हुन्छ।|If a : b = c : d, then a × d = b × c.
+Q 50 पैसा र रु. 2 को अनुपात कति?|What is the ratio of 50 paisa to Rs 2?
+A 50 : 200 = 1 : 4|50 : 200 = 1 : 4
+Q 3 : 5 = x : 20 भए x कति?|If 3 : 5 = x : 20, find x.
+A x = 3 × 20 ÷ 5 = 12|x = 3 × 20 ÷ 5 = 12
+[8 Mathematics 5]
+N नाफा % = नाफा ÷ क्रय मूल्य × 100। नोक्सान पनि क्रय मूल्यमै निकालिन्छ।|Profit % = profit ÷ cost price × 100. Loss is also worked out on the cost price.
+N छुट अङ्कित मूल्यमा दिइन्छ। विक्रय मूल्य = अङ्कित मूल्य − छुट।|Discount is given on the marked price. Selling price = marked price − discount.
+Q रु. 400 मा किनेर रु. 460 मा बेच्दा नाफा प्रतिशत कति?|Bought for Rs 400 and sold for Rs 460. Find the profit per cent.
+A 60 ÷ 400 × 100 = 15%|60 ÷ 400 × 100 = 15%
+Q रु. 1200 को झोलामा 10% छुट दिँदा मूल्य कति?|A bag marked Rs 1200 has 10% discount. What is the price?
+A 1200 − 120 = रु. 1080|1200 − 120 = Rs 1080
+[8 Mathematics 6]
+N प्रत्यक्ष विचरणमा एउटा बढ्दा अर्को पनि उही अनुपातमा बढ्छ, जस्तै सामान र मूल्य।|In direct variation both rise in the same ratio, such as goods and cost.
+N अप्रत्यक्ष विचरणमा एउटा बढ्दा अर्को घट्छ, जस्तै कामदार र दिन।|In indirect variation one rises as the other falls, such as workers and days.
+Q 5 कापीको रु. 200 पर्छ भने 8 कापीको कति?|5 exercise books cost Rs 200. What do 8 cost?
+A 200 ÷ 5 × 8 = रु. 320|200 ÷ 5 × 8 = Rs 320
+Q 6 जनाले 10 दिनमा गर्ने काम 4 जनाले कति दिनमा गर्छन्?|6 people finish a job in 10 days. How long do 4 people take?
+A 6 × 10 ÷ 4 = 15 दिन|6 × 10 ÷ 4 = 15 days
+[8 Mathematics 7]
+N साधारण ब्याज I = P × T × R ÷ 100। समय वर्षमा हुनुपर्छ।|Simple interest is I = P × T × R ÷ 100. Time must be in years.
+N मिश्रधन A = P + I।|Amount A = P + I.
+Q रु. 5000 को 8% ले 3 वर्षको ब्याज कति?|Find the interest on Rs 5000 at 8% for 3 years.
+A 5000 × 3 × 8 ÷ 100 = रु. 1200|5000 × 3 × 8 ÷ 100 = Rs 1200
+Q रु. 2000 ले 2 वर्षमा रु. 400 ब्याज दियो। दर कति?|Rs 2000 earns Rs 400 in 2 years. Find the rate.
+A 400 × 100 ÷ (2000 × 2) = 10%|400 × 100 ÷ (2000 × 2) = 10%
+[8 Mathematics 8]
+N त्रिभुज = ½ × आधार × उचाइ। समानान्तर चतुर्भुज = आधार × उचाइ। समलम्ब = ½ × उचाइ × (समानान्तर भुजाको योग)।|Triangle = ½ × base × height. Parallelogram = base × height. Trapezium = ½ × height × sum of the parallel sides.
+N वृत्तको क्षेत्रफल = πr² र परिधि = 2πr।|Area of a circle = πr² and circumference = 2πr.
+Q अर्धव्यास 7 cm भएको वृत्तको क्षेत्रफल कति? (π = 22/7)|Find the area of a circle of radius 7 cm. (π = 22/7)
+A 22/7 × 7 × 7 = 154 cm²|22/7 × 7 × 7 = 154 cm²
+Q समानान्तर भुजा 6 cm र 10 cm, उचाइ 5 cm भएको समलम्बको क्षेत्रफल कति?|A trapezium has parallel sides 6 cm and 10 cm and height 5 cm. Find its area.
+A ½ × 5 × 16 = 40 cm²|½ × 5 × 16 = 40 cm²
+[8 Mathematics 9]
+N xᵃ × xᵇ = xᵃ⁺ᵇ, xᵃ ÷ xᵇ = xᵃ⁻ᵇ र (xᵃ)ᵇ = xᵃᵇ।|xᵃ × xᵇ = xᵃ⁺ᵇ, xᵃ ÷ xᵇ = xᵃ⁻ᵇ and (xᵃ)ᵇ = xᵃᵇ.
+N शून्य बाहेक सबै x का लागि x⁰ = 1 र x⁻ᵃ = 1 ÷ xᵃ।|For any x except zero, x⁰ = 1 and x⁻ᵃ = 1 ÷ xᵃ.
+Q 2³ × 2⁴ ÷ 2⁵ को मान निकाल्नुहोस्।|Find the value of 2³ × 2⁴ ÷ 2⁵.
+A 2³⁺⁴⁻⁵ = 2² = 4|2³⁺⁴⁻⁵ = 2² = 4
+Q 5⁻² कति हुन्छ?|What is 5⁻²?
+A 1/25|1/25
+[8 Mathematics 10]
+N a² − b² = (a + b)(a − b) र (a + b)² = a² + 2ab + b²।|a² − b² = (a + b)(a − b) and (a + b)² = a² + 2ab + b².
+N म.स. मा साझा गुणनखण्ड मात्र र ल.स. मा सबै गुणनखण्ड लिइन्छ।|HCF takes only the common factors. LCM takes every factor needed.
+Q x² + 5x + 6 को खण्डीकरण गर्नुहोस्।|Factorise x² + 5x + 6.
+A (x + 2)(x + 3)|(x + 2)(x + 3)
+Q x² − 4 र x² + 2x को म.स. कति?|Find the HCF of x² − 4 and x² + 2x.
+A (x + 2), किनकि x² − 4 = (x + 2)(x − 2) र x² + 2x = x(x + 2)|(x + 2), because x² − 4 = (x + 2)(x − 2) and x² + 2x = x(x + 2)
+[8 Mathematics 11]
+N दुई रेखा काटिएको बिन्दु युगपत् समीकरणको हल हो।|The point where two lines cross is the solution of simultaneous equations.
+N वर्ग समीकरणको डिग्री 2 हुन्छ। गुणनफल शून्य भए कुनै एक खण्ड शून्य हुन्छ।|A quadratic equation has degree 2. If a product is zero, one of its factors is zero.
+Q x + y = 7 र x − y = 1 हल गर्नुहोस्।|Solve x + y = 7 and x − y = 1.
+A जोड्दा 2x = 8, x = 4, y = 3|Adding gives 2x = 8, so x = 4 and y = 3
+Q x² − 5x + 6 = 0 हल गर्नुहोस्।|Solve x² − 5x + 6 = 0.
+A (x − 2)(x − 3) = 0, त्यसैले x = 2 वा 3|(x − 2)(x − 3) = 0, so x = 2 or 3
+[8 Mathematics 12]
+N समानान्तर रेखालाई छेदकले काट्दा एकान्तर कोण बराबर र सङ्गत कोण बराबर हुन्छन्।|When a transversal cuts parallel lines, alternate angles are equal and corresponding angles are equal.
+N क्रमागत भित्री (सह-आन्तरिक) कोणको योग 180° हुन्छ।|Co-interior angles add up to 180°.
+Q समानान्तर रेखामा एउटा कोण 65° छ। यसको एकान्तर र क्रमागत भित्री कोण कति?|With parallel lines one angle is 65°. Find its alternate and co-interior angles.
+A 65° र 115°|65° and 115°
+Q दुई रेखा समानान्तर छन् भनी कसरी देखाउने?|How can we show that two lines are parallel?
+A एकान्तर कोण बराबर, सङ्गत कोण बराबर वा क्रमागत भित्री कोणको योग 180° देखाएर।|Show that alternate angles are equal, corresponding angles are equal or co-interior angles add up to 180°.
+[8 Mathematics 13]
+N त्रिभुजका कोणको योग 180° र चतुर्भुजको 360° हुन्छ। समद्विबाहुका आधारका कोण बराबर हुन्छन्।|Angles of a triangle add up to 180° and of a quadrilateral to 360°. Base angles of an isosceles triangle are equal.
+N n भुजा भएको बहुभुजका भित्री कोणको योग (n − 2) × 180° हुन्छ। बाहिरी कोणको योग सधैँ 360° हुन्छ।|Interior angles of a polygon with n sides add up to (n − 2) × 180°. Exterior angles always add up to 360°.
+Q नियमित षड्भुजको एउटा भित्री कोण कति?|Find one interior angle of a regular hexagon.
+A 4 × 180° ÷ 6 = 120°|4 × 180° ÷ 6 = 120°
+Q समद्विबाहु त्रिभुजको शीर्ष कोण 40° भए आधारका कोण कति?|The top angle of an isosceles triangle is 40°. Find the base angles.
+A (180° − 40°) ÷ 2 = 70°|(180° − 40°) ÷ 2 = 70°
+[8 Mathematics 14]
+N अनुरूप आकृतिको आकार र नाप दुवै बराबर हुन्छ। अवस्था: SSS, SAS, ASA, RHS।|Congruent figures have the same shape and size. Conditions: SSS, SAS, ASA, RHS.
+N समरूप आकृतिको आकार उस्तै तर नाप फरक हुन सक्छ। सङ्गत भुजाको अनुपात बराबर हुन्छ।|Similar figures have the same shape but may differ in size. Their matching sides are in equal ratio.
+Q समरूप त्रिभुजका सङ्गत भुजा 4 cm र 6 cm छन्। पहिलोको अर्को भुजा 10 cm भए दोस्रोको कति?|Matching sides of similar triangles are 4 cm and 6 cm. If another side of the first is 10 cm, find it in the second.
+A 10 × 6 ÷ 4 = 15 cm|10 × 6 ÷ 4 = 15 cm
+Q तीनै कोण बराबर भए त्रिभुज अनुरूप हुन्छन्?|Are triangles congruent if all three angles are equal?
+A हुनैपर्छ भन्ने छैन। समरूप मात्र पक्का हुन्छ।|Not always. They are certainly similar only.
+[8 Mathematics 15]
+N प्रिज्मका दुई आधार उस्तै र समानान्तर हुन्छन्। पिरामिडको एउटा आधार र एउटा शीर्षबिन्दु हुन्छ।|A prism has two equal, parallel bases. A pyramid has one base and one apex.
+N जाली भनेको मोड्दा ठोस बन्ने समतल आकृति हो।|A net is a flat shape that folds into a solid.
+Q त्रिभुजाकार प्रिज्मका सतह, किनारा र शीर्षबिन्दु कति?|How many faces, edges and vertices has a triangular prism?
+A 5 सतह, 9 किनारा, 6 शीर्षबिन्दु|5 faces, 9 edges, 6 vertices
+Q बेलनाको जालीमा कुन आकृति हुन्छन्?|Which shapes make the net of a cylinder?
+A दुई वृत्त र एउटा आयत|Two circles and a rectangle
+[8 Mathematics 16]
+N समकोण त्रिभुजमा कर्ण² = आधार² + लम्ब²।|In a right triangle, hypotenuse² = base² + perpendicular².
+N दुरी = √((x₂ − x₁)² + (y₂ − y₁)²)।|Distance = √((x₂ − x₁)² + (y₂ − y₁)²).
+Q (1, 2) र (4, 6) बिचको दुरी कति?|Find the distance between (1, 2) and (4, 6).
+A √(3² + 4²) = 5 एकाइ|√(3² + 4²) = 5 units
+Q 5, 12, 13 भुजाले समकोण त्रिभुज बन्छ?|Do sides 5, 12 and 13 make a right triangle?
+A बन्छ, किनकि 25 + 144 = 169|Yes, because 25 + 144 = 169
+[8 Mathematics 17]
+N रेखीय सममितिमा आकृति आधा मोड्दा दुवै भाग ठ्याक्कै मिल्छन्।|With line symmetry, the two halves match when the figure is folded.
+N टेसेलेसनमा आकृतिले खाली ठाउँ नछोडी र नखप्टिई सतह ढाक्छन्।|In a tessellation, shapes cover a surface with no gaps and no overlaps.
+Q वर्गका कति सममिति रेखा हुन्छन्?|How many lines of symmetry has a square?
+A 4|4
+Q नियमित पञ्चभुजले मात्र टेसेलेसन किन बन्दैन?|Why can regular pentagons alone not tessellate?
+A भित्री कोण 108° ले 360° लाई पूरा भाग लाग्दैन।|Their interior angle, 108°, does not divide 360° exactly.
+[8 Mathematics 18]
+N x-अक्षमा परावर्तन: (x, y) → (x, −y)। y-अक्षमा: (x, y) → (−x, y)।|Reflection in the x-axis: (x, y) → (x, −y). In the y-axis: (x, y) → (−x, y).
+N उद्गम बिन्दुमा धनात्मक 90° परिक्रमण: (x, y) → (−y, x)।|Rotation of positive 90° about the origin: (x, y) → (−y, x).
+Q A(3, 2) लाई x-अक्षमा परावर्तन गर्दा प्रतिबिम्ब कति?|Reflect A(3, 2) in the x-axis.
+A A'(3, −2)|A'(3, −2)
+Q P(1, 4) लाई 2 एकाइ दायाँ र 3 एकाइ तल सार्नुहोस्।|Move P(1, 4) 2 units right and 3 units down.
+A P'(3, 1)|P'(3, 1)
+[8 Mathematics 19]
+N दिशास्थिति उत्तरबाट घडीको दिशामा नापिन्छ र तीन अङ्कमा लेखिन्छ, जस्तै 060°।|A bearing is measured clockwise from north and written with three digits, such as 060°.
+N स्केल 1 : 1000 को अर्थ चित्रको 1 cm वास्तविकमा 1000 cm (10 m) हो।|A scale of 1 : 1000 means 1 cm on the drawing is 1000 cm (10 m) in reality.
+Q पूर्व दिशाको दिशास्थिति कति?|What is the bearing of east?
+A 090°|090°
+Q A बाट B को दिशास्थिति 060° भए B बाट A को कति?|The bearing of B from A is 060°. What is the bearing of A from B?
+A 060° + 180° = 240°|060° + 180° = 240°
+[8 Mathematics 20]
+N मध्यक = योगफल ÷ सङ्ख्या। मध्यिका क्रमको बिचको मान हो। रीत सबैभन्दा धेरै दोहोरिने मान हो।|Mean = sum ÷ number of values. Median is the middle value in order. Mode is the most frequent value.
+N वृत्तचित्रमा कोण = भाग ÷ जम्मा × 360°।|In a pie chart, angle = part ÷ total × 360°.
+Q 4, 6, 6, 8, 11 को मध्यक, मध्यिका र रीत निकाल्नुहोस्।|Find the mean, median and mode of 4, 6, 6, 8, 11.
+A मध्यक 35 ÷ 5 = 7, मध्यिका 6, रीत 6|Mean 35 ÷ 5 = 7, median 6, mode 6
+Q 40 जनामध्ये 10 जना हिँडेर आउँछन्। वृत्तचित्रमा कोण कति?|10 of 40 students walk to school. What is the angle in a pie chart?
+A 10 ÷ 40 × 360° = 90°|10 ÷ 40 × 360° = 90°
+[9 Mathematics 1]
+N A ∪ B मा दुवैका सदस्य, A ∩ B मा साझा सदस्य, A − B मा A मा मात्र हुने सदस्य पर्छन्।|A ∪ B has members of either set, A ∩ B the common members and A − B those only in A.
+N n(A ∪ B) = n(A) + n(B) − n(A ∩ B)।|n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
+Q A = {1, 2, 3, 4}, B = {3, 4, 5} भए A − B र A ∪ B लेख्नुहोस्।|A = {1, 2, 3, 4} and B = {3, 4, 5}. Write A − B and A ∪ B.
+A A − B = {1, 2}, A ∪ B = {1, 2, 3, 4, 5}|A − B = {1, 2}, A ∪ B = {1, 2, 3, 4, 5}
+Q n(A) = 20, n(B) = 15, n(A ∩ B) = 5 भए n(A ∪ B) कति?|n(A) = 20, n(B) = 15 and n(A ∩ B) = 5. Find n(A ∪ B).
+A 20 + 15 − 5 = 30|20 + 15 − 5 = 30
+[9 Mathematics 2]
+N भ्याट छुटपछिको मूल्यमा जोडिन्छ। हाल नेपालमा दर 13% छ।|VAT is added to the price after discount. The rate in Nepal is 13%.
+N आयकर तोकिएको छुट सीमाभन्दा बढीको आयमा लाग्छ। दर र सीमा हरेक वर्षको आर्थिक ऐनबाट हेर्नुपर्छ।|Income tax applies to income above the exempt limit. Check the rates and limits in the finance act of each year.
+N कमिसन = बिक्री रकम × दर। लाभांश सेयरको सङ्ख्याअनुसार बाँडिन्छ।|Commission = sales × rate. A dividend is shared by the number of shares.
+Q रु. 2000 को सामानमा 13% भ्याट जोड्दा कति तिर्नुपर्छ?|An item costs Rs 2000. How much is paid with 13% VAT?
+A 2000 + 260 = रु. 2260|2000 + 260 = Rs 2260
+Q रु. 5000 अङ्कित मूल्यमा 10% छुट र 13% भ्याट भए अन्तिम मूल्य कति?|The marked price is Rs 5000. Find the final price with 10% discount and 13% VAT.
+A 4500 × 1.13 = रु. 5085|4500 × 1.13 = Rs 5085
+Q रु. 80000 को बिक्रीमा 5% कमिसन कति?|Find 5% commission on sales of Rs 80000.
+A रु. 4000|Rs 4000
+[9 Mathematics 3]
+N विषमबाहु त्रिभुजको क्षेत्रफल = √(s(s − a)(s − b)(s − c)), s = (a + b + c) ÷ 2।|Area of a scalene triangle = √(s(s − a)(s − b)(s − c)), where s = (a + b + c) ÷ 2.
+N चार भित्ताको क्षेत्रफल = 2h(l + b)। बेलनाको आयतन = πr²h। गोलाको आयतन = 4/3 πr³ र सतह = 4πr²।|Area of four walls = 2h(l + b). Volume of a cylinder = πr²h. For a sphere, volume = 4/3 πr³ and surface = 4πr².
+N 1 रोपनी = 16 आना, 1 आना = 4 पैसा, 1 पैसा = 4 दाम। 1 बिघा = 20 कठ्ठा, 1 कठ्ठा = 20 धुर।|1 ropani = 16 aana, 1 aana = 4 paisa, 1 paisa = 4 daam. 1 bigha = 20 kattha, 1 kattha = 20 dhur.
+Q भुजा 13 cm, 14 cm, 15 cm भएको त्रिभुजको क्षेत्रफल कति?|Find the area of a triangle with sides 13 cm, 14 cm and 15 cm.
+A s = 21, √(21 × 8 × 7 × 6) = 84 cm²|s = 21, √(21 × 8 × 7 × 6) = 84 cm²
+Q कोठा 5 m लामो, 4 m चौडा, 3 m अग्लो छ। चार भित्ताको क्षेत्रफल कति?|A room is 5 m long, 4 m wide and 3 m high. Find the area of its four walls.
+A 2 × 3 × (5 + 4) = 54 m²|2 × 3 × (5 + 4) = 54 m²
+Q अर्धव्यास 7 cm र उचाइ 10 cm भएको बेलनाको आयतन कति? (π = 22/7)|Find the volume of a cylinder of radius 7 cm and height 10 cm. (π = 22/7)
+A 22/7 × 49 × 10 = 1540 cm³|22/7 × 49 × 10 = 1540 cm³
+[9 Mathematics 4]
+N समानान्तर अनुक्रममा समान अन्तर हुन्छ: tₙ = a + (n − 1)d। गुणोत्तरमा समान अनुपात हुन्छ: tₙ = arⁿ⁻¹।|An arithmetic sequence has a common difference: tₙ = a + (n − 1)d. A geometric one has a common ratio: tₙ = arⁿ⁻¹.
+N a³ + b³ = (a + b)(a² − ab + b²) र a³ − b³ = (a − b)(a² + ab + b²)।|a³ + b³ = (a + b)(a² − ab + b²) and a³ − b³ = (a − b)(a² + ab + b²).
+Q 3, 7, 11, … को 10 औँ पद कति?|Find the 10th term of 3, 7, 11, …
+A 3 + 9 × 4 = 39|3 + 9 × 4 = 39
+Q x³ + 8 को खण्डीकरण गर्नुहोस्।|Factorise x³ + 8.
+A (x + 2)(x² − 2x + 4)|(x + 2)(x² − 2x + 4)
+Q 2x + y = 8 र x − y = 1 हल गर्नुहोस्।|Solve 2x + y = 8 and x − y = 1.
+A जोड्दा 3x = 9, x = 3, y = 2|Adding gives 3x = 9, so x = 3 and y = 2
+[9 Mathematics 5]
+N त्रिभुजको बाहिरी कोण = टाढाका दुई भित्री कोणको योग। दुई भुजाको योग तेस्रोभन्दा बढी हुन्छ।|An exterior angle of a triangle equals the sum of the two opposite interior angles. Two sides together are longer than the third.
+N समानान्तर चतुर्भुजका सम्मुख भुजा र कोण बराबर हुन्छन् र विकर्ण एकअर्कालाई आधा गर्छन्।|In a parallelogram, opposite sides and angles are equal and the diagonals bisect each other.
+N वृत्तको केन्द्रबाट जीवामा खिचेको लम्बले जीवालाई आधा गर्छ।|A perpendicular from the centre of a circle to a chord bisects the chord.
+Q बाहिरी कोण 110° र टाढाको एउटा भित्री कोण 45° भए अर्को कति?|An exterior angle is 110° and one opposite interior angle is 45°. Find the other.
+A 110° − 45° = 65°|110° − 45° = 65°
+Q अर्धव्यास 5 cm र केन्द्रबाट दुरी 3 cm भएको जीवा कति लामो?|A chord is 3 cm from the centre of a circle of radius 5 cm. How long is it?
+A आधा = √(25 − 9) = 4, त्यसैले 8 cm|Half = √(25 − 9) = 4, so 8 cm
+Q 3 cm, 4 cm, 8 cm ले त्रिभुज बन्छ?|Can 3 cm, 4 cm and 8 cm make a triangle?
+A बन्दैन, किनकि 3 + 4 < 8|No, because 3 + 4 < 8
+[9 Mathematics 6]
+N हिस्टोग्राममा आयत जोडिएका हुन्छन्। सञ्चित बारम्बारताको वक्रलाई ओजाइभ भनिन्छ।|Bars of a histogram touch. The curve of cumulative frequency is called an ogive.
+N Q₁ = (n + 1)/4 औँ, मध्यिका = (n + 1)/2 औँ र Q₃ = 3(n + 1)/4 औँ पद।|Q₁ is the (n + 1)/4 th term, the median the (n + 1)/2 th and Q₃ the 3(n + 1)/4 th.
+N सम्भाव्यता = अनुकूल परिणाम ÷ सम्भावित सबै परिणाम। मान 0 देखि 1 सम्म हुन्छ।|Probability = favourable outcomes ÷ all possible outcomes. It lies from 0 to 1.
+Q 2, 5, 7, 9, 12, 15, 20 को Q₁, मध्यिका र Q₃ निकाल्नुहोस्।|Find Q₁, the median and Q₃ of 2, 5, 7, 9, 12, 15, 20.
+A दोस्रो पद 5, चौथो पद 9, छैटौँ पद 15|2nd term 5, 4th term 9, 6th term 15
+Q एउटा डाइस फ्याँक्दा जोर अङ्क आउने सम्भाव्यता कति?|A die is thrown. Find the probability of an even number.
+A 3/6 = 1/2|3/6 = 1/2
+[9 Mathematics 7]
+N sin = लम्ब ÷ कर्ण, cos = आधार ÷ कर्ण, tan = लम्ब ÷ आधार।|sin = perpendicular ÷ hypotenuse, cos = base ÷ hypotenuse, tan = perpendicular ÷ base.
+N sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1, sin 90° = 1।|sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1, sin 90° = 1.
+Q लम्ब 3, आधार 4, कर्ण 5 भए sin θ र tan θ कति?|Perpendicular 3, base 4, hypotenuse 5. Find sin θ and tan θ.
+A 3/5 र 3/4|3/5 and 3/4
+Q 2 sin 30° + tan 45° को मान निकाल्नुहोस्।|Find 2 sin 30° + tan 45°.
+A 1 + 1 = 2|1 + 1 = 2
+[10 Mathematics 1]
+N तीन समूह: n(A∪B∪C) = n(A) + n(B) + n(C) − n(A∩B) − n(B∩C) − n(C∩A) + n(A∩B∩C)।|Three sets: n(A∪B∪C) = n(A) + n(B) + n(C) − n(A∩B) − n(B∩C) − n(C∩A) + n(A∩B∩C).
+N भेनचित्र भर्दा बिचको साझा भागबाट सुरु गर्नुहोस्।|Fill a Venn diagram from the middle common part outwards.
+Q 50 जनामा 30 लाई चिया, 25 लाई कफी, 10 लाई दुवै मन पर्छ। दुवै मन नपराउने कति?|Of 50 people, 30 like tea, 25 coffee and 10 both. How many like neither?
+A चिया वा कफी = 30 + 25 − 10 = 45, त्यसैले 5 जना|Tea or coffee = 30 + 25 − 10 = 45, so 5 people
+Q माथिकै समस्यामा चिया मात्र मन पराउने कति?|In the same problem, how many like tea only?
+A 30 − 10 = 20|30 − 10 = 20
+[10 Mathematics 2]
+N चक्रीय मिश्रधन = P(1 + R/100)ᵀ। अर्धवार्षिक भए P(1 + R/200)²ᵀ।|Compound amount = P(1 + R/100)ᵀ. Half-yearly, it is P(1 + R/200)²ᵀ.
+N वृद्धिमा (1 + R/100), ह्रासमा (1 − R/100) ले गुणन गरिन्छ।|Growth multiplies by (1 + R/100) and depreciation by (1 − R/100).
+N मुद्रा साट्दा किन्ने र बेच्ने दर फरक हुन्छन्।|Banks use different rates for buying and selling money.
+Q रु. 10000 को 10% वार्षिक चक्रीय ब्याज 2 वर्षमा कति?|Find the compound interest on Rs 10000 at 10% a year for 2 years.
+A 10000 × 1.1² − 10000 = रु. 2100|10000 × 1.1² − 10000 = Rs 2100
+Q रु. 80000 को मेसिन वर्षको 5% ले घट्छ। 2 वर्षपछि मूल्य कति?|A machine worth Rs 80000 loses 5% a year. What is it worth after 2 years?
+A 80000 × 0.95² = रु. 72200|80000 × 0.95² = Rs 72200
+Q 1 अमेरिकी डलर = रु. 140 भए रु. 70000 को कति डलर आउँछ?|If US dollar 1 = Rs 140, how many dollars is Rs 70000?
+A 70000 ÷ 140 = 500 डलर|70000 ÷ 140 = 500 dollars
+[10 Mathematics 3]
+N पिरामिड र सोलीको आयतन = ⅓ × आधारको क्षेत्रफल × उचाइ।|Volume of a pyramid or cone = ⅓ × area of base × height.
+N सोलीको वक्र सतह = πrl, जहाँ l = √(r² + h²)। वर्गाकार पिरामिडका त्रिभुजाकार सतह = 2al।|Curved surface of a cone = πrl, where l = √(r² + h²). Triangular faces of a square pyramid = 2al.
+N संयुक्त ठोसमा जोडिएको भित्री सतह बाहिरी क्षेत्रफलमा गनिँदैन।|In combined solids, the joined inner faces are not part of the outside area.
+Q r = 7 cm, h = 24 cm भएको सोलीको छड्के उचाइ र आयतन कति? (π = 22/7)|A cone has r = 7 cm and h = 24 cm. Find its slant height and volume. (π = 22/7)
+A l = 25 cm, आयतन = ⅓ × 154 × 24 = 1232 cm³|l = 25 cm, volume = ⅓ × 154 × 24 = 1232 cm³
+Q आधार भुजा 10 cm र उचाइ 12 cm भएको वर्गाकार पिरामिडको आयतन कति?|Find the volume of a square pyramid with base side 10 cm and height 12 cm.
+A ⅓ × 100 × 12 = 400 cm³|⅓ × 100 × 12 = 400 cm³
+[10 Mathematics 4]
+N समानान्तर श्रेणी: Sₙ = n/2 {2a + (n − 1)d}। गुणोत्तर श्रेणी: Sₙ = a(rⁿ − 1) ÷ (r − 1), r ≠ 1।|Arithmetic series: Sₙ = n/2 {2a + (n − 1)d}. Geometric series: Sₙ = a(rⁿ − 1) ÷ (r − 1), r ≠ 1.
+N वर्ग समीकरण ax² + bx + c = 0 को हल x = (−b ± √(b² − 4ac)) ÷ 2a।|For ax² + bx + c = 0, x = (−b ± √(b² − 4ac)) ÷ 2a.
+Q 2 + 5 + 8 + … को पहिलो 10 पदको योग कति?|Find the sum of the first 10 terms of 2 + 5 + 8 + …
+A 10/2 × (4 + 27) = 155|10/2 × (4 + 27) = 155
+Q x² − x − 12 = 0 हल गर्नुहोस्।|Solve x² − x − 12 = 0.
+A (x − 4)(x + 3) = 0, त्यसैले x = 4 वा −3|(x − 4)(x + 3) = 0, so x = 4 or −3
+Q 2ˣ⁺¹ = 16 भए x कति?|If 2ˣ⁺¹ = 16, find x.
+A x + 1 = 4, त्यसैले x = 3|x + 1 = 4, so x = 3
+[10 Mathematics 5]
+N एउटै आधार र उही समानान्तर रेखाबिचका समानान्तर चतुर्भुजको क्षेत्रफल बराबर हुन्छ। त्रिभुजको त्यसको आधा हुन्छ।|Parallelograms on the same base and between the same parallels have equal area. A triangle there has half that area.
+N एउटै चापमा केन्द्रीय कोण परिधि कोणको दोब्बर हुन्छ। अर्धवृत्तको कोण 90° हुन्छ।|On the same arc, the central angle is twice the inscribed angle. The angle in a semicircle is 90°.
+N चक्रीय चतुर्भुजका सम्मुख कोणको योग 180° हुन्छ।|Opposite angles of a cyclic quadrilateral add up to 180°.
+Q केन्द्रीय कोण 130° भए परिधि कोण कति?|The central angle is 130°. Find the inscribed angle on the same arc.
+A 65°|65°
+Q चक्रीय चतुर्भुज ABCD मा ∠A = 75° भए ∠C कति?|In cyclic quadrilateral ABCD, ∠A = 75°. Find ∠C.
+A 180° − 75° = 105°|180° − 75° = 105°
+Q समानान्तर चतुर्भुजको क्षेत्रफल 48 cm² भए उही आधार र समानान्तरबिचको त्रिभुजको कति?|A parallelogram has area 48 cm². What is the area of a triangle on the same base and between the same parallels?
+A 24 cm²|24 cm²
+[10 Mathematics 6]
+N वर्गीकृत तथ्याङ्कको मध्यक = Σfm ÷ N, जहाँ m मध्यमान हो।|Mean of grouped data = Σfm ÷ N, where m is the mid-value.
+N मध्यिका = L + ((N/2 − cf) ÷ f) × h।|Median = L + ((N/2 − cf) ÷ f) × h.
+N पारस्परिक निषेधक घटनामा P(A वा B) = P(A) + P(B)। स्वतन्त्र घटनामा P(A र B) = P(A) × P(B)।|For mutually exclusive events P(A or B) = P(A) + P(B). For independent events P(A and B) = P(A) × P(B).
+Q दुई सिक्का उछाल्दा दुवै टाउको आउने सम्भाव्यता कति?|Two coins are tossed. Find the probability of two heads.
+A 1/2 × 1/2 = 1/4|1/2 × 1/2 = 1/4
+Q झोलामा 3 राता, 2 निला गुच्चा छन्। नफर्काई दुई निकाल्दा दुवै राता हुने सम्भाव्यता कति?|A bag has 3 red and 2 blue marbles. Two are drawn without replacement. Find the probability that both are red.
+A 3/5 × 2/4 = 3/10|3/5 × 2/4 = 3/10
+Q Σfm = 960 र N = 40 भए मध्यक कति?|If Σfm = 960 and N = 40, find the mean.
+A 24|24
+[10 Mathematics 7]
+N उन्नतांश कोण तेर्सो रेखाबाट माथि र अवनति कोण तेर्सो रेखाबाट तल हेर्दा बन्छ।|The angle of elevation is measured up from the horizontal and the angle of depression down from it.
+N चित्र बनाएर थाहा भएको र खोज्नुपर्ने भुजा हेरी sin, cos वा tan छान्नुहोस्।|Draw the figure, then choose sin, cos or tan from the known and unknown sides.
+Q रुखबाट 20 m टाढाबाट टुप्पाको उन्नतांश कोण 45° छ। रुख कति अग्लो? (आँखाको उचाइ नगन्ने)|From 20 m away, the angle of elevation of the top of a tree is 45°. How tall is it? (Ignore eye height.)
+A tan 45° = h/20, त्यसैले h = 20 m|tan 45° = h/20, so h = 20 m
+Q 10 m लामो भर्‍याङ भुइँसँग 60° मा अडेको छ। भित्तामा कति माथि पुग्छ?|A 10 m ladder makes 60° with the ground. How high up the wall does it reach?
+A 10 × sin 60° = 5√3 ≈ 8.66 m|10 × sin 60° = 5√3 ≈ 8.66 m

@@ -1,21 +1,18 @@
-import 'curriculum_2078.dart';
 import 'models.dart';
+import 'official_units.dart';
 
-/// Grade 8 has no official list in the app yet, so it keeps one sample.
-const _sampleUnits = [
-  CurriculumTopic(
-    id: 'g8-science-1',
-    number: 1,
-    title: 'Sound and vibration',
-    titleNe: 'ध्वनि र कम्पन',
-    hours: 4,
-    parts: [('ध्वनि र कम्पन', 'Sound and vibration')],
-  ),
+/// Subjects with official units, in the order the app shows them.
+const curriculumSubjects = [
+  ('विज्ञान', 'Science'),
+  ('गणित', 'Mathematics'),
+  ('सामाजिक अध्ययन', 'Social Studies'),
+  ('नेपाली', 'Nepali'),
+  ('अङ्ग्रेजी', 'English'),
 ];
+const curriculumGrades = [8, 9, 10];
 
-List<CurriculumTopic> curriculumFor(TaughtClass c) =>
-    curriculum2078[(c.grade, c.subject)] ??
-    (c.grade == 8 && c.subject == 'Science' ? _sampleUnits : const []);
+List<CurriculumTopic> curriculumFor(int grade, String subject) =>
+    officialUnits[(grade, subject)] ?? const [];
 
 /// Our suggestion, not part of the curriculum: 32 teaching weeks, fewer in
 /// months with enrolment, Dashain, Tihar or final revision. Chaitra is for exams.

@@ -1,6 +1,6 @@
 # Teaching notes written for this app. NOT official text. A teacher should check them.
 # [grade unit], then N note, Q question, A answer. Nepali | English
-[9 1]
+[9 Science 1]
 N विज्ञानका मुख्य क्षेत्र जीव, भौतिक, रसायन, भू तथा अन्तरिक्ष र वातावरण विज्ञान हुन्।|The main branches of science are biology, physics, chemistry, earth and space science, and environmental science.
 N वैज्ञानिक सङ्केतनमा सङ्ख्यालाई 1 देखि 10 भन्दा कमको अङ्क र 10 को घातले लेखिन्छ, जस्तै 45000 = 4.5 × 10⁴।|Scientific notation writes a number as a value from 1 up to less than 10 times a power of ten, such as 45000 = 4.5 × 10⁴.
 N न्यूनतम नाप भनेको उपकरणले नाप्न सक्ने सबैभन्दा सानो मान हो। साधारण स्केलको न्यूनतम नाप 1 mm हुन्छ।|Least count is the smallest value an instrument can measure. An ordinary ruler has a least count of 1 mm.
@@ -10,7 +10,7 @@ Q एउटै वस्तु तीन पटक नापेर औसत क
 A हरेक नाप अलि फरक आउन सक्छ। औसतले आकस्मिक त्रुटि घटाउँछ।|Each reading may differ slightly. The average reduces random error.
 Q प्रयोगशालामा पालना गर्ने दुई सुरक्षा नियम भन्नुहोस्।|Give two safety rules for the laboratory.
 A शिक्षकको अनुमतिबिना रसायन नछुने र नचाख्ने। आगो वा रसायन चलाउँदा आँखा जोगाउने चस्मा लगाउने।|Never touch or taste chemicals without permission. Wear eye protection when using flames or chemicals.
-[9 2]
+[9 Science 2]
 N द्विपद नामकरणमा पहिलो शब्द जाति (Genus) र दोस्रो शब्द प्रजाति (species) हो, जस्तै Homo sapiens।|In two-part naming, the first word is the genus and the second is the species, such as Homo sapiens.
 N पाँच जगत् मोनेरा, प्रोटिस्टा, फन्जाई, वनस्पति र जन्तु हुन्।|The five kingdoms are Monera, Protista, Fungi, Plantae and Animalia.
 N मोनेराको कोषमा झिल्लीले घेरिएको न्युक्लियस हुँदैन। प्रोटिस्टा र फन्जाईमा हुन्छ।|Cells of Monera have no nucleus with a membrane. Protista and Fungi do.
@@ -20,7 +20,7 @@ Q ब्याक्टेरिया र अमिबा कुन कुन �
 A ब्याक्टेरिया मोनेरामा र अमिबा प्रोटिस्टामा पर्छ।|Bacteria belong to Monera and Amoeba to Protista.
 Q फन्जाई वनस्पतिभन्दा कसरी फरक छ?|How are fungi different from plants?
 A फन्जाईमा हरितकण हुँदैन, त्यसैले आफ्नो खाना आफैँ बनाउँदैन।|Fungi have no chlorophyll, so they cannot make their own food.
-[9 3]
+[9 Science 3]
 N च्याउ फन्जाई हो। यसमा हरितकण हुँदैन र यसले कुहिएका वस्तुबाट खाना लिन्छ।|A mushroom is a fungus. It has no chlorophyll and feeds on decaying matter.
 N जीवन चक्र: स्पोर, धागो जस्तो माइसेलियम, सानो टुसा, परिपक्व च्याउ, फेरि स्पोर।|Life cycle: spore, thread-like mycelium, small button, mature mushroom, then spores again.
 N हेरेर मात्र विषालु च्याउ पक्का चिन्न सकिँदैन। जङ्गली च्याउ नखानु नै सुरक्षित हुन्छ।|Looks alone cannot prove that a mushroom is safe. It is safest not to eat wild mushrooms.
@@ -30,7 +30,7 @@ Q माइसेलियमको काम के हो?|What does the mycel
 A यसले वरपरबाट पानी र पोषक तत्त्व सोस्छ।|It absorbs water and nutrients from the surroundings.
 Q विषालु च्याउ खाएको शङ्का लागे के गर्ने?|What should you do if someone may have eaten a poisonous mushroom?
 A लक्षण नपर्खी तुरुन्त स्वास्थ्य संस्था लैजाने र सम्भव भए च्याउको नमुना सँगै लैजाने।|Go to a health facility at once without waiting for symptoms, and take a sample of the mushroom if possible.
-[9 4]
+[9 Science 4]
 N क्रम विकास भनेको धेरै पुस्तामा जीवका गुणमा आउने बिस्तारै परिवर्तन हो।|Evolution is the slow change in the features of living things over many generations.
 N जीवावशेष, समान बनावटका अङ्ग र भ्रूणको तुलना यसका प्रमाण हुन्।|Fossils, organs with the same basic structure and comparison of embryos are evidence for it.
 N डार्विनका अनुसार वातावरणसँग मिल्ने गुण भएका जीव बढी बाँच्छन् र बढी सन्तान जन्माउँछन्। यसलाई प्राकृतिक छनोट भनिन्छ।|Darwin said that living things with features that suit their environment survive and reproduce more. This is natural selection.
@@ -40,7 +40,7 @@ Q होमोलोगस अङ्ग भनेको के हो? उदा
 A भित्री बनावट उस्तै तर काम फरक भएका अङ्ग, जस्तै मान्छेको हात र चमेरोको पखेटा।|Organs with a similar inner structure but different work, such as a human arm and the wing of a bat.
 Q उत्परिवर्तन (mutation) भनेको के हो?|What is a mutation?
 A वंशाणु वा डिएनएमा हुने अचानक परिवर्तन हो। केही सन्तानमा सर्न सक्छ।|A sudden change in a gene or DNA. Some mutations can pass to the young.
-[9 5]
+[9 Science 5]
 N तन्तु भनेको उस्तै उत्पत्ति भएका र एउटै काम गर्ने कोषहरूको समूह हो।|A tissue is a group of cells with the same origin that work together.
 N केन्द्रीय स्नायु प्रणालीमा मस्तिष्क र सुषुम्ना पर्छन्।|The central nervous system is made of the brain and the spinal cord.
 N नलीविहीन ग्रन्थिले हर्मोन सिधै रगतमा पठाउँछन्। नलीयुक्त ग्रन्थिले नलीबाट रस पठाउँछन्।|Ductless glands release hormones straight into the blood. Glands with ducts send out their juice through a tube.
@@ -50,7 +50,7 @@ Q इन्सुलिन कहाँ बन्छ र के गर्छ?|Wh
 A प्याङ्क्रियाजमा बन्छ र रगतमा चिनीको मात्रा घटाउन मद्दत गर्छ।|It is made in the pancreas and helps lower the sugar level in the blood.
 Q अक्जिनले बिरुवामा के गर्छ?|What does auxin do in plants?
 A कोष लम्ब्याएर डाँठ बढाउँछ। बिरुवा उज्यालोतिर ढल्किनुको कारण पनि यही हो।|It makes cells longer so that the stem grows. It is also why a plant bends towards light.
-[9 6]
+[9 Science 6]
 N पारिस्थितिक पद्धतिमा जैविक (जीव) र अजैविक (पानी, हावा, प्रकाश) अवयव एकअर्कामा निर्भर हुन्छन्।|In an ecosystem, living parts and non-living parts such as water, air and light depend on each other.
 N खाद्य चक्रले ऊर्जा उत्पादकबाट उपभोक्तामा गएको देखाउँछ। खाद्य जाल धेरै खाद्य चक्र मिलेर बन्छ।|A food chain shows energy moving from producers to consumers. A food web is many linked food chains.
 N सहजीवी सम्बन्ध: पारस्परिकतामा दुवैलाई फाइदा, परजीवितामा एउटालाई फाइदा र अर्कोलाई हानि।|In mutualism both living things benefit. In parasitism one benefits and the other is harmed.
@@ -60,7 +60,7 @@ Q कमेन्सलिज्मको एउटा उदाहरण दि
 A रुखमा बस्ने सुनाखरी: सुनाखरीलाई ठाउँ र प्रकाश मिल्छ, रुखलाई खास फाइदा वा हानि हुँदैन।|An orchid on a tree: the orchid gets space and light, and the tree is neither helped nor harmed much.
 Q विच्छेदक (decomposer) नभए के हुन्थ्यो?|What would happen without decomposers?
 A मरेका जीव थुप्रिन्थे र पोषक तत्त्व माटोमा फर्किँदैनथे।|Dead matter would pile up and nutrients would not return to the soil.
-[9 7]
+[9 Science 7]
 N समान त्वरणको चालमा v = u + at, s = ut + ½at² र v² = u² + 2as लागू हुन्छन्।|For motion with uniform acceleration, v = u + at, s = ut + ½at² and v² = u² + 2as.
 N स्थानान्तरण र समयको ग्राफको ढलाइले वेग र वेग र समयको ग्राफको ढलाइले प्रवेग देखाउँछ।|The slope of a displacement–time graph gives velocity. The slope of a velocity–time graph gives acceleration.
 N क्रिया र प्रतिक्रिया बराबर र विपरीत हुन्छन्, तर फरक वस्तुमा लाग्छन्। त्यसैले एकअर्कालाई रद्द गर्दैनन्।|Action and reaction are equal and opposite but act on different bodies, so they do not cancel.
@@ -70,7 +70,7 @@ Q 1500 kg को गाडीलाई 2 m/s² प्रवेग दिन क�
 A F = ma = 1500 × 2 = 3000 N|F = ma = 1500 × 2 = 3000 N
 Q रबर र गिलो माटोमध्ये कुन लचिलो (elastic) हो? किन?|Which is elastic, rubber or wet clay? Why?
 A रबर, किनकि बल हटाएपछि पुरानै आकारमा फर्किन्छ। गिलो माटो फर्किँदैन, त्यसैले प्लास्टिक हो।|Rubber, because it returns to its shape when the force is removed. Wet clay does not, so it is plastic.
-[9 8]
+[9 Science 8]
 N यान्त्रिक फाइदा (MA) = तौल ÷ इफोर्ट। गति अनुपात (VR) = इफोर्टले पार गरेको दुरी ÷ तौलले पार गरेको दुरी।|Mechanical advantage (MA) = load ÷ effort. Velocity ratio (VR) = distance moved by effort ÷ distance moved by load.
 N कार्यक्षमता = (MA ÷ VR) × 100%। घर्षणका कारण वास्तविक यन्त्रको कार्यक्षमता 100% भन्दा कम हुन्छ।|Efficiency = (MA ÷ VR) × 100%. Because of friction, a real machine is always below 100%.
 N दुई वा बढी सरल यन्त्र मिलेर जटिल यन्त्र बन्छ, जस्तै साइकल।|A compound machine joins two or more simple machines, such as a bicycle.
@@ -80,7 +80,7 @@ Q माथिको यन्त्रको VR 4 भए कार्यक्�
 A (3 ÷ 4) × 100% = 75%|(3 ÷ 4) × 100% = 75%
 Q पहाडी बाटो घुमाउरो किन बनाइन्छ?|Why do hill roads wind?
 A लामो र कम भिरालो बाटोले छड्के सतह जस्तै काम गर्छ र कम बल लाग्छ।|A longer, gentler road works like an inclined plane, so less force is needed.
-[9 9]
+[9 Science 9]
 N सूर्यमा हाइड्रोजनका न्युक्लियस मिलेर हिलियम बन्छ। यो न्युक्लियर फ्युजनबाट ऊर्जा निस्कन्छ।|In the sun, hydrogen nuclei join to form helium. This nuclear fusion releases energy.
 N सोलार सेलले प्रकाशलाई विद्युत्‌मा बदल्छ। सोलार हिटरले सूर्यको तापले पानी तताउँछ।|A solar cell changes light into electricity. A solar heater warms water with the heat of the sun.
 N बायोग्याँस गोबर र जैविक फोहोर हावाबिना कुहिँदा बन्छ। यसमा मुख्य ग्याँस मिथेन हो।|Biogas forms when dung and organic waste rot without air. Its main gas is methane.
@@ -90,7 +90,7 @@ Q बायोग्याँस प्रयोगका दुई फाइद
 A दाउरा बचत हुन्छ र घरभित्र धुवाँ कम हुन्छ। बाँकी लेदो मलका रूपमा काम लाग्छ।|It saves firewood and reduces smoke in the house. The slurry left over is useful as manure.
 Q नेपालका दुई वैकल्पिक ऊर्जाका स्रोत भन्नुहोस्।|Name two alternative energy sources in Nepal.
 A सौर्य ऊर्जा र वायु ऊर्जा। लघु जलविद्युत् र बायोग्याँस पनि हुन्।|Solar and wind energy. Micro-hydro and biogas are others.
-[9 10]
+[9 Science 10]
 N यान्त्रिक तरङ्गलाई माध्यम चाहिन्छ, जस्तै ध्वनि। विद्युत् चुम्बकीय तरङ्गलाई चाहिँदैन, जस्तै प्रकाश।|Mechanical waves such as sound need a medium. Electromagnetic waves such as light do not.
 N तरङ्गको वेग v = f × λ हुन्छ, जहाँ f आवृत्ति र λ तरङ्ग लम्बाइ हो।|Wave speed is v = f × λ, where f is frequency and λ is wavelength.
 N अल्ट्रासोनोग्राफीमा उच्च आवृत्तिको ध्वनि शरीरभित्रबाट परावर्तित भएर चित्र बन्छ। एक्सरेमा विकिरण प्रयोग हुन्छ।|Ultrasonography builds a picture from high-frequency sound reflected inside the body. An X-ray uses radiation.
@@ -100,7 +100,7 @@ Q ताली बजाएको 2 सेकेन्डपछि प्रत�
 A दुरी = (340 × 2) ÷ 2 = 340 m, किनकि ध्वनि जाने र आउने दुवै गर्छ।|Distance = (340 × 2) ÷ 2 = 340 m, because the sound goes there and back.
 Q एक्सरेमा हड्डी सेतो किन देखिन्छ?|Why do bones look white on an X-ray?
 A हड्डीले मासुभन्दा बढी एक्सरे सोस्छ, त्यसैले फिल्मको त्यो भागमा कम एक्सरे पुग्छ।|Bone absorbs more X-rays than flesh, so fewer reach that part of the film.
-[9 11]
+[9 Science 11]
 N विद्युत् धारा I = Q ÷ t हो। एकाइ एम्पियर (A) हो।|Electric current is I = Q ÷ t. Its unit is the ampere (A).
 N ओमको नियम V = I × R हो। श्रेणीक्रममा R = R₁ + R₂ र समानान्तरमा 1/R = 1/R₁ + 1/R₂ हुन्छ।|Ohm's law is V = I × R. In series R = R₁ + R₂, and in parallel 1/R = 1/R₁ + 1/R₂.
 N सामर्थ्य P = V × I हो। खपत (kWh) = किलोवाटमा सामर्थ्य × घण्टामा समय।|Power is P = V × I. Energy used in kWh = power in kilowatts × time in hours.
@@ -110,7 +110,7 @@ Q 6 Ω र 3 Ω समानान्तरमा जोड्दा जम्�
 A (6 × 3) ÷ (6 + 3) = 2 Ω|(6 × 3) ÷ (6 + 3) = 2 Ω
 Q 100 W को बत्ती दिनको 5 घण्टा 30 दिन बाल्दा कति युनिट खपत हुन्छ?|A 100 W bulb is used 5 hours a day for 30 days. How many units are used?
 A 0.1 kW × 5 × 30 = 15 युनिट (kWh)|0.1 kW × 5 × 30 = 15 units (kWh)
-[9 12]
+[9 Science 12]
 N प्रकाश वर्ष भनेको प्रकाशले एक वर्षमा पार गर्ने दुरी हो, करिब 9.46 × 10¹² km। यो समय होइन।|A light year is the distance light travels in one year, about 9.46 × 10¹² km. It is not a time.
 N एस्ट्रोनोमिकल युनिट (AU) पृथ्वी र सूर्यबिचको औसत दुरी हो, करिब 15 करोड km।|An astronomical unit (AU) is the average distance from the earth to the sun, about 150 million km.
 N तारा नेबुलाबाट बन्छ। धेरै ठूलो ताराको अन्त्यमा ब्ल्याकहोल बन्न सक्छ।|Stars form from a nebula. A very massive star may end as a black hole.
@@ -120,7 +120,7 @@ Q सूर्यको अन्त्यतिर के हुन्छ?|What
 A फुलेर रेड जाएन्ट हुन्छ, अनि बाहिरी तह हटेर ह्वाइट ड्वार्फ बाँकी रहन्छ।|It will swell into a red giant, then lose its outer layers and leave a white dwarf.
 Q NASA र NAST के हुन्?|What are NASA and NAST?
 A NASA अमेरिकाको अन्तरिक्ष निकाय हो। NAST नेपाल विज्ञान तथा प्रविधि प्रज्ञा प्रतिष्ठान हो।|NASA is the space agency of the United States. NAST is the Nepal Academy of Science and Technology.
-[9 13]
+[9 Science 13]
 N दूरसञ्चारमा सूचनालाई सङ्केतमा बदलेर तार, प्रकाश नली वा रेडियो तरङ्गबाट टाढा पठाइन्छ।|Telecommunication turns information into signals and sends them far by wire, optical fibre or radio waves.
 N कृत्रिम भूउपग्रहले सङ्केत लिएर अर्को ठाउँमा पठाउँछ। यसले मौसम र नक्साको काम पनि गर्छ।|An artificial satellite receives a signal and sends it to another place. It also helps with weather and maps.
 N बलियो पासवर्ड राख्ने, कसैलाई नदिने र अपरिचित लिङ्क नखोल्ने अनलाइन सुरक्षाका आधार हुन्।|Strong passwords, never sharing them and not opening unknown links are the basics of online safety.
@@ -130,7 +130,7 @@ Q डिजिटल पदचाप (digital footprint) भनेको के 
 A इन्टरनेट चलाउँदा छुट्ने हाम्रा गतिविधिको अभिलेख हो।|The record of our activity that we leave when we use the internet.
 Q अनलाइनमा कसैले दुःख दिए के गर्ने?|What should you do if someone troubles you online?
 A जवाफ नफर्काउने, प्रमाण राख्ने, ब्लक गर्ने र अभिभावक वा शिक्षकलाई भन्ने।|Do not reply, keep the evidence, block the person and tell a parent or teacher.
-[9 14]
+[9 Science 14]
 N फिसनमा ठूलो न्युक्लियस टुक्रिन्छ। फ्युजनमा साना न्युक्लियस जोडिन्छन्। दुवैबाट धेरै ऊर्जा निस्कन्छ।|In fission a large nucleus splits. In fusion small nuclei join. Both release much energy.
 N इलेक्ट्रोन गुमाउँदा धनात्मक आयोन (Na⁺) र पाउँदा ऋणात्मक आयोन (Cl⁻) बन्छ।|Losing electrons makes a positive ion (Na⁺). Gaining them makes a negative ion (Cl⁻).
 N इलेक्ट्रोभ्यालेन्ट बन्ड इलेक्ट्रोन लेनदेनबाट र कोभ्यालेन्ट बन्ड इलेक्ट्रोन साझेदारीबाट बन्छ।|An electrovalent bond forms by transfer of electrons. A covalent bond forms by sharing them.
@@ -140,7 +140,7 @@ Q पानी (H₂O) को आणविक भार कति हो? (H = 1
 A 2 × 1 + 16 = 18 amu|2 × 1 + 16 = 18 amu
 Q अल्फा, बिटा र गामामध्ये सबैभन्दा टाढा छेड्ने कुन हो?|Which passes through matter most easily: alpha, beta or gamma?
 A गामा। अल्फालाई कागजले र बिटालाई पातलो एलुमिनियमले रोक्न सक्छ।|Gamma. Paper stops alpha and thin aluminium stops beta.
-[9 15]
+[9 Science 15]
 N रासायनिक समीकरणको बायाँ प्रतिक्रियारत पदार्थ र दायाँ उत्पादित पदार्थ लेखिन्छ।|Reactants are written on the left of a chemical equation and products on the right.
 N सन्तुलित समीकरणमा दुवैतिर हरेक तत्त्वका परमाणुको सङ्ख्या बराबर हुन्छ।|In a balanced equation, each element has the same number of atoms on both sides.
 N तापदायक प्रतिक्रियाले ताप छोड्छ, जस्तै इन्धन बल्नु। तापशोषकले ताप लिन्छ, जस्तै चुनढुङ्गा तताएर टुक्र्याउनु।|An exothermic reaction gives out heat, such as burning fuel. An endothermic one takes in heat, such as breaking down limestone by heating.
@@ -150,7 +150,7 @@ Q सन्तुलन गर्दा अणुसूत्रको सान
 A सानो अङ्क बदल्दा पदार्थ नै फरक हुन्छ। अगाडिको ठूलो अङ्क मात्र बदल्नुपर्छ।|That would make a different substance. Only the numbers in front may change.
 Q दैनिक जीवनका दुई रासायनिक प्रतिक्रिया भन्नुहोस्।|Name two chemical reactions in daily life.
 A दूधबाट दही जम्नु र फलाममा खिया लाग्नु।|Milk turning into curd, and iron rusting.
-[9 16]
+[9 Science 16]
 N प्रयोगशालामा जिङ्क र पातलो हाइड्रोक्लोरिक अम्लबाट हाइड्रोजन बन्छ: Zn + 2HCl → ZnCl₂ + H₂|In the laboratory, hydrogen is made from zinc and dilute hydrochloric acid: Zn + 2HCl → ZnCl₂ + H₂
 N म्याङ्गानिज डाइअक्साइड उत्प्रेरक राखी हाइड्रोजन पेरोक्साइडबाट अक्सिजन बनाइन्छ: 2H₂O₂ → 2H₂O + O₂|Oxygen is made from hydrogen peroxide with manganese dioxide as the catalyst: 2H₂O₂ → 2H₂O + O₂
 N ओजोन तहले सूर्यको हानिकारक पराबैजनी किरणको धेरै भाग रोक्छ। CFC ले यसलाई क्षय गर्छ।|The ozone layer blocks most of the harmful ultraviolet rays of the sun. CFCs damage it.
@@ -160,7 +160,7 @@ Q नाइट्रोजनका दुई उपयोग लेख्नु
 A एमोनिया र मल बनाउन, र खानाका पोका बिग्रन नदिन।|Making ammonia and fertiliser, and keeping packed food fresh.
 Q ओजोन तह पातलिँदा के असर पर्छ?|What happens when the ozone layer gets thinner?
 A बढी पराबैजनी किरण आइपुग्छ। छालाको क्यान्सर र आँखाको समस्या बढ्न सक्छ, बालीलाई पनि हानि हुन्छ।|More ultraviolet reaches us. Skin cancer and eye problems may rise, and crops are harmed.
-[9 17]
+[9 Science 17]
 N धातु प्रायः चम्किला, पिट्दा पातलिने र ताप तथा विद्युत्‌का सुचालक हुन्छन्। अधातु प्रायः कुचालक हुन्छन्।|Metals are usually shiny, can be beaten thin and conduct heat and electricity. Non-metals are usually poor conductors.
 N रगतका लागि फलाम, स्नायु र पानी सन्तुलनका लागि सोडियम र पोटासियम, रोग प्रतिरोधका लागि जिङ्क चाहिन्छ।|The body needs iron for blood, sodium and potassium for nerves and water balance, and zinc for immunity.
 N पारो र सिसा शरीरमा जम्मा हुन्छन् र मस्तिष्क, स्नायु तथा मिर्गौलालाई हानि गर्छन्।|Mercury and lead build up in the body and harm the brain, nerves and kidneys.
@@ -170,7 +170,7 @@ Q सिसा कहाँबाट शरीरमा जान सक्छ?|
 A सिसा भएको पुरानो रङ, ब्याट्रीको धुलो र पुराना सिसाका पाइपको पानीबाट।|From old lead paint, battery dust and water from old lead pipes.
 Q थर्मोमिटर फुटेर पारो पोखिए के गर्ने?|What should you do if a thermometer breaks and mercury spills?
 A हातले नछुने, अरूलाई टाढा राख्ने, झ्याल खोल्ने र शिक्षक वा ठूलो मान्छेलाई भन्ने।|Do not touch it. Keep others away, open the windows and tell a teacher or adult.
-[9 18]
+[9 Science 18]
 N कार्बनको संयुज्यता 4 हो। कार्बन परमाणु आपसमा जोडिएर लामो शृङ्खला बनाउँछन्।|Carbon has valency 4. Its atoms can join each other to form long chains.
 N हीरा र ग्राफाइट कार्बनका फरक रूप हुन्। हीरा धेरै कडा हुन्छ, ग्राफाइट नरम र विद्युत्‌को सुचालक।|Diamond and graphite are two forms of carbon. Diamond is very hard. Graphite is soft and conducts electricity.
 N प्राङ्गारिक यौगिक कार्बनमा आधारित हुन्छन्। कार्बन डाइअक्साइड र कार्बोनेटलाई भने अप्राङ्गारिक मानिन्छ।|Organic compounds are based on carbon. Carbon dioxide and carbonates, however, are counted as inorganic.
@@ -180,7 +180,7 @@ Q पेन्सिलमा ग्राफाइट किन प्रयो
 A यसका तह सजिलै चिप्लिन्छन् र कागजमा दाग छोड्छन्।|Its layers slide easily and leave a mark on paper.
 Q चिनी र नुनमध्ये प्राङ्गारिक यौगिक कुन हो?|Which is an organic compound, sugar or salt?
 A चिनी। यसमा कार्बन, हाइड्रोजन र अक्सिजन हुन्छ। नुन (NaCl) अप्राङ्गारिक हो।|Sugar. It has carbon, hydrogen and oxygen. Salt (NaCl) is inorganic.
-[9 19]
+[9 Science 19]
 N बिरुवालाई धेरै मात्रामा नाइट्रोजन (N), फस्फोरस (P) र पोटासियम (K) चाहिन्छ।|Plants need large amounts of nitrogen (N), phosphorus (P) and potassium (K).
 N प्राङ्गारिक मलले माटोको बनावट सुधार्छ। रासायनिक मल छिटो काम गर्छ, तर बढी हाले माटो र पानी बिग्रिन्छ।|Organic manure improves the soil. Chemical fertiliser acts fast, but too much harms soil and water.
 N कीटनाशकले उपयोगी कीरा र मान्छेलाई पनि हानि गर्न सक्छ।|Pesticides can also harm useful insects and people.
@@ -190,7 +190,7 @@ Q कम्पोस्ट मल कसरी बनाइन्छ?|How is com
 A पात, भान्साको जैविक फोहोर र गोबर खाडलमा तह मिलाई ओसिलो राखेर कुहाइन्छ र बेलाबेला पल्टाइन्छ।|Leaves, kitchen waste and dung are layered in a pit, kept moist and turned from time to time until they rot.
 Q रासायनिक कीटनाशकको एउटा जैविक विकल्प भन्नुहोस्।|Give one biological alternative to chemical pesticides.
 A निमको झोल वा कीरा खाने लाभदायक जीव, जस्तै लेडीबर्ड।|Neem solution, or helpful insects that eat pests, such as ladybirds.
-[10 1]
+[10 Science 1]
 N स्वतन्त्र चर हामीले बदल्छौँ, आश्रित चर नाप्छौँ र नियन्त्रित चर उस्तै राख्छौँ।|We change the independent variable, measure the dependent variable and keep the control variables the same.
 N आधारभूत एकाइ सात वटा छन्, जस्तै मिटर, किलोग्राम र सेकेन्ड। अरू एकाइ यिनैबाट बन्छन्।|There are seven basic units, such as the metre, kilogram and second. Other units are made from them.
 N सही समीकरणको दुवैतिरको एकाइ उही हुनुपर्छ।|The units on both sides of a correct equation must match.
@@ -200,7 +200,7 @@ Q न्युटन (N) मा कुन आधारभूत एकाइ छ
 A 1 N = 1 kg m/s²|1 N = 1 kg m/s²
 Q v = u + at को एकाइ जाँच्नुहोस्।|Check the units of v = u + at.
 A at को एकाइ (m/s²) × s = m/s हुन्छ, जुन u र v कै एकाइ हो। त्यसैले मिल्छ।|The unit of at is (m/s²) × s = m/s, the same as u and v. So the units match.
-[10 2]
+[10 Science 2]
 N वनस्पति जगत्‌का मुख्य समूह लेउ, झ्याउ, उन्यू र बीउ हुने बिरुवा हुन्।|Main groups of the plant kingdom are algae, mosses, ferns and seed plants.
 N फूल फुल्ने बिरुवा एकदलीय र दुईदलीय हुन्छन्। एकदलीयको पातमा समानान्तर र दुईदलीयमा जालीदार नसा हुन्छ।|Flowering plants are monocots or dicots. Monocot leaves have parallel veins and dicot leaves have net-like veins.
 N मेरुदण्ड भएका जन्तुका पाँच वर्ग माछा, उभयचर, सरीसृप, पन्छी र स्तनधारी हुन्।|The five classes of animals with a backbone are fish, amphibians, reptiles, birds and mammals.
@@ -210,7 +210,7 @@ Q मकै र केराउमध्ये एकदलीय कुन ह�
 A मकै। केराउ दुईदलीय हो।|Maize. Pea is a dicot.
 Q वर्गीकरणले क्रम विकास बुझ्न कसरी मद्दत गर्छ?|How does classification help us understand evolution?
 A धेरै समान गुण भएका जीव नजिकका पुर्खाबाट आएका हुन्छन्। सरलदेखि जटिल क्रम पनि देखिन्छ।|Living things that share many features have a more recent common ancestor. It also shows a move from simple to complex forms.
-[10 3]
+[10 Science 3]
 N मौरीको जीवन चक्रका चार अवस्था फुल, लार्भा, प्युपा र वयस्क हुन्।|The four stages of the honeybee are egg, larva, pupa and adult.
 N घारमा प्रायः एउटा रानी, सयौँ भाले र हजारौँ कर्मी मौरी हुन्छन्।|A hive usually has one queen, hundreds of drones and thousands of workers.
 N मौरीले मह र मैन दिन्छ र फूलको परागसेचन गरेर बालीको उत्पादन बढाउँछ।|Bees give honey and wax, and they raise crop yields by pollinating flowers.
@@ -220,7 +220,7 @@ Q रानी मौरीको मुख्य काम के हो?|What 
 A फुल पार्ने।|To lay eggs.
 Q मौरी हराए किसानलाई के असर पर्छ?|How would farmers be affected if bees disappeared?
 A परागसेचन घट्छ र धेरै फलफूल तथा तरकारीको उत्पादन कम हुन्छ।|Pollination would fall, and so would the yield of many fruits and vegetables.
-[10 4]
+[10 Science 4]
 N माइटोसिसबाट उत्तिकै क्रोमोजोम भएका 2 कोष बन्छन्। मियोसिसबाट आधा क्रोमोजोम भएका 4 कोष बन्छन्।|Mitosis makes 2 cells with the same number of chromosomes. Meiosis makes 4 cells with half the number.
 N मान्छेको कोषमा 23 जोडी क्रोमोजोम हुन्छन्। महिलामा XX र पुरुषमा XY हुन्छ।|Human cells have 23 pairs of chromosomes. Females have XX and males have XY.
 N शुद्ध अग्लो (TT) र शुद्ध होचो (tt) केराउको क्रसमा F₁ सबै अग्ला (Tt) हुन्छन् र F₂ मा अग्लो र होचोको अनुपात 3:1 हुन्छ।|Crossing pure tall (TT) with pure dwarf (tt) peas gives all tall (Tt) in F₁ and tall to dwarf in the ratio 3:1 in F₂.
@@ -230,7 +230,7 @@ Q Tt र Tt को क्रसबाट कस्ता वंशाणु ज�
 A TT, Tt, Tt र tt, अर्थात् 1:2:1 अनुपात।|TT, Tt, Tt and tt, a ratio of 1:2:1.
 Q डिएनए र आरएनएका दुई भिन्नता लेख्नुहोस्।|Write two differences between DNA and RNA.
 A डिएनए दुई तारको र थाइमिनयुक्त हुन्छ। आरएनए प्रायः एक तारको हुन्छ र थाइमिनको सट्टा युरासिल हुन्छ।|DNA has two strands and contains thymine. RNA usually has one strand and has uracil in place of thymine.
-[10 5]
+[10 Science 5]
 N मुटुका चार कोठा हुन्छन्। दायाँ भागले रगत फोक्सोमा र बायाँ भागले शरीरभरि पठाउँछ।|The heart has four chambers. The right side sends blood to the lungs and the left side to the whole body.
 N रातो रक्तकोषले अक्सिजन बोक्छ, सेतो रक्तकोषले रोगसँग लड्छ र प्लेटलेट्सले रगत जमाउन मद्दत गर्छ।|Red blood cells carry oxygen, white blood cells fight disease and platelets help blood to clot.
 N मुख्य रक्त समूह A, B, AB र O हुन्। हरेक Rh पोजिटिभ वा नेगेटिभ हुन्छ।|The main blood groups are A, B, AB and O. Each may be Rh positive or negative.
@@ -240,7 +240,7 @@ Q रगत दिनुअघि रक्त समूह किन मिल�
 A नमिल्ने रगत दिँदा रक्तकोष टाँसिन्छन् र ज्यान जान सक्छ।|Blood that does not match makes the red cells clump, which can kill.
 Q मुटु स्वस्थ राख्ने तीन बानी भन्नुहोस्।|Give three habits that keep the heart healthy.
 A नियमित व्यायाम, नुन र चिल्लो कम भएको सन्तुलित खाना र धूमपान नगर्ने।|Regular exercise, a balanced diet with little salt and fat, and not smoking.
-[10 6]
+[10 Science 6]
 N कार्बन डाइअक्साइड, मिथेन जस्ता ग्याँस बढ्दा पृथ्वीको औसत तापक्रम बढ्छ र मौसमको ढाँचा बदलिन्छ।|More carbon dioxide, methane and similar gases raise the average temperature of the earth and change weather patterns.
 N नेपालमा यसका असर हिउँ पग्लिनु, हिमताल फुट्ने जोखिम र अनियमित वर्षा हुन्।|In Nepal the effects include melting snow, the risk of glacial lake floods and irregular rain.
 N एकसिङ्गे गैँडा, पाटे बाघ, हिउँ चितुवा र हाब्रे नेपालका संरक्षण चाहिने जनावर हुन्।|The one-horned rhinoceros, Bengal tiger, snow leopard and red panda are animals of Nepal that need protection.
@@ -250,7 +250,7 @@ Q मौसम र जलवायुमा के फरक छ?|What is the di
 A मौसम छोटो समयको अवस्था हो। जलवायु करिब 30 वर्ष वा बढीको औसत हो।|Weather is the condition over a short time. Climate is the average over about 30 years or more.
 Q तुलसीको परम्परागत उपयोग के हो? के ध्यान दिने?|What is the traditional use of tulsi? What should we be careful about?
 A रुघाखोकीमा परम्परागत रूपमा प्रयोग गरिन्छ। गम्भीर बिरामीमा जडीबुटीको भर नपरी स्वास्थ्यकर्मीलाई देखाउनुपर्छ।|It is traditionally used for coughs and colds. For serious illness, see a health worker and do not rely on herbs.
-[10 7]
+[10 Science 7]
 N गुरुत्वाकर्षण बल F = G m₁m₂ ÷ d² हुन्छ। दुरी दोब्बर हुँदा बल एक चौथाइ हुन्छ।|The force of gravitation is F = G m₁m₂ ÷ d². When the distance doubles, the force becomes one quarter.
 N तौल W = m × g हो। पिण्ड जहाँ पनि उही रहन्छ, तर तौल g अनुसार बदलिन्छ।|Weight is W = m × g. Mass stays the same everywhere, but weight changes with g.
 N हावाको अवरोध नभए सबै वस्तु उही प्रवेग (करिब 9.8 m/s²) ले खस्छन्।|Without air resistance, all objects fall with the same acceleration, about 9.8 m/s².
@@ -260,7 +260,7 @@ Q ढुङ्गा स्थिर अवस्थाबाट 3 सेके�
 A h = ½ × 9.8 × 3² = 44.1 m|h = ½ × 9.8 × 3² = 44.1 m
 Q प्यारासुटले कसरी सुरक्षित झार्छ?|How does a parachute bring a person down safely?
 A ठूलो क्षेत्रफलले हावाको अवरोध बढाउँछ, त्यसैले खस्ने वेग घट्छ।|Its large area increases air resistance, so the falling speed becomes low.
-[10 8]
+[10 Science 8]
 N चाप P = F ÷ A हो। एकाइ पास्कल (Pa) हो।|Pressure is P = F ÷ A. Its unit is the pascal (Pa).
 N पास्कलको नियम: बन्द तरलमा दिएको चाप सबैतिर बराबर सर्छ।|Pascal's law: pressure applied to an enclosed liquid passes equally in all directions.
 N आर्किमिडिजको सिद्धान्त: डुबेको वस्तुमा लाग्ने उर्ध्वचाप यसले हटाएको तरलको तौल बराबर हुन्छ।|Archimedes' principle: the upthrust on an object in a fluid equals the weight of the fluid it displaces.
@@ -270,7 +270,7 @@ Q हावामा 20 N र पानीमा 15 N तौल हुने ढ
 A 20 − 15 = 5 N|20 − 15 = 5 N
 Q फलामको किला डुब्छ, तर जहाज तैरिन्छ। किन?|An iron nail sinks but a ship floats. Why?
 A जहाज खोक्रो हुन्छ र आफ्नो तौल बराबरको पानी हटाउन सक्छ। किलाले सक्दैन।|A ship is hollow and displaces water equal to its own weight. A nail cannot.
-[10 9]
+[10 Science 9]
 N ताप ऊर्जा हो (एकाइ जुल) र तापक्रम तातोपनको नाप हो।|Heat is energy measured in joules. Temperature measures how hot something is.
 N तापको समीकरण Q = m × s × Δt हो। पानीको विशिष्ट तापधारण क्षमता करिब 4200 J/kg°C हो।|The heat equation is Q = m × s × Δt. The specific heat capacity of water is about 4200 J/kg°C.
 N पानी 0°C देखि 4°C सम्म तताउँदा खुम्चिन्छ। 4°C मा यसको घनत्व सबैभन्दा बढी हुन्छ।|Water contracts when heated from 0°C to 4°C. It is densest at 4°C.
@@ -280,7 +280,7 @@ Q जाडोमा तालको सतह जम्दा पनि मा�
 A 4°C को गह्रौँ पानी पिँधमा बस्छ र बरफ माथि तैरिएर चिसो रोक्छ।|Dense water at 4°C stays at the bottom, and the ice floating on top keeps out the cold.
 Q ज्वरो नाप्ने थर्मोमिटरभन्दा प्रयोगशालाको थर्मोमिटर कसरी फरक छ?|How does a laboratory thermometer differ from a clinical one?
 A प्रयोगशालाकोले ठूलो दायरा नाप्छ, जस्तै −10°C देखि 110°C। ज्वरो नाप्नेले करिब 35°C देखि 42°C मात्र नाप्छ।|A laboratory one covers a wide range, such as −10°C to 110°C. A clinical one covers only about 35°C to 42°C.
-[10 10]
+[10 Science 10]
 N प्रकाश एउटा माध्यमबाट अर्कोमा जाँदा वेग बदलिन्छ र बाङ्गिन्छ। यसलाई आवर्तन भनिन्छ।|Light changes speed and bends when it passes from one medium to another. This is refraction.
 N पूर्ण आन्तरिक परावर्तन हुन प्रकाश सघनबाट विरल माध्यमतिर जानुपर्छ र आपतन कोण चरम कोणभन्दा ठूलो हुनुपर्छ।|Total internal reflection needs light going from a denser to a rarer medium at an angle greater than the critical angle.
 N लेन्सको सामर्थ्य P = 1 ÷ f (f मिटरमा) हो। एकाइ डायोप्टर (D) हो।|The power of a lens is P = 1 ÷ f, with f in metres. Its unit is the dioptre (D).
@@ -290,7 +290,7 @@ Q मायोपिया र हाइपरमेट्रोपियाम�
 A मायोपिया (टाढा नदेख्ने) मा कन्केभ र हाइपरमेट्रोपिया (नजिक नदेख्ने) मा कन्भेक्स लेन्स।|A concave lens for myopia (cannot see far) and a convex lens for hypermetropia (cannot see near).
 Q इन्द्रेणी कसरी देखिन्छ?|How does a rainbow form?
 A पानीका थोपाले सूर्यको प्रकाशलाई आवर्तन, विच्छेदन र भित्री परावर्तन गरेर रङ छुट्याउँछन्।|Water drops refract, disperse and internally reflect sunlight, which separates the colours.
-[10 11]
+[10 Science 11]
 N डिसी एकै दिशामा बग्छ, जस्तै ब्याट्री। एसीको दिशा बारम्बार बदलिन्छ। नेपालको घरायसी विद्युत् 230 V, 50 Hz हो।|DC flows in one direction, as from a battery. AC keeps changing direction. Homes in Nepal use 230 V, 50 Hz.
 N धारा बगेको तारको वरिपरि चुम्बकीय क्षेत्र बन्छ। दाहिने हातको नियमले दिशा दिन्छ।|A wire carrying current has a magnetic field around it. The right-hand grip rule gives its direction.
 N जेनेरेटरले यान्त्रिक ऊर्जालाई विद्युत्‌मा र मोटरले विद्युत्‌लाई यान्त्रिक ऊर्जामा बदल्छ।|A generator changes mechanical energy to electrical energy. A motor does the reverse.
@@ -300,7 +300,7 @@ Q ट्रान्सफर्मर डिसीमा किन चल्द
 A स्थिर डिसीले बदलिने चुम्बकीय प्रवाह बनाउँदैन, त्यसैले दोस्रो क्वाइलमा भोल्टेज उत्पन्न हुँदैन।|Steady DC does not make a changing magnetic flux, so no voltage is induced in the second coil.
 Q जेनेरेटरको भोल्टेज बढाउने दुई उपाय भन्नुहोस्।|Give two ways to raise the voltage of a generator.
 A क्वाइल छिटो घुमाउने र फन्को बढाउने। बलियो चुम्बक राख्दा पनि बढ्छ।|Turn the coil faster and add more turns. A stronger magnet also helps.
-[10 12]
+[10 Science 12]
 N गुरुत्वाकर्षणले चन्द्रमालाई पृथ्वीको र ग्रहलाई सूर्यको वरिपरि राख्छ।|Gravity keeps the moon around the earth and the planets around the sun.
 N बिग ब्याङ सिद्धान्तअनुसार ब्रह्माण्ड करिब 13.8 अर्ब वर्षअघि अत्यन्त तातो र घना अवस्थाबाट फैलिन थाल्यो।|By the Big Bang theory, the universe began to expand from a very hot, dense state about 13.8 billion years ago.
 N हबलले टाढाका ग्यालेक्सी झन् छिटो टाढिँदै गएको पत्ता लगाए।|Hubble found that more distant galaxies move away from us faster.
@@ -310,7 +310,7 @@ Q ब्रह्माण्डको भविष्य कुन कुरा
 A यसको घनत्व र फैलावटको दरमा। खुला, समतल र बन्द गरी तीन सम्भावना पढाइन्छ।|On its density and rate of expansion. Three possibilities are taught: open, flat and closed.
 Q गुरुत्वाकर्षण अचानक हराए ग्रहलाई के हुन्थ्यो?|What would happen to the planets if gravity vanished?
 A कक्षा छोडेर सिधा रेखामा टाढा जान्थे।|They would leave their orbits and move away in straight lines.
-[10 13]
+[10 Science 13]
 N डिजिटल सिग्नल 0 र 1 ले बन्छ। 8 बिट = 1 बाइट।|A digital signal is made of 0 and 1. 8 bits = 1 byte.
 N डिजिटल आरोग्यता भनेको प्रविधिलाई सन्तुलित र स्वस्थ तरिकाले प्रयोग गर्नु हो।|Digital wellbeing means using technology in a balanced and healthy way.
 N अनलाइन लेखेको कुरा लामो समय रहन्छ र हाम्रो प्रतिष्ठामा असर गर्छ।|What we post online can stay for a long time and affects our reputation.
@@ -320,7 +320,7 @@ Q असल नेटिजनका तीन गुण भन्नुहो�
 A अरूलाई आदर गर्ने, जाँचेर मात्र सेयर गर्ने र अरूको गोपनीयता जोगाउने।|Respects others, checks before sharing and protects the privacy of others.
 Q साथीको फोटो वा भिडियो हाल्नुअघि के गर्ने?|What should you do before posting a photo or video of a friend?
 A अनुमति माग्ने, र नाम, ठेगाना जस्ता व्यक्तिगत विवरण नदेखिने गरी राख्ने।|Ask permission, and make sure it does not show personal details such as an address.
-[10 14]
+[10 Science 14]
 N आधुनिक पेरियोडिक नियम: तत्त्वका गुण परमाणु सङ्ख्याअनुसार निश्चित अन्तरमा दोहोरिन्छन्।|Modern periodic law: the properties of elements repeat regularly with their atomic number.
 N आधुनिक तालिकामा 18 ग्रुप (ठाडो) र 7 पिरियड (तेर्सो) हुन्छन्।|The modern table has 18 groups (columns) and 7 periods (rows).
 N ग्रुपमा तल जाँदा परमाणुको आकार बढ्छ। पिरियडमा दायाँ जाँदा प्रायः घट्छ।|Atoms get larger down a group. They generally get smaller from left to right in a period.
@@ -330,7 +330,7 @@ Q पोटासियम सोडियमभन्दा बढी सक्
 A यसको बाहिरी इलेक्ट्रोन न्युक्लियसबाट टाढा हुन्छ, त्यसैले सजिलै गुम्छ।|Its outer electron is further from the nucleus, so it is lost more easily.
 Q ग्रुप 17 का तत्त्वलाई के भनिन्छ? दुई उदाहरण दिनुहोस्।|What are group 17 elements called? Give two examples.
 A ह्यालोजन, जस्तै क्लोरिन र फ्लोरिन।|Halogens, such as chlorine and fluorine.
-[10 15]
+[10 Science 15]
 N संयोजन: A + B → AB। विभाजन: AB → A + B। विस्थापन: A + BC → AC + B।|Combination: A + B → AB. Decomposition: AB → A + B. Displacement: A + BC → AC + B.
 N अम्ल र क्षार मिलेर लवण र पानी बन्छ: HCl + NaOH → NaCl + H₂O|An acid and a base make a salt and water: HCl + NaOH → NaCl + H₂O
 N ताप, सतहको क्षेत्रफल, गाढापन र उत्प्रेरकले प्रतिक्रियाको दर बदल्छन्।|Heat, surface area, concentration and catalysts change the rate of a reaction.
@@ -340,7 +340,7 @@ Q चकको धुलो चकको टुक्राभन्दा अ�
 A धुलोको सतह बढी हुन्छ, त्यसैले बढी कण एकैपटक ठोक्किन्छन्।|Powder has more surface, so more particles collide at the same time.
 Q उत्प्रेरक भनेको के हो?|What is a catalyst?
 A प्रतिक्रियाको दर बदल्ने तर आफू अन्त्यमा उस्तै रहने पदार्थ।|A substance that changes the rate of a reaction but is unchanged at the end.
-[10 16]
+[10 Science 16]
 N कार्बन डाइअक्साइड: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂। यसले चुनपानीलाई दूध जस्तो बनाउँछ।|Carbon dioxide: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. It turns lime water milky.
 N एमोनिया: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃। यो हावाभन्दा हलुका र क्षारीय हुन्छ।|Ammonia: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃. It is lighter than air and basic.
 N सल्फर डाइअक्साइड र नाइट्रोजनका अक्साइड पानीमा मिसिँदा अम्ल वर्षा हुन्छ।|Acid rain forms when sulphur dioxide and oxides of nitrogen mix with water.
@@ -350,7 +350,7 @@ Q एमोनिया र कार्बन डाइअक्साइड �
 A एमोनियाले भिजेको रातो लिटमस निलो बनाउँछ। कार्बन डाइअक्साइडले चुनपानी धमिलो बनाउँछ। सिधै नसुँघ्ने।|Ammonia turns wet red litmus blue. Carbon dioxide turns lime water milky. Never smell the gas directly.
 Q हरितगृह प्रभाव पूरै नराम्रो हो?|Is the greenhouse effect always bad?
 A होइन। यसले पृथ्वीलाई बस्न मिल्ने न्यानो राख्छ। ग्याँस बढेर असर धेरै हुनु समस्या हो।|No. It keeps the earth warm enough to live on. The problem is too much of it from extra gases.
-[10 17]
+[10 Science 17]
 N खनिज भनेको धातु वा यसका यौगिक पाइने प्राकृतिक पदार्थ हो। फाइदा हुने गरी धातु निकाल्न सकिने खनिज धाउ हो।|A mineral is a natural substance holding a metal or its compound. An ore is a mineral from which metal can be taken at a profit.
 N धाउका उदाहरण: फलामको हेमाटाइट, तामाको चाल्कोपाइराइट, एलुमिनियमको बक्साइट, चाँदीको अर्जेन्टाइट।|Examples of ores: haematite for iron, chalcopyrite for copper, bauxite for aluminium and argentite for silver.
 N धातु निकाल्ने क्रम: खन्ने, धुलो पार्ने, फोहोर हटाउने, रोस्टिङ, स्मेल्टिङ र शुद्धीकरण।|Steps to get metal: mining, crushing and grinding, concentration, roasting, smelting and refining.
@@ -360,7 +360,7 @@ Q सुन प्रकृतिमा स्वतन्त्र रूपम
 A यो कम सक्रिय धातु हो, अरू तत्त्वसँग सजिलै प्रतिक्रिया गर्दैन।|It is an unreactive metal and does not easily react with other elements.
 Q तामालाई विद्युत्‌बाट किन शुद्ध गरिन्छ?|Why is copper refined with electricity?
 A धेरै शुद्ध तामा पाइन्छ, जुन विद्युत्‌को राम्रो सुचालक हुन्छ।|It gives very pure copper, which conducts electricity well.
-[10 18]
+[10 Science 18]
 N हाइड्रोकार्बनमा कार्बन र हाइड्रोजन मात्र हुन्छन्।|Hydrocarbons contain only carbon and hydrogen.
 N अल्केन CₙH₂ₙ₊₂ संतृप्त हुन्छ। अल्किन CₙH₂ₙ (दोहोरो बन्ड) र अल्काइन CₙH₂ₙ₋₂ (तेहोरो बन्ड) असंतृप्त हुन्छन्।|Alkanes CₙH₂ₙ₊₂ are saturated. Alkenes CₙH₂ₙ (double bond) and alkynes CₙH₂ₙ₋₂ (triple bond) are unsaturated.
 N अल्कोहलमा –OH समूह हुन्छ, जस्तै इथेनोल C₂H₅OH। मिथेनोल विषालु हुन्छ।|Alcohols have an –OH group, such as ethanol C₂H₅OH. Methanol is poisonous.
@@ -370,7 +370,7 @@ Q C₂H₄ संतृप्त हो कि असंतृप्त?|Is C₂
 A असंतृप्त। यो इथिन हो र यसमा दोहोरो बन्ड हुन्छ।|Unsaturated. It is ethene and has a double bond.
 Q मिथेनोल र ग्लिसेरोलको एक एक उपयोग लेख्नुहोस्।|Write one use each of methanol and glycerol.
 A मिथेनोल घोलक र इन्धनमा, ग्लिसेरोल साबुन तथा सौन्दर्य सामग्रीमा।|Methanol is used as a solvent and fuel, and glycerol in soap and cosmetics.
-[10 19]
+[10 Science 19]
 N नुन, चिनी र सिर्का परम्परागत प्रिजरभेटिभ हुन्। सोडियम बेन्जोएट रासायनिक हो र तोकिएको मात्रामा मात्र हाल्नुपर्छ।|Salt, sugar and vinegar are traditional preservatives. Sodium benzoate is a chemical one and must be used only in the permitted amount.
 N साबुन र डिटर्जेन्टको एक छेउ पानीसँग र अर्को छेउ चिल्लोसँग जोडिन्छ, त्यसैले मैला निस्कन्छ।|One end of a soap or detergent particle holds water and the other holds grease, so dirt comes off.
 N विषादीलाई सक्कली भाँडोमा लेबलसहित, खानेकुरा र बालबालिकाबाट टाढा ताला लगाएर राख्नुपर्छ।|Keep pesticides in the original labelled container, locked away from food and children.
@@ -380,3 +380,105 @@ Q विषादी छर्दा कस्तो सावधानी अ�
 A मास्क, पन्जा र पूरै शरीर ढाक्ने लुगा लगाउने, हावाको विपरीत नछर्ने र पछि साबुनपानीले नुहाउने।|Wear a mask, gloves and full clothing, do not spray against the wind and wash with soap afterwards.
 Q प्लास्टिक प्रदूषण घटाउने दुई उपाय भन्नुहोस्।|Give two ways to reduce plastic pollution.
 A कपडाको झोला चलाउने र प्लास्टिक पुनः प्रयोग वा पुनः चक्रण गर्ने। जलाउनु हुँदैन।|Use cloth bags, and reuse or recycle plastic. Do not burn it.
+[8 Science 1]
+N प्रयोग गर्दा सामग्री जाँच्ने, निर्देशन पढ्ने र शिक्षकको निगरानीमा मात्र काम गर्ने।|In practical work, check the equipment, read the instructions and work only under the teacher.
+N सरल अनुसन्धानका चरण: उद्देश्य, अनुमान, विधि, तथ्याङ्क सङ्कलन, विश्लेषण, निष्कर्ष र प्रतिवेदन।|Steps of a simple investigation: aim, hypothesis, method, data collection, analysis, conclusion and report.
+Q परिकल्पना (hypothesis) भनेको के हो?|What is a hypothesis?
+A परीक्षण गरेर जाँच्न सकिने सम्भावित उत्तर वा अनुमान।|A possible answer that can be tested.
+Q तथ्याङ्कलाई तालिकामा किन राखिन्छ?|Why do we put data in a table?
+A तुलना गर्न, ढाँचा देख्न र निष्कर्ष निकाल्न सजिलो हुन्छ।|It makes comparing, seeing patterns and drawing conclusions easier.
+[8 Science 2]
+N राउटरले उपकरणलाई नेटवर्कमा जोड्छ। स्क्यानरले कागजलाई डिजिटल बनाउँछ र प्रिन्टरले डिजिटललाई कागजमा छाप्छ।|A router joins devices to a network. A scanner turns paper into digital form and a printer puts digital work on paper.
+N आइएसपी (ISP) ले इन्टरनेट सेवा दिन्छ। सर्च इन्जिनले शब्दका आधारमा वेबपेज खोज्छ।|An ISP provides internet service. A search engine finds web pages from the words we type.
+N साइबर अपराध भनेको कम्प्युटर वा इन्टरनेट प्रयोग गरेर गरिने गैरकानुनी काम हो, जस्तै खाता ह्याक गर्नु।|Cyber crime is illegal activity using a computer or the internet, such as hacking an account.
+Q क्लाउड कम्प्युटिङ भनेको के हो?|What is cloud computing?
+A आफ्नो उपकरणमा नराखी इन्टरनेटमार्फत अर्को कम्प्युटरमा फाइल राख्ने वा कार्यक्रम चलाउने सेवा।|Storing files or running programs on other computers through the internet instead of on our own device.
+Q आर्टिफिसियल इन्टेलिजेन्सका दुई प्रयोग भन्नुहोस्।|Give two uses of artificial intelligence.
+A भाषा अनुवाद र आवाज चिन्ने सहायक। यसको उत्तर गलत पनि हुन सक्छ, त्यसैले जाँच्नुपर्छ।|Translating languages and voice assistants. Its answers can be wrong, so they need checking.
+Q खाता सुरक्षित राख्ने तीन उपाय लेख्नुहोस्।|Write three ways to keep an account safe.
+A बलियो पासवर्ड राख्ने, दुई चरणको प्रमाणीकरण चलाउने र अपरिचित लिङ्क नखोल्ने।|Use a strong password, turn on two-step verification and do not open unknown links.
+[8 Science 3]
+N वनस्पति कोषमा कोष भित्ता, हरितकण र ठूलो रिक्तिका हुन्छ। जन्तु कोषमा कोष भित्ता र हरितकण हुँदैनन्।|A plant cell has a cell wall, chloroplasts and a large vacuole. An animal cell has no cell wall or chloroplasts.
+N क्रम: कोष → तन्तु → अङ्ग → अङ्ग प्रणाली → शरीर।|Order: cell → tissue → organ → organ system → body.
+N सूक्ष्म जीवले दही जमाउन र पाउरोटी फुलाउन सहयोग गर्छन्। केहीले रोग लगाउँछन्।|Microorganisms help set curd and raise bread. Some cause disease.
+Q माइटोकन्ड्रिया र न्युक्लियसको काम के हो?|What do mitochondria and the nucleus do?
+A माइटोकन्ड्रियाले ऊर्जा निकाल्छ। न्युक्लियसले कोषका काम नियन्त्रण गर्छ।|Mitochondria release energy. The nucleus controls the work of the cell.
+Q अचारमा धेरै नुन र तेल किन हालिन्छ?|Why do pickles contain much salt and oil?
+A नुनले पानी तान्छ र तेलले हावा छेक्छ, त्यसैले सूक्ष्म जीव सजिलै बढ्न सक्दैनन्।|Salt draws out water and oil keeps out air, so microorganisms cannot grow easily.
+Q भाइरस र ब्याक्टेरियामा एउटा भिन्नता लेख्नुहोस्।|Write one difference between a virus and a bacterium.
+A ब्याक्टेरिया एक कोषीय जीव हो र आफैँ बढ्न सक्छ। भाइरस जीवित कोषभित्र मात्र बढ्छ।|A bacterium is a single cell and can multiply by itself. A virus multiplies only inside a living cell.
+[8 Science 4]
+N जैविक विविधता भनेको कुनै ठाउँमा पाइने जीवको विविधता हो। उचाइ र हावापानी फरक भएकाले नेपालमा यो धेरै छ।|Biodiversity is the variety of living things in a place. Nepal has much of it because height and climate vary.
+N दिगो विकासले अहिलेको आवश्यकता पूरा गर्दा भावी पुस्ताको आवश्यकता पनि जोगाउँछ।|Sustainable development meets the needs of today without harming the needs of future generations.
+Q जैविक विविधता घट्नुका तीन कारण लेख्नुहोस्।|Write three causes of the loss of biodiversity.
+A वन फडानी, चोरी सिकार र प्रदूषण।|Cutting forests, poaching and pollution.
+Q संरक्षणका दुई उपाय भन्नुहोस्।|Give two ways to conserve it.
+A राष्ट्रिय निकुञ्ज बनाउने र समुदायले वन जोगाउने।|Setting up national parks, and communities protecting their forests.
+[8 Science 5]
+N अमैथुनिक प्रजननमा एउटै जीवबाट सन्तान बन्छ। मैथुनिकमा भाले र पोथी जनन कोष मिल्छन्।|In asexual reproduction one parent makes the young. In sexual reproduction male and female sex cells join.
+N परागसेचन भनेको परागकण पुङ्केसरबाट स्त्रीकेसरको टुप्पोमा पुग्नु हो।|Pollination is the movement of pollen from the stamen to the stigma.
+N बिउ उम्रन पानी, हावा र उपयुक्त ताप चाहिन्छ।|A seed needs water, air and a suitable temperature to germinate.
+Q भेजिटेटिभ प्रोपागेसनका उदाहरण दिनुहोस्।|Give examples of vegetative propagation.
+A आलु डाँठबाट, सखरखण्ड जराबाट र अजम्मरी (ब्रायोफाइलम) पातबाट।|Potato from the stem, sweet potato from the root and Bryophyllum from the leaf.
+Q परागसेचन र गर्भाधानमा के फरक छ?|What is the difference between pollination and fertilisation?
+A परागसेचनमा पराग सर्छ। गर्भाधानमा भाले र पोथी जनन कोष मिल्छन्।|In pollination pollen is carried. In fertilisation the male and female sex cells join.
+Q बिउ टाढा फैलिनु किन राम्रो हो?|Why is it good for seeds to spread far?
+A बिरुवाले प्रकाश, पानी र ठाउँका लागि माउ बिरुवासँग प्रतिस्पर्धा गर्नु पर्दैन।|New plants do not have to compete with the parent for light, water and space.
+[8 Science 6]
+N औसत गति = जम्मा दुरी ÷ जम्मा समय। प्रवेग = (अन्तिम वेग − सुरुको वेग) ÷ समय।|Average speed = total distance ÷ total time. Acceleration = (final velocity − initial velocity) ÷ time.
+N उत्तोलकको सिद्धान्त: इफोर्ट × इफोर्ट भुजा = तौल × तौल भुजा।|Principle of the lever: effort × effort arm = load × load arm.
+N चाप = बल ÷ क्षेत्रफल। तरलको चाप गहिराइसँगै बढ्छ।|Pressure = force ÷ area. Pressure in a liquid increases with depth.
+Q बसले 2 घण्टामा 90 km पार गर्छ। औसत गति कति?|A bus covers 90 km in 2 hours. What is its average speed?
+A 90 ÷ 2 = 45 km/h|90 ÷ 2 = 45 km/h
+Q तौल 300 N ले 0.5 m भुजामा सन्तुलन गर्न 1.5 m भुजामा कति इफोर्ट चाहिन्छ?|A load of 300 N acts at 0.5 m. What effort at 1.5 m balances it?
+A 300 × 0.5 ÷ 1.5 = 100 N|300 × 0.5 ÷ 1.5 = 100 N
+Q चक्कुको धार पातलो किन बनाइन्छ?|Why is the edge of a knife made thin?
+A क्षेत्रफल सानो हुँदा उही बलले बढी चाप दिन्छ।|A smaller area gives more pressure for the same force.
+[8 Science 7]
+N ताप सञ्चालन (ठोस), संवाहन (तरल र ग्याँस) र विकिरण (माध्यम नचाहिने) गरी तीन तरिकाले सर्छ।|Heat travels by conduction in solids, convection in liquids and gases, and radiation, which needs no medium.
+N कन्केभ ऐना भित्रतिर र कन्भेक्स ऐना बाहिरतिर उठेको हुन्छ। कन्भेक्समा सधैँ सानो र सुल्टो आकृति बन्छ।|A concave mirror curves inwards and a convex mirror bulges outwards. A convex mirror always gives a small, upright image.
+N मान्छेले करिब 20 Hz देखि 20000 Hz सम्मको ध्वनि सुन्छ। योभन्दा माथिको अल्ट्रासाउन्ड हो।|People hear sound from about 20 Hz to 20000 Hz. Sound above that is ultrasound.
+Q थर्मसले चिया कसरी तातो राख्छ?|How does a thermos flask keep tea hot?
+A दुई भित्ताबिचको शून्यले सञ्चालन र संवाहन, चम्किलो सतहले विकिरण घटाउँछ।|The vacuum between its walls stops conduction and convection, and the shiny surface reduces radiation.
+Q गाडीको साइड ऐना कन्भेक्स किन हुन्छ?|Why is the side mirror of a vehicle convex?
+A यसले ठूलो क्षेत्र देखाउँछ।|It shows a wide area.
+Q आवाज 340 m/s ले जान्छ भने 3 सेकेन्डमा कति टाढा पुग्छ?|Sound travels at 340 m/s. How far does it go in 3 s?
+A 340 × 3 = 1020 m|340 × 3 = 1020 m
+[8 Science 8]
+N चुम्बकका समान ध्रुव धकेलिन्छन् र असमान ध्रुव तानिन्छन्।|Like poles of magnets repel and unlike poles attract.
+N तताउँदा, पिट्दा वा गलत तरिकाले राख्दा चुम्बकत्व घट्छ।|Heating, hammering or bad storage makes a magnet weaker.
+N फ्युज वा एमसिबीले धेरै धारा बग्दा परिपथ काटेर जोगाउँछ। अर्थ तारले करेन्ट लाग्नबाट जोगाउँछ।|A fuse or MCB cuts the circuit when too much current flows. The earth wire protects us from shock.
+Q कम्पासको सियो उत्तर-दक्षिण किन फर्किन्छ?|Why does a compass needle point north and south?
+A पृथ्वी आफैँ ठूलो चुम्बक जस्तो व्यवहार गर्छ।|The earth itself behaves like a large magnet.
+Q स्विच कुन तारमा जोडिन्छ? किन?|In which wire is a switch placed? Why?
+A लाइभ (फेज) तारमा, ताकि बन्द गर्दा उपकरणमा विद्युत् नजाओस्।|In the live (phase) wire, so that no current reaches the appliance when it is off.
+Q भिजेको हातले स्विच किन छुनु हुँदैन?|Why must we not touch a switch with wet hands?
+A पानीले विद्युत्‌लाई सजिलै शरीरमा पुर्‍याउन सक्छ र करेन्ट लाग्छ।|Water can carry electricity to the body and give a shock.
+[8 Science 9]
+N परमाणुको केन्द्रमा प्रोटोन र न्युट्रोन हुन्छन्। इलेक्ट्रोन वरिपरि सेलमा घुम्छन्।|Protons and neutrons are in the centre of the atom. Electrons move around in shells.
+N 2n² सूत्रअनुसार K मा 2, L मा 8 र M मा बढीमा 18 इलेक्ट्रोन अट्छन्।|By the formula 2n², shell K holds 2 electrons, L holds 8 and M up to 18.
+N शब्द समीकरणमा पदार्थको नाम र सूत्र समीकरणमा अणुसूत्र लेखिन्छ।|A word equation uses names of substances. A formula equation uses their formulae.
+Q अक्सिजन (8) को इलेक्ट्रोन विन्यास र संयुज्यता लेख्नुहोस्।|Write the electron arrangement and valency of oxygen (8).
+A 2, 6 र संयुज्यता 2|2, 6 and valency 2
+Q कार्बन डाइअक्साइड (CO₂) को आणविक भार निकाल्नुहोस्। (C = 12, O = 16)|Find the molecular weight of carbon dioxide (CO₂). (C = 12, O = 16)
+A 12 + 2 × 16 = 44 amu|12 + 2 × 16 = 44 amu
+Q म्याग्नेसियम बालेको समीकरण सन्तुलित गर्नुहोस्: Mg + O₂ → MgO|Balance the equation for burning magnesium: Mg + O₂ → MgO
+A 2Mg + O₂ → 2MgO|2Mg + O₂ → 2MgO
+[8 Science 10]
+N अम्लले निलो लिटमसलाई रातो र क्षारले रातो लिटमसलाई निलो बनाउँछ।|Acids turn blue litmus red. Bases turn red litmus blue.
+N कडा पानीमा क्यालसियम वा म्याग्नेसियमका लवण घुलेका हुन्छन्, त्यसैले साबुनको फिँज कम आउँछ।|Hard water has dissolved salts of calcium or magnesium, so soap gives little lather.
+N मिश्रित धातु: पित्तल = तामा + जस्ता। काँस = तामा + टिन। स्टिल मुख्यतः फलाम र कार्बन।|Alloys: brass = copper + zinc, bronze = copper + tin, steel is mainly iron with carbon.
+Q अस्थायी कडापन कसरी हटाइन्छ?|How is temporary hardness removed?
+A पानी उमालेर। स्थायी कडापन लुगा धुने सोडाले हटाउन सकिन्छ।|By boiling. Washing soda can remove permanent hardness.
+Q अम्ल र क्षार मिल्दा के बन्छ?|What forms when an acid and a base react?
+A लवण र पानी। यसलाई निराकरण भनिन्छ।|A salt and water. This is called neutralisation.
+Q शुद्ध धातुको सट्टा मिश्रित धातु किन प्रयोग गरिन्छ?|Why do we use alloys instead of pure metals?
+A बढी कडा, बलियो वा खिया नलाग्ने बनाउन सकिन्छ।|They can be harder, stronger or free from rust.
+[8 Science 11]
+N धातुयुक्त खनिज धातु निकाल्न काम लाग्छ, जस्तै फलामका खनिज। धातुविहीनका उदाहरण चुनढुङ्गा र ग्राफाइट हुन्।|Metallic minerals, such as iron minerals, give metals. Limestone and graphite are non-metallic.
+N शिशुग्रह मुख्यतः मङ्गल र बृहस्पतिको कक्षाबिच पाइन्छन्। पुच्छ्रेतारा बरफ, धुलो र ग्याँसले बन्छ।|Asteroids lie mainly between the orbits of Mars and Jupiter. A comet is made of ice, dust and gas.
+N पृथ्वी करिब 4.6 अर्ब वर्ष पुरानो मानिन्छ।|The earth is about 4.6 billion years old.
+Q उल्का र उल्कापिण्डमा के फरक छ?|How does a meteor differ from a meteorite?
+A वायुमण्डलमा बल्दै देखिने उल्का हो। पृथ्वीको सतहमा खस्ने टुक्रा उल्कापिण्ड हो।|A meteor is seen burning in the atmosphere. A meteorite is a piece that reaches the ground.
+Q पहिलेका जीवबारे कसरी थाहा हुन्छ?|How do we know about living things of the past?
+A चट्टानका तहमा भेटिने जीवावशेषबाट।|From fossils found in layers of rock.

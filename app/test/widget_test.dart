@@ -306,6 +306,17 @@ void main() {
     expect(find.text('मेरो उत्तर'), findsOneWidget);
   });
 
+  testWidgets('teacher picks another class and subject in the notes', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-notes');
+    await tap(tester, 'notes-8');
+    await tap(tester, 'notes-Mathematics');
+    await tap(tester, 'unit-g8-mathematics-8');
+    await tap(tester, 'question-0');
+    expect(find.textContaining('154 cm²'), findsOneWidget);
+  });
+
   testWidgets('students have no way to the teaching notes', (tester) async {
     await open(tester);
     await demo(tester, 'demo-student');

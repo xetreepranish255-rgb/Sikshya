@@ -167,13 +167,14 @@ select t.ok((select sum(days) = 365 and max(starts_on + days) = '2027-04-14' fro
 select t.ok((select starts_on from bs_months where bs_year = 2083 and bs_month = 9) = '2026-12-16', '1 Poush 2083 is 16 December 2026');
 
 select t.ok((select count(*) = 140 and count(distinct (grade, subject_name_en)) = 10 from curriculum_units where edition_bs = 2078), 'all 140 official units are loaded');
-select t.ok((select sum(teaching_hours) = 1538 from curriculum_units), 'official teaching hours add up');
+select t.ok((select count(*) = 76 and count(distinct subject_name_en) = 5 and sum(teaching_hours) = 800 from curriculum_units where grade = 8 and edition_bs = 2077), 'all 76 Grade 8 units are loaded');
+select t.ok((select sum(teaching_hours) = 1538 from curriculum_units where edition_bs = 2078), 'official teaching hours add up');
 select t.denied('update curriculum_units set teaching_hours = 1 returning 1', 'school users cannot change the curriculum');
 
 -- Teaching notes: teachers only, and a teacher's own notes stay their own
 select id as unit from curriculum_units where grade = 9 and subject_name_en = 'Science' and unit_no = 7 \gset
 select t.login(11);
-select t.ok((select count(*) = 38 from ready_notes), 'teacher reads the notes of all 38 science units');
+select t.ok((select count(*) = 216 from ready_notes), 'teacher reads the notes of all 216 units');
 insert into teaching_notes (id, school_id, teacher_id, curriculum_unit_id, question, body)
 values (t.u(700), :'a', t.u(11), :'unit', 'What is inertia?', 'My answer');
 update teaching_notes set body = 'Better answer' where id = t.u(700);

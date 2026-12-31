@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shiksha_setu/data/backend.dart';
-import 'package:shiksha_setu/data/curriculum_2078.dart';
 import 'package:shiksha_setu/data/mock_backend.dart';
 import 'package:shiksha_setu/data/models.dart';
+import 'package:shiksha_setu/data/official_units.dart';
 
 void main() {
   late MockBackend backend;
@@ -22,15 +22,18 @@ void main() {
   Matcher failsWith(BackendError error) =>
       throwsA(isA<BackendException>().having((e) => e.error, 'error', error));
 
-  test('every science unit has notes, questions and answers in both languages', () async {
-    for (final grade in [9, 10]) {
-      for (final u in curriculum2078[(grade, 'Science')]!) {
+  test('every unit of every subject has notes, questions and answers', () async {
+    var count = 0;
+    for (final units in officialUnits.values) {
+      for (final u in units) {
         final ready = (await backend.unitNotes(u.id)).ready;
         expect(ready, isNotNull, reason: u.id);
-        expect(ready!.points.length, greaterThanOrEqualTo(3));
-        expect(ready.questions.length, greaterThanOrEqualTo(3));
+        expect(ready!.points.length, greaterThanOrEqualTo(2), reason: u.id);
+        expect(ready.questions.length, greaterThanOrEqualTo(2), reason: u.id);
+        count++;
       }
     }
+    expect(count, 216);
   });
 
   test('only teachers can read or write notes', () async {

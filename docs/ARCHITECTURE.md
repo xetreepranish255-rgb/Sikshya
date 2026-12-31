@@ -161,14 +161,15 @@ attempts are limited on the server.
 - Weekly holidays are set per school. In 2083 the federal decision was Saturday and Sunday, but some local
   governments have run Sunday classes, so one national setting would be wrong.
 - A national holiday cannot be saved without a source link and a named verifier.
-- Curriculum units also need a source. Grades 9 and 10 (Nepali, English, Mathematics, Science, Social Studies)
-  come from the 2078 curriculum: edit `tools/curriculum/units_2078.txt`, then run `tools/curriculum/build.py`,
-  which rebuilds the app's list and migration 0006 and checks the hours. Once 0006 has been applied to a real
-  database, put later corrections in a new migration. Suggested weeks are ours, not official.
+- Curriculum units also need a source. Nepali, English, Mathematics, Science and Social Studies come from
+  the 2077 curriculum for Grade 8 (`tools/curriculum/units_2077.txt`) and the 2078 one for Grades 9 and 10
+  (`units_2078.txt`). A 2079 edition for Grades 6-8 is listed by the CDC and has not been compared yet.
+  `tools/curriculum/build.py` rebuilds the app's lists and migrations 0006 and 0008-0010 and checks the hours.
+  Once they have been applied to a real database, put corrections in a new migration. Suggested weeks are ours.
   Ask the CDC for permission before storing textbook text.
 
 - Teaching notes with answers (`ready_notes`, `teaching_notes`) are readable by teachers only. Ready notes are our
-  own text in `tools/curriculum/notes_science.txt`, not official, until a named teacher verifies them. In the
+  own text in `tools/curriculum/notes_*.txt`, not official, until a named teacher verifies them. In the
   prototype they are inside the app file, so the screens hide them but a real server is needed to keep them secret.
 
 ## 11. Steps

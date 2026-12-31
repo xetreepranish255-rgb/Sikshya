@@ -207,7 +207,7 @@ class TaughtClass {
   final String subjectNe;
 }
 
-/// One unit of a subject.
+/// One unit of a subject. Title and hours come from the published curriculum.
 class CurriculumTopic {
   const CurriculumTopic({
     required this.id,
@@ -216,7 +216,6 @@ class CurriculumTopic {
     required this.titleNe,
     required this.hours,
     required this.parts,
-    this.official = false,
   });
 
   final String id;
@@ -227,9 +226,6 @@ class CurriculumTopic {
 
   /// What the unit covers, as (Nepali, English). Never empty.
   final List<(String, String)> parts;
-
-  /// Title and hours come from the published curriculum, not from us.
-  final bool official;
 }
 
 /// Notes that come with the app, as (Nepali, English).

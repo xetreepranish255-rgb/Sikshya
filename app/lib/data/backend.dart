@@ -34,7 +34,7 @@ abstract interface class Backend {
   Future<SchoolDashboard> schoolDashboard();
 
   Future<List<TaughtClass>> taughtClasses();
-  Future<List<CurriculumTopic>> topics(TaughtClass taughtClass);
+  Future<List<CurriculumTopic>> topics(int grade, String subject);
   Future<List<LessonPlan>> lessonPlans();
   Future<LessonPlan> lessonPlan(String id);
 

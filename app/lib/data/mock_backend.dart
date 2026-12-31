@@ -5,7 +5,7 @@ import 'mock_homework.dart';
 import 'mock_plans.dart';
 import 'mock_questions.dart';
 import 'models.dart';
-import 'notes_science.dart';
+import 'ready_notes.dart';
 
 class _Account {
   const _Account(this.schoolCode, this.loginId, this.password, this.session);
@@ -38,7 +38,7 @@ class MockBackend implements Backend {
     for (final (c, topic, part) in [
       (_classes[0], 'g9-science-7', 2),
       (_classes[1], 'g10-science-8', 0),
-      (_classes[3], 'g8-science-1', 0),
+      (_classes[3], 'g8-science-7', 3),
     ]) {
       _plans.add(_build(PlanRequest(
         taughtClass: c,
@@ -378,10 +378,10 @@ class MockBackend implements Backend {
   }
 
   @override
-  Future<List<CurriculumTopic>> topics(TaughtClass taughtClass) async {
+  Future<List<CurriculumTopic>> topics(int grade, String subject) async {
     await _wait();
     _require(AppRole.teacher);
-    return curriculumFor(taughtClass);
+    return curriculumFor(grade, subject);
   }
 
   @override
@@ -446,7 +446,7 @@ class MockBackend implements Backend {
     await _wait();
     final session = _require(AppRole.teacher);
     return UnitNotes(
-      ready: scienceNotes[unitId],
+      ready: readyNotes[unitId],
       own: _notes
           .where((n) => n.unitId == unitId && n.teacherId == session.userId)
           .toList(),

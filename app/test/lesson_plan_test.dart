@@ -2,7 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shiksha_setu/core/bs_date.dart';
 import 'package:shiksha_setu/data/backend.dart';
 import 'package:shiksha_setu/data/curriculum.dart';
-import 'package:shiksha_setu/data/curriculum_2078.dart';
+import 'package:shiksha_setu/data/official_units.dart';
 import 'package:shiksha_setu/data/mock_backend.dart';
 import 'package:shiksha_setu/data/models.dart';
 
@@ -46,7 +46,7 @@ void main() {
 
   test('every taught class has topics for its own grade only', () async {
     for (final c in classes) {
-      final topics = await backend.topics(c);
+      final topics = await backend.topics(c.grade, c.subject);
       expect(topics, isNotEmpty);
       expect(topics.every((t) => t.id.startsWith('g${c.grade}-')), isTrue);
     }
@@ -102,12 +102,12 @@ void main() {
       'Nepali': (160, 162), 'English': (160, 160), 'Mathematics': (160, 160), //
       'Science': (160, 160), 'Social Studies': (128, 128),
     };
-    expect(curriculum2078.length, 10);
-    curriculum2078.forEach((key, units) {
-      final (nine, ten) = expected[key.$2]!;
+    expect(officialUnits.length, 15);
+    officialUnits.forEach((key, units) {
+      final (nine, ten) = key.$1 == 8 ? (160, 160) : expected[key.$2]!;
       expect(units.fold(0, (sum, u) => sum + u.hours), key.$1 == 9 ? nine : ten, reason: '$key');
       expect(units.map((u) => u.number), [for (var i = 1; i <= units.length; i++) i]);
-      expect(units.every((u) => u.official && u.parts.isNotEmpty), isTrue);
+      expect(units.every((u) => u.parts.isNotEmpty), isTrue);
       final weeks = suggestedWeeks(units);
       expect(weeks.first.first, 1);
       expect(weeks.last.last, teachingWeeks);
@@ -125,8 +125,8 @@ void main() {
   });
 
   test('every part of every unit makes a daily, weekly and practical draft', () async {
-    for (final c in [classes[0], classes[1]]) {
-      for (final u in curriculumFor(c)) {
+    for (final c in [classes[0], classes[1], classes[3]]) {
+      for (final u in curriculumFor(c.grade, c.subject)) {
         for (var i = 0; i < u.parts.length; i++) {
           for (final kind in [PlanKind.daily, PlanKind.weekly, PlanKind.practical]) {
             final plan = await backend.draftPlan(

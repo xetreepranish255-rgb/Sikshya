@@ -151,7 +151,7 @@ const _lessons = [
     ),
   ),
   _Lesson(
-    id: 'g8-science-1/0',
+    id: 'g8-science-7/3',
     title: ('ध्वनि र कम्पन', 'Sound and vibration'),
     outcome: (
       'विद्यार्थीले कम्पनबाट ध्वनि निस्कने र ध्वनिलाई माध्यम चाहिने कुरा बताउन सक्नेछन्।',
@@ -275,7 +275,7 @@ LessonPlan sampleDraft(
         assessment: assessment,
       );
 
-  final units = curriculumFor(r.taughtClass);
+  final units = curriculumFor(r.taughtClass.grade, r.taughtClass.subject);
 
   if (r.kind == PlanKind.annual) {
     final year = BsDate.fromAd(r.startsOn)?.year ?? 2083;
@@ -293,19 +293,19 @@ LessonPlan sampleDraft(
             label: s.hours(u.hours),
             title: '${s.n(u.number)}. ${r.nepali ? u.titleNe : u.title}',
             detail: [
-              if (u.official) s.teachingWeeks(weeks[i]),
+              s.teachingWeeks(weeks[i]),
               u.parts.map(pick).join('; '),
             ].join('\n'),
           ),
       ],
-      assessment: units.every((u) => u.official)
+      assessment: r.taughtClass.grade > 8
           ? pick((
               'आन्तरिक मूल्याङ्कन २५ प्रतिशत, अन्तिम लिखित परीक्षा ७५ प्रतिशत।',
               'Internal assessment 25%, final written exam 75%.'
             ))
           : pick((
-              'हरेक पाठपछि छोटो प्रश्न, हरेक त्रैमासमा लिखित र प्रयोगात्मक मूल्याङ्कन।',
-              'Short questions after each topic, with written and practical assessment every term.'
+              'आन्तरिक मूल्याङ्कन ५० प्रतिशत, अन्तिम परीक्षा ५० प्रतिशत।',
+              'Internal assessment 50%, final exam 50%.'
             )),
     );
   }
