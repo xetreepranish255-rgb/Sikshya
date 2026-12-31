@@ -171,6 +171,9 @@ attempts are limited on the server.
 - Teaching notes with answers (`ready_notes`, `teaching_notes`) are readable by teachers only. Ready notes are our
   own text in `tools/curriculum/notes_*.txt`, not official, until a named teacher verifies them. In the
   prototype they are inside the app file, so the screens hide them but a real server is needed to keep them secret.
+- Exam practice (`tools/curriculum/exam_*.txt`, `ready_notes.exam`) is our own wording in the style of the exams, for
+  Science, Mathematics and Social Studies. A paper is named only if we read it and it asked about that topic.
+  Copying real papers needs written permission from the exam board or municipality.
 
 ## 11. Steps
 

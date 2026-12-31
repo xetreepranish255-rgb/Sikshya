@@ -317,6 +317,18 @@ void main() {
     expect(find.textContaining('154 cm²'), findsOneWidget);
   });
 
+  testWidgets('teacher opens an exam question and sees where the topic came', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-notes');
+    await tap(tester, 'notes-10');
+    await tap(tester, 'unit-g10-science-8');
+    expect(find.textContaining('यो विषय आएको: SEE 2081'), findsWidgets);
+    expect(find.textContaining('2500 N'), findsNothing);
+    await tap(tester, 'exam-0');
+    expect(find.textContaining('2500 N'), findsOneWidget);
+  });
+
   testWidgets('students have no way to the teaching notes', (tester) async {
     await open(tester);
     await demo(tester, 'demo-student');

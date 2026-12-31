@@ -236,6 +236,23 @@ class ReadyNotes {
   final List<({(String, String) question, (String, String) answer})> questions;
 }
 
+/// A question in the style of the final exams, in our own words, with a marked answer.
+class ExamQuestion {
+  const ExamQuestion({
+    required this.marks,
+    required this.papers,
+    required this.question,
+    required this.answer,
+  });
+
+  final int marks;
+
+  /// Past papers we have read that asked about the same topic. Often empty.
+  final List<String> papers;
+  final (String, String) question;
+  final (String, String) answer;
+}
+
 /// Something a teacher wrote for themselves about a unit.
 class OwnNote {
   const OwnNote({
@@ -256,11 +273,12 @@ class OwnNote {
 }
 
 class UnitNotes {
-  const UnitNotes({required this.ready, required this.own});
+  const UnitNotes({required this.ready, required this.own, this.exam = const []});
 
   /// Null for a unit nobody has written notes for yet.
   final ReadyNotes? ready;
   final List<OwnNote> own;
+  final List<ExamQuestion> exam;
 }
 
 class PlanRequest {

@@ -1,0 +1,61 @@
+# Exam practice written for this app. NOT copied from any exam paper. A teacher should check it.
+[8 Social Studies 1]
+E 1 | BLE 2082 Lalitpur, BLE 2082 Kathmandu
+Q सङ्घीय राज्यको एउटा विशेषता लेख्नुहोस्।|Write one feature of a federal state.
+A शक्ति र स्रोत सङ्घ, प्रदेश र स्थानीय तहमा बाँडिएको हुन्छ।|Power and resources are shared among federal, provincial and local levels.
+E 3 | BLE 2082 Lalitpur, BLE 2081 Lalitpur
+Q तपाईंको वडामा खानेपानीको समस्या छ। समाधानका तीन सुझाव दिनुहोस्।|Your ward has a drinking water problem. Give three suggestions.
+A मुहान संरक्षण गर्ने र वरपर रुख रोप्ने (1)¶पाइप र ट्याङ्की मर्मत गर्न उपभोक्ता समिति बनाउने (1)¶आकासे पानी सङ्कलन गर्ने (1)|Protect the spring and plant trees around it (1)¶Form a users' committee to repair pipes and tanks (1)¶Collect rainwater (1)
+[8 Social Studies 2]
+E 3 | BLE 2082 Lalitpur, BLE 2081 Lalitpur
+Q स्काउटबाट विद्यार्थीले सिक्ने तीन कुरा लेख्नुहोस्।|Write three things students learn from scouting.
+A अनुशासन र समयको पालना (1)¶सेवाभाव र प्राथमिक उपचार (1)¶टोलीमा काम गर्ने र नेतृत्व लिने सिप (1)|Discipline and punctuality (1)¶Service and first aid (1)¶Teamwork and leadership (1)
+E 3 | BLE 2081 Lalitpur, BLE 2082 Lalitpur, BLE 2082 Kathmandu
+Q आफ्नो समुदायको परम्परा जोगाउन तपाईं गर्न सक्ने तीन काम लेख्नुहोस्।|Write three things you can do to protect the traditions of your community.
+A जात्रा र पर्वमा भाग लिने (1)¶जेष्ठ व्यक्तिबाट गीत, कथा सिकेर लेख्ने वा रेकर्ड गर्ने (1)¶मातृभाषा बोल्ने र अरूलाई सिकाउने (1)|Take part in festivals (1)¶Learn songs and stories from elders and write or record them (1)¶Speak our mother tongue and teach it to others (1)
+[8 Social Studies 3]
+E 1 | BLE 2082 Lalitpur
+Q राष्ट्रिय सभामा कति सदस्य हुन्छन्?|How many members are in the National Assembly?
+A 59|59
+E 5 | BLE 2081 Lalitpur, BLE 2082 Lalitpur
+Q समावेशीकरण भनेको के हो? विद्यालयलाई समावेशी बनाउने चार उपाय लेख्नुहोस्।|What is inclusion? Write four ways to make a school inclusive.
+A सबै समुदाय र क्षमताका मानिसलाई बराबर अवसर र सम्मान दिनु (1)¶र्‍याम्प र उपयुक्त शौचालय (1); छात्रवृत्ति (1); मातृभाषामा सहयोग (1); विद्यार्थी समितिमा सबैको प्रतिनिधित्व (1)|Giving equal chance and respect to people of every community and ability (1)¶Ramps and suitable toilets (1); scholarships (1); help in the mother tongue (1); all groups on the student committee (1)
+[8 Social Studies 4]
+E 3 | BLE 2081 Lalitpur, BLE 2082 Lalitpur
+Q लागुपदार्थ दुर्व्यसनले व्यक्ति, परिवार र समाजमा पार्ने एक एक असर लेख्नुहोस्।|Write one effect of drug abuse on the person, the family and society.
+A व्यक्ति: स्वास्थ्य बिग्रन्छ र पढाइ छुट्छ (1)¶परिवार: झगडा र आर्थिक समस्या हुन्छ (1)¶समाज: अपराध र असुरक्षा बढ्छ (1)|Person: health suffers and study stops (1)¶Family: quarrels and money problems (1)¶Society: crime and insecurity rise (1)
+E 1 | BLE 2082 Lalitpur, BLE 2082 Kathmandu
+Q दुई साथीबिच खेलमा झगडा भयो। तपाईं के गर्नुहुन्छ? एक वाक्यमा लेख्नुहोस्।|Two friends quarrel during a game. What will you do? Write in one sentence.
+A दुवैलाई शान्त गराई पालैपालो कुरा सुनेर मिल्ने उपाय खोज्न सहयोग गर्छु।|I calm both, hear each in turn and help them find a fair solution.
+[8 Social Studies 5]
+E 5 | BLE 2081 Lalitpur, BLE 2082 Lalitpur
+Q पुनर्जागरण भनेको के हो? यसका चार उपलब्धि लेख्नुहोस्।|What was the Renaissance? Write four of its achievements.
+A युरोपमा कला, साहित्य र विज्ञानमा आएको नयाँ जागरण (1)¶छापाखानाको विकास (1); मोनालिसाजस्ता कला (1); सूर्यकेन्द्रित सौर्यमण्डलको विचार (1); नयाँ समुद्री मार्गको खोज (1)|A new awakening of art, literature and science in Europe (1)¶The printing press (1); art such as the Mona Lisa (1); the idea that the sun is at the centre of the solar system (1); discovery of new sea routes (1)
+E 5 | BLE 2081 Lalitpur
+Q सिन्धु सभ्यताका सहर, खेती, व्यापार, कला र पतनबारे एक एक वाक्य लेख्नुहोस्।|Write one sentence each on the towns, farming, trade, art and decline of the Indus civilisation.
+A सहर: सिधा सडक र ढल भएका योजनाबद्ध सहर थिए (1)¶खेती: गहुँ, जौ र कपास खेती हुन्थ्यो (1)¶व्यापार: मेसोपोटामियासँग व्यापार थियो (1)¶कला: माटाका भाँडा, मूर्ति र छाप बनाइन्थे (1)¶पतन: कारण पक्का छैन; जलवायु र नदी परिवर्तनलाई कारण मानिन्छ (1)|Towns: planned towns with straight streets and drains (1)¶Farming: wheat, barley and cotton were grown (1)¶Trade: they traded with Mesopotamia (1)¶Art: they made pottery, figures and seals (1)¶Decline: the cause is not certain; changes in climate and rivers are suggested (1)
+[8 Social Studies 6]
+E 5 | BLE 2081 Lalitpur
+Q बैङ्क भनेको के हो? घरमा पैसा राख्नुभन्दा बैङ्कमा राख्नुका चार फाइदा लेख्नुहोस्।|What is a bank? Write four advantages of keeping money in a bank instead of at home.
+A निक्षेप लिने र ऋण दिने वित्तीय संस्था (1)¶सुरक्षित हुन्छ (1); ब्याज पाइन्छ (1); सजिलै रकम पठाउन र तिर्न सकिन्छ (1); बचत गर्ने बानी बस्छ र ऋण पाउन सजिलो हुन्छ (1)|A financial institution that accepts deposits and gives loans (1)¶It is safe (1); it earns interest (1); money can be sent and paid easily (1); it builds a saving habit and helps in getting a loan (1)
+E 5 | BLE 2082 Lalitpur, BLE 2082 Kathmandu
+Q वैदेशिक रोजगारले नेपाललाई दिएका तीन फाइदा र दुई चुनौती लेख्नुहोस्।|Write three benefits and two challenges of foreign employment for Nepal.
+A फाइदा: विप्रेषण (1), नयाँ सिप (1), परिवारको शिक्षा र स्वास्थ्यमा सुधार (1)¶चुनौती: गाउँमा जनशक्तिको कमी (1), ठगी र असुरक्षित काम (1)|Benefits: remittance (1), new skills (1), better education and health for families (1)¶Challenges: fewer workers in villages (1), fraud and unsafe work (1)
+[8 Social Studies 7]
+E 3 | BLE 2081 Lalitpur
+Q पृथ्वीको दैनिक गति र वार्षिक गतिले हुने प्रभाव छुट्याउनुहोस्: दिनरात, ऋतु परिवर्तन, स्थानीय समयमा फरक।|Sort these effects under the daily or yearly movement of the earth: day and night, change of seasons, difference in local time.
+A दैनिक: दिनरात (1), स्थानीय समयमा फरक (1)¶वार्षिक: ऋतु परिवर्तन (1)|Daily: day and night (1), difference in local time (1)¶Yearly: change of seasons (1)
+E 3 | BLE 2082 Lalitpur
+Q काठमाडौँ जनकपुरभन्दा चिसो किन हुन्छ? अक्षांशबाहेक हावापानीमा असर गर्ने दुई तत्त्व पनि लेख्नुहोस्।|Why is Kathmandu cooler than Janakpur? Write two factors other than latitude that affect climate.
+A काठमाडौँ बढी उचाइमा छ, उचाइसँगै तापक्रम घट्छ (1)¶समुद्रबाट दुरी (1), वन वा जमिनको ढाल (1)|Kathmandu is higher, and temperature falls with altitude (1)¶Distance from the sea (1), forests or slope of land (1)
+[8 Social Studies 8]
+E 3 | BLE 2081 Lalitpur, BLE 2082 Lalitpur
+Q पहाडबाट तराई र सहरमा बसाइँ सर्नेलाई घटाउन स्थानीय तहले गर्ने तीन काम लेख्नुहोस्।|Write three things a local level can do to reduce migration from the hills to the Tarai and towns.
+A सिप तालिम र साना उद्योगबाट रोजगारी दिने (1)¶राम्रो विद्यालय र अस्पताल बनाउने (1)¶सडक, सिँचाइ र इन्टरनेट पुर्‍याउने (1)|Give jobs through skill training and small industry (1)¶Build good schools and hospitals (1)¶Provide roads, irrigation and internet (1)
+[8 Social Studies 9]
+E 3 | BLE 2082 Lalitpur
+Q संयुक्त राष्ट्रसङ्घ र नेपालको सम्बन्ध देखाउने तीन उदाहरण लेख्नुहोस्।|Write three examples of the relation between the United Nations and Nepal.
+A युनिसेफ र डब्लुएचओले शिक्षा र स्वास्थ्यमा सहयोग गर्छन् (1)¶नेपालले शान्ति सेना पठाउँछ (1)¶युनेस्कोले लुम्बिनीजस्ता सम्पदाको संरक्षणमा सहयोग गर्छ (1)|UNICEF and WHO help in education and health (1)¶Nepal sends peacekeepers (1)¶UNESCO supports the conservation of heritage such as Lumbini (1)
+E 3 | BLE 2081 Lalitpur, BLE 2082 Lalitpur
+Q साइबर अपराधबारे एक मिनेटको भाषणका लागि तीन मुख्य बुँदा लेख्नुहोस्।|Write three main points for a one-minute speech on cyber crime.
+A यो के हो: इन्टरनेटबाट ठगी, ह्याकिङ र धम्की (1)¶कसरी बच्ने: बलियो पासवर्ड, अपरिचित लिङ्क नखोल्ने (1)¶परे के गर्ने: प्रमाण राखी अभिभावक र प्रहरीलाई भन्ने (1)|What it is: fraud, hacking and threats through the internet (1)¶How to stay safe: strong passwords, no unknown links (1)¶What to do: keep proof and tell parents and the police (1)

@@ -1,0 +1,84 @@
+# Exam practice written for this app. NOT copied from any exam paper. A teacher should check it.
+[8 Mathematics 1]
+E 3 | BLE 2081 Kathmandu, BLE 2081 Lalitpur, NEB model 2081
+Q A = {3, 6, 9} र B = {9, 12} छन्।¶(क) यी अलग्गिएका कि खप्टिएका? किन?¶(ख) B का सबै उपयुक्त उपसमूह लेख्नुहोस्।¶(ग) A का जम्मा कति उपसमूह हुन्छन्?|A = {3, 6, 9} and B = {9, 12}.¶(a) Are they disjoint or overlapping? Why?¶(b) Write all proper subsets of B.¶(c) How many subsets has A?
+A (क) खप्टिएका, 9 साझा छ (1)¶(ख) ∅, {9}, {12} (1)¶(ग) 2³ = 8 (1)|(a) Overlapping, 9 is common (1)¶(b) ∅, {9}, {12} (1)¶(c) 2³ = 8 (1)
+[8 Mathematics 2]
+E 3 | BLE 2081 Kathmandu, BLE 2081 Lalitpur, NEB model 2081
+Q (क) 45 लाई द्विआधारमा बदल्नुहोस्।¶(ख) 45 लाई पञ्चआधारमा बदल्नुहोस्।|(a) Change 45 to binary.¶(b) Change 45 to quinary.
+A (क) 45 = 32 + 8 + 4 + 1 (1) = 101101₂ (1)¶(ख) 45 = 1 × 25 + 4 × 5 + 0 = 140₅ (1)|(a) 45 = 32 + 8 + 4 + 1 (1) = 101101₂ (1)¶(b) 45 = 1 × 25 + 4 × 5 + 0 = 140₅ (1)
+[8 Mathematics 3]
+E 4 | BLE 2081 Kathmandu, BLE 2081 Lalitpur, NEB model 2081
+Q (क) 0.25 आनुपातिक हो? किन?¶(ख) 0.00047 लाई वैज्ञानिक सङ्केतमा लेख्नुहोस्।¶(ग) 0.272727… लाई भिन्नमा बदल्नुहोस्।|(a) Is 0.25 rational? Why?¶(b) Write 0.00047 in scientific notation.¶(c) Change 0.272727… into a fraction.
+A (क) हो, किनकि 0.25 = 1/4 (1)¶(ख) 4.7 × 10⁻⁴ (1)¶(ग) x = 0.2727…, 100x − x = 27 (1); x = 27/99 = 3/11 (1)|(a) Yes, because 0.25 = 1/4 (1)¶(b) 4.7 × 10⁻⁴ (1)¶(c) x = 0.2727…, 100x − x = 27 (1); x = 27/99 = 3/11 (1)
+[8 Mathematics 4]
+E 3 | BLE 2081 Lalitpur, BLE 2081 Kathmandu
+Q एउटा कक्षामा केटा र केटीको अनुपात 4 : 5 छ र जम्मा 45 विद्यार्थी छन्।¶(क) केटी कति छन्?¶(ख) 5 केटा थपिए नयाँ अनुपात कति?|In a class the ratio of boys to girls is 4 : 5 and there are 45 students.¶(a) How many girls are there?¶(b) If 5 boys join, what is the new ratio?
+A (क) 5/9 × 45 = 25 (1)¶(ख) केटा 20 + 5 = 25 (1); 25 : 25 = 1 : 1 (1)|(a) 5/9 × 45 = 25 (1)¶(b) Boys 20 + 5 = 25 (1); 25 : 25 = 1 : 1 (1)
+[8 Mathematics 5]
+E 5 | BLE 2081 Kathmandu, BLE 2081 Lalitpur, NEB model 2081
+Q एउटा घडीको अङ्कित मूल्य रु. 4,000 छ। 10% छुट दिँदा पनि 20% नाफा भयो।¶(क) छुट रकम कति?¶(ख) विक्रय मूल्य कति?¶(ग) क्रय मूल्य निकाल्नुहोस्।¶(घ) छुट र नाफा रकम तुलना गर्नुहोस्।|A watch is marked at Rs 4,000. Even after a 10% discount there is a 20% profit.¶(a) Find the discount.¶(b) Find the selling price.¶(c) Find the cost price.¶(d) Compare the discount and the profit.
+A (क) रु. 400 (1)¶(ख) रु. 3,600 (1)¶(ग) 3600 × 100 ÷ 120 (1) = रु. 3,000 (1)¶(घ) नाफा रु. 600, छुटभन्दा रु. 200 बढी (1)|(a) Rs 400 (1)¶(b) Rs 3,600 (1)¶(c) 3600 × 100 ÷ 120 (1) = Rs 3,000 (1)¶(d) Profit Rs 600, Rs 200 more than the discount (1)
+[8 Mathematics 6]
+E 3 | BLE 2081 Kathmandu
+Q 12 जनाले 15 दिनमा गर्ने काम 9 दिनमा सक्न कति जना थप्नुपर्छ?|12 people finish a job in 15 days. How many more are needed to finish it in 9 days?
+A अप्रत्यक्ष विचरण: 12 × 15 = x × 9 (1); x = 20 (1); थप 8 जना (1)|Indirect variation: 12 × 15 = x × 9 (1); x = 20 (1); 8 more people (1)
+[8 Mathematics 7]
+E 4 | BLE 2081 Kathmandu, BLE 2081 Lalitpur
+Q हरिले रु. 40,000 वार्षिक 9% साधारण ब्याजमा 3 वर्ष राखे।¶(क) सूत्र लेख्नुहोस्।¶(ख) ब्याज निकाल्नुहोस्।¶(ग) ब्याजमा 5% कर काटेपछि जम्मा कति पाउँछन्?|Hari saves Rs 40,000 for 3 years at 9% simple interest a year.¶(a) Write the formula.¶(b) Find the interest.¶(c) How much does he get in all after 5% tax on the interest?
+A (क) I = PTR/100 (1)¶(ख) 40000 × 3 × 9 ÷ 100 = रु. 10,800 (1)¶(ग) कर रु. 540, ब्याज 10,260 (1); जम्मा रु. 50,260 (1)|(a) I = PTR/100 (1)¶(b) 40000 × 3 × 9 ÷ 100 = Rs 10,800 (1)¶(c) Tax Rs 540, interest 10,260 (1); total Rs 50,260 (1)
+[8 Mathematics 8]
+E 5 | BLE 2081 Kathmandu, BLE 2081 Lalitpur, NEB model 2081
+Q 14 cm व्यासको अर्धवृत्त र त्यसकै व्यास आधार भई 6 cm उचाइ भएको त्रिभुज छन्। (π = 22/7)¶(क) त्रिभुजको क्षेत्रफलको सूत्र लेख्नुहोस्।¶(ख) त्रिभुजको क्षेत्रफल निकाल्नुहोस्।¶(ग) अर्धवृत्तको क्षेत्रफल निकाल्नुहोस्।¶(घ) कुन कति बढी छ?|There is a semicircle of diameter 14 cm and a triangle of height 6 cm on the same diameter. (π = 22/7)¶(a) Write the formula for the area of a triangle.¶(b) Find the area of the triangle.¶(c) Find the area of the semicircle.¶(d) Which is larger, and by how much?
+A (क) ½ × b × h (1)¶(ख) ½ × 14 × 6 = 42 cm² (1)¶(ग) ½ × 22/7 × 7² (1) = 77 cm² (1)¶(घ) अर्धवृत्त 35 cm² ले बढी (1)|(a) ½ × b × h (1)¶(b) ½ × 14 × 6 = 42 cm² (1)¶(c) ½ × 22/7 × 7² (1) = 77 cm² (1)¶(d) The semicircle, by 35 cm² (1)
+[8 Mathematics 9]
+E 3 | BLE 2081 Kathmandu, BLE 2081 Lalitpur, NEB model 2081
+Q (क) 7⁰ को मान लेख्नुहोस्।¶(ख) प्रमाणित गर्नुहोस्: xᵃ⁻ᵇ × xᵇ⁻ᶜ × xᶜ⁻ᵃ = 1|(a) Write the value of 7⁰.¶(b) Prove: xᵃ⁻ᵇ × xᵇ⁻ᶜ × xᶜ⁻ᵃ = 1
+A (क) 1 (1)¶(ख) घाताङ्क जोड्दा a − b + b − c + c − a = 0 (1); x⁰ = 1 (1)|(a) 1 (1)¶(b) Adding the indices gives a − b + b − c + c − a = 0 (1); x⁰ = 1 (1)
+[8 Mathematics 10]
+E 4 | BLE 2081 Kathmandu, BLE 2081 Lalitpur, NEB model 2081
+Q (क) x² − 9 र x² − 5x + 6 को म.स. निकाल्नुहोस्।¶(ख) सरल गर्नुहोस्: (x² − 9)/(x² − 5x + 6)|(a) Find the HCF of x² − 9 and x² − 5x + 6.¶(b) Simplify: (x² − 9)/(x² − 5x + 6)
+A (क) (x + 3)(x − 3) र (x − 2)(x − 3) (1); म.स. (x − 3) (1)¶(ख) साझा (x − 3) हटाउँदा (1) (x + 3)/(x − 2) (1)|(a) (x + 3)(x − 3) and (x − 2)(x − 3) (1); HCF (x − 3) (1)¶(b) Cancelling (x − 3) (1) gives (x + 3)/(x − 2) (1)
+[8 Mathematics 11]
+E 3 | BLE 2081 Lalitpur, NEB model 2081
+Q दुई सङ्ख्याको योग 10 र अन्तर 2 छ।¶(क) युगपत् समीकरण बनाउनुहोस्।¶(ख) लेखाचित्रका लागि दुई दुई बिन्दु लेखी हल पत्ता लगाउनुहोस्।|The sum of two numbers is 10 and their difference is 2.¶(a) Make simultaneous equations.¶(b) Give two points for each line of the graph and find the solution.
+A (क) x + y = 10, x − y = 2 (1)¶(ख) पहिलो: (4, 6), (6, 4); दोस्रो: (4, 2), (6, 4) (1)¶रेखा (6, 4) मा काटिन्छन्, x = 6, y = 4 (1)|(a) x + y = 10, x − y = 2 (1)¶(b) First: (4, 6), (6, 4); second: (4, 2), (6, 4) (1)¶The lines cross at (6, 4), so x = 6, y = 4 (1)
+E 3 | BLE 2081 Kathmandu
+Q एउटा कोठा चौडाइभन्दा 3 m लामो छ र क्षेत्रफल 40 m² छ। वर्ग समीकरण बनाई चौडाइ निकाल्नुहोस्।|A room is 3 m longer than it is wide and has area 40 m². Make a quadratic equation and find the width.
+A x(x + 3) = 40, x² + 3x − 40 = 0 (1)¶(x + 8)(x − 5) = 0 (1); चौडाइ 5 m (1)|x(x + 3) = 40, x² + 3x − 40 = 0 (1)¶(x + 8)(x − 5) = 0 (1); width 5 m (1)
+[8 Mathematics 12]
+E 3 | BLE 2081 Lalitpur, NEB model 2081
+Q दुई समानान्तर रेखालाई छेदकले काट्दा एकान्तर कोण (3x + 10)° र (5x − 30)° छन्।¶(क) x निकाल्नुहोस्।¶(ख) कोणको नाप लेख्नुहोस्।|A transversal cuts two parallel lines. Alternate angles are (3x + 10)° and (5x − 30)°.¶(a) Find x.¶(b) Write the size of the angles.
+A (क) 3x + 10 = 5x − 30 (1); x = 20 (1)¶(ख) 70° (1)|(a) 3x + 10 = 5x − 30 (1); x = 20 (1)¶(b) 70° (1)
+[8 Mathematics 13]
+E 5 | BLE 2081 Kathmandu, NEB model 2081
+Q (क) आसन्न भुजा 6 cm र 4 cm, बिचको कोण 60° भएको समानान्तर चतुर्भुज रचनाका चरण लेख्नुहोस्।¶(ख) त्रिभुजका कोणको योग 180° हुन्छ भनी प्रयोगबाट कसरी जाँच्ने?|(a) Write the steps to construct a parallelogram with adjacent sides 6 cm and 4 cm and a 60° angle between them.¶(b) How can we check by experiment that the angles of a triangle add up to 180°?
+A (क) AB = 6 cm तान्ने (1); A मा 60° बनाई AD = 4 cm लिने (1); D बाट 6 cm र B बाट 4 cm चाप काटी C पाउने र जोड्ने (1)¶(ख) फरक नापका दुई त्रिभुज बनाई तीनै कोण नाप्ने र तालिकामा राख्ने (1); दुवैमा योग करिब 180° आउँछ (1)|(a) Draw AB = 6 cm (1); make 60° at A and take AD = 4 cm (1); cut arcs of 6 cm from D and 4 cm from B to get C, then join (1)¶(b) Draw two triangles of different sizes, measure all angles and put them in a table (1); both sums are about 180° (1)
+[8 Mathematics 14]
+E 3 | BLE 2081 Lalitpur, BLE 2081 Kathmandu
+Q △ABC मा DE ∥ BC छ। AD = 6 cm, DB = 3 cm र BC = 15 cm छन्।¶(क) △ADE र △ABC कस्ता त्रिभुज हुन्?¶(ख) DE निकाल्नुहोस्।|In △ABC, DE ∥ BC. AD = 6 cm, DB = 3 cm and BC = 15 cm.¶(a) What kind of triangles are △ADE and △ABC?¶(b) Find DE.
+A (क) समरूप (1)¶(ख) DE/15 = 6/9 (1); DE = 10 cm (1)|(a) Similar (1)¶(b) DE/15 = 6/9 (1); DE = 10 cm (1)
+[8 Mathematics 15]
+E 2 | NEB model 2081
+Q (क) नियमित टेट्राहेड्रनका सतह कुन आकृतिका हुन्छन्? कतिवटा?¶(ख) वर्गाकार पिरामिडको जालीमा कुन कुन आकृति हुन्छन्?|(a) What shape are the faces of a regular tetrahedron? How many?¶(b) Which shapes make the net of a square pyramid?
+A (क) समबाहु त्रिभुज, 4 वटा (1)¶(ख) 1 वर्ग र 4 त्रिभुज (1)|(a) Equilateral triangles, 4 of them (1)¶(b) 1 square and 4 triangles (1)
+[8 Mathematics 16]
+E 3 | BLE 2081 Kathmandu, NEB model 2081
+Q (क) दुई बिन्दुबिचको दुरीको सूत्र लेख्नुहोस्।¶(ख) A(−2, 1) र B(4, 9) बिचको दुरी निकाल्नुहोस्।|(a) Write the formula for the distance between two points.¶(b) Find the distance between A(−2, 1) and B(4, 9).
+A (क) √((x₂ − x₁)² + (y₂ − y₁)²) (1)¶(ख) √(6² + 8²) (1) = 10 एकाइ (1)|(a) √((x₂ − x₁)² + (y₂ − y₁)²) (1)¶(b) √(6² + 8²) (1) = 10 units (1)
+[8 Mathematics 17]
+E 2 | -
+Q नियमित षड्भुजले टेसेलेसन बन्छ? कोणको हिसाबबाट कारण दिनुहोस्।|Do regular hexagons tessellate? Give a reason using angles.
+A बन्छ (1)¶भित्री कोण 120°, 360 ÷ 120 = 3 पूरा भाग लाग्छ (1)|Yes (1)¶The interior angle is 120° and 360 ÷ 120 = 3 exactly (1)
+[8 Mathematics 18]
+E 3 | BLE 2081 Kathmandu, NEB model 2081
+Q P(2, 5), Q(4, 1), R(1, 1) त्रिभुजका शीर्षबिन्दु हुन्।¶(क) y-अक्षमा परावर्तन गर्दा P को प्रतिबिम्ब लेख्नुहोस्।¶(ख) उद्गम बिन्दुमा धनात्मक 90° परिक्रमण गर्दा Q र R को प्रतिबिम्ब लेख्नुहोस्।|P(2, 5), Q(4, 1) and R(1, 1) are the corners of a triangle.¶(a) Write the image of P reflected in the y-axis.¶(b) Write the images of Q and R after a positive 90° rotation about the origin.
+A (क) P'(−2, 5) (1)¶(ख) (x, y) → (−y, x): Q'(−1, 4) (1), R'(−1, 1) (1)|(a) P'(−2, 5) (1)¶(b) (x, y) → (−y, x): Q'(−1, 4) (1), R'(−1, 1) (1)
+[8 Mathematics 19]
+E 3 | BLE 2081 Kathmandu, BLE 2081 Lalitpur
+Q स्केल 1 cm = 4 km भएको नक्सामा A देखि B 7 cm टाढा छ र A बाट B को दिशास्थिति 075° छ।¶(क) वास्तविक दुरी कति?¶(ख) B बाट A को दिशास्थिति निकाल्नुहोस्।|On a map with scale 1 cm = 4 km, B is 7 cm from A and the bearing of B from A is 075°.¶(a) What is the real distance?¶(b) Find the bearing of A from B.
+A (क) 7 × 4 = 28 km (1)¶(ख) 75° + 180° (1) = 255° (1)|(a) 7 × 4 = 28 km (1)¶(b) 75° + 180° (1) = 255° (1)
+[8 Mathematics 20]
+E 5 | BLE 2081 Kathmandu, NEB model 2081
+Q एक परिवारको मासिक खर्च: खाना रु. 15,000, शिक्षा रु. 9,000, अन्य रु. 12,000।¶(क) वृत्तचित्रका कोण निकाल्नुहोस्।¶(ख) तीनै खर्चको मध्यक निकाल्नुहोस्।¶(ग) मध्यिका लेख्नुहोस्।|The monthly spending of a family is food Rs 15,000, education Rs 9,000 and other Rs 12,000.¶(a) Find the angles for a pie chart.¶(b) Find the mean of the three.¶(c) Write the median.
+A (क) जम्मा 36,000 (1); खाना 150°, शिक्षा 90°, अन्य 120° (2)¶(ख) 36000 ÷ 3 = रु. 12,000 (1)¶(ग) रु. 12,000 (1)|(a) Total 36,000 (1); food 150°, education 90°, other 120° (2)¶(b) 36000 ÷ 3 = Rs 12,000 (1)¶(c) Rs 12,000 (1)

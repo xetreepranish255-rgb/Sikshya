@@ -1,0 +1,44 @@
+# Exam practice written for this app. NOT copied from any exam paper. A teacher should check it.
+[9 Mathematics 1]
+E 4 | -
+Q U = {1, 2, …, 10}, A = {जोर सङ्ख्या}, B = {3 का अपवर्त्य}।¶(क) A र B सूचीकरण गर्नुहोस्।¶(ख) A ∩ B र A − B लेख्नुहोस्।¶(ग) (A ∪ B)′ लेख्नुहोस्।|U = {1, 2, …, 10}, A = {even numbers}, B = {multiples of 3}.¶(a) List A and B.¶(b) Write A ∩ B and A − B.¶(c) Write (A ∪ B)′.
+A (क) A = {2, 4, 6, 8, 10}, B = {3, 6, 9} (1)¶(ख) {6} (1), {2, 4, 8, 10} (1)¶(ग) {1, 5, 7} (1)|(a) A = {2, 4, 6, 8, 10}, B = {3, 6, 9} (1)¶(b) {6} (1), {2, 4, 8, 10} (1)¶(c) {1, 5, 7} (1)
+[9 Mathematics 2]
+E 4 | -
+Q एउटा फ्यानको अङ्कित मूल्य रु. 3,000 छ। 10% छुट र 13% भ्याट लाग्छ।¶(क) छुटपछिको मूल्य¶(ख) भ्याट रकम¶(ग) ग्राहकले तिर्ने मूल्य¶(घ) भ्याट छुटअघि कि पछि लगाइन्छ?|A fan is marked at Rs 3,000. There is a 10% discount and 13% VAT.¶(a) Price after discount¶(b) VAT amount¶(c) Price the customer pays¶(d) Is VAT added before or after the discount?
+A (क) रु. 2,700 (1)¶(ख) रु. 351 (1)¶(ग) रु. 3,051 (1)¶(घ) छुटपछि (1)|(a) Rs 2,700 (1)¶(b) Rs 351 (1)¶(c) Rs 3,051 (1)¶(d) After the discount (1)
+E 3 | -
+Q एक कर्मचारीको मासिक तलब रु. 20,000 र बिक्रीमा 2% कमिसन छ। महिनामा रु. 5,00,000 को बिक्री गरे कुल आय कति?|A worker earns Rs 20,000 a month plus 2% commission on sales. What is the income in a month with sales of Rs 5,00,000?
+A कमिसन = 2% × 500000 (1) = 10,000 (1)¶कुल रु. 30,000 (1)|Commission = 2% × 500000 (1) = 10,000 (1)¶Total Rs 30,000 (1)
+[9 Mathematics 3]
+E 4 | -
+Q त्रिभुजाकार जग्गाका भुजा 20 m, 21 m र 29 m छन्।¶(क) अर्धपरिमिति निकाल्नुहोस्।¶(ख) क्षेत्रफल निकाल्नुहोस्।¶(ग) प्रति m² रु. 500 का दरले मूल्य निकाल्नुहोस्।|A triangular plot has sides 20 m, 21 m and 29 m.¶(a) Find the semi-perimeter.¶(b) Find the area.¶(c) Find its value at Rs 500 per m².
+A (क) 35 m (1)¶(ख) √(35 × 15 × 14 × 6) (1) = 210 m² (1)¶(ग) रु. 1,05,000 (1)|(a) 35 m (1)¶(b) √(35 × 15 × 14 × 6) (1) = 210 m² (1)¶(c) Rs 1,05,000 (1)
+E 4 | -
+Q कोठा 8 m लामो, 6 m चौडा र 3 m अग्लो छ। झ्याल र ढोकाको जम्मा क्षेत्रफल 9 m² छ।¶(क) चार भित्ताको क्षेत्रफल¶(ख) रङ लगाउने क्षेत्रफल¶(ग) प्रति m² रु. 60 ले खर्च निकाल्नुहोस्।|A room is 8 m long, 6 m wide and 3 m high. Doors and windows cover 9 m².¶(a) Area of four walls¶(b) Area to paint¶(c) Cost at Rs 60 per m².
+A (क) 2 × 3 × (8 + 6) (1) = 84 m² (1)¶(ख) 75 m² (1)¶(ग) रु. 4,500 (1)|(a) 2 × 3 × (8 + 6) (1) = 84 m² (1)¶(b) 75 m² (1)¶(c) Rs 4,500 (1)
+[9 Mathematics 4]
+E 4 | -
+Q अनुक्रम 4, 9, 14, … छ।¶(क) यो कस्तो अनुक्रम हो?¶(ख) साधारण पद निकाल्नुहोस्।¶(ग) 99 कति औँ पद हो?|The sequence is 4, 9, 14, …¶(a) What kind of sequence is it?¶(b) Find the general term.¶(c) Which term is 99?
+A (क) समानान्तर, d = 5 (1)¶(ख) tₙ = 5n − 1 (1)¶(ग) 5n − 1 = 99 (1); 20 औँ (1)|(a) Arithmetic, d = 5 (1)¶(b) tₙ = 5n − 1 (1)¶(c) 5n − 1 = 99 (1); the 20th (1)
+E 4 | -
+Q 3 कलम र 2 कापीको रु. 190 र 1 कलम र 2 कापीको रु. 130 पर्छ।¶(क) समीकरण बनाउनुहोस्।¶(ख) एक एकको मूल्य निकाल्नुहोस्।|3 pens and 2 notebooks cost Rs 190. 1 pen and 2 notebooks cost Rs 130.¶(a) Make equations.¶(b) Find the price of each.
+A (क) 3x + 2y = 190, x + 2y = 130 (1)¶(ख) घटाउँदा 2x = 60 (1); कलम रु. 30 (1), कापी रु. 50 (1)|(a) 3x + 2y = 190, x + 2y = 130 (1)¶(b) Subtracting, 2x = 60 (1); pen Rs 30 (1), notebook Rs 50 (1)
+[9 Mathematics 5]
+E 4 | -
+Q प्रमाणित गर्नुहोस्: समानान्तर चतुर्भुजका सम्मुख भुजा बराबर हुन्छन्।|Prove that opposite sides of a parallelogram are equal.
+A ABCD मा विकर्ण AC तान्ने (1)¶∠BAC = ∠DCA, ∠BCA = ∠DAC (एकान्तर कोण) (1)¶AC साझा, त्यसैले △ABC ≅ △CDA (ASA) (1)¶AB = CD र BC = DA (1)|Draw diagonal AC in ABCD (1)¶∠BAC = ∠DCA, ∠BCA = ∠DAC (alternate angles) (1)¶AC is common, so △ABC ≅ △CDA (ASA) (1)¶AB = CD and BC = DA (1)
+E 3 | -
+Q 13 cm अर्धव्यास भएको वृत्तमा 24 cm लामो जीवा केन्द्रबाट कति टाढा छ?|How far from the centre is a 24 cm chord of a circle of radius 13 cm?
+A लम्बले जीवालाई आधा गर्छ: 12 cm (1)¶√(13² − 12²) (1) = 5 cm (1)|The perpendicular bisects the chord: 12 cm (1)¶√(13² − 12²) (1) = 5 cm (1)
+[9 Mathematics 6]
+E 4 | -
+Q 9 दिनको अधिकतम तापक्रम (°C): 18, 20, 21, 19, 22, 20, 24, 20, 25।¶(क) रीत¶(ख) मध्यिका¶(ग) मध्यक निकाल्नुहोस्।|Highest temperatures of 9 days (°C): 18, 20, 21, 19, 22, 20, 24, 20, 25.¶Find (a) the mode (b) the median (c) the mean.
+A (क) 20 (1)¶(ख) क्रम: 18, 19, 20, 20, 20, 21, 22, 24, 25; पाँचौँ पद 20 (1)¶(ग) 189 ÷ 9 (1) = 21 (1)|(a) 20 (1)¶(b) In order: 18, 19, 20, 20, 20, 21, 22, 24, 25; 5th term 20 (1)¶(c) 189 ÷ 9 (1) = 21 (1)
+E 3 | -
+Q 1 देखि 20 सम्म अङ्कित कार्डबाट एउटा निकालिन्छ।¶(क) रूढ सङ्ख्या आउने सम्भाव्यता¶(ख) 5 को अपवर्त्य आउने सम्भाव्यता निकाल्नुहोस्।|One card is drawn from cards numbered 1 to 20.¶Find the probability of (a) a prime number (b) a multiple of 5.
+A (क) 2, 3, 5, 7, 11, 13, 17, 19: 8 वटा (1); 8/20 = 2/5 (1)¶(ख) 4/20 = 1/5 (1)|(a) 2, 3, 5, 7, 11, 13, 17, 19: 8 of them (1); 8/20 = 2/5 (1)¶(b) 4/20 = 1/5 (1)
+[9 Mathematics 7]
+E 4 | -
+Q समकोण त्रिभुजमा कर्ण 17 cm र आधार 8 cm छ।¶(क) लम्ब निकाल्नुहोस्।¶(ख) आधारतिरको कोण θ को sin, cos र tan लेख्नुहोस्।¶(ग) sin²θ + cos²θ = 1 जाँच्नुहोस्।|A right triangle has hypotenuse 17 cm and base 8 cm.¶(a) Find the perpendicular.¶(b) Write sin, cos and tan of the angle θ at the base.¶(c) Check sin²θ + cos²θ = 1.
+A (क) √(289 − 64) = 15 cm (1)¶(ख) 15/17, 8/17, 15/8 (2)¶(ग) (225 + 64)/289 = 1 (1)|(a) √(289 − 64) = 15 cm (1)¶(b) 15/17, 8/17, 15/8 (2)¶(c) (225 + 64)/289 = 1 (1)

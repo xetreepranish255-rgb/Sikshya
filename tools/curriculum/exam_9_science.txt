@@ -1,0 +1,84 @@
+# Exam practice written for this app. NOT copied from any exam paper. A teacher should check it.
+# Class 9 exams are set by schools, so no past national paper is named here.
+[9 Science 1]
+E 2 | -
+Q एउटा तारको लम्बाइ तीन पटक नाप्दा 12.1 cm, 12.3 cm र 12.2 cm आयो। औसत निकाल्नुहोस् र त्यसलाई मिटरमा वैज्ञानिक सङ्केतनमा लेख्नुहोस्।|A wire is measured three times: 12.1 cm, 12.3 cm and 12.2 cm. Find the average and write it in metres in scientific notation.
+A 36.6 ÷ 3 = 12.2 cm (1)¶1.22 × 10⁻¹ m (1)|36.6 ÷ 3 = 12.2 cm (1)¶1.22 × 10⁻¹ m (1)
+[9 Science 2]
+E 2 | -
+Q मोनेरा र प्रोटिस्टा जगत्बिच एउटा भिन्नता र एक एक उदाहरण लेख्नुहोस्।|Write one difference between Monera and Protista, with an example of each.
+A मोनेरामा झिल्लीले घेरिएको न्युक्लियस हुँदैन, प्रोटिस्टामा हुन्छ (1)¶मोनेरा: ब्याक्टेरिया, प्रोटिस्टा: अमिबा (1)|Monera have no nucleus with a membrane; Protista have one (1)¶Monera: bacteria, Protista: Amoeba (1)
+[9 Science 3]
+E 2 | -
+Q च्याउ आफ्नो खाना आफैँ किन बनाउँदैन? यसले वातावरणलाई कसरी मद्दत गर्छ?|Why can a mushroom not make its own food? How does it help the environment?
+A यसमा हरितकण हुँदैन (1)¶मरेका वस्तु कुहाएर पोषक तत्त्व माटोमा फर्काउँछ (1)|It has no chlorophyll (1)¶It breaks down dead matter and returns nutrients to the soil (1)
+[9 Science 4]
+E 4 | -
+Q (क) लेमार्क र डार्विनको विचारमा एउटा भिन्नता लेख्नुहोस्।¶(ख) ब्याक्टेरियामा एन्टिबायोटिक प्रतिरोध प्राकृतिक छनोटबाट कसरी बढ्छ?|(a) Write one difference between the ideas of Lamarck and Darwin.¶(b) How does antibiotic resistance in bacteria grow by natural selection?
+A (क) लेमार्क: प्रयोगले आएको गुण सन्तानमा सर्छ; डार्विन: मिल्ने गुण भएका जीव बढी बाँच्छन् (2)¶(ख) केही ब्याक्टेरिया पहिल्यै फरक हुन्छन्, औषधिले अरूलाई मार्छ (1); बाँचेकाले सन्तान बढाउँछन् (1)|(a) Lamarck: features gained by use pass to the young; Darwin: those with suitable features survive more (2)¶(b) A few bacteria already differ, and the drug kills the others (1); the survivors multiply (1)
+[9 Science 5]
+E 4 | -
+Q तातो भाँडो छुँदा हात झट्ट हट्छ।¶(क) यस क्रियालाई के भनिन्छ?¶(ख) सन्देशको बाटो क्रमैसँग लेख्नुहोस्।¶(ग) यो किन उपयोगी छ?|You pull your hand away at once from a hot pot.¶(a) What is this action called?¶(b) Write the path of the message in order.¶(c) Why is it useful?
+A (क) प्रतिक्षेप क्रिया (1)¶(ख) छाला → सेन्सरी स्नायु → स्पाइनल कर्ड → मोटर स्नायु → मांसपेशी (2)¶(ग) छिटो काम गरी शरीर जोगाउँछ (1)|(a) Reflex action (1)¶(b) Skin → sensory nerve → spinal cord → motor nerve → muscle (2)¶(c) It is fast and protects the body (1)
+E 2 | -
+Q इन्सुलिन कुन ग्रन्थिबाट निस्कन्छ? यसको कमीले हुने रोग लेख्नुहोस्।|Which gland makes insulin? Which disease comes from a lack of it?
+A प्यान्क्रियाज (1)¶मधुमेह (1)|Pancreas (1)¶Diabetes (1)
+[9 Science 6]
+E 2 | -
+Q घाँस → खरायो → स्याल → बाघ। खरायो एकदमै घटे स्याल र घाँसमा के असर पर्छ?|Grass → rabbit → fox → tiger. If rabbits fall sharply, what happens to foxes and grass?
+A स्याल खाना नपाएर घट्छन् (1)¶घाँस कम खाइने भएकाले बढ्छ (1)|Foxes fall in number for lack of food (1)¶Grass increases as less is eaten (1)
+[9 Science 7]
+E 4 | -
+Q स्थिर अवस्थाबाट सुरु भएको 800 kg को कारले 5 सेकेन्डमा 20 m/s वेग लियो।¶(क) त्वरण निकाल्नुहोस्।¶(ख) पार गरेको दुरी निकाल्नुहोस्।¶(ग) लागेको बल निकाल्नुहोस्।|An 800 kg car starts from rest and reaches 20 m/s in 5 seconds.¶(a) Find the acceleration.¶(b) Find the distance covered.¶(c) Find the force.
+A (क) a = 20 ÷ 5 = 4 m/s² (1)¶(ख) s = ½ × 4 × 5² (1) = 50 m (1)¶(ग) F = 800 × 4 = 3200 N (1)|(a) a = 20 ÷ 5 = 4 m/s² (1)¶(b) s = ½ × 4 × 5² (1) = 50 m (1)¶(c) F = 800 × 4 = 3200 N (1)
+[9 Science 8]
+E 4 | -
+Q 5 m लामो र 1 m अग्लो छड्के सतहबाट 600 N को बोरा 150 N बलले तानियो।¶(क) MA¶(ख) VR¶(ग) कार्यक्षमता निकाल्नुहोस्।¶(घ) कार्यक्षमता 100% किन हुँदैन?|A 600 N sack is pulled up a slope 5 m long and 1 m high with 150 N.¶Find (a) MA (b) VR (c) efficiency.¶(d) Why is efficiency not 100%?
+A (क) 600 ÷ 150 = 4 (1)¶(ख) 5 ÷ 1 = 5 (1)¶(ग) 4 ÷ 5 × 100 = 80% (1)¶(घ) घर्षणमा केही ऊर्जा खेर जान्छ (1)|(a) 600 ÷ 150 = 4 (1)¶(b) 5 ÷ 1 = 5 (1)¶(c) 4 ÷ 5 × 100 = 80% (1)¶(d) Some energy is lost to friction (1)
+[9 Science 9]
+E 2 | -
+Q गाउँमा गोबर ग्यास प्रयोग गर्दा हुने दुई फाइदा लेख्नुहोस्।|Write two benefits of using biogas in a village.
+A दाउरा र धुवाँ घट्छ (1)¶बाँकी लेदो राम्रो मल हुन्छ (1)|Less firewood and smoke (1)¶The leftover slurry is good manure (1)
+[9 Science 10]
+E 4 | -
+Q एक जनाले भीरअगाडि कराएको 2 सेकेन्डमा प्रतिध्वनि सुन्यो। ध्वनिको वेग 340 m/s छ।¶(क) प्रतिध्वनि भनेको के हो?¶(ख) भीर कति टाढा छ?¶(ग) अल्ट्रासाउन्डको एउटा स्वास्थ्य प्रयोग लेख्नुहोस्।|A person shouts in front of a cliff and hears the echo after 2 seconds. Sound travels at 340 m/s.¶(a) What is an echo?¶(b) How far is the cliff?¶(c) Write one medical use of ultrasound.
+A (क) परावर्तित भएर फर्केको ध्वनि (1)¶(ख) 340 × 2 ÷ 2 (1) = 340 m (1)¶(ग) गर्भको शिशु हेर्न भिडियो एक्सरे (1)|(a) Sound that returns after reflection (1)¶(b) 340 × 2 ÷ 2 (1) = 340 m (1)¶(c) To look at a baby in the womb (1)
+[9 Science 11]
+E 4 | -
+Q 4 Ω र 12 Ω का रेसिस्टर समानान्तरमा 12 V ब्याट्रीसँग जोडिएका छन्।¶(क) कुल अवरोध निकाल्नुहोस्।¶(ख) कुल धारा निकाल्नुहोस्।¶(ग) घरका बत्ती समानान्तरमा किन जोडिन्छन्?|Resistors of 4 Ω and 12 Ω are joined in parallel to a 12 V battery.¶(a) Find the total resistance.¶(b) Find the total current.¶(c) Why are house lights joined in parallel?
+A (क) 1/R = 1/4 + 1/12 = 4/12 (1); R = 3 Ω (1)¶(ख) I = 12 ÷ 3 = 4 A (1)¶(ग) एउटा बन्द गर्दा अरू बल्छन् र सबैले पूरा भोल्टेज पाउँछन् (1)|(a) 1/R = 1/4 + 1/12 = 4/12 (1); R = 3 Ω (1)¶(b) I = 12 ÷ 3 = 4 A (1)¶(c) Others stay on when one is off, and each gets full voltage (1)
+E 2 | -
+Q 100 W को पङ्खा दिनको 10 घण्टा 30 दिन चल्छ। प्रति युनिट रु. 10 भए खर्च कति?|A 100 W fan runs 10 hours a day for 30 days. What is the cost at Rs 10 a unit?
+A 0.1 × 10 × 30 = 30 kWh (1)¶30 × 10 = रु. 300 (1)|0.1 × 10 × 30 = 30 kWh (1)¶30 × 10 = Rs 300 (1)
+[9 Science 12]
+E 2 | -
+Q सूर्यजस्तो तारा र धेरै ठूलो ताराको अन्त्य कसरी फरक हुन्छ?|How do a star like the sun and a very massive star end differently?
+A सूर्यजस्तो: रातो दानव भई सेतो वामन बन्छ (1)¶धेरै ठूलो: सुपरनोभा भई न्युट्रोन तारा वा ब्ल्याकहोल बन्छ (1)|Like the sun: red giant, then white dwarf (1)¶Very massive: supernova, then neutron star or black hole (1)
+[9 Science 13]
+E 2 | -
+Q कृत्रिम उपग्रहका दुई प्रयोग लेख्नुहोस्।|Write two uses of artificial satellites.
+A मौसम पूर्वानुमान (1)¶सञ्चार र जिपिएसबाट स्थान पत्ता लगाउन (1)|Weather forecasting (1)¶Communication and finding places with GPS (1)
+[9 Science 14]
+E 4 | -
+Q सोडियम (11) र क्लोरिन (17) मिली नुन बन्छ।¶(क) दुवैको इलेक्ट्रोन विन्यास लेख्नुहोस्।¶(ख) बन्ने बन्डको प्रकार र कारण लेख्नुहोस्।¶(ग) NaCl को आणविक भार निकाल्नुहोस्। (Na = 23, Cl = 35.5)|Sodium (11) and chlorine (17) form common salt.¶(a) Write both electron arrangements.¶(b) Write the type of bond with a reason.¶(c) Find the molecular weight of NaCl. (Na = 23, Cl = 35.5)
+A (क) Na: 2, 8, 1; Cl: 2, 8, 7 (1)¶(ख) विद्युत् संयोजक (आयोनिक) (1), Na ले 1 इलेक्ट्रोन Cl लाई दिन्छ (1)¶(ग) 58.5 amu (1)|(a) Na: 2, 8, 1; Cl: 2, 8, 7 (1)¶(b) Ionic (electrovalent) (1), Na gives 1 electron to Cl (1)¶(c) 58.5 amu (1)
+[9 Science 15]
+E 2 | -
+Q सन्तुलन गर्नुहोस्:¶(क) N₂ + H₂ → NH₃¶(ख) Al + O₂ → Al₂O₃|Balance:¶(a) N₂ + H₂ → NH₃¶(b) Al + O₂ → Al₂O₃
+A (क) N₂ + 3H₂ → 2NH₃ (1)¶(ख) 4Al + 3O₂ → 2Al₂O₃ (1)|(a) N₂ + 3H₂ → 2NH₃ (1)¶(b) 4Al + 3O₂ → 2Al₂O₃ (1)
+[9 Science 16]
+E 4 | -
+Q हाइड्रोजन र अक्सिजनका दुई जार मिसिए।¶(क) बल्दो सिन्काले दुवै कसरी चिन्ने?¶(ख) जिङ्क र पातलो HCl बाट हाइड्रोजन बन्ने समीकरण लेख्नुहोस्।¶(ग) ओजोन तहको महत्त्व लेख्नुहोस्।|Jars of hydrogen and oxygen are mixed up.¶(a) How can a burning splint tell them apart?¶(b) Write the equation for hydrogen from zinc and dilute HCl.¶(c) Write the importance of the ozone layer.
+A (क) हाइड्रोजन पप आवाजसहित बल्छ (1); अक्सिजनमा सिन्का झन् चम्किएर बल्छ (1)¶(ख) Zn + 2HCl → ZnCl₂ + H₂ (1)¶(ग) सूर्यको हानिकारक पराबैजनी किरण रोक्छ (1)|(a) Hydrogen burns with a pop (1); in oxygen the splint burns brighter (1)¶(b) Zn + 2HCl → ZnCl₂ + H₂ (1)¶(c) It blocks harmful ultraviolet rays (1)
+[9 Science 17]
+E 2 | -
+Q शरीरलाई फलाम र क्याल्सियम किन चाहिन्छ? एक एक खानेकुरा लेख्नुहोस्।|Why does the body need iron and calcium? Name one food for each.
+A फलाम: रगतको हेमोग्लोबिन बनाउन, जस्तै हरियो साग (1)¶क्याल्सियम: हड्डी र दाँत बलियो बनाउन, जस्तै दुध (1)|Iron: to make haemoglobin in blood, such as in green leaves (1)¶Calcium: for strong bones and teeth, such as in milk (1)
+[9 Science 18]
+E 2 | -
+Q हिरा र ग्राफाइट दुवै कार्बन हुन्। दुई भिन्नता लेख्नुहोस्।|Diamond and graphite are both carbon. Write two differences.
+A हिरा धेरै कडा, ग्राफाइट नरम र चिप्लो (1)¶हिरा विद्युत्को कुचालक, ग्राफाइट सुचालक (1)|Diamond is very hard; graphite is soft and slippery (1)¶Diamond does not conduct electricity; graphite does (1)
+[9 Science 19]
+E 2 | -
+Q प्राङ्गारिक मल र रासायनिक मलको एक एक फाइदा लेख्नुहोस्।|Write one advantage each of organic manure and chemical fertiliser.
+A प्राङ्गारिक: माटोको बनावट र पानी थाम्ने क्षमता सुधार्छ (1)¶रासायनिक: चाहिएको पोषक तत्त्व छिटो दिन्छ (1)|Organic: improves soil structure and water holding (1)¶Chemical: gives the needed nutrient quickly (1)

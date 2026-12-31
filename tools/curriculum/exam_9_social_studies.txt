@@ -1,0 +1,41 @@
+# Exam practice written for this app. NOT copied from any exam paper. A teacher should check it.
+[9 Social Studies 1]
+E 4 | -
+Q सिकारी, पशुपालक, कृषि र औद्योगिक समाजका एक एक विशेषता लेख्नुहोस्।|Write one feature each of hunting, herding, farming and industrial society.
+A सिकारी: खाना खोज्दै घुमन्ते जीवन (1)¶पशुपालक: पशु पाल्ने र चरन खोज्ने (1)¶कृषि: एकै ठाउँमा बसेर खेती (1)¶औद्योगिक: मेसिनबाट उत्पादन र सहरको विकास (1)|Hunting: moving about in search of food (1)¶Herding: keeping animals and looking for pasture (1)¶Farming: settling in one place to grow crops (1)¶Industrial: machine production and growth of towns (1)
+[9 Social Studies 2]
+E 4 | -
+Q तपाईंको टोलमा पुस्तकालय बनाउने योजनाका चार चरण लेख्नुहोस्।|Write four steps of a plan to build a library in your neighbourhood.
+A आवश्यकता पहिचान र छलफल (1)¶स्थान, बजेट र समय तय (1)¶काम बाँडफाँट र निर्माण (1)¶अनुगमन र मूल्याङ्कन (1)|Discuss and confirm the need (1)¶Fix the place, budget and time (1)¶Divide the work and build (1)¶Monitor and evaluate (1)
+[9 Social Studies 3]
+E 4 | -
+Q धार्मिक सहिष्णुता बढाउन विद्यालयले गर्न सक्ने चार क्रियाकलाप लेख्नुहोस्।|Write four activities a school can run to build religious tolerance.
+A सबै धर्मका पर्वको जानकारी दिने कार्यक्रम (1)¶मन्दिर, गुम्बा, मस्जिद र चर्चको शैक्षिक भ्रमण (1)¶मिश्रित समूहमा काम गराउने (1)¶सम्मान र शान्तिबारे वक्तृता वा नाटक (1)|Programmes about festivals of all religions (1)¶Study visits to a temple, monastery, mosque and church (1)¶Work in mixed groups (1)¶Speeches or plays about respect and peace (1)
+[9 Social Studies 4]
+E 4 | -
+Q बालविवाह रोक्न चार उपाय लेख्नुहोस्।|Write four ways to stop child marriage.
+A छोरीको शिक्षामा जोड (1)¶अभिभावकलाई स्वास्थ्य र कानुनको जानकारी (1)¶बाल क्लबमार्फत सचेतना (1)¶प्रहरी वा बाल हेल्पलाइनमा खबर र कानुनी कारबाही (1)|Keep girls in school (1)¶Tell parents about health and the law (1)¶Raise awareness through child clubs (1)¶Inform the police or child helpline so that the law is applied (1)
+[9 Social Studies 5]
+E 7 | -
+Q मौलिक हक भनेको के हो? तीन मौलिक हक र त्यससँग जोडिएका तीन नागरिक कर्तव्य लेख्नुहोस्।|What are fundamental rights? Write three of them and three related duties of citizens.
+A संविधानले हरेक नागरिकलाई दिएको आधारभूत अधिकार (1)¶हक: शिक्षा (1), समानता (1), स्वच्छ वातावरण (1)¶कर्तव्य: नियमित पढ्ने र पढाउने (1), कसैलाई विभेद नगर्ने (1), फोहोर व्यवस्थापन गर्ने (1)|Basic rights given by the constitution to every citizen (1)¶Rights: education (1), equality (1), clean environment (1)¶Duties: study and send children to school (1), discriminate against nobody (1), manage waste (1)
+[9 Social Studies 6]
+E 4 | -
+Q काठमाडौँ (85° पूर्व) र अर्को सहर (100° पूर्व) को स्थानीय समयमा कति फरक पर्छ? कुन अगाडि हुन्छ?|What is the difference in local time between Kathmandu (85° E) and a city at 100° E? Which is ahead?
+A देशान्तर फरक 15° (1)¶1° मा 4 मिनेट (1); 15 × 4 = 60 मिनेट (1)¶पूर्वतिरको 100° को सहर अगाडि (1)|Difference in longitude 15° (1)¶4 minutes for 1° (1); 15 × 4 = 60 minutes (1)¶The city at 100° E is ahead because it is further east (1)
+[9 Social Studies 7]
+E 7 | -
+Q नेपाल एकीकरणका तीन कारण र नेपाललाई भएका चार फाइदा लेख्नुहोस्।|Write three reasons for the unification of Nepal and four benefits to the country.
+A कारण: साना राज्यबिचको फुट (1), बाहिरी शक्तिको खतरा (1), व्यापार मार्ग र आर्थिक आवश्यकता (1)¶फाइदा: बलियो एउटै राज्य (1), स्वतन्त्रता जोगियो (1), व्यापार बढ्यो (1), विभिन्न समुदायबिच सम्पर्क बढ्यो (1)|Reasons: division among small states (1), danger from outside powers (1), trade routes and economic need (1)¶Benefits: one strong state (1), independence was kept (1), trade grew (1), contact among communities increased (1)
+[9 Social Studies 8]
+E 4 | -
+Q तपाईंको ठाउँमा सुरु गर्न सकिने एउटा सानो व्यवसाय छानी कच्चा पदार्थ, बजार, लगानी र जोखिम लेख्नुहोस्।|Choose a small business for your area. Write its raw material, market, investment and risk.
+A उदाहरण: अचार उद्योग¶कच्चा पदार्थ: स्थानीय लप्सी र मसला (1)¶बजार: पसल, पर्यटक र अनलाइन (1)¶लगानी: भाँडा, सिसी र दर्ता खर्च (1)¶जोखिम: बिग्रन सक्ने, त्यसैले सरसफाइ र लेबल चाहिन्छ (1)|Example: pickle making¶Raw material: local lapsi and spices (1)¶Market: shops, tourists and online (1)¶Investment: pots, jars and registration (1)¶Risk: it may spoil, so cleanliness and labels are needed (1)
+[9 Social Studies 9]
+E 4 | -
+Q सार्कका दुई उद्देश्य र अगाडि बढ्न नसक्नुका दुई कारण लेख्नुहोस्।|Write two aims of SAARC and two reasons for its slow progress.
+A उद्देश्य: आर्थिक र सामाजिक विकासमा सहकार्य (1), क्षेत्रीय शान्ति र मित्रता (1)¶कारण: सदस्य देशबिचको विवाद (1), निर्णय लागू नहुनु र कम व्यापार (1)|Aims: cooperation in economic and social development (1), regional peace and friendship (1)¶Reasons: disputes between members (1), decisions not carried out and little trade (1)
+[9 Social Studies 10]
+E 4 | -
+Q एउटा नगरमा वर्षको सुरुमा 40,000 जना थिए। वर्षभरि 800 जन्मे, 300 मरे, 700 सरेर आए र 200 सरेर गए।¶(क) प्राकृतिक वृद्धि¶(ख) वर्षको अन्त्यको जनसङ्ख्या निकाल्नुहोस्।¶(ग) यसले सेवामा पार्ने एउटा असर लेख्नुहोस्।|A town had 40,000 people at the start of a year. During it 800 were born, 300 died, 700 moved in and 200 moved out.¶Find (a) the natural increase (b) the population at the end.¶(c) Write one effect on services.
+A (क) 800 − 300 = 500 (1)¶(ख) 40000 + 500 + 700 − 200 (1) = 41,000 (1)¶(ग) विद्यालय, अस्पताल र पानीको माग बढ्छ (1)|(a) 800 − 300 = 500 (1)¶(b) 40000 + 500 + 700 − 200 (1) = 41,000 (1)¶(c) Demand for schools, hospitals and water rises (1)

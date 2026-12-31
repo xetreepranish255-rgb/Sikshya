@@ -1,6 +1,7 @@
 import '../core/bs_date.dart';
 import 'backend.dart';
 import 'curriculum.dart';
+import 'exam_practice.dart';
 import 'mock_homework.dart';
 import 'mock_plans.dart';
 import 'mock_questions.dart';
@@ -447,6 +448,7 @@ class MockBackend implements Backend {
     final session = _require(AppRole.teacher);
     return UnitNotes(
       ready: readyNotes[unitId],
+      exam: examPractice[unitId] ?? const [],
       own: _notes
           .where((n) => n.unitId == unitId && n.teacherId == session.userId)
           .toList(),

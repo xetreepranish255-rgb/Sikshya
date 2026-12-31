@@ -1,0 +1,147 @@
+# Exam practice written for this app. NOT copied from any exam paper. A teacher should check it.
+# [grade subject unit], then E marks | papers where the same TOPIC came, Q question, A answer. ¶ starts a new line.
+[10 Science 1]
+E 2 | SEE 2081, SEE 2082
+Q एक विद्यार्थीले पानीको तापक्रम बदल्दै चिनी घुल्न लाग्ने समय नाप्यो। स्वतन्त्र चर र आश्रित चर लेख्नुहोस्।|A student changes the temperature of water and measures the time sugar takes to dissolve. Write the independent and dependent variables.
+A स्वतन्त्र चर: पानीको तापक्रम (1)¶आश्रित चर: चिनी घुल्न लाग्ने समय (1)|Independent variable: temperature of the water (1)¶Dependent variable: time to dissolve (1)
+E 2 | SEE 2081, SEE 2082
+Q एकाइको विश्लेषणबाट s = ut + ½at² ठिक छ कि छैन जाँच्नुहोस्।|Use units to check whether s = ut + ½at² can be correct.
+A बायाँ: m¶दायाँ: (m/s) × s = m र (m/s²) × s² = m (1)¶सबै पदको एकाइ m भएकाले समीकरण एकाइका आधारमा ठिक छ। (1)|Left: m¶Right: (m/s) × s = m and (m/s²) × s² = m (1)¶Every term has the unit m, so the equation is correct by units. (1)
+[10 Science 2]
+E 2 | SEE 2082
+Q उन्यूलाई लेउभन्दा विकसित मानिन्छ। दुई कारण दिनुहोस्।|Ferns are more developed than algae. Give two reasons.
+A उन्यूको शरीर जरा, डाँठ र पातमा छुट्टिएको हुन्छ, लेउको हुँदैन। (1)¶उन्यूमा पानी र खाना ओसार्ने संवाहक तन्तु हुन्छ, लेउमा हुँदैन। (1)|A fern body has root, stem and leaves, but algae do not. (1)¶Ferns have vascular tissue to carry water and food, but algae do not. (1)
+E 2 | SEE 2081, SEE 2082
+Q चमेरो उड्छ, तर यसलाई पक्षी वर्गमा राखिँदैन। दुई कारण लेख्नुहोस्।|A bat can fly but is not placed in class Aves. Write two reasons.
+A यसले बच्चा जन्माउँछ र दुध खुवाउँछ। (1)¶यसको शरीरमा प्वाँख होइन, रौँ हुन्छ। (1)¶त्यसैले यो स्तनधारी हो।|It gives birth to young and feeds them milk. (1)¶Its body has hair, not feathers. (1)¶So it is a mammal.
+[10 Science 3]
+E 2 | SEE 2081
+Q रानी मौरी र कर्मी मौरीबिच दुई भिन्नता लेख्नुहोस्।|Write two differences between a queen bee and a worker bee.
+A रानीले फुल पार्छे; कर्मीले सामान्यतया पार्दिन। (1)¶रानी आकारमा ठूलो हुन्छे; कर्मी सानो हुन्छे र रस जम्मा गर्ने, घार सफा गर्ने काम गर्छे। (1)|The queen lays eggs; workers normally do not. (1)¶The queen is larger; workers are smaller and gather nectar and clean the hive. (1)
+E 2 | SEE 2082
+Q तोरी खेती गर्ने किसानले खेतनजिक मौरी घार राख्दा हुने दुई फाइदा लेख्नुहोस्।|A mustard farmer keeps beehives near the field. Write two benefits.
+A मौरीले परागसेचन गर्दा तोरीको उत्पादन बढ्छ। (1)¶मह र मैन बेचेर थप आम्दानी हुन्छ। (1)|Bees pollinate the mustard, so the yield rises. (1)¶Honey and wax can be sold for extra income. (1)
+[10 Science 4]
+E 4 | SEE 2081
+Q शुद्ध अग्लो (TT) र शुद्ध होचो (tt) केराउबिच क्रस गरियो।¶(क) F₁ को जिनोटाइप र रूप लेख्नुहोस्।¶(ख) F₁ लाई स्वपरागसेचन गराउँदा F₂ को तालिका बनाउनुहोस्।¶(ग) F₂ को फिनोटाइप र जिनोटाइप अनुपात लेख्नुहोस्।|Pure tall (TT) and pure dwarf (tt) pea plants are crossed.¶(a) Write the genotype and appearance of F₁.¶(b) Make the F₂ chart when F₁ is self-pollinated.¶(c) Write the phenotypic and genotypic ratios of F₂.
+A (क) Tt, सबै अग्ला (1)¶(ख) Tt × Tt: TT, Tt, Tt, tt (1)¶(ग) फिनोटाइप 3 अग्लो : 1 होचो (1), जिनोटाइप 1 TT : 2 Tt : 1 tt (1)|(a) Tt, all tall (1)¶(b) Tt × Tt: TT, Tt, Tt, tt (1)¶(c) Phenotype 3 tall : 1 dwarf (1), genotype 1 TT : 2 Tt : 1 tt (1)
+E 2 | SEE 2082
+Q छोरा वा छोरी हुने कुरा बाबुको शुक्रकीटमा भर पर्छ। क्रोमोजोमका आधारमा स्पष्ट पार्नुहोस्।|The sex of a child depends on the sperm of the father. Explain using chromosomes.
+A आमाको सबै डिम्बमा X हुन्छ। बाबुका शुक्रकीट X वा Y हुन्छन्। (1)¶X मिले XX (छोरी), Y मिले XY (छोरा) हुन्छ। (1)|All eggs of the mother carry X. Sperm of the father carry X or Y. (1)¶X gives XX (a girl) and Y gives XY (a boy). (1)
+E 2 | SEE 2082
+Q डीएनए र आरएनएबिच दुई भिन्नता लेख्नुहोस्।|Write two differences between DNA and RNA.
+A डीएनए दुई लहरे हुन्छ, आरएनए प्रायः एक लहरे। (1)¶डीएनएमा थाइमिन, आरएनएमा युरासिल हुन्छ। (1)|DNA is double-stranded; RNA is usually single-stranded. (1)¶DNA has thymine; RNA has uracil. (1)
+E 4 | SEE 2081, SEE 2082
+Q (क) टेस्ट ट्युब बेबी (IVF) प्रक्रिया तीन चरणमा लेख्नुहोस्।¶(ख) गाईमा कृत्रिम गर्भाधानको एउटा फाइदा लेख्नुहोस्।|(a) Write the test-tube baby (IVF) process in three steps.¶(b) Write one advantage of artificial insemination in cows.
+A (क) अण्डाशयबाट डिम्ब निकालिन्छ। (1) प्रयोगशालामा शुक्रकीटसँग मिलाएर भ्रूण बनाइन्छ। (1) भ्रूण पाठेघरमा राखिन्छ। (1)¶(ख) उन्नत जातको साँढेको वीर्यले टाढाका धेरै गाईमा राम्रो नश्ल पाइन्छ। (1)|(a) Eggs are taken from the ovary. (1) They are joined with sperm in the laboratory to form an embryo. (1) The embryo is placed in the uterus. (1)¶(b) Semen of one good bull improves many cows, even far away. (1)
+[10 Science 5]
+E 4 | SEE 2081, SEE 2082
+Q एक व्यक्तिको रगत जाँचमा प्रति mm³ राता रक्तकोष 28 लाख, सेता रक्तकोष 15,000 र प्लेटलेट 2,50,000 देखियो।¶(क) कुन गणना सामान्य छ?¶(ख) राता रक्तकोष कम हुँदा कुन समस्या हुन्छ?¶(ग) सेता रक्तकोष बढी हुनुले के सङ्केत गर्छ?¶(घ) प्लेटलेटको काम लेख्नुहोस्।|A blood test shows, per mm³, 28 lakh red cells, 15,000 white cells and 2,50,000 platelets.¶(a) Which count is normal?¶(b) What problem comes from low red cells?¶(c) What may a high white cell count show?¶(d) Write the work of platelets.
+A (क) प्लेटलेट (1)¶(ख) रक्तअल्पता (1)¶(ग) शरीरमा सङ्क्रमण भएको हुन सक्छ (1)¶(घ) चोट लाग्दा रगत जमाउन मद्दत गर्ने (1)|(a) Platelets (1)¶(b) Anaemia (1)¶(c) There may be an infection in the body (1)¶(d) They help blood to clot at a wound (1)
+E 2 | SEE 2081
+Q फुस्फुस रक्तसञ्चारको बाटो क्रमैसँग लेख्नुहोस्।|Write the path of pulmonary circulation in order.
+A दायाँ भेन्ट्रिकल → पल्मोनरी धमनी → फोक्सो (1)¶→ पल्मोनरी शिरा → बायाँ अरिकल (1)|Right ventricle → pulmonary artery → lungs (1)¶→ pulmonary vein → left auricle (1)
+[10 Science 6]
+E 2 | SEE 2081, SEE 2082
+Q जलवायु परिवर्तनले नेपालका हिमाली बस्तीमा पार्ने दुई असर लेख्नुहोस्।|Write two effects of climate change on Himalayan villages of Nepal.
+A हिउँ र हिमनदी पग्लँदा हिमताल फुट्ने जोखिम बढ्छ। (1)¶पानीका मुहान सुक्छन् र खेतीको समय बदलिन्छ। (1)|Melting snow and glaciers raise the danger of glacial lake floods. (1)¶Springs dry up and farming seasons shift. (1)
+E 2 | SEE 2081, SEE 2082
+Q नेपालका दुई जडीबुटीको नाम एक एक प्रयोगसहित लेख्नुहोस् र जडीबुटी जोगाउने एउटा उपाय दिनुहोस्।|Name two medicinal herbs of Nepal with one use each, and give one way to conserve herbs.
+A तुलसी: रुघाखोकीमा परम्परागत प्रयोग (½)¶टिमुर: पेट र दाँत दुखाइमा परम्परागत प्रयोग (½)¶उपाय: परिपक्व भएपछि मात्र सङ्कलन गर्ने र खेती गर्ने (1)|Holy basil: used traditionally for colds (½)¶Timur: used traditionally for stomach and tooth pain (½)¶Way: collect only when mature, and grow them (1)
+[10 Science 7]
+E 4 | SEE 2081, SEE 2082
+Q पृथ्वीको पिण्ड 6 × 10²⁴ kg र अर्धव्यास 6.4 × 10⁶ m छ। (G = 6.67 × 10⁻¹¹ Nm²/kg²)¶(क) सतहमा रहेको 50 kg को वस्तुमा लाग्ने गुरुत्वाकर्षण बल निकाल्नुहोस्।¶(ख) दुरी दोब्बर भए बल कति हुन्छ?|The mass of the earth is 6 × 10²⁴ kg and its radius is 6.4 × 10⁶ m. (G = 6.67 × 10⁻¹¹ Nm²/kg²)¶(a) Find the gravitational force on a 50 kg object on its surface.¶(b) What is the force if the distance is doubled?
+A (क) F = GMm ÷ R² (1)¶= 6.67 × 10⁻¹¹ × 6 × 10²⁴ × 50 ÷ (6.4 × 10⁶)² (1) ≈ 488.5 N (1)¶(ख) एक चौथाइ, करिब 122 N (1)|(a) F = GMm ÷ R² (1)¶= 6.67 × 10⁻¹¹ × 6 × 10²⁴ × 50 ÷ (6.4 × 10⁶)² (1) ≈ 488.5 N (1)¶(b) One fourth, about 122 N (1)
+E 2 | SEE 2082
+Q स्वतन्त्र खसाइ भनेको के हो? प्यारासुट लगाएर झर्नु स्वतन्त्र खसाइ हो?|What is free fall? Is coming down with a parachute free fall?
+A गुरुत्व बल मात्र लागेर खस्नु स्वतन्त्र खसाइ हो। (1)¶होइन, किनकि प्यारासुटमा हावाको अवरोध धेरै लाग्छ। (1)|Falling under gravity alone is free fall. (1)¶No, because a parachute has large air resistance. (1)
+E 1 | SEE 2082
+Q पृथ्वीमा 90 N तौल भएको वस्तुको चन्द्रमामा तौल करिब कति हुन्छ?|An object weighs 90 N on the earth. About how much does it weigh on the moon?
+A 90 ÷ 6 = 15 N|90 ÷ 6 = 15 N
+[10 Science 8]
+E 2 | SEE 2081
+Q हाइड्रोलिक यन्त्रको सानो पिस्टनको क्षेत्रफल 0.02 m² र ठूलोको 0.5 m² छ। सानोमा 100 N लगाउँदा ठूलोमा कति बल आउँछ?|The small piston of a hydraulic machine has area 0.02 m² and the large one 0.5 m². What force comes on the large piston when 100 N acts on the small one?
+A F₂ = F₁ × A₂ ÷ A₁ (1)¶= 100 × 0.5 ÷ 0.02 = 2500 N (1)|F₂ = F₁ × A₂ ÷ A₁ (1)¶= 100 × 0.5 ÷ 0.02 = 2500 N (1)
+E 2 | SEE 2081, SEE 2082
+Q एउटा ढुङ्गाको तौल हावामा 25 N र पानीमा 15 N छ।¶(क) उर्ध्वचाप कति?¶(ख) विस्थापित पानीको तौल कति? कुन सिद्धान्त?|A stone weighs 25 N in air and 15 N in water.¶(a) Find the upthrust.¶(b) What is the weight of water displaced? Which principle?
+A (क) 25 − 15 = 10 N (1)¶(ख) 10 N, आर्किमिडिजको सिद्धान्त (1)|(a) 25 − 15 = 10 N (1)¶(b) 10 N, by Archimedes' principle (1)
+[10 Science 9]
+E 2 | SEE 2081
+Q 500 g पानीलाई 20°C बाट 80°C सम्म तताउन कति ताप चाहिन्छ? (s = 4200 J/kg°C)|How much heat is needed to warm 500 g of water from 20°C to 80°C? (s = 4200 J/kg°C)
+A Q = msΔt = 0.5 × 4200 × 60 (1) = 126000 J (1)|Q = msΔt = 0.5 × 4200 × 60 (1) = 126000 J (1)
+E 4 | SEE 2082
+Q (क) पानीको असाधारण प्रसार भनेको के हो?¶(ख) पानीको घनत्व कुन तापक्रममा सबैभन्दा बढी हुन्छ?¶(ग) जाडोमा तालको सतह जमे पनि माछा किन बाँच्छन्?¶(घ) भरिएको पानीको सिसी फ्रिजरमा किन फुट्छ?|(a) What is the anomalous expansion of water?¶(b) At what temperature is water densest?¶(c) Why do fish survive when the top of a lake freezes?¶(d) Why does a full glass bottle of water break in a freezer?
+A (क) 0°C देखि 4°C सम्म तताउँदा पानी खुम्चिनु र 4°C बाट चिस्याउँदा फुल्नु (1)¶(ख) 4°C (1)¶(ग) माथि बरफ बने पनि तल 4°C को पानी तरल नै रहन्छ (1)¶(घ) पानी जम्दा आयतन बढ्छ र सिसीलाई धकेल्छ (1)|(a) Water shrinks when warmed from 0°C to 4°C and expands when cooled below 4°C (1)¶(b) 4°C (1)¶(c) Ice floats on top while water at 4°C stays liquid below (1)¶(d) Water expands as it freezes and pushes the bottle (1)
+[10 Science 10]
+E 4 | SEE 2081, SEE 2082
+Q एक विद्यार्थीले नजिकको किताब पढ्छ तर टाढाको बोर्ड देख्दैन।¶(क) कुन दृष्टिदोष हो?¶(ख) एउटा कारण लेख्नुहोस्।¶(ग) कुन लेन्स चाहिन्छ?¶(घ) 2 m भन्दा टाढा नदेख्ने आँखालाई चाहिने लेन्सको पावर कति?|A student can read a book but cannot see the board far away.¶(a) Which defect is it?¶(b) Write one cause.¶(c) Which lens is needed?¶(d) Find the power of the lens for an eye that cannot see beyond 2 m.
+A (क) निकट दृष्टि (मायोपिया) (1)¶(ख) आँखाको गोला लामो हुनु (1)¶(ग) कन्केभ लेन्स (1)¶(घ) f = −2 m, P = 1/f = −0.5 D (1)|(a) Short-sightedness (myopia) (1)¶(b) The eyeball is too long (1)¶(c) A concave lens (1)¶(d) f = −2 m, P = 1/f = −0.5 D (1)
+E 2 | SEE 2081
+Q सिसामा प्रकाशको वेग 2 × 10⁸ m/s छ। हावामा 3 × 10⁸ m/s भए सिसाको अपवर्तनाङ्क निकाल्नुहोस्।|Light travels at 2 × 10⁸ m/s in glass and 3 × 10⁸ m/s in air. Find the refractive index of glass.
+A μ = हावामा वेग ÷ सिसामा वेग (1) = 3 ÷ 2 = 1.5 (1)|μ = speed in air ÷ speed in glass (1) = 3 ÷ 2 = 1.5 (1)
+E 2 | SEE 2081, SEE 2082
+Q प्रिज्मबाट सेतो प्रकाश जाँदा सात रङ किन देखिन्छ? सबैभन्दा कम र बढी बाङ्गिने रङ लेख्नुहोस्।|Why does white light split into seven colours in a prism? Which colours bend least and most?
+A सिसामा फरक रङको वेग फरक हुन्छ, त्यसैले फरक कोणमा बाङ्गिन्छन्। (1)¶कम: रातो, बढी: बैजनी (1)|Colours have different speeds in glass, so they bend by different angles. (1)¶Least: red, most: violet (1)
+[10 Science 11]
+E 4 | SEE 2081, SEE 2082
+Q एउटा ट्रान्सफर्मरको प्राइमरीमा 1100 फन्का र सेकेन्डरीमा 60 फन्का छन्। प्राइमरीमा 220 V AC दिइएको छ।¶(क) सेकेन्डरी भोल्टेज निकाल्नुहोस्।¶(ख) यो कुन प्रकारको हो?¶(ग) यो DC मा किन चल्दैन?|A transformer has 1100 primary turns and 60 secondary turns. The primary gets 220 V AC.¶(a) Find the secondary voltage.¶(b) Which type is it?¶(c) Why does it not work on DC?
+A (क) Vs = Vp × Ns ÷ Np (1) = 220 × 60 ÷ 1100 = 12 V (1)¶(ख) स्टेप डाउन (1)¶(ग) DC ले बदलिने चुम्बकीय क्षेत्र बनाउँदैन, त्यसैले भोल्टेज प्रेरित हुँदैन (1)|(a) Vs = Vp × Ns ÷ Np (1) = 220 × 60 ÷ 1100 = 12 V (1)¶(b) Step-down (1)¶(c) Steady DC gives no changing magnetic field, so no voltage is induced (1)
+E 2 | SEE 2081, SEE 2082
+Q जेनेरेटर र मोटरमा ऊर्जाको रूपान्तरण र काम गर्ने सिद्धान्त तुलना गर्नुहोस्।|Compare the energy change and working principle of a generator and a motor.
+A जेनेरेटर: यान्त्रिकबाट विद्युतीय, विद्युत् चुम्बकीय प्रेरण (1)¶मोटर: विद्युतीयबाट यान्त्रिक, मोटर प्रभाव (1)|Generator: mechanical to electrical, electromagnetic induction (1)¶Motor: electrical to mechanical, motor effect (1)
+[10 Science 12]
+E 2 | SEE 2081, SEE 2082
+Q खुला र बन्द ब्रह्माण्डबिच दुई भिन्नता लेख्नुहोस्।|Write two differences between an open and a closed universe.
+A खुला: सधैँ फैलिरहन्छ; बन्द: फैलाइ रोकिएर खुम्चिन्छ। (1)¶खुला: पदार्थको घनत्व क्रान्तिकभन्दा कम; बन्द: बढी। (1)|Open: expands for ever; closed: stops and then shrinks. (1)¶Open: density of matter is below the critical value; closed: above it. (1)
+E 2 | -
+Q बिग ब्याङ सिद्धान्त समर्थन गर्ने दुई प्रमाण लेख्नुहोस्।|Write two pieces of evidence for the Big Bang theory.
+A टाढाका तारापुञ्ज हामीबाट पर सरिरहेका छन् (रेड सिफ्ट)। (1)¶ब्रह्माण्डभरि माइक्रोवेभ पृष्ठभूमि विकिरण भेटिन्छ। (1)|Distant galaxies are moving away from us (red shift). (1)¶Microwave background radiation is found all over space. (1)
+[10 Science 13]
+E 2 | SEE 2082
+Q एनालग र डिजिटल सिग्नलबिच दुई भिन्नता लेख्नुहोस्।|Write two differences between analogue and digital signals.
+A एनालग निरन्तर बदलिन्छ; डिजिटलमा 0 र 1 मात्र हुन्छ। (1)¶एनालगमा नोइजको असर बढी; डिजिटलमा कम हुन्छ। (1)|An analogue signal changes continuously; a digital one has only 0 and 1. (1)¶Noise affects analogue more and digital less. (1)
+E 2 | SEE 2081
+Q साथीको फोटो अनलाइन राख्नुअघि असल नागरिकले गर्ने दुई काम लेख्नुहोस्।|Write two things a good digital citizen does before posting a photo of a friend.
+A साथीको अनुमति लिने। (1)¶फोटोले ठेगाना वा निजी विवरण देखाउँछ कि जाँच्ने र अपमानजनक भए नराख्ने। (1)|Ask the friend for permission. (1)¶Check that it does not show an address or private details, and do not post it if it may hurt them. (1)
+[10 Science 14]
+E 4 | SEE 2081, SEE 2082
+Q तत्त्व X को परमाणु सङ्ख्या 12 र Y को 17 छ।¶(क) X को उपसेल इलेक्ट्रोन विन्यास लेख्नुहोस्।¶(ख) X र Y कुन ब्लकका हुन्?¶(ग) दुईमध्ये कुन बढी धातु हो? किन?¶(घ) X र Y मिली बन्ने यौगिकको सूत्र लेख्नुहोस्।|Element X has atomic number 12 and Y has 17.¶(a) Write the sub-shell electron arrangement of X.¶(b) To which blocks do X and Y belong?¶(c) Which is more metallic? Why?¶(d) Write the formula of the compound of X and Y.
+A (क) 1s² 2s² 2p⁶ 3s² (1)¶(ख) X: s ब्लक, Y: p ब्लक (1)¶(ग) X, किनकि यसले बाहिरी 2 इलेक्ट्रोन सजिलै गुमाउँछ (1)¶(घ) XY₂ (MgCl₂) (1)|(a) 1s² 2s² 2p⁶ 3s² (1)¶(b) X: s-block, Y: p-block (1)¶(c) X, because it easily loses its 2 outer electrons (1)¶(d) XY₂ (MgCl₂) (1)
+E 2 | SEE 2082
+Q पोटासियम सोडियमभन्दा बढी प्रतिक्रियाशील हुन्छ। किन?|Potassium is more reactive than sodium. Why?
+A पोटासियममा बढी सेल हुन्छ र परमाणु ठूलो हुन्छ। (1)¶बाहिरी इलेक्ट्रोनमा न्युक्लियसको आकर्षण कम भएकाले सजिलै गुम्छ। (1)|Potassium has more shells and a larger atom. (1)¶The nucleus pulls its outer electron less, so it is lost more easily. (1)
+[10 Science 15]
+E 2 | SEE 2081
+Q प्रतिक्रियाको प्रकार लेख्नुहोस्।¶(क) CaCO₃ → CaO + CO₂¶(ख) Fe + CuSO₄ → FeSO₄ + Cu|Write the type of each reaction.¶(a) CaCO₃ → CaO + CO₂¶(b) Fe + CuSO₄ → FeSO₄ + Cu
+A (क) विच्छेदन (1)¶(ख) एकल विस्थापन (1)|(a) Decomposition (1)¶(b) Single displacement (1)
+E 2 | SEE 2081, SEE 2082
+Q म्याग्नेसियम र पातलो हाइड्रोक्लोरिक अम्लको सन्तुलित समीकरण लेख्नुहोस्। यसको दर बढाउने एउटा उपाय दिनुहोस्।|Write the balanced equation for magnesium and dilute hydrochloric acid. Give one way to make it faster.
+A Mg + 2HCl → MgCl₂ + H₂ (1)¶म्याग्नेसियमको धुलो प्रयोग गर्ने वा अम्ल तताउने (1)|Mg + 2HCl → MgCl₂ + H₂ (1)¶Use magnesium powder or warm the acid (1)
+[10 Science 16]
+E 4 | SEE 2081, SEE 2082
+Q सङ्गमरमरमा पातलो हाइड्रोक्लोरिक अम्ल हाल्दा एउटा ग्याँस निस्कन्छ।¶(क) सन्तुलित समीकरण लेख्नुहोस्।¶(ख) यसलाई ठाडो जारमा किन जम्मा गरिन्छ?¶(ग) चुनपानीमा पठाउँदा के हुन्छ? समीकरण लेख्नुहोस्।|Dilute hydrochloric acid on marble gives off a gas.¶(a) Write the balanced equation.¶(b) Why is the gas collected in an upright jar?¶(c) What happens in lime water? Write the equation.
+A (क) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ (1)¶(ख) CO₂ हावाभन्दा गह्रौँ हुन्छ (1)¶(ग) चुनपानी दुधिलो हुन्छ (1): Ca(OH)₂ + CO₂ → CaCO₃ + H₂O (1)|(a) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ (1)¶(b) CO₂ is heavier than air (1)¶(c) Lime water turns milky (1): Ca(OH)₂ + CO₂ → CaCO₃ + H₂O (1)
+E 2 | SEE 2081
+Q एमोनियालाई पानीमाथि किन जम्मा गरिँदैन? यसले भिजेको रातो लिटमसलाई के गर्छ?|Why is ammonia not collected over water? What does it do to moist red litmus?
+A यो पानीमा धेरै घुल्छ। (1)¶निलो बनाउँछ, किनकि यो क्षारीय हुन्छ। (1)|It is very soluble in water. (1)¶It turns it blue, because it is basic. (1)
+[10 Science 17]
+E 2 | SEE 2082
+Q रोस्टिङ र क्याल्सिनेसनबिच भिन्नता एक एक उदाहरणसहित लेख्नुहोस्।|Write the difference between roasting and calcination, with an example of each.
+A रोस्टिङ: धेरै हावामा तताइन्छ, प्रायः सल्फाइड धाउ, जस्तै जिङ्क ब्लेन्ड (1)¶क्याल्सिनेसन: कम वा बिना हावा तताइन्छ, प्रायः कार्बोनेट धाउ, जस्तै चुनढुङ्गा (1)|Roasting: heated in plenty of air, usually sulphide ores such as zinc blende (1)¶Calcination: heated with little or no air, usually carbonate ores such as limestone (1)
+E 2 | SEE 2081
+Q तामाको विद्युतीय शुद्धीकरणमा एनोड र क्याथोडमा के राखिन्छ?|What are the anode and cathode in the electro-refining of copper?
+A एनोड: अशुद्ध तामाको बाक्लो पाता (1)¶क्याथोड: शुद्ध तामाको पातलो पाता (1)|Anode: a thick plate of impure copper (1)¶Cathode: a thin sheet of pure copper (1)
+[10 Science 18]
+E 4 | SEE 2081, SEE 2082
+Q (क) समजातीय श्रेणी (होमोलोगस सिरिज) भनेको के हो?¶(ख) 4 कार्बन भएको अल्केनको सूत्र र नाम लेख्नुहोस्।¶(ग) CH₂=CH₂ को IUPAC नाम लेख्नुहोस्।¶(घ) इथानोलको संरचना सूत्र लेख्नुहोस्।|(a) What is a homologous series?¶(b) Write the formula and name of the alkane with 4 carbons.¶(c) Write the IUPAC name of CH₂=CH₂.¶(d) Write the structural formula of ethanol.
+A (क) छिमेकी सदस्यमा CH₂ को फरक र समान गुण भएका यौगिकको श्रेणी (1)¶(ख) C₄H₁₀, ब्युटेन (1)¶(ग) इथिन (1)¶(घ) CH₃–CH₂–OH (1)|(a) A series of compounds with like properties where neighbours differ by CH₂ (1)¶(b) C₄H₁₀, butane (1)¶(c) Ethene (1)¶(d) CH₃–CH₂–OH (1)
+E 1 | SEE 2081
+Q तीनवटा –OH समूह भएको एउटा अल्कोहल लेख्नुहोस्।|Name an alcohol with three –OH groups.
+A ग्लिसेरोल|Glycerol
+[10 Science 19]
+E 2 | SEE 2081, SEE 2082
+Q कडा पानीमा साबुनभन्दा डिटर्जेन्टले राम्रो काम गर्छ, तर वातावरणमा समस्या ल्याउन सक्छ। दुवै कुरा स्पष्ट पार्नुहोस्।|Detergent works better than soap in hard water but can harm the environment. Explain both.
+A साबुनले कडा पानीका लवणसँग मिलेर नघुल्ने छोक्रा बनाउँछ, डिटर्जेन्टले बनाउँदैन। (1)¶धेरै डिटर्जेन्ट सजिलै विघटन हुँदैनन् र पानी प्रदूषित गर्छन्। (1)|Soap forms scum with the salts of hard water, but detergent does not. (1)¶Many detergents do not break down easily and pollute water. (1)
+E 2 | SEE 2081
+Q तरकारीमा कीटनाशक छर्ने किसानलाई दुई सुरक्षा सुझाव दिनुहोस्।|Give two safety tips to a farmer who sprays pesticide on vegetables.
+A मास्क, पन्जा र पुरा ढाक्ने लुगा लगाउने। (1)¶लेबलमा तोकिएको मात्रा प्रयोग गर्ने र तोकिएको दिन नबितेसम्म तरकारी नटिप्ने। (1)|Wear a mask, gloves and clothes that cover the body. (1)¶Use the amount on the label and wait the stated days before picking. (1)

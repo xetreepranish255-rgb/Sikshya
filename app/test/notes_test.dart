@@ -36,6 +36,21 @@ void main() {
     expect(count, 216);
   });
 
+  test('science, maths and social studies have exam practice for every unit', () async {
+    var count = 0;
+    for (final MapEntry(:key, value: units) in officialUnits.entries) {
+      final expected = !['English', 'Nepali'].contains(key.$2);
+      for (final u in units) {
+        final exam = (await backend.unitNotes(u.id)).exam;
+        expect(exam.isNotEmpty, expected, reason: u.id);
+        count += exam.length;
+        // Class 9 has no national exam, so no paper may be named there.
+        if (key.$1 == 9) expect(exam.every((q) => q.papers.isEmpty), isTrue, reason: u.id);
+      }
+    }
+    expect(count, greaterThan(180));
+  });
+
   test('only teachers can read or write notes', () async {
     for (final role in [AppRole.student, AppRole.schoolAdmin, AppRole.superAdmin]) {
       await signIn(role);

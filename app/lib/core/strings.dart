@@ -135,6 +135,13 @@ class S {
   String get mainPoints => _t('मुख्य बुँदा', 'Main points');
   String get questionsAnswers => _t('प्रश्न र उत्तर', 'Questions and answers');
   String get tapForAnswer => _t('उत्तर हेर्न प्रश्न छुनुहोस्।', 'Tap a question to see its answer.');
+  String get examPractice => _t('परीक्षा अभ्यास', 'Exam practice');
+  String get examPracticeNote => _t(
+      'यी प्रश्न हामीले परीक्षाको शैलीमा लेखेका हौँ, पुराना प्रश्नपत्रबाट सारिएका होइनन्। कोष्ठकको अङ्क हरेक चरणको अङ्क हो।',
+      'We wrote these in the style of the exams. They are not copied from past papers. Numbers in brackets are the marks for each step.');
+  String marks(int m) => _t('${n(m)} अङ्क', m == 1 ? '1 mark' : '$m marks');
+  String cameIn(String papers) => _t('यो विषय आएको: $papers', 'This topic came in: $papers');
+  String get examSources => _t('पुराना प्रश्नपत्र हेर्न:', 'See past papers at:');
   String get myNotes => _t('मेरा नोट', 'My notes');
   String get noReadyNotes => _t(
       'यो एकाइको तयार नोट अझै छैन। तपाईं आफ्नो नोट थप्न सक्नुहुन्छ।',

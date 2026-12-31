@@ -1,0 +1,75 @@
+# Exam practice written for this app. NOT copied from any exam paper. A teacher should check it.
+[8 Science 1]
+E 2 | BLE 2082 Kathmandu, NEB model 2081
+Q प्रयोगशालामा अम्ल प्रयोग गर्दा अपनाउने दुई सावधानी लेख्नुहोस्।|Write two precautions when using acid in the laboratory.
+A पन्जा र सुरक्षा चस्मा लगाउने। (1)¶अम्लमा पानी नहाली पानीमा बिस्तारै अम्ल हाल्ने। (1)|Wear gloves and safety glasses. (1)¶Add acid slowly to water, never water to acid. (1)
+E 1 | BLE 2082 Kathmandu, NEB model 2081
+Q अनुसन्धानका चरण क्रम मिलाउनुहोस्: निष्कर्ष, तथ्याङ्क सङ्कलन, उद्देश्य।|Put these steps of an investigation in order: conclusion, data collection, aim.
+A उद्देश्य → तथ्याङ्क सङ्कलन → निष्कर्ष|Aim → data collection → conclusion
+[8 Science 2]
+E 4 | BLE 2082 Kathmandu
+Q मोबाइलमा “तपाईंले चिट्ठा जित्नुभयो, यो लिङ्क थिच्नुहोस्” भन्ने सन्देश आयो। सुरक्षित रहन गर्ने चार काम लेख्नुहोस्।|A phone message says “You have won a lottery, press this link.” Write four things to do to stay safe.
+A लिङ्क नथिच्ने (1)¶पासवर्ड वा ओटीपी कसैलाई नदिने (1)¶नम्बर ब्लक गरी सन्देश मेटाउने (1)¶अभिभावक, शिक्षक वा साइबर ब्युरोलाई खबर गर्ने (1)|Do not press the link (1)¶Do not give a password or OTP to anyone (1)¶Block the number and delete the message (1)¶Tell parents, a teacher or the Cyber Bureau (1)
+E 2 | BLE 2082 Kathmandu
+Q भर्चुअल रियालिटी र आर्टिफिसियल इन्टेलिजेन्सको एक एक शैक्षिक प्रयोग लेख्नुहोस्।|Write one use in education of virtual reality and one of artificial intelligence.
+A भर्चुअल रियालिटी: मुटु वा अन्तरिक्षलाई त्रिआयामिक रूपमा हेर्न (1)¶आर्टिफिसियल इन्टेलिजेन्स: नबुझेको कुरा सरल भाषामा सोध्न, उत्तर भने जाँच्नुपर्छ (1)|Virtual reality: to see the heart or space in three dimensions (1)¶Artificial intelligence: to ask for a simple explanation, but the answer must be checked (1)
+[8 Science 3]
+E 2 | BLE 2082 Kathmandu, NEB model 2081
+Q वनस्पति कोषमा मात्र पाइने दुई भाग र तिनको काम लेख्नुहोस्।|Write two parts found only in plant cells, with their work.
+A कोष भित्ता: कोषलाई आकार र बल दिन्छ (1)¶हरितकण: प्रकाश संश्लेषण गर्छ (1)|Cell wall: gives shape and strength (1)¶Chloroplast: carries out photosynthesis (1)
+E 2 | BLE 2082 Kathmandu
+Q दुई जगत् प्रणालीको कमजोरी के थियो? फन्जाईको उदाहरणबाट लेख्नुहोस्।|What was the weakness of the two kingdom system? Use fungi as an example.
+A यसले सबै जीवलाई वनस्पति वा जन्तुमा मात्र राख्यो। (1)¶फन्जाई वनस्पतिमा राखियो, तर यसमा हरितकण हुँदैन र खाना बनाउँदैन। (1)|It placed every living thing only in plants or animals. (1)¶Fungi were put with plants, but they have no chlorophyll and make no food. (1)
+[8 Science 4]
+E 2 | BLE 2082 Kathmandu
+Q मानिसका कुन दुई कामले जैविक विविधता घटाउँछन्? एक एक समाधान पनि दिनुहोस्।|Which two human activities reduce biodiversity? Give one solution to each.
+A वन फडानी: वृक्षरोपण र सामुदायिक वन (1)¶चोरी सिकार: कडा कानुन र गस्ती (1)|Cutting forests: tree planting and community forests (1)¶Poaching: strict law and patrols (1)
+E 2 | BLE 2082 Kathmandu, NEB model 2081
+Q दिगो विकास भनेको के हो? विद्यालयमा गर्न सकिने एउटा उदाहरण दिनुहोस्।|What is sustainable development? Give one example a school can follow.
+A भावी पुस्ताको आवश्यकतालाई असर नपारी अहिलेको आवश्यकता पूरा गर्ने विकास (1)¶सोलार बत्ती प्रयोग गर्ने वा फोहोर छुट्याएर मल बनाउने (1)|Development that meets present needs without harming future generations (1)¶Use solar lights, or sort waste and make compost (1)
+[8 Science 5]
+E 2 | BLE 2082 Kathmandu
+Q केराका धेरै उस्तै बिरुवा छिटो बनाउन कुन प्रविधि राम्रो हुन्छ? एउटा फाइदा लेख्नुहोस्।|Which technology quickly makes many identical banana plants? Write one advantage.
+A टिस्यु कल्चर (1)¶रोगमुक्त धेरै बिरुवा थोरै ठाउँमा छोटो समयमा बन्छन् (1)|Tissue culture (1)¶Many disease-free plants grow in little space and time (1)
+E 2 | BLE 2082 Budhanilkantha
+Q उम्रन नसकेको बिउका सम्भावित दुई कारण लेख्नुहोस्।|Write two possible reasons why a seed does not germinate.
+A भ्रूण मरेको वा बिग्रेको हुनु (1)¶पानी, हावा वा उपयुक्त ताप नपाउनु (1)|The embryo is dead or damaged (1)¶It lacks water, air or a suitable temperature (1)
+[8 Science 6]
+E 2 | BLE 2082 Kathmandu
+Q 400 N को ढुङ्गा आलम्बबाट 0.5 m टाढा छ। 2 m लामो इफोर्ट भुजामा कति बल लगाउनुपर्छ?|A 400 N stone is 0.5 m from the fulcrum. What effort is needed on an effort arm of 2 m?
+A E × 2 = 400 × 0.5 (1)¶E = 100 N (1)|E × 2 = 400 × 0.5 (1)¶E = 100 N (1)
+E 2 | NEB model 2081
+Q बाँधको पिँध माथिभन्दा बाक्लो किन बनाइन्छ? 5 m गहिराइमा पानीको चाप निकाल्नुहोस्। (घनत्व 1000 kg/m³, g = 10 m/s²)|Why is a dam thicker at the bottom? Find the water pressure at a depth of 5 m. (density 1000 kg/m³, g = 10 m/s²)
+A गहिराइसँगै चाप बढ्छ (1)¶P = hdg = 5 × 1000 × 10 = 50000 Pa (1)|Pressure increases with depth (1)¶P = hdg = 5 × 1000 × 10 = 50000 Pa (1)
+[8 Science 7]
+E 2 | NEB model 2081
+Q ध्वनिको आवृत्ति 170 Hz र तरङ्ग लम्बाइ 2 m छ। वेग निकाल्नुहोस्।|A sound has frequency 170 Hz and wavelength 2 m. Find its speed.
+A v = f × λ (1) = 170 × 2 = 340 m/s (1)|v = f × λ (1) = 170 × 2 = 340 m/s (1)
+E 2 | BLE 2082 Kathmandu, NEB model 2081
+Q कन्केभ र कन्भेक्स ऐनाको एक एक प्रयोग कारणसहित लेख्नुहोस्।|Write one use of a concave and one of a convex mirror, with reasons.
+A कन्केभ: दाह्री काट्ने ऐना, नजिकबाट ठूलो देखाउँछ (1)¶कन्भेक्स: गाडीको साइड ऐना, ठूलो क्षेत्र देखाउँछ (1)|Concave: shaving mirror, it magnifies a near object (1)¶Convex: side mirror of a vehicle, it shows a wide area (1)
+[8 Science 8]
+E 2 | NEB model 2081
+Q चुम्बकलाई आगोमा तताउँदा चुम्बकत्व किन हराउँछ?|Why does a magnet lose magnetism when heated in a fire?
+A चुम्बकभित्र साना अणु चुम्बक एकै दिशामा मिलेका हुन्छन्। (1)¶तापले तिनलाई हल्लाएर जताततै फर्काउँछ। (1)|Tiny molecular magnets inside a magnet point the same way. (1)¶Heat shakes them until they point in all directions. (1)
+E 1 | NEB model 2081
+Q धेरै धारा बग्दा आफैँ बन्द हुने र फेरि चलाउन मिल्ने उपकरण कुन हो?|Which device switches off by itself when too much current flows and can be switched on again?
+A एमसिबी (MCB)|The MCB
+[8 Science 9]
+E 4 | NEB model 2081, BLE 2082 Kathmandu, BLE 2082 Budhanilkantha
+Q तत्त्व A को परमाणु सङ्ख्या 11 र B को 8 छ।¶(क) दुवैको इलेक्ट्रोन विन्यास लेख्नुहोस्।¶(ख) A को संयुज्यता लेख्नुहोस्।¶(ग) A र B को यौगिकको सूत्र लेख्नुहोस्।¶(घ) A कुन पिरियडमा पर्छ?|Element A has atomic number 11 and B has 8.¶(a) Write the electron arrangement of both.¶(b) Write the valency of A.¶(c) Write the formula of the compound of A and B.¶(d) In which period is A?
+A (क) A: 2, 8, 1; B: 2, 6 (1)¶(ख) 1 (1)¶(ग) A₂B (Na₂O) (1)¶(घ) तेस्रो, किनकि 3 सेल छन् (1)|(a) A: 2, 8, 1; B: 2, 6 (1)¶(b) 1 (1)¶(c) A₂B (Na₂O) (1)¶(d) Third, because it has 3 shells (1)
+[8 Science 10]
+E 2 | BLE 2082 Budhanilkantha, BLE 2082 Kathmandu
+Q बोइलरमा कडा पानी किन प्रयोग गर्नु हुँदैन? अस्थायी कडापन कसरी हटाइन्छ?|Why should hard water not be used in a boiler? How is temporary hardness removed?
+A भित्र लवणको पत्र जमेर ताप छेक्छ र बोइलर बिग्रन्छ (1)¶पानी उमालेर (1)|Salts form a layer inside that blocks heat and damages it (1)¶By boiling the water (1)
+E 2 | BLE 2082 Kathmandu
+Q एसिडिटीमा दिइने एन्टासिडले कसरी काम गर्छ? प्रतिक्रियाको नाम लेख्नुहोस्।|How does an antacid work against acidity? Name the reaction.
+A एन्टासिड हल्का क्षार हो, यसले पेटको बढी अम्ललाई घटाउँछ (1)¶निराकरण प्रतिक्रिया (1)|An antacid is a mild base that reduces the extra stomach acid (1)¶Neutralisation (1)
+[8 Science 11]
+E 2 | BLE 2082 Kathmandu, NEB model 2081
+Q डाइनोसर र माछा कुन कुन इरामा देखा परे?|In which eras did dinosaurs and fish appear?
+A डाइनोसर: मेसोजोइक (1)¶माछा: पालिओजोइक (1)|Dinosaurs: Mesozoic (1)¶Fish: Palaeozoic (1)
+E 1 | NEB model 2081
+Q हाम्रो सौर्यमण्डल कुन तारापुञ्जमा पर्छ? त्यसको आकार कस्तो छ?|In which galaxy is our solar system? What is its shape?
+A आकाशगङ्गा (मिल्की वे), घुमाउरो आकार|The Milky Way, a spiral shape

@@ -9,6 +9,11 @@ import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
 import 'edit_note_screen.dart';
 
+/// Pages where the papers named under the questions can be read.
+String _papersPage(String unitId) => unitId.startsWith('g8-')
+    ? 'subeshyadav.com.np/blog/ble-past-year-questions-class-8'
+    : 'subeshyadav.com.np/blog/see-past-year-question-papers-pdf-download-all-subject';
+
 class UnitNotesScreen extends StatelessWidget {
   const UnitNotesScreen({super.key, required this.unit});
 
@@ -69,6 +74,24 @@ class UnitNotesScreen extends StatelessWidget {
                         question: '${s.n(i + 1)}. ${pick(q.question)}',
                         answer: pick(q.answer),
                       ),
+                  ],
+                  if (notes.exam.isNotEmpty) ...[
+                    SectionTitle(s.examPractice),
+                    Notice(s.examPracticeNote),
+                    const SizedBox(height: 10),
+                    for (final (i, q) in notes.exam.indexed)
+                      _QuestionCard(
+                        key: Key('exam-$i'),
+                        question: '${s.n(i + 1)}. ${pick(q.question)}',
+                        answer: pick(q.answer),
+                        detail: [
+                          s.marks(q.marks),
+                          if (q.papers.isNotEmpty) s.cameIn(q.papers.join(', ')),
+                        ].join('\n'),
+                      ),
+                    if (notes.exam.any((q) => q.papers.isNotEmpty))
+                      SelectableText('${s.examSources}\n${_papersPage(unit.id)}',
+                          style: const TextStyle(fontSize: 14, color: AppColors.muted)),
                   ],
                   SectionTitle(s.myNotes),
                   for (final n in notes.own) _own(context, s, n),
@@ -154,10 +177,12 @@ class _Point extends StatelessWidget {
 
 /// The answer stays closed, so the page can be open while the class thinks.
 class _QuestionCard extends StatelessWidget {
-  const _QuestionCard({super.key, required this.question, required this.answer});
+  const _QuestionCard(
+      {super.key, required this.question, required this.answer, this.detail = ''});
 
   final String question;
   final String answer;
+  final String detail;
 
   @override
   Widget build(BuildContext context) => Padding(
@@ -172,6 +197,13 @@ class _QuestionCard extends StatelessWidget {
             expandedCrossAxisAlignment: CrossAxisAlignment.stretch,
             title: Text(question,
                 style: const TextStyle(fontSize: 16, height: 1.45, fontWeight: FontWeight.w600)),
+            subtitle: detail.isEmpty
+                ? null
+                : Padding(
+                    padding: const EdgeInsets.only(top: 6),
+                    child: Text(detail,
+                        style: const TextStyle(fontSize: 14, height: 1.4, color: AppColors.muted)),
+                  ),
             children: [Notice(answer, color: AppColors.tint)],
           ),
         ),

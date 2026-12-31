@@ -1,0 +1,56 @@
+# Exam practice written for this app. NOT copied from any exam paper. A teacher should check it.
+[10 Mathematics 1]
+E 6 | SEE 2081, SEE 2082
+Q 200 जनामा गरिएको सर्वेक्षणमा 110 जनाले चिया, 80 जनाले कफी मन पराए र 40 जनाले दुवै मन पराएनन्।¶(क) दुवै मन नपराउनेलाई गणनात्मकता सङ्केतमा लेख्नुहोस्।¶(ख) भेनचित्र बनाउनुहोस्।¶(ग) दुवै मन पराउने सङ्ख्या निकाल्नुहोस्।¶(घ) एउटा मात्र मन पराउने र दुवै मन पराउनेको अनुपात निकाल्नुहोस्।|In a survey of 200 people, 110 like tea, 80 like coffee and 40 like neither.¶(a) Write the number who like neither in cardinality notation.¶(b) Draw a Venn diagram.¶(c) Find how many like both.¶(d) Find the ratio of those who like only one to those who like both.
+A (क) n(T ∪ C)′ = 40 (1)¶(ख) T मात्र 80, दुवै 30, C मात्र 50, बाहिर 40 (1)¶(ग) n(T ∪ C) = 200 − 40 = 160 (1); n(T ∩ C) = 110 + 80 − 160 (1) = 30 (1)¶(घ) (80 + 50) : 30 = 13 : 3 (1)|(a) n(T ∪ C)′ = 40 (1)¶(b) T only 80, both 30, C only 50, outside 40 (1)¶(c) n(T ∪ C) = 200 − 40 = 160 (1); n(T ∩ C) = 110 + 80 − 160 (1) = 30 (1)¶(d) (80 + 50) : 30 = 13 : 3 (1)
+[10 Mathematics 2]
+E 4 | SEE 2081, SEE 2082
+Q सीताले रु. 50,000 वार्षिक 10% चक्रीय ब्याजमा 2 वर्षलाई जम्मा गरिन्।¶(क) वार्षिक चक्रीय मिश्रधनको सूत्र लेख्नुहोस्।¶(ख) चक्रीय ब्याज निकाल्नुहोस्।¶(ग) साधारण ब्याजभन्दा कति बढी हुन्छ?|Sita deposits Rs 50,000 for 2 years at 10% yearly compound interest.¶(a) Write the formula for the yearly compound amount.¶(b) Find the compound interest.¶(c) How much more is it than the simple interest?
+A (क) CA = P(1 + R/100)ᵀ (1)¶(ख) CA = 50000 × 1.1² = 60500 (1); CI = रु. 10,500 (1)¶(ग) SI = 10,000, बढी = रु. 500 (1)|(a) CA = P(1 + R/100)ᵀ (1)¶(b) CA = 50000 × 1.1² = 60500 (1); CI = Rs 10,500 (1)¶(c) SI = 10,000, so it is Rs 500 more (1)
+E 4 | SEE 2081, SEE 2082
+Q एउटा मोटरसाइकलको मूल्य रु. 3,00,000 छ र वार्षिक 10% ले घट्छ।¶(क) मिश्रित ह्रास भनेको के हो?¶(ख) 2 वर्षपछिको मूल्य निकाल्नुहोस्।¶(ग) पहिलो र दोस्रो वर्षको ह्रास बराबर हुन्छ? गणना गर्नुहोस्।|A motorcycle costs Rs 3,00,000 and loses 10% of its value each year.¶(a) What is compound depreciation?¶(b) Find its value after 2 years.¶(c) Is the loss equal in the first and second years? Calculate.
+A (क) हरेक वर्ष घटेको मूल्यमा हिसाब गरिने ह्रास (1)¶(ख) 300000 × 0.9² (1) = रु. 2,43,000 (1)¶(ग) पहिलो रु. 30,000, दोस्रो रु. 27,000; बराबर हुँदैन (1)|(a) Loss worked out each year on the reduced value (1)¶(b) 300000 × 0.9² (1) = Rs 2,43,000 (1)¶(c) First Rs 30,000, second Rs 27,000; not equal (1)
+E 4 | SEE 2081, SEE 2082
+Q एक दिन 1 अमेरिकी डलरको खरिद दर रु. 140 र बिक्री दर रु. 141 थियो।¶(क) डलर किन्न जाँदा कुन दर लाग्छ?¶(ख) रु. 1,41,000 ले कति डलर किन्न सकिन्छ?¶(ग) ती डलर त्यही दिन बैङ्कलाई बेच्दा कति घाटा हुन्छ?|One day the buying rate of 1 US dollar was Rs 140 and the selling rate Rs 141.¶(a) Which rate applies when we buy dollars?¶(b) How many dollars can Rs 1,41,000 buy?¶(c) What is the loss if they are sold back the same day?
+A (क) बिक्री दर (1)¶(ख) 141000 ÷ 141 = 1000 डलर (1)¶(ग) 1000 × 140 = 1,40,000 (1); घाटा रु. 1,000 (1)|(a) The selling rate (1)¶(b) 141000 ÷ 141 = 1000 dollars (1)¶(c) 1000 × 140 = 1,40,000 (1); loss Rs 1,000 (1)
+[10 Mathematics 3]
+E 5 | SEE 2081, SEE 2082
+Q वर्गाकार पिरामिडको आधारको भुजा 16 cm र ठाडो उचाइ 6 cm छ।¶(क) आयतनको सूत्र लेख्नुहोस्।¶(ख) आयतन निकाल्नुहोस्।¶(ग) पूरा सतहको क्षेत्रफल निकाल्नुहोस्।|A square pyramid has base side 16 cm and vertical height 6 cm.¶(a) Write the formula for volume.¶(b) Find the volume.¶(c) Find the total surface area.
+A (क) V = ⅓a²h (1)¶(ख) ⅓ × 256 × 6 = 512 cm³ (1)¶(ग) l = √(6² + 8²) = 10 cm (1); TSA = a² + 2al = 256 + 320 (1) = 576 cm² (1)|(a) V = ⅓a²h (1)¶(b) ⅓ × 256 × 6 = 512 cm³ (1)¶(c) l = √(6² + 8²) = 10 cm (1); TSA = a² + 2al = 256 + 320 (1) = 576 cm² (1)
+E 4 | SEE 2081, SEE 2082
+Q बेलनामाथि सोली जोडिएको ठोस वस्तुको आधारको अर्धव्यास 7 cm, बेलनाको उचाइ 10 cm र सोलीको उचाइ 6 cm छ। (π = 22/7)¶(क) पूरा उचाइ कति?¶(ख) आयतन निकाल्नुहोस्।|A solid has a cone on top of a cylinder. The base radius is 7 cm, the cylinder is 10 cm high and the cone 6 cm high. (π = 22/7)¶(a) What is the total height?¶(b) Find the volume.
+A (क) 16 cm (1)¶(ख) बेलना: 22/7 × 49 × 10 = 1540 (1); सोली: ⅓ × 22/7 × 49 × 6 = 308 (1); जम्मा 1848 cm³ (1)|(a) 16 cm (1)¶(b) Cylinder: 22/7 × 49 × 10 = 1540 (1); cone: ⅓ × 22/7 × 49 × 6 = 308 (1); total 1848 cm³ (1)
+E 4 | SEE 2081, SEE 2082
+Q 6 m लामो र 5 m चौडा कोठाको भुइँमा 50 cm भुजाका वर्गाकार टायल बिछ्याउनु छ। एउटा टायलको रु. 90 पर्छ।¶(क) कति टायल चाहिन्छ?¶(ख) टायल र रु. 4,000 ज्याला गरी जम्मा खर्च निकाल्नुहोस्।|Square tiles of side 50 cm are laid on a floor 6 m long and 5 m wide. Each tile costs Rs 90.¶(a) How many tiles are needed?¶(b) Find the total cost with Rs 4,000 for labour.
+A (क) भुइँ 30 m², टायल 0.25 m² (1); 30 ÷ 0.25 = 120 (1)¶(ख) 120 × 90 = 10,800 (1); जम्मा रु. 14,800 (1)|(a) Floor 30 m², tile 0.25 m² (1); 30 ÷ 0.25 = 120 (1)¶(b) 120 × 90 = 10,800 (1); total Rs 14,800 (1)
+[10 Mathematics 4]
+E 5 | SEE 2081, SEE 2082
+Q एउटा समानान्तर श्रेणीको पहिलो पद 5 र पहिलो 10 पदको योग 185 छ।¶(क) Sₙ को सूत्र लेख्नुहोस्।¶(ख) समान अन्तर निकाल्नुहोस्।¶(ग) 20 औँ पद निकाल्नुहोस्।|The first term of an arithmetic series is 5 and the sum of its first 10 terms is 185.¶(a) Write the formula for Sₙ.¶(b) Find the common difference.¶(c) Find the 20th term.
+A (क) Sₙ = n/2 {2a + (n − 1)d} (1)¶(ख) 185 = 5(10 + 9d) (1); d = 3 (1)¶(ग) 5 + 19 × 3 (1) = 62 (1)|(a) Sₙ = n/2 {2a + (n − 1)d} (1)¶(b) 185 = 5(10 + 9d) (1); d = 3 (1)¶(c) 5 + 19 × 3 (1) = 62 (1)
+E 5 | SEE 2081, SEE 2082
+Q आयताकार बगैँचाको लम्बाइ चौडाइभन्दा 5 m बढी छ र क्षेत्रफल 84 m² छ।¶(क) वर्ग समीकरणको सामान्य रूप लेख्नुहोस्।¶(ख) चौडाइ x मानी समीकरण बनाउनुहोस्।¶(ग) लम्बाइ र चौडाइ निकाल्नुहोस्।|A garden is 5 m longer than it is wide. Its area is 84 m².¶(a) Write the general form of a quadratic equation.¶(b) Take the width as x and make an equation.¶(c) Find the length and width.
+A (क) ax² + bx + c = 0, a ≠ 0 (1)¶(ख) x(x + 5) = 84, x² + 5x − 84 = 0 (2)¶(ग) (x + 12)(x − 7) = 0 (1); चौडाइ 7 m, लम्बाइ 12 m (1)|(a) ax² + bx + c = 0, a ≠ 0 (1)¶(b) x(x + 5) = 84, x² + 5x − 84 = 0 (2)¶(c) (x + 12)(x − 7) = 0 (1); width 7 m, length 12 m (1)
+E 5 | SEE 2081, SEE 2082
+Q (क) सरल गर्नुहोस्: 1/(a − b) − 2b/(a² − b²)¶(ख) हल गर्नुहोस्: 4ˣ − 10 × 2ˣ + 16 = 0|(a) Simplify: 1/(a − b) − 2b/(a² − b²)¶(b) Solve: 4ˣ − 10 × 2ˣ + 16 = 0
+A (क) (a + b − 2b)/(a² − b²) (1) = (a − b)/((a + b)(a − b)) = 1/(a + b) (1)¶(ख) 2ˣ = y: y² − 10y + 16 = 0 (1); y = 2 वा 8 (1); x = 1 वा 3 (1)|(a) (a + b − 2b)/(a² − b²) (1) = (a − b)/((a + b)(a − b)) = 1/(a + b) (1)¶(b) Let 2ˣ = y: y² − 10y + 16 = 0 (1); y = 2 or 8 (1); x = 1 or 3 (1)
+[10 Mathematics 5]
+E 4 | SEE 2081, SEE 2082
+Q समानान्तर चतुर्भुज ABCD को भुजा DC मा बिन्दु E छ।¶(क) △ABE र ABCD को क्षेत्रफलको सम्बन्ध लेख्नुहोस्।¶(ख) △ABE = △ADE + △BCE प्रमाणित गर्नुहोस्।|E is a point on side DC of parallelogram ABCD.¶(a) Write the relation between the areas of △ABE and ABCD.¶(b) Prove that △ABE = △ADE + △BCE in area.
+A (क) △ABE = ½ ABCD, एउटै आधार AB र AB ∥ DC बिच (1)¶(ख) ABCD = △ABE + △ADE + △BCE (1)¶ABCD − △ABE = ½ ABCD (1)¶त्यसैले △ADE + △BCE = ½ ABCD = △ABE (1)|(a) △ABE = ½ ABCD, on the same base AB and between AB ∥ DC (1)¶(b) ABCD = △ABE + △ADE + △BCE (1)¶ABCD − △ABE = ½ ABCD (1)¶So △ADE + △BCE = ½ ABCD = △ABE (1)
+E 5 | SEE 2081, SEE 2082
+Q O केन्द्र भएको वृत्तमा ABCD चक्रीय चतुर्भुज हो। ∠BOD (लघु) = 140° छ, जहाँ A ठूलो चापमा पर्छ।¶(क) ∠BAD निकाल्नुहोस्।¶(ख) ∠BCD निकाल्नुहोस्।¶(ग) DC लाई E सम्म बढाउँदा ∠BCE कति हुन्छ? कारण दिनुहोस्।|ABCD is cyclic in a circle with centre O. The smaller ∠BOD = 140° and A lies on the major arc.¶(a) Find ∠BAD.¶(b) Find ∠BCD.¶(c) DC is produced to E. Find ∠BCE with a reason.
+A (क) ∠BAD = ½ × 140° (1) = 70° (1)¶(ख) 180° − 70° = 110° (1)¶(ग) 70° (1); चक्रीय चतुर्भुजको बाहिरी कोण सम्मुख भित्री कोण बराबर हुन्छ (1)|(a) ∠BAD = ½ × 140° (1) = 70° (1)¶(b) 180° − 70° = 110° (1)¶(c) 70° (1); an exterior angle of a cyclic quadrilateral equals the opposite interior angle (1)
+E 4 | SEE 2082
+Q (क) △ABC को रचना गर्नुहोस्: AB = 5 cm, BC = 6 cm, ∠B = 60°।¶(ख) त्यसको बराबर क्षेत्रफल र एउटा कोण 45° भएको समानान्तर चतुर्भुजको रचनाका चरण लेख्नुहोस्।|(a) Construct △ABC with AB = 5 cm, BC = 6 cm and ∠B = 60°.¶(b) Write the steps to construct a parallelogram of equal area with one angle 45°.
+A (क) BC = 6 cm तानेर B मा 60° र 5 cm नाप लिने, AC जोड्ने (1)¶(ख) A बाट BC समानान्तर रेखा तान्ने (1); BC को मध्यबिन्दु D लिने (1); D मा 45° बनाई समानान्तर रेखामा E र DC बराबर EF लिने; DCFE चाहिएको चतुर्भुज हो (1)|(a) Draw BC = 6 cm, make 60° at B, mark 5 cm and join AC (1)¶(b) Draw a line through A parallel to BC (1); mark the midpoint D of BC (1); make 45° at D to meet the parallel at E and take EF = DC; DCFE is the parallelogram (1)
+[10 Mathematics 6]
+E 6 | SEE 2081, SEE 2082
+Q 40 विद्यार्थीको प्राप्ताङ्क: 0–10: 4, 10–20: 8, 20–30: 14, 30–40: 10, 40–50: 4।¶(क) मध्यिका पर्ने श्रेणी लेख्नुहोस्।¶(ख) मध्यक निकाल्नुहोस्।¶(ग) मध्यिका निकाल्नुहोस्।¶(घ) 30 वा बढी ल्याउने कति प्रतिशत छन्?|Marks of 40 students: 0–10: 4, 10–20: 8, 20–30: 14, 30–40: 10, 40–50: 4.¶(a) Write the median class.¶(b) Find the mean.¶(c) Find the median.¶(d) What per cent scored 30 or more?
+A (क) N/2 = 20, श्रेणी 20–30 (1)¶(ख) Σfm = 20 + 120 + 350 + 350 + 180 = 1020 (1); 1020 ÷ 40 = 25.5 (1)¶(ग) 20 + (20 − 12)/14 × 10 (1) ≈ 25.71 (1)¶(घ) 14 ÷ 40 × 100 = 35% (1)|(a) N/2 = 20, class 20–30 (1)¶(b) Σfm = 20 + 120 + 350 + 350 + 180 = 1020 (1); 1020 ÷ 40 = 25.5 (1)¶(c) 20 + (20 − 12)/14 × 10 (1) ≈ 25.71 (1)¶(d) 14 ÷ 40 × 100 = 35% (1)
+E 5 | SEE 2081, SEE 2082
+Q झोलामा 4 काला र 2 सेता गुच्चा छन्। नफर्काई दुई गुच्चा निकालिन्छ।¶(क) दुई स्वतन्त्र घटनाको गुणन नियम लेख्नुहोस्।¶(ख) वृक्षचित्रका सम्भाव्यता देखाउनुहोस्।¶(ग) दुवै सेता हुने सम्भाव्यता निकाल्नुहोस्।¶(घ) एउटै रङका हुने सम्भाव्यता निकाल्नुहोस्।|A bag has 4 black and 2 white marbles. Two are drawn without replacement.¶(a) Write the multiplication law for two independent events.¶(b) Show the probabilities of a tree diagram.¶(c) Find the probability that both are white.¶(d) Find the probability that both are the same colour.
+A (क) P(A र B) = P(A) × P(B) (1)¶(ख) पहिलो: काला 4/6, सेता 2/6। कालापछि: 3/5, 2/5। सेतापछि: 4/5, 1/5 (2)¶(ग) 2/6 × 1/5 = 1/15 (1)¶(घ) 4/6 × 3/5 + 1/15 = 2/5 + 1/15 = 7/15 (1)|(a) P(A and B) = P(A) × P(B) (1)¶(b) First: black 4/6, white 2/6. After black: 3/5, 2/5. After white: 4/5, 1/5 (2)¶(c) 2/6 × 1/5 = 1/15 (1)¶(d) 4/6 × 3/5 + 1/15 = 2/5 + 1/15 = 7/15 (1)
+[10 Mathematics 7]
+E 4 | SEE 2081, SEE 2082
+Q 1.5 m अग्लो मानिसले 20√3 m टाढाबाट मन्दिरको टुप्पो हेर्दा उन्नतांश कोण 30° बन्यो।¶(क) उन्नतांश कोण भनेको के हो?¶(ख) चित्रमा थाहा भएका नाप लेख्नुहोस्।¶(ग) मन्दिरको उचाइ निकाल्नुहोस्।¶(घ) उचाइ उही रहँदा कोण 45° हुन मन्दिरबाट कति टाढा हुनुपर्छ?|A man 1.5 m tall sees the top of a temple 20√3 m away at an angle of elevation of 30°.¶(a) What is an angle of elevation?¶(b) Write the known measurements in a diagram.¶(c) Find the height of the temple.¶(d) How far from it should he stand for the angle to be 45°?
+A (क) माथिको वस्तु हेर्दा दृष्टिरेखा र तेर्सो रेखाबिचको कोण (1)¶(ख) आधार 20√3 m, कोण 30°, आँखाको उचाइ 1.5 m (1)¶(ग) tan 30° × 20√3 = 20 m; उचाइ 20 + 1.5 = 21.5 m (1)¶(घ) tan 45° = 1, त्यसैले 20 m (1)|(a) The angle between the line of sight to an object above and the horizontal (1)¶(b) Base 20√3 m, angle 30°, eye height 1.5 m (1)¶(c) tan 30° × 20√3 = 20 m; height 20 + 1.5 = 21.5 m (1)¶(d) tan 45° = 1, so 20 m (1)
