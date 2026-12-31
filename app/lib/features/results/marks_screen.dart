@@ -110,7 +110,7 @@ class _MarksFormState extends State<_MarksForm> {
         }
       });
 
-  Future<void> _save(List<ClassStudent> students, {required bool publish}) async {
+  Future<void> _save(List<Person> students, {required bool publish}) async {
     if (_busy) return;
     _publishing = publish;
     final valid = _form.currentState!.validate();
@@ -189,7 +189,7 @@ class _MarksFormState extends State<_MarksForm> {
             selected: _class,
             label: (c) =>
                 '${s.className(c.grade, c.section)}, ${s.ne ? c.subjectNe : c.subject}',
-            id: (c) => 'marks-class-${c.sectionId}',
+            id: (c) => 'marks-class-${c.id}',
             onPick: _pickClass,
           ),
           SectionTitle(s.whichExam),
@@ -231,8 +231,9 @@ class _MarksFormState extends State<_MarksForm> {
                     : null;
               }),
           SectionTitle(s.students),
-          AsyncView<List<ClassStudent>>(
-            key: ValueKey(_class.sectionId),
+          if (_class.optional) ...[Notice(s.optionalMarks), const SizedBox(height: 12)],
+          AsyncView<List<Person>>(
+            key: ValueKey(_class.id),
             load: () => AppScope.read(context).backend.studentsIn(_class.sectionId),
             builder: (context, students) => Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -276,7 +277,7 @@ class _MarksFormState extends State<_MarksForm> {
     );
   }
 
-  Widget _row(S s, ClassStudent st) {
+  Widget _row(S s, Person st) {
     final absent = _absent.contains(st.id);
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
@@ -307,7 +308,7 @@ class _MarksFormState extends State<_MarksForm> {
                 controller: _field(st.id),
                 keyboardType: const TextInputType.numberWithOptions(decimal: true),
                 validator: (v) {
-                  if (v.isEmpty) return _publishing ? s.needed : null;
+                  if (v.isEmpty) return _publishing && !_class.optional ? s.needed : null;
                   final mark = _number(v);
                   final full = _fullMarks ?? ClassTest.highestFullMarks;
                   // One digit after the point at most, such as 33.5.

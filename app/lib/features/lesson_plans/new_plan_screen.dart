@@ -24,7 +24,11 @@ class NewPlanScreen extends StatelessWidget {
         child: SingleChildScrollView(
           padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
           child: AsyncView<List<TaughtClass>>(
-            load: AppScope.read(context).backend.taughtClasses,
+            // Plans are built from official units, which a school's own subject lacks.
+            load: () async => [
+              for (final c in await AppScope.read(context).backend.taughtClasses())
+                if (curriculumFor(c.grade, c.subject).isNotEmpty) c,
+            ],
             builder: (context, classes) =>
                 _PlanForm(classes: classes, sectionId: sectionId, kind: kind),
           ),

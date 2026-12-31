@@ -56,9 +56,9 @@ class ResultStore {
   final List<ClassTest> _tests = [];
   int _nextId = 1;
 
-  static List<ClassStudent> studentsIn(String sectionId) => [
+  static List<Person> studentsIn(String sectionId) => [
         for (final s in mockStudents)
-          if (s.sectionId == sectionId) ClassStudent(id: s.id, name: s.name, nameNe: s.nameNe),
+          if (s.sectionId == sectionId) Person(id: s.id, name: s.name, nameNe: s.nameNe),
       ];
 
   // ---------- Teacher ----------
@@ -80,7 +80,9 @@ class ResultStore {
         test.fullMarks <= ClassTest.highestFullMarks &&
         students.containsAll(test.marks.keys) &&
         test.marks.values.every((m) => m == null || (m >= 0 && m <= test.fullMarks)) &&
-        (!test.published || test.marks.length == students.length);
+        (!test.published ||
+            test.taughtClass.optional && test.marks.isNotEmpty ||
+            test.marks.length == students.length);
     if (!valid) throw const BackendException(BackendError.notAllowed);
     final again = _tests.any((t) =>
         t.id != test.id &&
@@ -98,6 +100,9 @@ class ResultStore {
 
   void delete(String id, String teacherId) => _tests.removeAt(_own(id, teacherId));
 
+  bool hasTests(int grade, String subject) =>
+      _tests.any((t) => t.taughtClass.grade == grade && t.taughtClass.subject == subject);
+
   // ---------- Students and parents ----------
 
   List<Learner> childrenOf(String parentId) => [
@@ -108,15 +113,21 @@ class ResultStore {
 
   static List<Learner> everyStudent() => [for (final s in mockStudents) _child(s)];
 
+  /// 's-9a' is grade 9, section A.
+  static (int, String) classOf(String sectionId) {
+    final name = sectionId.substring(2);
+    final split = name.length - 1;
+    return (int.parse(name.substring(0, split)), name.substring(split).toUpperCase());
+  }
+
   static Learner _child(MockStudent s) {
-    // 's-9a' is grade 9, section A.
-    final name = s.sectionId.substring(2);
+    final (grade, section) = classOf(s.sectionId);
     return Learner(
       id: s.id,
       name: s.name,
       nameNe: s.nameNe,
-      grade: int.parse(name.substring(0, name.length - 1)),
-      section: name.substring(name.length - 1).toUpperCase(),
+      grade: grade,
+      section: section,
     );
   }
 

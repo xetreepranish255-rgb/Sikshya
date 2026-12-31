@@ -98,7 +98,7 @@ class _Sheet extends StatelessWidget {
     final s = S.of(context);
     final app = AppScope.of(context);
     final school = app.session?.displaySchool(s.ne) ?? '';
-    final first = sheet.results.first;
+    final first = sheet.rows.first.$2;
     final gpa = sheet.gpa;
     return Container(
       decoration: BoxDecoration(
@@ -140,11 +140,11 @@ class _Sheet extends StatelessWidget {
                   _cell(s.gradePoint, bold: true),
                 ],
               ),
-              for (final r in sheet.results)
+              for (final (subject, r) in sheet.rows)
                 TableRow(
                   children: [
                     _cell(s.ne ? r.subjectNe : r.subject, left: true),
-                    _cell(s.n(creditHours(r.classGrade, r.subject))),
+                    _cell(s.n(subject.creditHours)),
                     _cell(r.marks == null ? s.absent : s.marksOf(r.marks!, r.fullMarks)),
                     _cell(r.grade?.letter ?? '-', bold: true),
                     _cell(r.grade?.point == null ? '-' : s.n(r.grade!.point!.toStringAsFixed(1))),
@@ -161,7 +161,7 @@ class _Sheet extends StatelessWidget {
               gpa != null
                   ? '${s.gpa}: ${s.n(gpa.toStringAsFixed(2))}'
                   : sheet.missing.isNotEmpty
-                      ? s.gpaWaits(sheet.missing.map((m) => s.ne ? m.$1 : m.$2).join(', '))
+                      ? s.gpaWaits(sheet.missing.map((m) => s.ne ? m.nameNe : m.name).join(', '))
                       : s.noGpa,
               textAlign: TextAlign.center,
               style: TextStyle(

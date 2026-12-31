@@ -4,6 +4,7 @@ import '../../core/app_state.dart';
 import '../../core/strings.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import '../attendance/attendance_card.dart';
 import '../notices/notices_screen.dart';
 import '../results/results_list.dart';
 import 'home_header.dart';
@@ -59,6 +60,8 @@ class _ParentHomeState extends State<ParentHome> {
                         id: (c) => 'child-${c.id}',
                         onPick: (c) => setState(() => _childId = c.id),
                       ),
+                      SectionTitle(s.attendance),
+                      AttendanceCard(studentId: child.id),
                       SectionTitle(s.resultsFor(s.ne ? child.nameNe : child.name)),
                       ResultsList(studentId: child.id, name: child.name, nameNe: child.nameNe),
                       const SizedBox(height: 4),

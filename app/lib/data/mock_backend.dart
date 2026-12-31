@@ -2,10 +2,12 @@ import '../core/bs_date.dart';
 import 'backend.dart';
 import 'curriculum.dart';
 import 'exam_practice.dart';
+import 'mock_attendance.dart';
 import 'mock_homework.dart';
 import 'mock_plans.dart';
 import 'mock_questions.dart';
 import 'mock_results.dart';
+import 'mock_subjects.dart';
 import 'models.dart';
 import 'ready_notes.dart';
 import 'topic_notes.dart';
@@ -37,6 +39,7 @@ class MockBackend implements Backend {
     // Created now, so its due dates count from the day the app was opened.
     _homework = HomeworkStore(today: () => _today, science: _classes);
     _questions = QuestionStore(today: () => _today, science: _classes);
+    _attendance = AttendanceStore(today: _today, weeklyHolidays: _holidays);
     _results = ResultStore(today: _today, science: _classes);
     // Oldest first, as they are added.
     for (final (days, audience, title, text) in const [
@@ -109,6 +112,9 @@ class MockBackend implements Backend {
     ),
   ];
 
+  static const _holidays = {DateTime.saturday, DateTime.sunday};
+
+  /// Classes of the demo teacher that are there from the start.
   static const _classes = [
     TaughtClass(
         sectionId: 's-9a', grade: 9, section: 'A', subject: 'Science', subjectNe: 'विज्ञान'),
@@ -128,6 +134,8 @@ class MockBackend implements Backend {
   late final HomeworkStore _homework;
   late final QuestionStore _questions;
   late final ResultStore _results;
+  late final AttendanceStore _attendance;
+  final _subjects = SubjectStore();
 
   DateTime get _today => dayOf(nepalTime(_clock()));
   final List<_Registration> _pending = [];
@@ -166,7 +174,7 @@ class MockBackend implements Backend {
         schoolId: 'school-1',
         schoolName: 'Namuna Secondary School',
         schoolNameNe: 'नमुना माध्यमिक विद्यालय',
-        weeklyHolidays: const {DateTime.saturday, DateTime.sunday},
+        weeklyHolidays: _holidays,
       );
 
   Future<void> _wait() async {
@@ -305,6 +313,9 @@ class MockBackend implements Backend {
       openQuestions:
           _questions.visibleTo(session).where((q) => !q.answered).length,
       diaryFilled: false,
+      attendanceLeft: _holidays.contains(_today.weekday)
+          ? 0
+          : _classes.where((c) => _attendance.of(c.sectionId, _today).isEmpty).length,
     );
   }
 
@@ -407,7 +418,7 @@ class MockBackend implements Backend {
   Future<List<TaughtClass>> taughtClasses() async {
     await _wait();
     _require(AppRole.teacher);
-    return _classes;
+    return _taught;
   }
 
   @override
@@ -436,7 +447,7 @@ class MockBackend implements Backend {
     await _wait();
     final session = _require(AppRole.teacher);
     final teaches =
-        _classes.any((c) => c.sectionId == request.taughtClass.sectionId);
+        _classes.any((c) => c.id == request.taughtClass.id);
     if (!teaches) throw const BackendException(BackendError.notAllowed);
     final plan = _build(request, session.weeklyHolidays);
     _plans.add(plan);
@@ -591,17 +602,111 @@ class MockBackend implements Backend {
     _notices.removeAt(index);
   }
 
+  // ---------- Subjects ----------
+
+  /// Every class and subject of the signed-in teacher.
+  List<TaughtClass> get _taught => [..._classes, ..._subjects.givenTo(_current?.userId ?? '')];
+
+  @override
+  Future<List<SchoolSubject>> subjects(int grade) async {
+    await _wait();
+    final schoolId = _current?.schoolId;
+    if (schoolId == null) throw const BackendException(BackendError.notAllowed);
+    return _subjects.list(schoolId, grade);
+  }
+
+  @override
+  Future<void> addSubject(SchoolSubject subject, {String? teacherId}) async {
+    await _wait();
+    final schoolId = _require(AppRole.schoolAdmin).schoolId!;
+    _subjects.add(schoolId, subject, teacherId, [
+      if (schoolId == 'school-1')
+        for (final c in _classes)
+          if (c.grade == subject.grade)
+            TaughtClass(
+              sectionId: c.sectionId,
+              grade: c.grade,
+              section: c.section,
+              subject: subject.name,
+              subjectNe: subject.nameNe,
+              optional: subject.optional,
+            ),
+    ]);
+  }
+
+  @override
+  Future<void> removeSubject(String id) async {
+    await _wait();
+    final schoolId = _require(AppRole.schoolAdmin).schoolId!;
+    final subject = _subjects.find(schoolId, id);
+    if (schoolId == 'school-1' && _results.hasTests(subject.grade, subject.name)) {
+      throw const BackendException(BackendError.hasMarks);
+    }
+    _subjects.remove(schoolId, subject);
+  }
+
+  @override
+  Future<List<Person>> teachers() async {
+    await _wait();
+    return _require(AppRole.schoolAdmin).schoolId == 'school-1'
+        ? SubjectStore.teachers
+        : const [];
+  }
+
+  // ---------- Attendance ----------
+
+  @override
+  Future<Map<String, Presence>> attendance(String sectionId, DateTime day) async {
+    await _wait();
+    _teaches(sectionId);
+    return _attendance.of(sectionId, dayOf(day));
+  }
+
+  @override
+  Future<void> saveAttendance(
+      String sectionId, DateTime day, Map<String, Presence> entries) async {
+    await _wait();
+    _teaches(sectionId);
+    _attendance.save(sectionId, dayOf(day), entries, today: _today, weeklyHolidays: _holidays);
+  }
+
+  @override
+  Future<AttendanceRecord> attendanceOf(String studentId) async {
+    await _wait();
+    _mayRead(studentId);
+    return _attendance.record(studentId);
+  }
+
+  @override
+  Future<List<SectionAttendance>> schoolAttendance(DateTime day) async {
+    await _wait();
+    if (_require(AppRole.schoolAdmin).schoolId != 'school-1') return const [];
+    return [
+      for (final id in AttendanceStore.sections)
+        if ((ResultStore.classOf(id), _attendance.of(id, dayOf(day))) case (final c, final entries))
+          SectionAttendance(
+            grade: c.$1,
+            section: c.$2,
+            students: ResultStore.studentsIn(id).length,
+            present: entries.isEmpty
+                ? null
+                : entries.values.where((p) => p == Presence.present).length,
+          ),
+    ]..sort((a, b) =>
+        a.grade != b.grade ? a.grade.compareTo(b.grade) : a.section.compareTo(b.section));
+  }
+
   // ---------- Tests and results ----------
 
   void _teaches(String sectionId, [String? subject]) {
     _require(AppRole.teacher);
-    final teaches = _classes
+    final teaches = _taught
         .any((c) => c.sectionId == sectionId && (subject == null || c.subject == subject));
     if (!teaches) throw const BackendException(BackendError.notAllowed);
   }
 
   @override
-  Future<List<ClassStudent>> studentsIn(String sectionId) async {
+  Future<List<Person>> studentsIn(String sectionId) async {
     await _wait();
     _teaches(sectionId);
     return ResultStore.studentsIn(sectionId);
@@ -659,9 +764,8 @@ class MockBackend implements Backend {
         : const [];
   }
 
-  @override
-  Future<List<TestResult>> results(String studentId) async {
-    await _wait();
+  /// A student's own record is open to them, their parent and the school office.
+  void _mayRead(String studentId) {
     final session = _current;
     final allowed = switch (session?.role) {
       AppRole.student => session!.userId == studentId,
@@ -670,6 +774,12 @@ class MockBackend implements Backend {
       _ => false,
     };
     if (!allowed) throw const BackendException(BackendError.notAllowed);
+  }
+
+  @override
+  Future<List<TestResult>> results(String studentId) async {
+    await _wait();
+    _mayRead(studentId);
     return _results.resultsOf(studentId);
   }
 
@@ -696,9 +806,7 @@ class MockBackend implements Backend {
   }) async {
     await _wait();
     final session = _require(AppRole.teacher);
-    if (!_classes.any((c) => c.sectionId == taughtClass.sectionId)) {
-      throw const BackendException(BackendError.notAllowed);
-    }
+    _teaches(taughtClass.sectionId, taughtClass.subject);
     return _homework.add(Homework(
       id: 'homework-${_nextId++}',
       teacherId: session.userId,

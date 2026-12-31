@@ -1,6 +1,6 @@
 import 'models.dart';
 
-enum BackendError { wrongDetails, duplicateSchool, duplicateExam, notAllowed, notFound, hasSubmissions, phoneNumber, offline }
+enum BackendError { wrongDetails, duplicateSchool, duplicateExam, duplicateSubject, hasMarks, notAllowed, notFound, hasSubmissions, phoneNumber, offline }
 
 class BackendException implements Exception {
   const BackendException(this.error);
@@ -43,6 +43,30 @@ abstract interface class Backend {
   });
   Future<void> deleteNotice(String id);
 
+  // Subjects of the signed-in person's school, one class at a time.
+  Future<List<SchoolSubject>> subjects(int grade);
+
+  /// For the school administrator. The teacher gets it in every section.
+  Future<void> addSubject(SchoolSubject subject, {String? teacherId});
+
+  /// Refused once a student has a mark in it.
+  Future<void> removeSubject(String id);
+  Future<List<Person>> teachers();
+
+  // Attendance. Any teacher of the class takes it, once a day for the class.
+  /// By student id, and empty when it has not been taken.
+  Future<Map<String, Presence>> attendance(String sectionId, DateTime day);
+
+  /// Needs every student of the class, on a school day of the past week.
+  Future<void> saveAttendance(
+      String sectionId, DateTime day, Map<String, Presence> entries);
+
+  /// Open to the same people as [results].
+  Future<AttendanceRecord> attendanceOf(String studentId);
+
+  /// Every class on one day, for the school administrator.
+  Future<List<SectionAttendance>> schoolAttendance(DateTime day);
+
   Future<List<TaughtClass>> taughtClasses();
   Future<List<CurriculumTopic>> topics(int grade, String subject);
   Future<List<LessonPlan>> lessonPlans();
@@ -73,7 +97,7 @@ abstract interface class Backend {
   Future<void> deleteNote(String id);
 
   // Tests and marks, for the teacher of the class.
-  Future<List<ClassStudent>> studentsIn(String sectionId);
+  Future<List<Person>> studentsIn(String sectionId);
   Future<List<ClassTest>> classTests();
 
   /// Adds a test, or changes the one with [id]. A published test needs a mark or

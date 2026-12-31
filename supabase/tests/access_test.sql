@@ -264,6 +264,55 @@ select t.ok((select array_agg(marks) from test_marks) = '{38.5}', 'student sees 
 select t.denied('update test_marks set marks = 50', 'student cannot change a mark');
 select t.login(24);
 select t.ok((select count(*) from test_marks) + (select count(*) from class_tests) + (select count(*) from guardians) = 0, 'parent of another school sees nothing');
+
+-- Subjects of a class
+select t.login(10);
+insert into grade_subjects (school_id, grade, subject_id, credit_hours) values (:'a', 9, t.u(311), 5), (:'a', 9, t.u(312), 5);
+select t.denied(format('insert into grade_subjects (school_id, grade, subject_id, credit_hours) values (%L, 9, %L, 5)', :'a', t.u(411)), 'a subject of another school cannot be used');
+select t.denied(format('delete from grade_subjects where subject_id = %L', t.u(311)), 'a subject with marks cannot be removed from the class');
+select t.denied(format('delete from subjects where id = %L', t.u(311)), 'a subject with marks cannot be deleted');
+delete from grade_subjects where subject_id = t.u(312);
+select t.ok((select count(*) from grade_subjects) = 1, 'head removes a subject without marks');
+select t.login(11);
+select t.ok((select count(*) from grade_subjects) = 1, 'teacher reads the subjects');
+select t.denied('update grade_subjects set credit_hours = 1', 'teacher cannot change the subjects');
+select t.login(20);
+select t.ok((select count(*) from grade_subjects) = 0, 'another school does not see them');
+
+-- Attendance, on the last two days that are not a weekly holiday
+reset role;
+select max(d)::date as d1, (array_agg(d order by d desc))[2]::date as d2
+from generate_series((now() at time zone 'Asia/Kathmandu')::date - 6, (now() at time zone 'Asia/Kathmandu')::date, interval '1 day') d
+where extract(isodow from d) not in (6, 7) \gset
+select max(d)::date as sat
+from generate_series((now() at time zone 'Asia/Kathmandu')::date - 6, (now() at time zone 'Asia/Kathmandu')::date, interval '1 day') d
+where extract(isodow from d) = 6 \gset
+set role authenticated;
+select t.login(11);
+insert into attendance (school_id, section_id, student_id, day, presence, taken_by) values
+ (:'a', t.u(301), t.u(13), :'d1', 'present', t.u(11)), (:'a', t.u(301), t.u(14), :'d1', 'absent', t.u(11));
+select t.denied(format('insert into attendance (school_id, section_id, student_id, day, presence, taken_by) values (%L, %L, %L, %L, ''present'', %L)', :'a', t.u(301), t.u(13), :'d1', t.u(11)), 'one entry a day for a student');
+select t.denied(format('insert into attendance (school_id, section_id, student_id, day, presence, taken_by) values (%L, %L, %L, %L, ''present'', %L)', :'a', t.u(301), t.u(13), :'sat', t.u(11)), 'no attendance on a weekly holiday');
+select t.denied(format('insert into attendance (school_id, section_id, student_id, day, presence, taken_by) values (%L, %L, %L, current_date + 3, ''present'', %L)', :'a', t.u(301), t.u(13), t.u(11)), 'no attendance for a future day');
+select t.denied(format('insert into attendance (school_id, section_id, student_id, day, presence, taken_by) values (%L, %L, %L, current_date - 30, ''present'', %L)', :'a', t.u(301), t.u(13), t.u(11)), 'no attendance for a day long ago');
+select t.denied(format('insert into attendance (school_id, section_id, student_id, day, presence, taken_by) values (%L, %L, %L, %L, ''present'', %L)', :'a', t.u(302), t.u(15), :'d1', t.u(11)), 'teacher cannot take attendance of a class they do not teach');
+select t.denied(format('insert into attendance (school_id, section_id, student_id, day, presence, taken_by) values (%L, %L, %L, %L, ''present'', %L)', :'a', t.u(301), t.u(15), :'d1', t.u(11)), 'a student of another class cannot be entered');
+select t.denied(format('insert into attendance (school_id, section_id, student_id, day, presence, taken_by) values (%L, %L, %L, %L, ''present'', %L)', :'a', t.u(301), t.u(13), :'d2', t.u(12)), 'nobody takes attendance as someone else');
+select t.denied('delete from attendance', 'attendance cannot be deleted');
+select t.login(12);
+update attendance set presence = 'leave', taken_by = t.u(12) where student_id = t.u(14);
+select t.ok((select presence = 'leave' from attendance where student_id = t.u(14)), 'another teacher of the class corrects it');
+select t.login(16);
+select t.ok((select array_agg(student_id) from attendance) = array[t.u(13)], 'parent sees only their own child''s attendance');
+select t.denied('update attendance set presence = ''present''', 'parent cannot change attendance');
+select t.login(14);
+select t.ok((select array_agg(student_id) from attendance) = array[t.u(14)], 'student sees only their own attendance');
+select t.denied(format('update attendance set presence = ''present'', taken_by = %L', t.u(14)), 'student cannot change attendance');
+select t.login(10);
+select t.ok((select count(*) from attendance) = 2, 'head sees the attendance of the school');
+select t.login(20);
+select t.ok((select count(*) from attendance) = 0, 'another school does not see it');
+
 select t.login(10);
 delete from guardians where parent_id = t.u(17);
 select t.login(17);

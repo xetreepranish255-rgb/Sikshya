@@ -186,6 +186,10 @@ attempts are limited on the server.
 - Grades (`app/lib/data/grading.dart`) follow the Letter Grading Directive 2078. GPA is weighted by credit hours, which
   are the official teaching hours divided by 32. There is no GPA while a subject is missing, absent or NG. Theory and
   internal marks are not kept apart yet, so a marksheet is for school exams only and says so.
+- Each school chooses the subjects of every class with their credit hours (`grade_subjects`). One with marks cannot be
+  removed. An optional subject does not hold back the GPA. Lesson plans and notes exist for the five official ones only.
+- Attendance (`attendance`) is one entry for each student and school day. Any teacher of the class takes it, and it can be
+  corrected for 7 days. Below 75 percent the app warns, as the Letter Grading Directive asks for 75 before final exams.
 - Textbooks (`app/lib/data/textbooks.dart`) are links to the Curriculum Development Centre's own files, never copies.
   When a new edition comes out, open the new file, check its class, subject and page count, then change the link.
 

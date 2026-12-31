@@ -5,9 +5,11 @@ import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import '../attendance/school_attendance_screen.dart';
 import '../notices/new_notice_screen.dart';
 import '../notices/notices_screen.dart';
 import '../results/school_results_screen.dart';
+import '../subjects/subjects_screen.dart';
 import 'home_header.dart';
 
 class SchoolAdminHome extends StatelessWidget {
@@ -55,6 +57,22 @@ class SchoolAdminHome extends StatelessWidget {
                   trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
                   onTap: () => Navigator.of(context).push(
                       MaterialPageRoute<void>(builder: (_) => const SchoolResultsScreen())),
+                ),
+                InfoRow(
+                  key: const Key('open-attendance'),
+                  title: s.attendance,
+                  detail: s.attendanceDetail,
+                  trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
+                  onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(builder: (_) => const SchoolAttendanceScreen())),
+                ),
+                InfoRow(
+                  key: const Key('open-subjects'),
+                  title: s.subjects,
+                  detail: s.subjectsDetail,
+                  trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
+                  onTap: () => Navigator.of(context)
+                      .push(MaterialPageRoute<void>(builder: (_) => const SubjectsScreen())),
                 ),
                 SectionTitle(s.school),
                 InfoRow(title: s.students, trailing: _count(s, data.students)),

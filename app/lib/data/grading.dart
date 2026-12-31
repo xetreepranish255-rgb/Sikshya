@@ -1,4 +1,3 @@
-import 'curriculum.dart';
 import 'models.dart';
 
 /// Nepal's Letter Grading Directive, 2078, the same for classes 1 to 12.
@@ -33,29 +32,30 @@ enum Grade {
 double percentOf(double marks, int fullMarks) =>
     ((marks * 10).round() * 100 ~/ fullMarks) / 10;
 
-/// One credit hour is 32 hours of teaching. The hours are the official ones.
-int creditHours(int grade, String subject) =>
-    curriculumFor(grade, subject).fold(0, (sum, u) => sum + u.hours) ~/ 32;
-
 /// Everything one student got in one school exam.
 class Marksheet {
-  Marksheet(this.exam, Iterable<TestResult> all)
-      : results = [
-          for (final (_, subject) in curriculumSubjects)
-            for (final r in all)
-              if (r.exam == exam && r.subject == subject) r,
+  Marksheet(this.exam, Iterable<TestResult> results, Iterable<SchoolSubject> subjects)
+      : rows = [
+          for (final s in subjects)
+            for (final r in results)
+              if (r.exam == exam && r.classGrade == s.grade && r.subject == s.name) (s, r),
+        ],
+        missing = [
+          for (final s in subjects)
+            if (!s.optional &&
+                results.any((r) => r.exam == exam && r.classGrade == s.grade) &&
+                !results.any((r) =>
+                    r.exam == exam && r.classGrade == s.grade && r.subject == s.name))
+              s,
         ];
 
   final ExamKind exam;
 
-  /// In the order of [curriculumSubjects].
-  final List<TestResult> results;
+  /// In the order of the school's subjects.
+  final List<(SchoolSubject, TestResult)> rows;
 
-  /// Subjects whose marks are not published yet, as (Nepali, English).
-  List<(String, String)> get missing => [
-        for (final s in curriculumSubjects)
-          if (!results.any((r) => r.subject == s.$2)) s,
-      ];
+  /// Subjects whose marks are not published yet. Optional ones are left out.
+  final List<SchoolSubject> missing;
 
   /// Grade points weighted by credit hours. Null while a subject is missing,
   /// and when the student was absent or not graded in any subject.
@@ -63,20 +63,20 @@ class Marksheet {
     if (missing.isNotEmpty) return null;
     var points = 0.0;
     var hours = 0;
-    for (final r in results) {
+    for (final (subject, r) in rows) {
       final point = r.grade?.point;
       if (point == null) return null;
-      final credit = creditHours(r.classGrade, r.subject);
-      points += point * credit;
-      hours += credit;
+      points += point * subject.creditHours;
+      hours += subject.creditHours;
     }
     return hours == 0 ? null : points / hours;
   }
 
   /// One for every school exam with a published mark, newest exam first.
-  static List<Marksheet> from(List<TestResult> results) => [
+  static List<Marksheet> from(List<TestResult> results, List<SchoolSubject> subjects) => [
         for (final exam in ExamKind.values.reversed)
-          if (exam != ExamKind.classTest && results.any((r) => r.exam == exam))
-            Marksheet(exam, results),
+          if (exam != ExamKind.classTest)
+            if (Marksheet(exam, results, subjects) case final sheet when sheet.rows.isNotEmpty)
+              sheet,
       ];
 }

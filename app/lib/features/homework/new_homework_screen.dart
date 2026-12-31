@@ -104,7 +104,7 @@ class _HomeworkFormState extends State<_HomeworkForm> {
             selected: _class,
             label: (c) =>
                 '${s.className(c.grade, c.section)}, ${s.ne ? c.subjectNe : c.subject}',
-            id: (c) => 'class-${c.sectionId}',
+            id: (c) => 'class-${c.id}',
             onPick: (c) => setState(() => _class = c),
           ),
           const SizedBox(height: 20),

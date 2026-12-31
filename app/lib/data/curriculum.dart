@@ -14,6 +14,10 @@ const curriculumGrades = [8, 9, 10];
 List<CurriculumTopic> curriculumFor(int grade, String subject) =>
     officialUnits[(grade, subject)] ?? const [];
 
+/// One credit hour is 32 hours of teaching. The hours are the official ones.
+int officialCreditHours(int grade, String subject) =>
+    curriculumFor(grade, subject).fold(0, (sum, u) => sum + u.hours) ~/ 32;
+
 /// Our suggestion, not part of the curriculum: 32 teaching weeks, fewer in
 /// months with enrolment, Dashain, Tihar or final revision. Chaitra is for exams.
 const _weeksInMonth = [2, 4, 3, 3, 4, 2, 2, 4, 3, 3, 2, 0];

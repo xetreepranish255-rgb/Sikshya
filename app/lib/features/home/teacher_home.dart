@@ -6,6 +6,7 @@ import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
+import '../attendance/attendance_screen.dart';
 import '../exams/exam_screen.dart';
 import '../homework/teacher_homework_tab.dart';
 import '../lesson_plans/new_plan_screen.dart';
@@ -109,6 +110,13 @@ class TeacherHome extends StatelessWidget {
                         _Task(text: s.noClasses, done: true)
                       else if (missing.isEmpty)
                         _Task(text: s.plansReady, done: true, onTap: plans),
+                      if (!holiday)
+                        _Task(
+                          key: const Key('open-attendance'),
+                          text: s.attendanceTask(data.attendanceLeft),
+                          done: data.attendanceLeft == 0,
+                          onTap: () => open(const AttendanceScreen()),
+                        ),
                       if (!holiday)
                         for (final p in missing)
                           _Task(

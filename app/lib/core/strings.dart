@@ -302,8 +302,8 @@ class S {
       'तस्बिर छाप्न वा WhatsApp मा पठाउन मिल्छ। यसमा विद्यार्थीको नतिजा छ, त्यसैले परिवारबाहिर नपठाउनुहोस्।',
       'You can print the picture or send it on WhatsApp. It shows a student\'s marks, so please share it only with the family.');
   String get cannotSave => _t('तस्बिर बनेन। फेरि प्रयास गर्नुहोस्।', 'Could not make the picture. Please try again.');
-  String get myResults => _t('मेरो नतिजा', 'My results');
-  String get myResultsDetail => _t('शिक्षकले राखेका परीक्षाका अङ्क', 'Test marks from your teachers');
+  String get myResults => _t('मेरो नतिजा र हाजिरी', 'My results and attendance');
+  String get myResultsDetail => _t('परीक्षाका अङ्क, ग्रेड र विद्यालय आएका दिन', 'Marks, grades and days at school');
   String get noResults => _t('अहिले कुनै नतिजा छैन।', 'No results yet.');
   String get myChildren => _t('मेरा बालबालिका', 'My children');
   String get noChildren => _t(
@@ -313,6 +313,64 @@ class S {
   String get askTeacherAboutMarks => _t(
       'अङ्कबारे प्रश्न भए विद्यालयमा विषय शिक्षकसँग कुरा गर्नुहोस्।',
       'If you have a question about a mark, please talk to the subject teacher at school.');
+
+  // Attendance
+  String get attendance => _t('हाजिरी', 'Attendance');
+  String get attendanceDetail => _t('हरेक कक्षामा कति आए', 'How many came in each class');
+  String get takeAttendance => _t('हाजिरी लिनुहोस्', 'Take attendance');
+  String attendanceTask(int left) => left == 0
+      ? _t('आजको हाजिरी लिइयो', "Today's attendance is done")
+      : _t('${n(left)} कक्षाको हाजिरी लिनुहोस्',
+          'Take attendance for $left ${left == 1 ? 'class' : 'classes'}');
+  String get whichDay => _t('कुन दिन?', 'Which day?');
+  String presence(Presence p) => switch (p) {
+        Presence.present => _t('उपस्थित', 'Present'),
+        Presence.absent => absent,
+        Presence.leave => _t('बिदा', 'On leave'),
+      };
+  String presentOf(int present, int all) =>
+      _t('${n(all)} मध्ये ${n(present)} उपस्थित', 'Present $present of $all');
+  String get attendanceTaken =>
+      _t('यो दिनको हाजिरी लिइसकियो। सच्याउन सक्नुहुन्छ।', 'Already taken for this day. You can correct it.');
+  String get attendanceNotTaken => _t(
+      'यो दिनको हाजिरी लिइएको छैन। नआएका विद्यार्थीमात्र बदल्नुहोस्, अनि सुरक्षित गर्नुहोस्।',
+      'Not taken yet. Change only the students who are away, then save.');
+  String get saveAttendance => _t('हाजिरी सुरक्षित गर्नुहोस्', 'Save attendance');
+  String get attendanceSaved => _t('हाजिरी सुरक्षित भयो।', 'Attendance saved.');
+  String get attendanceNote => _t(
+      'कक्षाको हाजिरी दिनमा एक पटक हो। त्यस कक्षाका जुनसुकै शिक्षकले लिन वा ७ दिनभित्र सच्याउन सक्छन्। हरेक अभिभावकले आफ्नो बालबालिकाको मात्र देख्छन्।',
+      'A class has one attendance a day. Any teacher of the class can take it, or correct it within 7 days. Each parent sees only their own child.');
+  String get noAttendance => _t('अहिले हाजिरी छैन।', 'No attendance yet.');
+  String get notTaken => _t('लिइएको छैन', 'Not taken');
+  String get lowAttendance => _t(
+      'हाजिरी ७५% भन्दा कम छ। अन्तिम परीक्षाका लागि ७५% चाहिन्छ। विद्यालयसँग कुरा गर्नुहोस्।',
+      'Attendance is below 75%. The final exam needs 75%. Please talk to the school.');
+  String get results => _t('नतिजा', 'Results');
+
+  // Subjects of the school
+  String get subjects => _t('विषय', 'Subjects');
+  String get subjectsDetail =>
+      _t('हरेक कक्षाका विषय थप्नुहोस् वा हटाउनुहोस्', 'Add or remove the subjects of each class');
+  String get addSubject => _t('विषय थप्नुहोस्', 'Add a subject');
+  String get subjectInNepali => _t('विषयको नाम (नेपालीमा)', 'Subject name in Nepali');
+  String get subjectInEnglish => _t('विषयको नाम (अङ्ग्रेजीमा)', 'Subject name in English');
+  String creditHoursOf(int c) => _t('${n(c)} क्रेडिट घण्टा', c == 1 ? '1 credit hour' : '$c credit hours');
+  String get optional => _t('ऐच्छिक विषय', 'Optional subject');
+  String get optionalDetail =>
+      _t('सबै विद्यार्थीले नपढ्ने विषय', 'Only some students take it');
+  String get whoTeaches => _t('कसले पढाउनुहुन्छ?', 'Who teaches it?');
+  String get decideLater => _t('पछि छान्ने', 'Decide later');
+  String get subjectExists =>
+      _t('यो कक्षामा यो विषय पहिले नै छ।', 'This class already has this subject.');
+  String get subjectHasMarks => _t('यो विषयमा अङ्क छन्, त्यसैले हटाउन मिल्दैन।',
+      'This subject already has marks, so it cannot be removed.');
+  String removeSubjectQuestion(String name) =>
+      _t('$name यो कक्षाबाट हटाउने?', 'Remove $name from this class?');
+  String get newSubjectNote => _t(
+      'विषय थपेपछि लब्धाङ्कपत्रको GPA त्यसको अङ्क नआएसम्म देखिँदैन। ऐच्छिक विषयले GPA रोक्दैन।',
+      'After you add a subject, the GPA on marksheets waits for its marks. An optional subject does not hold it back.');
+  String get optionalMarks => _t('ऐच्छिक विषय: नपढ्ने विद्यार्थीको ठाउँ खाली छोड्नुहोस्।',
+      'Optional subject: leave the box empty for students who do not take it.');
 
   // Textbooks
   String get textbooks => _t('पाठ्यपुस्तक', 'Textbooks');

@@ -133,12 +133,16 @@ class TeacherDashboard {
     required this.toReview,
     required this.openQuestions,
     required this.diaryFilled,
+    required this.attendanceLeft,
   });
 
   final List<ClassPeriod> periods;
   final int toReview;
   final int openQuestions;
   final bool diaryFilled;
+
+  /// Classes without attendance today.
+  final int attendanceLeft;
 }
 
 class LearningResource {
@@ -231,9 +235,9 @@ class SchoolNotice {
   final DateTime postedOn;
 }
 
-/// A student as their teacher sees them.
-class ClassStudent {
-  const ClassStudent({required this.id, required this.name, required this.nameNe});
+/// A student or teacher in a list.
+class Person {
+  const Person({required this.id, required this.name, required this.nameNe});
 
   final String id;
   final String name;
@@ -255,6 +259,70 @@ class Learner {
   final String nameNe;
   final int grade;
   final String section;
+}
+
+/// A subject one class of the school has.
+class SchoolSubject {
+  const SchoolSubject({
+    required this.id,
+    required this.grade,
+    required this.name,
+    required this.nameNe,
+    required this.creditHours,
+    required this.optional,
+  });
+
+  static const longestName = 60;
+  static const mostCreditHours = 10;
+
+  final String id;
+  final int grade;
+  final String name;
+  final String nameNe;
+
+  /// How much it counts in the GPA.
+  final int creditHours;
+
+  /// Only some students take it, so a missing mark does not hold back the GPA.
+  final bool optional;
+}
+
+enum Presence { present, absent, leave }
+
+/// Attendance can be entered or corrected this many days back.
+const attendanceDays = 7;
+
+/// The Letter Grading Directive asks for this much before a final exam.
+const examAttendancePercent = 75;
+
+class AttendanceRecord {
+  const AttendanceRecord(this.days);
+
+  /// School days with attendance taken, newest first.
+  final List<(DateTime, Presence)> days;
+
+  int count(Presence presence) => days.where((d) => d.$2 == presence).length;
+
+  /// One digit after the point, cut and not rounded up. Null before the first day.
+  double? get percent =>
+      days.isEmpty ? null : (count(Presence.present) * 1000 ~/ days.length) / 10;
+}
+
+/// One class on one day, for the school office.
+class SectionAttendance {
+  const SectionAttendance({
+    required this.grade,
+    required this.section,
+    required this.students,
+    required this.present,
+  });
+
+  final int grade;
+  final String section;
+  final int students;
+
+  /// Null when attendance has not been taken.
+  final int? present;
 }
 
 /// The school exams share a marksheet. A class test stands alone.
@@ -352,6 +420,7 @@ class TaughtClass {
     required this.section,
     required this.subject,
     required this.subjectNe,
+    this.optional = false,
   });
 
   final String sectionId;
@@ -359,6 +428,12 @@ class TaughtClass {
   final String section;
   final String subject;
   final String subjectNe;
+
+  /// Not every student of the class takes it.
+  final bool optional;
+
+  /// A teacher can have two subjects in one class.
+  String get id => '$sectionId-$subject';
 }
 
 /// One unit of a subject. Title and hours come from the published curriculum.

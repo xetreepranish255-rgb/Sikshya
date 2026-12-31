@@ -7,6 +7,7 @@ import '../../data/grading.dart';
 import '../../data/models.dart';
 import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
+import '../attendance/attendance_card.dart';
 import 'marksheet_screen.dart';
 
 /// Published results of one student: marksheets first, then every test.
@@ -22,14 +23,29 @@ class ResultsList extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = S.of(context);
     final app = AppScope.of(context);
-    return AsyncView<List<TestResult>>(
+    return AsyncView<(List<TestResult>, List<SchoolSubject>)>(
       key: ValueKey('$studentId ${app.dataVersion}'),
-      load: () => app.backend.results(studentId),
-      builder: (context, list) => Column(
+      load: () async {
+        final results = await app.backend.results(studentId);
+        return (
+          results,
+          [
+            for (final grade in {for (final r in results) r.classGrade})
+              ...await app.backend.subjects(grade),
+          ],
+        );
+      },
+      builder: (context, data) => _list(context, s, data.$1, data.$2),
+    );
+  }
+
+  Widget _list(
+          BuildContext context, S s, List<TestResult> list, List<SchoolSubject> subjects) =>
+      Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (list.isEmpty) Notice(s.noResults),
-          for (final sheet in Marksheet.from(list))
+          for (final sheet in Marksheet.from(list, subjects))
             Padding(
               padding: const EdgeInsets.only(bottom: 16),
               child: FilledButton(
@@ -46,9 +62,7 @@ class ResultsList extends StatelessWidget {
             ),
           if (list.any((r) => r.grade == Grade.notGraded)) Notice(s.notGradedMeans),
         ],
-      ),
-    );
-  }
+      );
 }
 
 class _ResultCard extends StatelessWidget {
@@ -106,7 +120,7 @@ class _ResultCard extends StatelessWidget {
   }
 }
 
-/// The results of one student on a page of their own.
+/// The attendance and results of one student on a page of their own.
 class ResultsScreen extends StatelessWidget {
   const ResultsScreen(
       {super.key,
@@ -125,8 +139,16 @@ class ResultsScreen extends StatelessWidget {
         appBar: appBar(title),
         body: SafeArea(
           child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(20, 20, 20, 24),
-            child: ResultsList(studentId: studentId, name: name, nameNe: nameNe),
+            padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                SectionTitle(S.of(context).attendance),
+                AttendanceCard(studentId: studentId),
+                SectionTitle(S.of(context).results),
+                ResultsList(studentId: studentId, name: name, nameNe: nameNe),
+              ],
+            ),
           ),
         ),
       );

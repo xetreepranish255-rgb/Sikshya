@@ -15,9 +15,16 @@ void main() {
         fullMarks: full,
         marks: marks,
       );
-  Marksheet sheet(List<double?> marks, {int grade = 9}) => Marksheet(ExamKind.firstTerminal, [
-        for (final (i, m) in marks.indexed) result(curriculumSubjects[i].$2, m, grade: grade),
-      ]);
+  SchoolSubject subject(String name, int credit, {bool optional = false}) => SchoolSubject(
+      id: name, grade: 9, name: name, nameNe: name, creditHours: credit, optional: optional);
+  final core = [
+    for (final (_, name) in curriculumSubjects) subject(name, officialCreditHours(9, name)),
+  ];
+  Marksheet sheet(List<double?> marks, {List<SchoolSubject> extra = const []}) {
+    final subjects = [...core, ...extra];
+    return Marksheet(ExamKind.firstTerminal,
+        [for (final (i, m) in marks.indexed) result(subjects[i].name, m)], subjects);
+  }
 
   test('grades change exactly at the limits of the directive', () {
     final limits = {
@@ -35,9 +42,9 @@ void main() {
 
   test('credit hours follow the official hours', () {
     for (final (_, subject) in curriculumSubjects) {
-      expect(creditHours(8, subject), 5);
+      expect(officialCreditHours(8, subject), 5);
       for (final grade in [9, 10]) {
-        expect(creditHours(grade, subject), subject == 'Social Studies' ? 4 : 5);
+        expect(officialCreditHours(grade, subject), subject == 'Social Studies' ? 4 : 5);
       }
     }
   });
@@ -49,9 +56,20 @@ void main() {
     expect(sheet([95, 95, 95, 95, 95]).gpa, closeTo(4, 1e-9));
   });
 
+  test('a subject of the school counts, and an optional one never holds GPA back', () {
+    const five = [80.0, 80.0, 80.0, 80.0, 80.0];
+    final computer = subject('Computer', 4);
+    expect(sheet(five, extra: [computer]).gpa, isNull);
+    expect(sheet([...five, 95], extra: [computer]).gpa,
+        closeTo((3.6 * 24 + 4.0 * 4) / 28, 1e-9));
+    final optional = subject('Optional Maths', 4, optional: true);
+    expect(sheet(five, extra: [optional]).gpa, closeTo(3.6, 1e-9));
+    expect(sheet([...five, 20], extra: [optional]).gpa, isNull);
+  });
+
   test('no GPA when a subject is missing, absent or not graded', () {
     expect(sheet([95, 85, 45, 65]).gpa, isNull);
-    expect(sheet([95, 85, 45, 65]).missing.single.$2, 'English');
+    expect(sheet([95, 85, 45, 65]).missing.single.name, 'English');
     expect(sheet([95, 85, 45, 65, null]).gpa, isNull);
     expect(sheet([95, 85, 45, 65, 34.9]).gpa, isNull);
   });

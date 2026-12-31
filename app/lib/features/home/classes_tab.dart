@@ -4,6 +4,7 @@ import '../../core/app_state.dart';
 import '../../core/strings.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import '../attendance/attendance_screen.dart';
 import '../lesson_plans/new_plan_screen.dart';
 import '../lesson_plans/plan_screen.dart';
 import 'period_list.dart';
@@ -23,6 +24,15 @@ class ClassesTab extends StatelessWidget {
       padding: EdgeInsets.zero,
       children: [
         PageHero(greeting: s.todaysClasses),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
+          child: FilledButton(
+            key: const Key('take-attendance'),
+            onPressed: () => Navigator.of(context)
+                .push(MaterialPageRoute<void>(builder: (_) => const AttendanceScreen())),
+            child: Text(s.takeAttendance),
+          ),
+        ),
         Padding(
           padding: const EdgeInsets.all(20),
           child: AsyncView<TeacherDashboard>(

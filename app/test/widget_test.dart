@@ -474,13 +474,73 @@ void main() {
     await type(tester, 'mark-student-0904', '30');
     await tap(tester, 'save-marks');
     expect(find.textContaining('पहिले नै छ'), findsOneWidget);
-    await tap(tester, 'marks-class-s-10b');
+    await tap(tester, 'marks-class-s-10b-Science');
     await tap(tester, 'exam-classTest');
     await type(tester, 'test-title', 'कक्षा परीक्षा');
     await type(tester, 'mark-student-1003', '30');
     await tap(tester, 'save-marks');
     expect(find.text('कक्षा परीक्षा'), findsOneWidget);
     expect(find.text('मस्यौदा'), findsNWidgets(2));
+  });
+
+  testWidgets('teacher takes attendance and the school sees it', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    expect(find.text('४ कक्षाको हाजिरी लिनुहोस्'), findsOneWidget);
+    await tap(tester, 'open-attendance');
+    expect(find.text('५ मध्ये ५ उपस्थित'), findsOneWidget);
+    await tap(tester, 'absent-student-0904');
+    expect(find.text('५ मध्ये ४ उपस्थित'), findsOneWidget);
+    await tap(tester, 'save-attendance');
+    expect(find.textContaining('लिइसकियो'), findsOneWidget);
+    expect(find.text('५ मध्ये ४ उपस्थित'), findsOneWidget);
+    await back(tester);
+    expect(find.text('३ कक्षाको हाजिरी लिनुहोस्'), findsOneWidget);
+
+    await tap(tester, 'role-schoolAdmin');
+    await tap(tester, 'open-attendance');
+    expect(find.text('५ मध्ये ४ उपस्थित'), findsOneWidget);
+    expect(find.text('लिइएको छैन'), findsNWidgets(3));
+    await back(tester);
+    await tap(tester, 'role-parent');
+    expect(find.text('बुधबार, १५ पुस: अनुपस्थित'), findsOneWidget);
+  });
+
+  testWidgets('the school adds a subject, its teacher enters marks, it is on the marksheet',
+      (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-schoolAdmin');
+    await tap(tester, 'open-subjects');
+    await tap(tester, 'subjects-9');
+    await tap(tester, 'remove-core-9-Science');
+    await tap(tester, 'dialog-yes');
+    expect(find.textContaining('अङ्क छन्'), findsOneWidget);
+    await tap(tester, 'add-subject');
+    await type(tester, 'subject-ne', 'कम्प्युटर');
+    await type(tester, 'subject-en', 'Computer');
+    await tap(tester, 'teaches-teacher-14');
+    await tap(tester, 'save-subject');
+    expect(find.text('कम्प्युटर'), findsOneWidget);
+    await back(tester);
+
+    await tap(tester, 'role-teacher');
+    await tap(tester, 'tile-lesson-plan');
+    await back(tester);
+    await tap(tester, 'tile-progress');
+    await tap(tester, 'enter-marks');
+    await tap(tester, 'marks-class-s-9a-Computer');
+    for (final id in ['0904', '0901', '0912', '0915', '0921']) {
+      await type(tester, 'mark-student-$id', '45');
+    }
+    await tap(tester, 'publish-marks');
+    await tap(tester, 'dialog-yes');
+    await tap(tester, 'nav-home');
+    await tap(tester, 'role-parent');
+    await tap(tester, 'marksheet-firstTerminal');
+    expect(find.text('कम्प्युटर'), findsOneWidget);
+    expect(find.text('४५ / ५०'), findsOneWidget);
+    // 78.8 before, and 4.0 for 4 more credit hours: 94.8 / 28.
+    expect(find.text('GPA: ३.३९'), findsOneWidget);
   });
 
   testWidgets('teacher makes a test paper, changes a question and copies it', (tester) async {
