@@ -13,7 +13,16 @@ void main() {
             BankQuestion(unit: u.number, marks: q.marks, question: q.question, answer: q.answer),
       ];
 
-  test('a paper has exactly the marks asked for, without repeats', () {
+  /// The best total up to [target] that these questions can make.
+  int best(List<BankQuestion> bank, int target) {
+    var totals = {0};
+    for (final q in bank) {
+      totals = {...totals, for (final t in totals) if (t + q.marks <= target) t + q.marks};
+    }
+    return totals.reduce(max);
+  }
+
+  test('a paper is as close to the marks asked for as it can be, without repeats', () {
     for (final grade in curriculumGrades) {
       for (final (_, subject) in curriculumSubjects) {
         final all = bank(grade, subject);
@@ -21,7 +30,7 @@ void main() {
           for (var seed = 0; seed < 5; seed++) {
             final paper = makePaper(all, target, Random(seed));
             final reason = '$grade $subject $target';
-            expect(totalMarks(paper), min(target, totalMarks(all)), reason: reason);
+            expect(totalMarks(paper), best(all, target), reason: reason);
             expect(paper.toSet().length, paper.length, reason: reason);
           }
         }

@@ -98,7 +98,7 @@ class _PaperScreenState extends State<PaperScreen> {
     final s = S.of(context);
     final t = _paperText(s);
     final session = AppScope.of(context).session;
-    final school = session == null ? '' : session.schoolName;
+    final school = (t.ne ? session?.schoolNameNe : session?.schoolName) ?? '';
     final total = totalMarks(_paper);
     return Scaffold(
       appBar: appBar(widget.quiz ? s.quickQuiz : s.testPaper),
@@ -117,7 +117,7 @@ class _PaperScreenState extends State<PaperScreen> {
                   key: const Key('paper-total'), style: const TextStyle(fontSize: 16, height: 1.6)),
               if (total < widget.target) ...[
                 const SizedBox(height: 8),
-                Notice(widget.quiz ? s.fewerQuestions(total) : s.fewerMarks(total)),
+                Notice(widget.quiz ? s.fewerQuestions(total) : s.fewerMarks(total, widget.target)),
               ],
               if (_hasTwoLanguages) ...[
                 SectionTitle(s.paperLanguage),

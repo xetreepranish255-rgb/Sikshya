@@ -179,9 +179,9 @@ class S {
       'The units you chose have $c questions in all.');
   String get makePaper => _t('परीक्षा बनाउनुहोस्', 'Make the test paper');
   String get makeQuiz => _t('क्विज बनाउनुहोस्', 'Make the quiz');
-  String fewerMarks(int m) => _t(
-      'छानिएका एकाइमा यति मात्र प्रश्न पुगे: ${n(m)} अङ्क। बढी चाहिए थप एकाइ छान्नुहोस्।',
-      'The units you chose could only make $m marks. Choose more units for a longer paper.');
+  String fewerMarks(int m, int target) => _t(
+      'यी प्रश्नबाट ${n(target)} अङ्क ठ्याक्कै मिलेन, त्यसैले ${n(m)} अङ्कको बन्यो। थप एकाइ वा अर्को पूर्णाङ्क छान्न सक्नुहुन्छ।',
+      'These questions do not add up to $target marks, so this paper has $m. You can choose more units or different full marks.');
   String fewerQuestions(int c) => _t(
       'छानिएका एकाइमा ${n(c)} ओटा मात्र प्रश्न छन्। बढी चाहिए थप एकाइ छान्नुहोस्।',
       'The units you chose have only $c questions. Choose more units for a longer quiz.');

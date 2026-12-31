@@ -373,10 +373,10 @@ void main() {
       if (call.method == 'Clipboard.setData') copied = (call.arguments as Map)['text'] as String;
       return null;
     });
-    String firstQuestion() => (tester
-            .widgetList<Text>(find.descendant(
-                of: find.byKey(const Key('paper-question-0')), matching: find.byType(Text)))
-            .first)
+    String question(int i) => tester
+        .widgetList<Text>(
+            find.descendant(of: find.byKey(Key('paper-question-$i')), matching: find.byType(Text)))
+        .first
         .data!;
 
     await open(tester);
@@ -387,16 +387,22 @@ void main() {
     await tap(tester, 'make-paper');
     expect(find.text('पूर्णाङ्क: ३०'), findsOneWidget);
 
-    final before = firstQuestion();
-    await tap(tester, 'swap-0');
-    expect(firstQuestion(), isNot(before));
+    // A question has no button when the paper already uses all of its kind.
+    var i = 0;
+    while (find.byKey(Key('swap-$i')).evaluate().isEmpty) {
+      i++;
+      expect(find.byKey(Key('paper-question-$i')), findsOneWidget);
+    }
+    final before = question(i);
+    await tap(tester, 'swap-$i');
+    expect(question(i), isNot(before));
     expect(find.text('पूर्णाङ्क: ३०'), findsOneWidget);
 
     await tap(tester, 'paper-in-english');
     expect(find.text('Full marks: 30'), findsOneWidget);
     await tap(tester, 'copy-paper');
     expect(copied, contains('Grade 10, Science'));
-    expect(copied, contains(firstQuestion()));
+    expect(copied, contains(question(0)));
     expect(copied, isNot(contains('Answer key')));
     await tap(tester, 'copy-answers');
     expect(copied, contains('Answer key'));
