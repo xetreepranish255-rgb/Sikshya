@@ -6,6 +6,7 @@ import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import '../homework/student_homework_tab.dart';
+import '../textbooks/textbooks_screen.dart';
 import 'home_header.dart';
 import 'period_list.dart';
 
@@ -46,6 +47,15 @@ class StudentHome extends StatelessWidget {
                   detail: (p) => s.room(p.room),
                 ),
                 SectionTitle(s.resources),
+                InfoRow(
+                  key: const Key('textbooks'),
+                  title: s.textbooks,
+                  detail: s.textbooksDetail,
+                  trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(builder: (_) => const TextbooksScreen()),
+                  ),
+                ),
                 for (final r in data.resources)
                   InfoRow(
                     title: s.ne ? r.titleNe : r.title,

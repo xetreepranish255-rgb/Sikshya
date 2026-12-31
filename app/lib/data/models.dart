@@ -155,6 +155,23 @@ class LearningResource {
   final int sizeMb;
 }
 
+/// A link to an official textbook file. The file itself is not part of the app.
+class Textbook {
+  const Textbook({
+    required this.grade,
+    required this.subject,
+    required this.inNepali,
+    required this.pages,
+    required this.url,
+  });
+
+  final int grade;
+  final String subject;
+  final bool inNepali;
+  final int pages;
+  final String url;
+}
+
 class StudentDashboard {
   const StudentDashboard({
     required this.periods,

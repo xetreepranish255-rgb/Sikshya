@@ -155,6 +155,18 @@ class S {
   String get deleteNoteQuestion => _t('यो नोट हटाउने? यसलाई फिर्ता ल्याउन सकिँदैन।',
       'Delete this note? This cannot be undone.');
 
+  // Textbooks
+  String get textbooks => _t('पाठ्यपुस्तक', 'Textbooks');
+  String get textbooksDetail => _t('कक्षा ८, ९ र १० का सरकारी किताब', 'Official books for Classes 8, 9 and 10');
+  String get textbooksNote => _t(
+      'यी किताब पाठ्यक्रम विकास केन्द्रको सरकारी वेबसाइटबाट खुल्छन्। इन्टरनेट चाहिन्छ। फाइल ठूला छन्, खुल्न केही समय लाग्न सक्छ।',
+      'These books open from the Curriculum Development Centre’s government website. You need internet. The files are large and can take a while to open.');
+  String bookLanguage(bool nepali) =>
+      nepali ? _t('नेपाली भाषामा', 'In Nepali') : _t('अङ्ग्रेजी भाषामा', 'In English');
+  String pages(int count) => _t('${n(count)} पृष्ठ', '$count pages');
+  String get cannotOpen => _t('किताब खुलेन। इन्टरनेट जाँचेर फेरि प्रयास गर्नुहोस्।',
+      'The book did not open. Check your internet and try again.');
+
   // Home design
   String get menu => _t('मेनु', 'Menu');
   String get classes => _t('कक्षाहरू', 'Classes');

@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shiksha_setu/app.dart';
 import 'package:shiksha_setu/core/app_state.dart';
 import 'package:shiksha_setu/data/mock_backend.dart';
+import 'package:shiksha_setu/features/textbooks/textbooks_screen.dart';
 
 void main() {
   // 11:15 on Wednesday 30 December 2026 in Nepal.
@@ -327,6 +328,41 @@ void main() {
     expect(find.textContaining('2500 N'), findsNothing);
     await tap(tester, 'exam-0');
     expect(find.textContaining('2500 N'), findsOneWidget);
+  });
+
+  testWidgets('teacher and student open an official textbook', (tester) async {
+    final opened = <Uri>[];
+    var works = true;
+    final original = openLink;
+    addTearDown(() => openLink = original);
+    openLink = (uri) async {
+      opened.add(uri);
+      return works;
+    };
+
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-library');
+    await tap(tester, 'books-10');
+    await tap(tester, 'books-Mathematics');
+    expect(find.text('गणित, कक्षा १०'), findsNWidgets(2));
+    await tap(tester, 'book-en');
+    expect(opened.single.host, 'giwmscdnone.gov.np');
+    expect(opened.single.path, endsWith('_ehg7se9.pdf'));
+    expect(find.textContaining('किताब खुलेन'), findsNothing);
+
+    works = false;
+    await tap(tester, 'book-ne');
+    expect(find.textContaining('किताब खुलेन'), findsOneWidget);
+  });
+
+  testWidgets('students reach the textbooks too', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-student');
+    await tap(tester, 'textbooks');
+    await tap(tester, 'books-Nepali');
+    expect(find.byKey(const Key('book-ne')), findsOneWidget);
+    expect(find.byKey(const Key('book-en')), findsNothing);
   });
 
   testWidgets('students have no way to the teaching notes', (tester) async {

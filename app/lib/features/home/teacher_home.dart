@@ -10,6 +10,7 @@ import '../homework/teacher_homework_tab.dart';
 import '../lesson_plans/new_plan_screen.dart';
 import '../lesson_plans/plans_tab.dart';
 import '../notes/notes_screen.dart';
+import '../textbooks/textbooks_screen.dart';
 import 'home_header.dart';
 
 enum TeacherTab { home, classes, messages, calendar, reports }
@@ -66,8 +67,9 @@ class TeacherHome extends StatelessWidget {
               () => tab(TeacherTab.calendar)),
           const _Tile('notices', Icons.campaign_outlined, 'Notices & Updates',
               'सूचना / अपडेट', Color(0xFFD25A20), Color(0xFF96381F), null),
-          const _Tile('library', Icons.folder_outlined, 'Resource Library', 'स्रोत सामग्री',
-              Color(0xFF1A89C4), Color(0xFF01609F), null),
+          _Tile('library', Icons.folder_outlined, 'Resource Library', 'स्रोत सामग्री',
+              const Color(0xFF1A89C4), const Color(0xFF01609F),
+              () => open(const TextbooksScreen())),
         ]),
         const SizedBox(height: 14),
         SoftCard(
