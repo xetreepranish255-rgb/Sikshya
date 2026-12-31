@@ -1,0 +1,166 @@
+# Written for this app. NOT official text. A teacher should check them.
+[9 Science 1]
+E विज्ञान ठूलो विषय भएकाले शाखामा बाँडिएको छ: भौतिक, रसायन, जीव, भूगर्भ, खगोल। दुई शाखा मिलेर नयाँ क्षेत्र पनि बन्छन्, जस्तै जैविक रसायन। हरेक शाखाबाट पेसा जोडिन्छ।|Science is wide, so it has branches: physics, chemistry, biology, geology, astronomy. New fields join two branches, such as biochemistry. Every branch leads to careers.
+D नर्स, इन्जिनियर र किसानलाई विज्ञानका कुन शाखा चाहिन्छ, जोडा मिलाउनुहोस्।|Match a nurse, an engineer and a farmer with the branches of science they need.
+E सुरक्षा नियम डर होइन, बानी हो। चिह्न चिन्ने, चस्मा लगाउने र अम्लमा पानी होइन, पानीमा अम्ल बिस्तारै हाल्ने सिकाउनुहोस्। दुर्घटना भए तुरुन्त शिक्षकलाई भन्ने।|Safety rules are habits, not fears. Teach hazard signs, goggles, and adding acid slowly to water, never water to acid. Tell the teacher at once after any accident.
+D ज्वलनशील, विषालु र क्षयकारी चिह्न बनाई कोठामा टाँस्नुहोस्।|Draw and display the signs for flammable, toxic and corrosive.
+E ठूला र साना सङ्ख्या 1 देखि 10 बिचको सङ्ख्या × 10 को घातमा लेखिन्छ। किलो = 10³, मिली = 10⁻³, माइक्रो = 10⁻⁶। दशमलव बायाँ सरे घात धनात्मक हुन्छ।|Very large and small numbers are written as a number from 1 to 10 times a power of 10. Kilo = 10³, milli = 10⁻³, micro = 10⁻⁶. Moving the point left gives a positive power.
+D 300000000 = 3 × 10⁸ र 0.00045 = 4.5 × 10⁻⁴ पाइला गनेर देखाउनुहोस्।|Count the steps: 300000000 = 3 × 10⁸ and 0.00045 = 4.5 × 10⁻⁴.
+E उपकरणले नाप्न सक्ने सबैभन्दा सानो मान न्यूनतम माप हो। एउटै नाप धेरै पटक लिई औसत निकाल्दा गल्ती घट्छ।|The least count is the smallest value an instrument can measure. Measuring many times and taking the average reduces error.
+D रुलरको न्यूनतम माप 1 mm हो। पाँच विद्यार्थीले उही कलम नापी औसत निकाल्नुहोस्।|A ruler's least count is 1 mm. Five students measure the same pen and find the average.
+[9 Science 2]
+E हरेक जीवको दुई भागको वैज्ञानिक नाम हुन्छ: पहिलो जाति (genus) ठूलो अक्षरबाट, दोस्रो प्रजाति (species) सानो अक्षरबाट। स्थानीय नाम फरक भए पनि यो नाम संसारभर एउटै हुन्छ।|Each living thing has a two-part scientific name: first the genus with a capital letter, then the species with a small letter. Local names differ, but this name is the same everywhere.
+D मानिस Homo sapiens, धान Oryza sativa। छपाइमा तेर्सो अक्षर, हातले लेख्दा तल धर्का।|Human is Homo sapiens, rice is Oryza sativa. Use italics in print and underline by hand.
+E ह्विटेकरले जीवलाई पाँच जगत्‌मा राखे। आधार: केन्द्रकको बनावट, एक वा धेरै कोष र पोषणको तरिका। तीन प्रश्न सोध्दै जीवलाई ठाउँ दिन सिकाउनुहोस्।|Whittaker placed life in five kingdoms. The bases are the kind of nucleus, one or many cells and the way of feeding. Teach students to place an organism by asking these three questions.
+D च्याउ किन वनस्पति होइन? यसमा हरितकण हुँदैन, आफैँ खाना बनाउँदैन।|Why is a mushroom not a plant? It has no chlorophyll and does not make food.
+E मोनेरामा स्पष्ट केन्द्रक हुँदैन (ब्याक्टेरिया)। प्रोटिस्टा केन्द्रक भएका प्रायः एक कोषीय हुन् (अमिबा)। फन्जाईले मरेका वस्तुबाट खाना सोस्छन् (ढुसी, यिस्ट)।|Monera have no true nucleus (bacteria). Protista have a nucleus and are mostly single-celled (amoeba). Fungi absorb food, often from dead matter (mould, yeast).
+D भिजेको रोटी बन्द थैलीमा राखी ढुसी बढेको बाहिरबाट हेर्नुहोस्। थैली नखोल्नुहोस्।|Keep damp bread in a sealed bag and watch mould grow from outside. Do not open the bag.
+[9 Science 3]
+E च्याउले मरेका पात र काठ कुहाएर पोषण माटोमा फर्काउँछ। खान मिल्नेमा प्रोटिन र भिटामिन हुन्छ र किसानलाई आम्दानी दिन्छ।|Mushrooms break down dead leaves and wood and return nutrients to the soil. Edible ones give protein and vitamins and earn money for farmers.
+D स्थानीय च्याउ किसानको अनुभव सुनाउनुहोस् वा खेतीका चरण सूचीबद्ध गर्नुहोस्।|Share a local mushroom farmer's experience or list the steps of farming.
+E रङ वा गन्ध हेरेर विषालु च्याउ पक्का चिन्न सकिँदैन। पकाउँदैमा विष सधैँ हट्दैन। त्यसैले जङ्गली च्याउ नखाने नै सुरक्षित नियम हो। च्याउ खाएर बिरामी भए तुरुन्त अस्पताल जाने।|Colour or smell cannot surely show a poisonous mushroom. Cooking does not always remove the poison. The safe rule is not to eat wild mushrooms. If someone feels ill after eating one, go to hospital at once.
+D 'चिनेको छैन भने खाँदिन' भन्ने पोस्टर बनाउनुहोस्।|Make a poster: "If I am not sure, I will not eat it."
+E च्याउको छातामुनिका पत्रबाट बीजाणु झर्छन्। ओसिलो ठाउँमा बीजाणुबाट धागो जस्तो माइसेलियम बन्छ, त्यसबाट मुना र फेरि छाता निस्कन्छ।|Spores fall from the gills under the cap. In a damp place a spore grows into thread-like mycelium, which forms a button and then a new cap.
+D किनेको च्याउको छाता रातभर सेतो कागजमा घोप्ट्याई बीजाणुको छाप हेर्नुहोस्।|Leave the cap of a bought mushroom face down on white paper overnight and look at the spore print.
+[9 Science 4]
+E क्रम विकास भनेको जीवमा पुस्तौँसम्म हुने बिस्तारै परिवर्तन हो। जीवाश्म, उस्तै हाडको बनावट, भ्रूण र डीएनए यसका प्रमाण हुन्।|Evolution is slow change in living things over many generations. Fossils, similar bone patterns, embryos and DNA are the evidence.
+D मानिसको हात, चमेरोको पखेटा र ह्वेलको पखेटाको उस्तै हाड एउटै रङले भरी तुलना गर्नुहोस्।|Colour and compare the matching bones of a human arm, a bat's wing and a whale's flipper.
+E लामार्कले प्रयोगले अङ्ग बढ्छ र त्यो गुण सन्तानमा जान्छ भने, जुन प्रमाणित भएन। डार्विनले फरक गुणमध्ये वातावरणमा मिल्नेहरू बढी बाँच्छन् र सन्तान दिन्छन् भने: प्राकृतिक छनोट।|Lamarck said organs grow by use and pass to the young; evidence did not support this. Darwin said that among varied individuals, those that suit the environment survive and breed more: natural selection.
+D हरियो चउरमा रङ्गीन र हरिया कागज छरी 30 सेकेन्डमा टिप्नुहोस्। कुन बढी बाँचे?|Scatter coloured and green papers on grass and pick for 30 seconds. Which survive more?
+E उही प्रजातिका जीवबिचको फरक भिन्नता हो। डीएनएमा अचानक हुने परिवर्तन उत्परिवर्तन हो। यो सधैँ हानिकारक हुँदैन; कहिले फाइदा, कहिले कुनै असर हुँदैन।|Differences within one species are variation. A sudden change in DNA is a mutation. It is not always harmful; it may help or have no effect.
+D कक्षामा सबैको बित्ता नापी भिन्नताको ग्राफ बनाउनुहोस्।|Measure every student's hand span and make a graph of the variation.
+[9 Science 5]
+E वनस्पतिमा बढ्ने (मेरिस्टम) र स्थायी तन्तु हुन्छन्। जाइलमले पानी माथि लैजान्छ, फ्लोयमले खाना सबैतिर पुर्‍याउँछ।|Plants have growing (meristem) tissue and permanent tissue. Xylem carries water up, and phloem carries food in all directions.
+D सेतो फुलको डाँठ रङ्गीन पानीमा राखी जाइलमको काम हेर्नुहोस्।|Stand a white flower in coloured water and see xylem at work.
+E जनावरमा चार मुख्य तन्तु हुन्छन्: ढाक्ने, जोड्ने, मांसपेशी र स्नायु तन्तु। हरेकको बनावट कामअनुसार हुन्छ, जस्तै स्नायु लामो हुन्छ किनभने सन्देश टाढा लैजान्छ।|Animals have four main tissues: covering, connective, muscle and nerve. Shape fits the job: a nerve cell is long because it carries messages far.
+D छाला, हड्डी, पाखुरा र दिमागलाई तन्तुसँग जोडा मिलाउनुहोस्।|Match skin, bone, upper arm and brain with the tissues.
+E मस्तिष्क, मेरुदण्ड र स्नायु मिलेर शरीर नियन्त्रण गर्छन्। तातोमा हात पर्दा दिमागले सोच्नुअघि नै मेरुदण्डले हात झिकाउँछ, यो प्रतिवर्त क्रिया हो।|The brain, spinal cord and nerves control the body. When you touch something hot, the spinal cord pulls the hand away before the brain thinks: a reflex action.
+D साथीले छोडेको रुलर समात्ने खेलले प्रतिक्रिया समय नाप्नुहोस्।|Catch a ruler dropped by a friend and compare reaction times.
+E नलीविहीन ग्रन्थिले हर्मोन रगतमा छोड्छन्। थाइरोइडले शरीरको चाल, इन्सुलिनले रगतको चिनी र एड्रिनालिनले आपत्‌कालको तयारी मिलाउँछ। स्नायु छिटो, हर्मोन बिस्तारै काम गर्छ।|Ductless glands release hormones into the blood. Thyroid hormone sets the pace of the body, insulin controls blood sugar and adrenaline prepares for danger. Nerves act fast; hormones usually act slowly.
+D परीक्षा वा डर लाग्दा मुटु किन छिटो चल्छ, एड्रिनालिनसँग जोड्नुहोस्।|Link the fast heartbeat before a test or a fright with adrenaline.
+E वनस्पतिमा पनि हर्मोन हुन्छन्: अक्सिनले लम्ब्याउँछ र उज्यालोतिर झुकाउँछ, जिब्रेलिनले बढाउँछ, इथिलिनले फल पकाउँछ।|Plants have hormones too: auxin lengthens cells and bends the stem to light, gibberellin helps growth, and ethylene ripens fruit.
+D काँचो केरालाई पाकेको केरासँग थैलीमा राखी छिटो पाकेको हेर्नुहोस्।|Keep a raw banana in a bag with a ripe one and see it ripen faster.
+[9 Science 6]
+E सजीव र निर्जीव मिलेर एकअर्कामा असर गर्ने ठाउँ पारिस्थितिक प्रणाली हो। उत्पादक, उपभोक्ता र विघटक तीनै चाहिन्छन्।|An ecosystem is a place where living and non-living things affect each other. It needs producers, consumers and decomposers.
+D पोखरीको चित्रमा सजीव, निर्जीव र तिनको सम्बन्धका तीर बनाउनुहोस्।|Draw a pond with living and non-living parts and arrows between them.
+E खाद्य शृङ्खलाले ऊर्जा कसबाट कसमा जान्छ देखाउँछ। तीर खाइनेबाट खानेतिर जान्छ। धेरै शृङ्खला जोडिएर खाद्य जालो बन्छ। हरेक तहबाट करिब 10% ऊर्जा मात्र अर्कोमा पुग्छ।|A food chain shows how energy passes on. The arrow points from the eaten to the eater. Many chains join into a food web. Only about 10% of energy reaches the next level.
+D घाँस → फट्याङ्ग्रा → भ्यागुतो → सर्प → चिल। भ्यागुतो हराए के हुन्छ?|Grass → grasshopper → frog → snake → eagle. What happens if frogs disappear?
+E जीवबिच सम्बन्ध फरक हुन्छ: दुवैलाई फाइदा (मौरी र फुल), एउटालाई फाइदा अर्कोलाई हानि (जुका र मानिस), एउटालाई फाइदा अर्कोलाई असर नहुने र प्रतिस्पर्धा।|Living things relate in different ways: both gain (bee and flower), one gains and one is harmed (leech and human), one gains and the other is not affected, and competition.
+D जोडीको नामसँगै + , − वा 0 चिह्न राख्ने खेल खेलाउनुहोस्।|Play a game of giving +, − or 0 to each partner in a pair.
+[9 Science 7]
+E समान प्रवेगमा v = u + at, s = ut + ½at² र v² = u² + 2as प्रयोग हुन्छ। पहिले थाहा भएका र खोज्ने राशि लेख्न लगाउनुहोस्, अनि सूत्र छान्नुहोस्।|For uniform acceleration use v = u + at, s = ut + ½at² and v² = u² + 2as. First write what is known and what is asked, then choose the formula.
+D u = 0, a = 2 m/s², t = 5 s: v = 10 m/s, s = ½ × 2 × 25 = 25 m
+E दूरी–समय ग्राफको ढलानले वेग दिन्छ; तेर्सो रेखा भए वस्तु रोकिएको हुन्छ। वेग–समय ग्राफको ढलानले प्रवेग र तलको क्षेत्रफलले दूरी दिन्छ।|The slope of a distance–time graph gives speed; a flat line means at rest. The slope of a velocity–time graph gives acceleration and the area under it gives distance.
+D घरबाट विद्यालयसम्मको आफ्नो यात्राको ग्राफ बनाउनुहोस्, बाटामा रोकिएको पनि देखाउनुहोस्।|Draw a graph of your trip to school and show where you stopped.
+E बाहिरी बल नलागेसम्म वस्तु जुन अवस्थामा छ त्यहीँ रहन्छ। यो स्वभाव जडत्व हो र पिण्ड बढी भए जडत्व पनि बढी हुन्छ। बस अचानक रोकिँदा हामी अघि झुक्छौँ।|An object keeps its state until an outside force acts. This habit is inertia, and more mass means more inertia. We lean forward when a bus stops suddenly.
+D गिलासमाथिको कागज झट्ट तान्दा सिक्का गिलासभित्र खस्छ।|Flick the card off a glass and the coin drops into it.
+E बल = पिण्ड × प्रवेग (F = ma)। उही बलले हलुका वस्तुलाई बढी प्रवेग दिन्छ। एकाइ न्युटन हो।|Force = mass × acceleration (F = ma). The same force gives a lighter object more acceleration. The unit is the newton.
+D 5 kg लाई 3 m/s² प्रवेग दिन 15 N चाहिन्छ। खाली र भरिएको ठेला ठेलेर तुलना गर्नुहोस्।|To give 5 kg an acceleration of 3 m/s² needs 15 N. Compare pushing an empty and a full cart.
+E हरेक क्रियाको बराबर र उल्टो प्रतिक्रिया हुन्छ। दुई बल फरक फरक वस्तुमा लाग्छन्, त्यसैले एकअर्कालाई काट्दैनन्। यहीँ धेरै विद्यार्थी अलमलिन्छन्।|Every action has an equal and opposite reaction. The two forces act on different objects, so they do not cancel. Many students are confused here.
+D फुलाएको बेलुन छोड्दा हावा पछाडि, बेलुन अगाडि जान्छ।|Release a blown balloon: air goes back and the balloon goes forward.
+E बल हटाउँदा पुरानै आकारमा फर्कने गुण लचकता हो (रबर), नफर्कने गुण प्लास्टिकता (माटो)। लचक सीमाभन्दा बढी तान्दा स्प्रिङ पनि फर्कँदैन। हुकको नियम: सीमाभित्र तन्काइ बलअनुसार बढ्छ।|Elastic bodies return to shape when the force is removed (rubber); plastic bodies do not (clay). Beyond the elastic limit even a spring does not return. Hooke's law: within the limit, extension grows with force.
+D रबरमा सिक्का थप्दै लम्बाइ नापी तालिका बनाउनुहोस्।|Add coins to a hanging rubber band, measure its length and make a table.
+[9 Science 8]
+E मेसिनले ऊर्जा बनाउँदैन, काम सजिलो बनाउँछ। ढल्किएको सतहमा कम बल तर बढी दूरी लाग्छ, स्थिर घिर्नीले दिशा बदल्छ र पाङ्ग्रा–धुरीले सानो बलबाट ठूलो बल दिन्छ।|Machines do not make energy; they make work easier. A slope needs less force over more distance, a fixed pulley changes direction and a wheel and axle turns small effort into larger force.
+D भारी सामान ठाडो र ढलानबाट उचाल्दा लाग्ने बल तुलना गर्नुहोस्।|Compare lifting a load straight up and pulling it up a slope.
+E यान्त्रिक फाइदा MA = भार ÷ बल। गति अनुपात VR = बलले हिँडेको दूरी ÷ भारले हिँडेको दूरी। दक्षता = MA ÷ VR × 100%। घर्षणले दक्षता सधैँ 100% भन्दा कम हुन्छ।|MA = load ÷ effort. VR = distance moved by effort ÷ distance moved by load. Efficiency = MA ÷ VR × 100%. Friction keeps efficiency below 100%.
+D भार 300 N, बल 100 N, VR 4: MA = 3, दक्षता = 75%।|Load 300 N, effort 100 N, VR 4: MA = 3, efficiency = 75%.
+E दुई वा बढी सरल मेसिन मिलेर संयुक्त मेसिन बन्छ। साइकलमा पाङ्ग्रा–धुरी, उत्तोलक (ब्रेक) र पेच सबै हुन्छन्।|A compound machine joins two or more simple machines. A bicycle has wheels and axles, levers (brakes) and screws.
+D साइकल वा सिलाइ मेसिनमा कति सरल मेसिन छन्, समूहमा खोज्नुहोस्।|In groups, find the simple machines in a bicycle or a sewing machine.
+[9 Science 9]
+E सूर्यमा हाइड्रोजन मिलेर हिलियम बन्छ र धेरै ऊर्जा निस्कन्छ। हावा, पानी, काठ र खनिज इन्धनको ऊर्जा पनि मूल रूपमा सूर्यबाटै आएको हो।|In the sun, hydrogen joins to form helium and releases great energy. Wind, water, wood and fossil fuels also got their energy from the sun.
+D खानाको ऊर्जालाई पछाडि पछ्याउँदै सूर्यसम्म पुग्ने तीर चित्र बनाउनुहोस्।|Trace the energy in your lunch back to the sun with arrows.
+E सौर्य सेलले प्रकाशलाई सिधै बिजुली बनाउँछ, सौर्य हिटरले तापले पानी तताउँछ। दुई फरक काम हुन्। बादल र रातका लागि ब्याट्री चाहिन्छ।|A solar cell turns light straight into electricity; a solar heater uses heat to warm water. They are different jobs. Batteries are needed for cloud and night.
+D कालो र सेतो रङ लगाएका बट्टाको पानी घाममा राखी तापक्रम नाप्नुहोस्।|Leave water in black and white tins in the sun and measure the temperature.
+E गोबर र जैविक फोहोर हावाबिना कुहिँदा मिथेन भएको बायोग्यास बन्छ। ब्रिकेट भुस वा पात खाँदेर बनाइन्छ। जैविक इन्धन सजीवका पदार्थबाट बन्छ।|Dung and organic waste rotting without air give biogas with methane. Briquettes are pressed from husk or leaves. Biofuel comes from living matter.
+D गोबर ग्यासको चित्र बनाई ग्यास र लेदो मल कहाँबाट निस्कन्छ देखाउनुहोस्।|Draw a biogas plant and show where gas and slurry come out.
+E नेपालमा जलविद्युत्, सौर्य, वायु र बायोग्यासको सम्भावना छ। कुन ठाउँमा कुन ऊर्जा उपयुक्त हुन्छ भन्ने पानी, घाम, हावा र बाटोमा भर पर्छ।|Nepal can use hydropower, solar, wind and biogas. The best choice for a place depends on water, sun, wind and roads.
+D मुस्ताङ, चितवन र आफ्नो गाउँका लागि ऊर्जा छानी कारण दिनुहोस्।|Choose an energy source for Mustang, Chitwan and your village, with reasons.
+[9 Science 10]
+E यान्त्रिक तरङ्गलाई माध्यम चाहिन्छ (ध्वनि), विद्युत् चुम्बकीयलाई चाहिँदैन (प्रकाश)। तरङ्गले ऊर्जा सार्छ, पदार्थ सँगै लैजाँदैन। वेग = आवृत्ति × तरङ्ग लम्बाइ।|Mechanical waves need a medium (sound); electromagnetic waves do not (light). Waves carry energy, not matter. Speed = frequency × wavelength.
+D डोरी हल्लाई तरङ्ग बनाउनुहोस्। डोरीमा बाँधेको रिबन माथि–तल मात्र जान्छ।|Shake a rope to make a wave. A ribbon tied on it only moves up and down.
+E क्रम: रेडियो, माइक्रोवेभ, इन्फ्रारेड, देखिने प्रकाश, पराबैजनी, एक्सरे, गामा। यो क्रममा आवृत्ति र ऊर्जा बढ्छ, तरङ्ग लम्बाइ घट्छ। शून्यमा सबैको वेग उस्तै हुन्छ।|Order: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. Along this order frequency and energy rise and wavelength falls. All have the same speed in a vacuum.
+D हरेकको एउटा प्रयोग लेखी लामो कागजमा स्पेक्ट्रम पट्टी बनाउनुहोस्।|Make a long paper strip of the spectrum with one use for each.
+E एक्सरे मासुबाट छिर्छ तर हाडले धेरै रोक्छ, त्यसैले हाड सेतो देखिन्छ। CT स्क्यानले धेरै कोणबाट एक्सरे लिई शरीरको टुक्रा जस्तो चित्र बनाउँछ। धेरै एक्सरे हानिकारक हुने भएकाले आवश्यक पर्दा मात्र गरिन्छ।|X-rays pass through flesh but bone stops most of them, so bones look white. A CT scan takes X-rays from many angles and builds slices. Too many X-rays are harmful, so they are used only when needed.
+D टर्च र हातले छाया बनाई छिर्ने र रोकिने कुरा बुझाउनुहोस्।|Use a torch and a hand to show the idea of passing and blocking.
+E ध्वनि कडा सतहमा ठोक्किएर फर्कनु परावर्तन हो। छुट्टै सुनिने फर्केको आवाज प्रतिध्वनि हो; यसका लागि करिब 17 m दूरी चाहिन्छ (0.1 सेकेन्ड)। दूरी = वेग × समय ÷ 2।|Reflection of sound is sound bouncing from a hard surface. A separate returning sound is an echo; it needs about 17 m (0.1 second). Distance = speed × time ÷ 2.
+D समय 2 s, वेग 340 m/s: दूरी = 340 × 2 ÷ 2 = 340 m।|Time 2 s, speed 340 m/s: distance = 340 × 2 ÷ 2 = 340 m.
+E 20,000 Hz भन्दा माथिको ध्वनि मानिसले सुन्दैन। यो शरीरभित्र पठाई फर्केको प्रतिध्वनिबाट चित्र बनाइन्छ। एक्सरे प्रयोग नहुने भएकाले गर्भको बच्चा जाँच्न उपयोगी छ। भ्रूणको लिङ्ग पहिचान गर्नु कानुनले रोकेको छ।|Humans cannot hear sound above 20,000 Hz. It is sent into the body and the echoes make a picture. No X-ray is used, so it suits checking a baby in the womb. The law bans using it to find the sex of the unborn child.
+D चमेरोले अँध्यारोमा उड्ने तरिकासँग तुलना गर्नुहोस्।|Compare it with how a bat flies in the dark.
+[9 Science 11]
+E विद्युत् धारा भनेको चार्जको बहाव हो: I = Q ÷ t, एकाइ एम्पियर। परम्परागत धारा धनबाट ऋणतिर मानिन्छ, इलेक्ट्रोन भने उल्टो बग्छन्।|Electric current is the flow of charge: I = Q ÷ t, in amperes. Conventional current goes from positive to negative, but electrons flow the other way.
+D 10 C चार्ज 5 s मा बग्दा I = 2 A।|If 10 C flows in 5 s, I = 2 A.
+E EMF परिपथ खुला हुँदा सेलले दिने पूरा 'धक्का' हो। विभवान्तर परिपथका दुई बिन्दुबिच खर्च हुने भाग हो। दुवै भोल्टमा नापिन्छ। पानीको ट्याङ्कीको उचाइसँग तुलना गर्नुहोस्।|EMF is the full push of a cell when the circuit is open. Potential difference is the part used between two points. Both are in volts. Compare it to the height of a water tank.
+D भोल्टमिटर समानान्तर, एमिटर श्रेणीमा जोडिन्छ भनी चित्र बनाउनुहोस्।|Draw a voltmeter in parallel and an ammeter in series.
+E विद्युत् बहावमा हुने अवरोध प्रतिरोध हो। ओमको नियम: V = IR (तापक्रम स्थिर हुँदा)। धातुको लामो, पातलो र तातो तारको प्रतिरोध बढी हुन्छ।|Resistance opposes current. Ohm's law: V = IR at constant temperature. Long, thin and hot metal wires have more resistance.
+D 6 V मा 2 A बगे R = 3 Ω। लामो र छोटो पाइप फुकेर अवरोध महसुस गराउनुहोस्।|If 6 V gives 2 A, R = 3 Ω. Blow through long and short straws to feel resistance.
+E श्रेणीमा एउटै बाटो हुन्छ: R = R₁ + R₂। समानान्तरमा धेरै बाटा हुन्छन्: 1/R = 1/R₁ + 1/R₂, कुल प्रतिरोध घट्छ। श्रेणीमा एउटा बल्ब बिग्रे सबै निभ्छन्।|Series has one path: R = R₁ + R₂. Parallel has many paths: 1/R = 1/R₁ + 1/R₂, so total resistance falls. In series, one broken bulb puts out all.
+D 6 Ω र 3 Ω: श्रेणीमा 9 Ω, समानान्तरमा 2 Ω।|6 Ω and 3 Ω: 9 Ω in series, 2 Ω in parallel.
+E एक सेकेन्डमा खर्च हुने ऊर्जा शक्ति हो: P = VI। धेरै वाटको उपकरणले छिटो ऊर्जा खान्छ।|Power is energy used each second: P = VI. A device with more watts uses energy faster.
+D 220 V मा 5 A लिने हिटर: P = 1100 W। LED र पुरानो बल्बको वाट तुलना गर्नुहोस्।|A heater taking 5 A at 220 V: P = 1100 W. Compare the watts of an LED and an old bulb.
+E बिल युनिटमा आउँछ। 1 युनिट = 1 kWh = 1000 W एक घण्टा चलाउनु। युनिट = वाट × घण्टा ÷ 1000।|Bills are in units. 1 unit = 1 kWh = using 1000 W for one hour. Units = watts × hours ÷ 1000.
+D 100 W को पङ्खा दिनको 10 घण्टा, 30 दिन: 30 युनिट। घरको बिल हेर्नुहोस्। दर बदलिने भएकाले हालको दर लिनुहोस्।|A 100 W fan for 10 hours a day, 30 days: 30 units. Look at a real bill. Rates change, so use the current one.
+[9 Science 12]
+E अन्तरिक्षका दूरी ठूला हुने भएकाले किलोमिटर सानो पर्छ। पृथ्वी–सूर्य दूरी 1 AU (करिब 15 करोड km) हो। प्रकाशले एक वर्षमा हिँड्ने दूरी प्रकाश वर्ष (9.46 × 10¹² km) हो। यो समय होइन, दूरी हो।|Space distances are too large for kilometres. The earth–sun distance is 1 AU (about 150 million km). A light year is the distance light travels in a year (9.46 × 10¹² km). It is a distance, not a time.
+D सूर्यको प्रकाश आउन करिब 8 मिनेट लाग्छ। हामी 8 मिनेट पुरानो सूर्य देख्छौँ।|Sunlight takes about 8 minutes, so we see the sun as it was 8 minutes ago.
+E नेबुला ग्यास र धुलोको बादल हो जहाँ तारा जन्मन्छन्। ब्ल्याक होलको गुरुत्व यति बलियो हुन्छ कि प्रकाश पनि निस्कन सक्दैन। यो खाल्डो होइन, धेरै घना पिण्ड हो।|A nebula is a cloud of gas and dust where stars are born. A black hole's gravity is so strong that even light cannot leave. It is not an empty hole but a huge mass in a tiny space.
+D तन्किएको कपडामा गह्रौँ बल राखी सानो गोली गुडाउनुहोस्।|Put a heavy ball on a stretched cloth and roll a marble near it.
+E तारा नेबुलाबाट जन्मन्छ, हाइड्रोजन बालेर चम्किन्छ, अनि फुल्छ। सूर्य जस्तो तारा सेतो वामन बन्छ। धेरै ठूलो तारा सुपरनोभा भई न्युट्रोन तारा वा ब्ल्याक होल बन्छ।|A star is born in a nebula, shines by fusing hydrogen, then swells. A star like the sun ends as a white dwarf. A very massive one explodes as a supernova and leaves a neutron star or black hole.
+D दुई बाटो देखाउने प्रवाह चित्र बनाउनुहोस्।|Draw a flow chart with the two paths.
+E NASA (अमेरिका), ESA (युरोप), ISRO (भारत) र अरू संस्थाले उपग्रह र यान पठाउँछन्। मौसम, सञ्चार, GPS र विपद् सूचना हाम्रो दैनिक जीवनका फाइदा हुन्।|NASA (USA), ESA (Europe), ISRO (India) and others send satellites and spacecraft. Weather, communication, GPS and disaster warnings are the benefits in daily life.
+D नेपालको सानो उपग्रह NepaliSat-1 (सन् 2019) बारे छोटो प्रस्तुति गराउनुहोस्।|Have a short talk on Nepal's small satellite NepaliSat-1 (2019).
+[9 Science 13]
+E टाढासम्म सूचना पठाउनु दूरसञ्चार हो। पठाउने यन्त्र, माध्यम र पाउने यन्त्र चाहिन्छ। तार, अप्टिकल फाइबर र रेडियो तरङ्ग माध्यम हुन्।|Telecommunication sends information far away. It needs a sender, a medium and a receiver. Wire, optical fibre and radio waves are media.
+D फोन गर्दा आवाज कुन कुन रूपमा बदलिन्छ, क्रमैसँग लेख्नुहोस्।|Write in order how your voice changes form during a phone call.
+E मानिसले बनाएर कक्षमा राखेको यान कृत्रिम उपग्रह हो। भूस्थिर उपग्रह करिब 36,000 km माथि पृथ्वीसँगै घुम्छ, त्यसैले एकै ठाउँमा देखिन्छ र टिभीलाई उपयुक्त हुन्छ।|An artificial satellite is made by people and put in orbit. A geostationary one, about 36,000 km up, turns with the earth, so it seems fixed and suits television.
+D डिस एन्टेना सधैँ एकै दिशामा किन फर्काइन्छ, सोध्नुहोस्।|Ask why a dish antenna always points the same way.
+E राम्रो खोजका लागि मुख्य शब्द छोटो र स्पष्ट हुनुपर्छ। नतिजा कसले, कहिले र किन लेख्यो भनी जाँच्नुपर्छ। पहिलो नतिजा सधैँ सही हुँदैन।|Good searching uses short, clear key words. Check who wrote the page, when and why. The first result is not always right.
+D उही प्रश्नको उत्तर दुई वेबसाइटमा खोजी मिल्छ कि मिल्दैन हेर्नुहोस्।|Look up one question on two websites and see whether they agree.
+E पासवर्ड लामो र फरक राख्ने, दुई तहको सुरक्षा खोल्ने, अपरिचित लिङ्क नखोल्ने। अनलाइन दुर्व्यवहार भए प्रमाण राखी अभिभावक, शिक्षक वा प्रहरीलाई भन्ने। पीडितको दोष हुँदैन।|Use long and different passwords, turn on two-step security and do not open unknown links. If abused online, keep proof and tell a parent, teacher or the police. It is not the victim's fault.
+D छोटो नाम र लामो वाक्य पासवर्ड तुलना गर्नुहोस्। वास्तविक पासवर्ड कसैलाई नभन्न सम्झाउनुहोस्।|Compare a short name with a long sentence as a password. Remind students never to share a real one.
+[9 Science 14]
+E परमाणु सङ्ख्या = प्रोटोन सङ्ख्या। पिण्ड सङ्ख्या = प्रोटोन + न्युट्रोन। एउटै तत्त्वका न्युट्रोन फरक भएका परमाणु आइसोटोप हुन्। कक्षमा अट्ने सङ्ख्या 2n² हो।|Atomic number = protons. Mass number = protons + neutrons. Isotopes are atoms of one element with different neutrons. A shell holds up to 2n² electrons.
+D क्लोरिन (17, 35): प्रोटोन 17, न्युट्रोन 18, इलेक्ट्रोन 2, 8, 7।|Chlorine (17, 35): 17 protons, 18 neutrons, electrons 2, 8, 7.
+E अस्थिर केन्द्रकले आफैँ विकिरण निकाल्नु रेडियोधर्मिता हो। विखण्डनमा ठूलो केन्द्रक टुक्रिन्छ (आणविक भट्टी), संलयनमा साना जोडिन्छन् (सूर्य)। दुवैले ठूलो ऊर्जा दिन्छ।|Radioactivity is an unstable nucleus giving out radiation by itself. In fission a large nucleus splits (nuclear reactor); in fusion small ones join (the sun). Both give great energy.
+D माटोको डल्लो टुक्र्याएर र जोडेर दुई शब्द सम्झाउनुहोस्।|Split and join lumps of clay to remember the two words.
+E इलेक्ट्रोन दिँदा धनायन (Na⁺) र लिँदा ऋणायन (Cl⁻) बन्छ। प्रोटोन बदलिँदैन। दिने, लिने वा बाँड्ने सङ्ख्या नै संयोजकता हो।|Losing electrons makes a positive ion (Na⁺); gaining makes a negative ion (Cl⁻). Protons do not change. The number given, taken or shared is the valency.
+D Mg (2, 8, 2) ले 2 दिन्छ: Mg²⁺। O (2, 6) ले 2 लिन्छ: O²⁻।|Mg (2, 8, 2) gives 2: Mg²⁺. O (2, 6) takes 2: O²⁻.
+E आयोनिक बन्डमा इलेक्ट्रोन लेनदेन हुन्छ (NaCl), सहसंयोजकमा बाँडिन्छ (H₂O)। प्रायः धातु र अधातुबिच आयोनिक, अधातु–अधातुबिच सहसंयोजक हुन्छ।|In an ionic bond electrons are transferred (NaCl); in a covalent bond they are shared (H₂O). Metal with non-metal is usually ionic; two non-metals are covalent.
+D 'कलम दिने' र 'कलम सँगै समात्ने' अभिनयले फरक देखाउनुहोस्।|Show the difference by giving a pen and by holding one pen together.
+E संयोजकता साटेर सूत्र लेखिन्छ: Al³⁺ र O²⁻ बाट Al₂O₃। समूह कोष्ठकमा राखिन्छ: Ca(OH)₂। अणुभार सबै परमाणुको भारको योग हो।|Swap valencies to write a formula: Al³⁺ and O²⁻ give Al₂O₃. Put a group in brackets: Ca(OH)₂. Molecular weight is the sum of all atomic weights.
+D CaCO₃ = 40 + 12 + 3 × 16 = 100
+[9 Science 15]
+E शब्द समीकरणबाट सुरु गरी सूत्रमा जानुहोस्। तीरको बायाँ अभिकारक, दायाँ उत्पादन हुन्छ। अवस्था (s), (l), (g), (aq) ले देखाइन्छ।|Start with a word equation, then use formulas. Reactants are on the left and products on the right. States are shown by (s), (l), (g), (aq).
+D म्याग्नेसियम + अक्सिजन → म्याग्नेसियम अक्साइड: 2Mg + O₂ → 2MgO।|Magnesium + oxygen → magnesium oxide: 2Mg + O₂ → 2MgO.
+E हरेक तत्त्वका परमाणु दुवैतिर गनेर अगाडिको अङ्क मिलाइन्छ। पहिले धातु, अनि अधातु, अन्त्यमा हाइड्रोजन र अक्सिजन मिलाउँदा सजिलो हुन्छ।|Count each element on both sides and adjust the numbers in front. It is easier to balance metals first, then non-metals, then hydrogen and oxygen.
+D N₂ + H₂ → NH₃ लाई N₂ + 3H₂ → 2NH₃ बनाउने तालिका देखाउनुहोस्।|Use a counting table to turn N₂ + H₂ → NH₃ into N₂ + 3H₂ → 2NH₃.
+E ताप निस्कने प्रतिक्रिया तापदायक (इन्धन बल्नु, चुनमा पानी) र ताप सोस्ने तापशोषक (चुनढुङ्गा तताउनु) हुन्छ। थर्मामिटरले थाहा पाइन्छ।|A reaction that gives out heat is exothermic (burning, water on quicklime). One that takes in heat is endothermic (heating limestone). A thermometer shows which it is.
+D खाने सोडा र कागतीको रस मिसाई तापक्रम घटेको नाप्नुहोस्।|Mix baking soda and lemon juice and measure the fall in temperature.
+[9 Science 16]
+E हाइड्रोजन सबैभन्दा हलुका ग्यास हो। जस्ता र पातलो अम्लबाट बनाइन्छ र 'पप' आवाजसहित बल्छ। हावासँग मिस्सिँदा विस्फोट हुन सक्छ।|Hydrogen is the lightest gas. It is made from zinc and dilute acid and burns with a pop. Mixed with air it can explode.
+D Zn + H₂SO₄ → ZnSO₄ + H₂। शिक्षकले मात्र थोरै मात्रामा देखाउने।|Zn + H₂SO₄ → ZnSO₄ + H₂. Only the teacher should show this, with a small amount.
+E अक्सिजन आफैँ बल्दैन, अरू वस्तुलाई बल्न मद्दत गर्छ। हावामा करिब 21% हुन्छ। सास फेर्न र वस्तु बाल्न चाहिन्छ। निभ्न लागेको झिर फेरि बल्नु यसको परीक्षण हो।|Oxygen does not burn; it helps other things burn. Air has about 21%. It is needed for breathing and burning. It relights a glowing splint, which is the test.
+D बलेको मैनबत्तीलाई ठूलो र सानो गिलासले छोपी निभ्ने समय तुलना गर्नुहोस्।|Cover burning candles with a large and a small glass and compare the times.
+E हावाको करिब 78% नाइट्रोजन हो। यो सजिलै प्रतिक्रिया गर्दैन, त्यसैले खाना प्याकेटमा भरिन्छ। बिरुवाले सिधै लिन सक्दैन; ब्याक्टेरिया र चट्याङले उपयोगी रूप बनाउँछन्।|About 78% of air is nitrogen. It reacts little, so it fills food packets. Plants cannot use it directly; bacteria and lightning change it into a useful form.
+D भटमास वा केराउको जरामा भएका गाँठा देखाउनुहोस्।|Show the nodules on the roots of soybean or pea.
+E ओजोन (O₃) ले स्ट्राटोस्फियरमा सूर्यको हानिकारक पराबैजनी किरण छेक्छ। CFC ले यसलाई पातलो बनाउँछ। ओजोन क्षय र हरितगृह प्रभाव फरक समस्या हुन्।|Ozone (O₃) in the stratosphere blocks harmful ultraviolet rays. CFCs make it thinner. Ozone loss and the greenhouse effect are different problems.
+D ओजोनलाई पृथ्वीको 'छाता' मानी प्वाल परे के हुन्छ, चित्र बनाउनुहोस्।|Draw ozone as the earth's umbrella and show what a hole would do.
+[9 Science 17]
+E धातु चम्किलो, पिट्दा पाता बन्ने, तन्काउन मिल्ने र ताप–विद्युत्‌को सुचालक हुन्छ। अधातु प्रायः भङ्गुर र कुचालक हुन्छ। अपवाद: पारो तरल धातु, ग्रेफाइट सुचालक अधातु।|Metals shine, can be beaten into sheets, drawn into wire and conduct heat and electricity. Non-metals are usually brittle and poor conductors. Exceptions: mercury is a liquid metal and graphite conducts.
+D ब्याट्री र बल्बले किला, चक, सिसाकलमको टुप्पो र सिक्का जाँच्नुहोस्।|Test a nail, chalk, pencil lead and a coin with a battery and bulb.
+E शरीरलाई थोरै मात्रामा खनिज चाहिन्छ: क्याल्सियम (हाड), फलाम (रगत), आयोडिन (थाइरोइड)। सन्तुलित खानाबाट पाइन्छ; औषधी चिकित्सकको सल्लाहमा मात्र।|The body needs small amounts of minerals: calcium (bones), iron (blood), iodine (thyroid). A balanced diet gives them; take tablets only on a doctor's advice.
+D दूध, हरियो साग, आयोडिनयुक्त नुन र गेडागुडीमा कुन खनिज पाइन्छ, तालिका बनाउनुहोस्।|Make a table of the minerals in milk, green leaves, iodised salt and pulses.
+E पारोले स्नायु र मिर्गौला तथा सिसाले बच्चाको मस्तिष्क विकासमा हानि गर्छ। पुरानो रङ, ब्याट्री र फुटेको थर्मामिटरमा पाइन्छ। शरीरबाट सजिलै निस्कँदैनन्।|Mercury harms nerves and kidneys, and lead harms the growing brain of a child. They are found in old paint, batteries and broken thermometers. They do not leave the body easily.
+D फुटेको थर्मामिटरको पारो हातले नछुने र ठूलालाई भन्ने नियम लेख्नुहोस्।|Write the rule: never touch mercury from a broken thermometer; tell an adult.
+[9 Science 18]
+E कार्बन हीरा, ग्रेफाइट, कोइला र सबै जीवमा पाइन्छ। हीरा कडा, ग्रेफाइट नरम हुन्छ किनभने परमाणु फरक तरिकाले जोडिएका हुन्छन्। कार्बनले चार बन्ड बनाउँछ।|Carbon is in diamond, graphite, coal and all living things. Diamond is hard and graphite soft because the atoms are joined differently. Carbon forms four bonds.
+D माटो र सिन्काले चार हात भएको कार्बन परमाणु बनाउनुहोस्।|Make a four-armed carbon atom with clay and sticks.
+E प्रायः कार्बन र हाइड्रोजन भएका यौगिक जैविक हुन् (मिथेन, चिनी)। CO₂, कार्बोनेट र नुन अजैविक हुन्। जैविक यौगिक प्रायः बल्छन्।|Compounds with carbon and usually hydrogen are organic (methane, sugar). CO₂, carbonates and salt are inorganic. Organic compounds usually burn.
+D चिनी र नुन चम्चामा तताई फरक देखाउनुहोस्। शिक्षकले मात्र गर्ने।|Only the teacher heats sugar and salt in spoons to show the difference.
+[9 Science 19]
+E बिरुवालाई N (पात), P (जरा र फुल), K (बलियोपन र रोग प्रतिरोध) धेरै चाहिन्छ। पुराना पात पहेँलिनु नाइट्रोजन कमीको सङ्केत हो।|Plants need much N (leaves), P (roots and flowers) and K (strength and resistance). Yellow old leaves are a sign of too little nitrogen.
+D मलको बोरामा लेखिएको N-P-K अङ्क पढ्न सिकाउनुहोस्।|Teach students to read the N-P-K numbers on a fertiliser bag.
+E कम्पोस्ट, गोबर र हरियो मलले पोषण बिस्तारै दिन्छ र माटो खुकुलो बनाउँछ। छिटो नतिजा नआए पनि माटोलाई लामो समय राम्रो राख्छ।|Compost, dung and green manure feed slowly and loosen the soil. Results are not quick, but the soil stays good for long.
+D बोतलमा पात, माटो र भान्साको फोहोर राखी कम्पोस्ट बनाउनुहोस्। बिर्को खुकुलो राख्नुहोस्।|Make compost in a bottle with leaves, soil and kitchen waste. Keep the lid loose.
+E रासायनिक मलले छिटो पोषण दिन्छ, तर बढी हाल्दा माटो र पानी बिगार्छ। विषादी छर्दा मास्क, पन्जा लगाउने, हावाको दिशा हेर्ने र पर्खने अवधिपछि मात्र बाली टिप्ने।|Chemical fertiliser feeds quickly, but too much harms soil and water. When spraying pesticide, wear a mask and gloves, watch the wind and harvest only after the waiting period.
+D विषादीको लेबलका रङ र चेतावनी चित्रबाट पढ्ने अभ्यास गराउनुहोस्। वास्तविक बट्टा नल्याउनुहोस्।|Practise reading the colours and warnings on a picture of a pesticide label. Do not bring a real container.

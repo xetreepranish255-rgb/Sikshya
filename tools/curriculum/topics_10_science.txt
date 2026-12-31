@@ -1,0 +1,156 @@
+# Written for this app. NOT official text. A teacher should check them.
+[10 Science 1]
+E हामीले बदल्ने कुरा स्वतन्त्र चर, नाप्ने कुरा आश्रित चर र उस्तै राख्ने कुरा नियन्त्रित चर हो। 'म के बदल्छु? के नाप्छु? के उस्तै राख्छु?' सोध्न लगाउनुहोस्।|What we change is the independent variable, what we measure is the dependent one, and what we keep the same are controlled. Ask: What do I change? What do I measure? What stays the same?
+D मलको मात्रा र बिरुवाको उचाइ: मल स्वतन्त्र, उचाइ आश्रित, पानी र घाम नियन्त्रित।|Fertiliser and plant height: fertiliser is independent, height dependent, water and sun controlled.
+E सात आधारभूत एकाइ (m, kg, s, A, K, mol, cd) बाट अरू बन्छन्। न्युटन = kg m/s²। समीकरण ठिक हुन दुवैतिरको एकाइ मिल्नुपर्छ।|Seven basic units (m, kg, s, A, K, mol, cd) make all others. Newton = kg m/s². Units on both sides must match for an equation to be correct.
+D जुल = N m = kg m²/s² टुक्र्याएर देखाउनुहोस्।|Break down joule = N m = kg m²/s².
+[10 Science 2]
+E वनस्पतिलाई फुल नफुल्ने (लेउ, झ्याउ, उन्यू) र बिउ हुनेमा राखिन्छ। नाङ्गो बिउ भए जिम्नोस्पर्म (सल्लो), फलभित्र भए एन्जियोस्पर्म। एकदलीय र दुईदलीय पात र जराबाट चिनिन्छ।|Plants are grouped as those without flowers (algae, moss, fern) and seed plants. Naked seeds are gymnosperms (pine); seeds inside fruit are angiosperms. Leaves and roots help tell monocots from dicots.
+D मकै र केराउको पात, जरा र बिउ तुलना गर्नुहोस्।|Compare the leaf, root and seed of maize and pea.
+E ढाड नभएका (स्पन्जदेखि कीरा र तारामाछासम्म) र ढाड भएका (माछा, उभयचर, सरीसृप, पक्षी, स्तनधारी) समूह हुन्छन्। नाम घोक्नुभन्दा मुख्य चिह्न सम्झाउनुहोस्।|Animals are without a backbone (from sponges to insects and starfish) or with one (fish, amphibians, reptiles, birds, mammals). Teach the key feature rather than only names.
+D ह्वेल र चमेरो किन स्तनधारी हुन्: बच्चालाई दूध खुवाउँछन्।|Why are whales and bats mammals? They feed milk to their young.
+E वर्गीकरणले सम्बन्ध पनि देखाउँछ। सरल जीव पहिले र जटिल पछि आएको क्रम जीवाश्मसँग मिल्छ। उस्तै गुण धेरै भए पुर्खा नजिकको हुन्छ।|Classification also shows relationships. The order from simple to complex matches the fossils. More shared features mean a closer ancestor.
+D परिवारको वंशवृक्ष जस्तै जनावरको शाखा चित्र बनाउनुहोस्।|Draw a branching tree of animals like a family tree.
+[10 Science 3]
+E मौरीका चार अवस्था हुन्छन्: फुल, लार्भा, प्युपा, वयस्क। रानी, कर्मी र भालेको काम फरक हुन्छ। शाही जेली मात्र पाइरहने लार्भा रानी बन्छ।|A bee has four stages: egg, larva, pupa, adult. Queen, workers and drones have different jobs. A larva fed on royal jelly all along becomes a queen.
+D चार अवस्थाको गोलो चित्र बनाई हरेकको दिन लेख्नुहोस् (कर्मीलाई करिब 21 दिन)।|Draw the four stages in a circle with days (about 21 for a worker).
+E मौरीबाट मह, मैन र परागसेचन पाइन्छ। बालीको उत्पादन बढाउनु सबैभन्दा ठूलो फाइदा हो। फुल फुलेका बेला विषादी छर्दा मौरी मर्छन्।|Bees give honey, wax and pollination. Raising crop yield is the greatest benefit. Spraying pesticide during flowering kills bees.
+D मौरी हराए कुन कुन खाना घट्छ, सूची बनाउनुहोस्।|List the foods that would become scarce if bees disappeared.
+[10 Science 4]
+E माइटोसिस शरीर बढाउन र मर्मत गर्न हुन्छ: 1 बाट उस्तै 2 कोष। मियोसिस प्रजनन कोष बनाउन हुन्छ: 1 बाट आधा क्रोमोजोमका 4 कोष।|Mitosis is for growth and repair: 1 cell gives 2 identical cells. Meiosis makes sex cells: 1 cell gives 4 cells with half the chromosomes.
+D मानिसमा 46 → माइटोसिसमा 46 र 46; मियोसिसमा 23 का 4 कोष। रङ्गीन धागोले देखाउनुहोस्।|In humans 46 → 46 and 46 in mitosis; four cells of 23 in meiosis. Show it with coloured threads.
+E डीएनए लामो अणु हो, जसको खण्ड जिन हो। डीएनए बेरिएर क्रोमोजोम बन्छ। आरएनएले डीएनएको सन्देश लिएर प्रोटिन बनाउन मद्दत गर्छ। जोडा: A–T, G–C; आरएनएमा T को ठाउँमा U।|DNA is a long molecule and a gene is a part of it. DNA coils into chromosomes. RNA carries the message to help make protein. Pairs: A–T, G–C; RNA has U in place of T.
+D पुस्तकालय (केन्द्रक), किताब (क्रोमोजोम), वाक्य (जिन), अक्षर (बेस) को तुलना दिनुहोस्।|Compare: library (nucleus), book (chromosome), sentence (gene), letters (bases).
+E आमाले सधैँ X दिन्छिन्, बाबुले X वा Y। X भए छोरी (XX), Y भए छोरा (XY)। त्यसैले छोरा नभएकामा आमालाई दोष दिनु विज्ञानअनुसार गलत हो।|The mother always gives X; the father gives X or Y. X makes a girl (XX), Y a boy (XY). So blaming a mother for not having a son is wrong by science.
+D सिक्का उफारेर X वा Y मानी 20 पटकको नतिजा गन्नुहोस्: करिब आधा–आधा।|Toss a coin for X or Y 20 times and count: about half and half.
+E मेन्डेलको पृथकीकरण नियम: जोडी जिन प्रजनन कोषमा छुट्टिन्छन्। प्रभावी गुण एउटै जिनले पनि देखिन्छ। Tt × Tt बाट 3 अग्लो : 1 होचो।|Mendel's law of segregation: a pair of genes separates into sex cells. A dominant trait shows even with one gene. Tt × Tt gives 3 tall : 1 dwarf.
+D दुई रङका गेडा झोलाबाट निकाली जोडी बनाउनुहोस् र अनुपात गन्नुहोस्।|Pull two colours of beans from a bag in pairs and count the ratio.
+E क्लोनिङ, कृत्रिम गर्भाधान, IVF र जिन परिवर्तन आनुवंशिक तथा प्रजनन प्रविधि हुन्। फाइदा: रोग प्रतिरोधी बाली, इन्सुलिन। प्रश्न: सुरक्षा, खर्च र नैतिकता।|Cloning, artificial insemination, IVF and gene change are genetic and breeding technologies. Benefits: resistant crops and insulin. Questions: safety, cost and ethics.
+D 'जिन परिवर्तित बाली लगाउने कि नलगाउने?' मा दुवै पक्षका दुई तर्क राख्नुहोस्।|Give two arguments on each side: should we grow genetically changed crops?
+[10 Science 5]
+E मुटुका चार कोठा हुन्छन्। धमनीले मुटुबाट रगत लैजान्छ (बाक्लो भित्ता), शिराले मुटुतिर ल्याउँछ (भल्भ हुन्छ), केशनलीमा आदानप्रदान हुन्छ।|The heart has four chambers. Arteries carry blood away (thick walls), veins bring it back (with valves) and exchange takes place in capillaries.
+D आराममा र 1 मिनेट उफ्रेपछि नाडी गनी तुलना गर्नुहोस्।|Count the pulse at rest and after one minute of jumping.
+E फुस्फुस सञ्चार: मुटु → फोक्सो → मुटु। शारीरिक सञ्चार: मुटु → शरीर → मुटु। एक फेरामा रगत मुटुमा दुई पटक आउँछ, त्यसैले दोहोरो सञ्चार भनिन्छ।|Pulmonary: heart → lungs → heart. Systemic: heart → body → heart. Blood passes the heart twice in one round, so it is double circulation.
+D भुइँमा मुटु कोरी विद्यार्थीलाई रगत बनेर हिँडाउनुहोस्: निलो कार्ड शरीरबाट, रातो फोक्सोबाट।|Draw a heart on the floor and let students walk as blood: blue card from the body, red from the lungs.
+E समूह A, B, AB, O रातो रक्तकोषको एन्टिजेनले छुट्याउँछ। O⁻ आपत्‌मा प्रायः सबैलाई दिन सकिने र AB⁺ ले सबैबाट लिन सक्ने मानिन्छ। तर सधैँ मिलान जाँच गरिन्छ।|Groups A, B, AB and O depend on antigens on red cells. O⁻ red cells can usually be given to all in an emergency and AB⁺ can receive from all. Matching is still tested each time.
+D कसले कसलाई दिन सक्छ भन्ने तालिका भर्नुहोस्।|Fill in a table of who can give blood to whom.
+E सामान्य वयस्कको रक्तचाप करिब 120/80 mm Hg हुन्छ। रगतमा धेरै चिनी मधुमेहसँग र धेरै युरिक एसिड गाउटसँग जोडिन्छ। रोग पत्ता लगाउने काम चिकित्सकको हो; कक्षामा कारण र बचावट मात्र सिकाउनुहोस्।|Normal adult blood pressure is about 120/80 mm Hg. High blood sugar is linked to diabetes and high uric acid to gout. Only a doctor can diagnose; in class teach causes and prevention.
+D कम नुन, व्यायाम, नियमित जाँच र धूमपान नगर्ने बानीको पोस्टर बनाउनुहोस्।|Make a poster on less salt, exercise, regular check-ups and no smoking.
+E मुटुको मांसपेशीलाई रगत दिने कोरोनरी धमनी बन्द भए हृदयाघात हुन्छ। छाती च्याप्ने दुखाइ, पसिना र सास फेर्न गाह्रो हुनु सङ्केत हुन्। तुरुन्त एम्बुलेन्स (102) बोलाउनुपर्छ।|A heart attack happens when a coronary artery that feeds the heart muscle is blocked. Tight chest pain, sweating and hard breathing are signs. Call an ambulance (102) at once.
+D पाइपमा माटो जम्मा भई पानी रोकिएको उदाहरणले बुझाउनुहोस्।|Explain with a water pipe slowly blocked by mud.
+[10 Science 6]
+E मौसम केही दिनको हुन्छ, जलवायु करिब 30 वर्षको औसत। खनिज इन्धन र वन विनाशले हरितगृह ग्यास बढाउँछ, पृथ्वी तात्छ। असर: हिमनदी पग्लनु, बाढी, खडेरी।|Weather is for days; climate is the average of about 30 years. Fossil fuels and deforestation raise greenhouse gases and warm the earth. Effects: melting glaciers, floods and drought.
+D हजुरबुबा–हजुरआमासँग पहिले र अहिलेको वर्षा सोधी तुलना गर्नुहोस्।|Ask grandparents about rain then and now and compare.
+E घटाउने उपाय: नवीकरणीय ऊर्जा, रुख, सार्वजनिक यातायात। सामना गर्ने उपाय: खडेरी सहने बिउ, तटबन्ध, पूर्वसूचना। दुवै चाहिन्छ।|To reduce it: renewable energy, trees, public transport. To live with it: drought-resistant seed, embankments, early warning. Both are needed.
+D आफ्नो परिवारले यस महिना गर्न सक्ने तीन काम लेख्नुहोस्।|Write three things your family can do this month.
+E एक सिङ्गे गैँडा, पाटे बाघ, हिउँ चितुवा र रातो पान्डा जोगाउनुपर्ने जीव हुन्। चोरी सिकार र वासस्थान नाश मुख्य कारण हुन्। समुदाय संलग्न हुँदा संरक्षण सफल भएको छ।|The one-horned rhino, tiger, snow leopard and red panda need protection. Poaching and loss of habitat are the main causes. Conservation works when communities join.
+D हरेक समूहले एउटा जीवको कार्ड बनाउनुहोस्: बसोबास, खतरा, उपाय।|Each group makes a card for one animal: home, danger, action.
+E तुलसी, टिमुर, पाँचऔँले, यार्सागुम्बा जस्ता जडीबुटी परम्परागत उपचार र आम्दानीका स्रोत हुन्। अत्यधिक सङ्कलनले सकिन्छन्। रोग लागे स्वास्थ्यकर्मीको सल्लाह लिनुपर्छ।|Herbs such as holy basil, timur, panchaunle and yarsagumba are used in traditional healing and give income. Over-collection can finish them. For illness, ask a health worker.
+D स्थानीय जडीबुटीको नाम, प्रयोग हुने भाग र पाइने ठाउँ सोधेर तालिका बनाउनुहोस्।|Ask elders and make a table of local herbs: name, part used, place.
+[10 Science 7]
+E हरेक दुई पिण्डले एकअर्कालाई तान्छन्: F = Gm₁m₂ ÷ d²। दूरी दोब्बर भए बल एक चौथाइ हुन्छ। साना वस्तुको तान महसुस हुँदैन किनभने G धेरै सानो छ।|Any two masses attract: F = Gm₁m₂ ÷ d². If distance doubles, force becomes one quarter. We do not feel it between small things because G is very small.
+D दूरी 1, 2, 3 गुना हुँदा बल 1, 1/4, 1/9 हुने तालिका बनाउनुहोस्।|Make a table: distance 1, 2, 3 times gives force 1, 1/4, 1/9.
+E पिण्ड पदार्थको मात्रा हो (kg), सबैतिर उस्तै। तौल पृथ्वीले तान्ने बल हो (N): W = mg। g = GM ÷ R², त्यसैले उचाइमा g घट्छ।|Mass is the amount of matter (kg) and stays the same. Weight is the pull of the earth (N): W = mg. g = GM ÷ R², so it falls with height.
+D 50 kg मानिस: पृथ्वीमा 490 N, चन्द्रमामा करिब 80 N।|A 50 kg person: 490 N on earth, about 80 N on the moon.
+E गुरुत्व बल मात्र लागेर खस्नु स्वतन्त्र पतन हो। हावा नभए हलुका र गह्रौँ सँगै खस्छन्। स्वतन्त्र पतनमा रहेको मानिसले तौलविहीन महसुस गर्छ।|Free fall is falling under gravity alone. Without air, light and heavy things fall together. A person in free fall feels weightless.
+D कागज र किताब छुट्टै, अनि कागज किताबमाथि राखेर खसाल्नुहोस्।|Drop paper and a book apart, then with the paper on top of the book.
+E चलिरहेको वस्तुलाई हावाले रोक्ने बल वायु प्रतिरोध हो। वेग र सतह बढे बढ्छ। तौल र प्रतिरोध बराबर हुँदा वस्तु समान वेगमा खस्छ: अन्तिम वेग।|Air resistance opposes moving bodies. It grows with speed and surface area. When it equals weight, the body falls at steady speed: terminal velocity.
+D ठूलो र सानो प्लास्टिकको प्यारासुट बनाई खस्ने समय नाप्नुहोस्।|Make large and small parachutes and time their fall.
+[10 Science 8]
+E बन्द तरलमा दिएको चाप सबैतिर बराबर सर्छ: F₁ ÷ A₁ = F₂ ÷ A₂। सानो पिस्टनको सानो बलले ठूलो पिस्टनमा ठूलो भार उचाल्छ। ब्रेक र हाइड्रोलिक जेक उदाहरण हुन्।|Pressure on a closed liquid passes equally in all directions: F₁ ÷ A₁ = F₂ ÷ A₂. A small force on a small piston lifts a large load on a big one. Brakes and jacks use it.
+D दुई फरक आकारका सियोविहीन सिरिन्ज पाइपले जोडी पानी भरेर धकेल्नुहोस्।|Join two needle-free syringes of different size with a water-filled tube and push.
+E तरलले डुबेको वस्तुलाई माथि धकेल्ने बल उत्थापन हो। तलतिर चाप बढी भएकाले यो बल पैदा हुन्छ। उत्थापन = हावामा तौल − तरलमा तौल।|Upthrust is the upward push of a fluid. It arises because pressure is greater below. Upthrust = weight in air − weight in the fluid.
+D बाल्टीको पानीभित्र ढुङ्गा उचाल्दा हलुका लागेको महसुस गराउनुहोस्।|Feel how a stone seems lighter when lifted under water.
+E आर्किमिडिजको सिद्धान्त: उत्थापन वस्तुले हटाएको तरलको तौल बराबर हुन्छ। तैरिँदा वस्तुको तौल = हटाएको तरलको तौल। फलामको डल्लो डुब्छ, जहाज तैरिन्छ किनभने जहाजले धेरै पानी हटाउँछ।|Archimedes' principle: upthrust equals the weight of the fluid displaced. When floating, weight of the body = weight of fluid displaced. An iron ball sinks but a ship floats because it displaces much more water.
+D एउटै माटोको डल्लो र डुङ्गा पानीमा राखी तुलना गर्नुहोस्।|Put the same clay in water as a ball and as a boat.
+[10 Science 9]
+E ताप कणहरूको कुल ऊर्जासँग जोडिन्छ (जुल), तापक्रम औसत ऊर्जासँग (°C, K)। एक बाल्टी मनतातो पानीमा एक कप उम्लिएको पानीभन्दा बढी ताप हुन सक्छ।|Heat relates to the total energy of particles (joule); temperature to their average energy (°C, K). A bucket of warm water can hold more heat than a cup of boiling water.
+D उत्रै तापक्रमको एक कप र एक जग पानीमा उत्रै बरफ राखी कसले बढी पगाल्छ हेर्नुहोस्।|Add equal ice to a cup and a jug of water at the same temperature and see which melts more.
+E पानी 4°C बाट 0°C मा चिसिँदा खुम्चिनुको सट्टा फैलिन्छ। त्यसैले 4°C मा घनत्व सबैभन्दा बढी हुन्छ। ताल माथि जम्छ र तल माछा बाँच्छन्।|Water expands instead of shrinking as it cools from 4°C to 0°C. So it is densest at 4°C. Lakes freeze on top and fish live below.
+D पानी भरेको प्लास्टिक बोतल फ्रिजमा जमाई फुलेको हेर्नुहोस्। काँच प्रयोग नगर्नुहोस्।|Freeze a plastic bottle of water and see it swell. Do not use glass.
+E 1 kg पदार्थको तापक्रम 1°C बढाउन चाहिने ताप विशिष्ट ताप हो। Q = msΔT। पानीको 4200 J/kg°C भएकाले बिस्तारै तात्छ र बिस्तारै चिसिन्छ।|Specific heat capacity is the heat needed to raise 1 kg by 1°C. Q = msΔT. Water's is 4200 J/kg°C, so it heats and cools slowly.
+D 2 kg पानी 10°C तताउन: 2 × 4200 × 10 = 84,000 J।|To heat 2 kg of water by 10°C: 2 × 4200 × 10 = 84,000 J.
+E थर्मामिटरमा तरल फैलिएर तापक्रम देखाउँछ। पारो काँचमा टाँसिँदैन र राम्ररी देखिन्छ; अल्कोहल धेरै चिसोमा काम लाग्छ। ज्वरो नाप्न डिजिटल वा इन्फ्रारेड बढी सुरक्षित छ।|In a thermometer a liquid expands to show temperature. Mercury is easy to see and does not wet glass; alcohol works in great cold. Digital and infrared ones are safer for fever.
+D सामान्य शरीरको तापक्रम करिब 37°C लाई °F मा बदल्नुहोस्: 37 × 9/5 + 32 = 98.6।|Change normal body temperature, about 37°C, to °F: 37 × 9/5 + 32 = 98.6.
+[10 Science 10]
+E प्रकाश एक माध्यमबाट अर्कोमा छड्के पस्दा वेग बदलिएर बाङ्गिनु अपवर्तन हो। घना माध्यममा लम्ब रेखातिर नजिक जान्छ। अपवर्तनाङ्क = शून्यमा वेग ÷ माध्यममा वेग।|Refraction is light bending as its speed changes on entering another medium at a slant. In a denser medium it bends towards the normal. Refractive index = speed in vacuum ÷ speed in the medium.
+D पानीको गिलासमा कलम राखी भाँचिएको जस्तो देखिने हेर्नुहोस्।|Put a pencil in a glass of water and see it look broken.
+E घनाबाट पातलो माध्यममा जाँदा आपतन कोण क्रान्तिक कोणभन्दा बढी भए प्रकाश पूरै फर्कन्छ। दुवै सर्त चाहिन्छ। अप्टिकल फाइबर र हीराको चमक उदाहरण हुन्।|Going from denser to rarer medium at more than the critical angle, light is fully reflected. Both conditions are needed. Optical fibre and the sparkle of diamond are examples.
+D पारदर्शी बोतलको प्वालबाट बगेको पानीमा टर्चको साँघुरो प्रकाश हाली हेर्नुहोस्। लेजर कहिल्यै आँखामा नपार्नुहोस्।|Shine a narrow torch beam into a stream from a hole in a clear bottle. Never point a laser at eyes.
+E सेतो प्रकाश प्रिज्मबाट जाँदा सात रङमा छुट्टिन्छ, किनभने काँचमा हरेक रङको वेग फरक हुन्छ। बैजनी सबैभन्दा बढी, रातो सबैभन्दा कम बाङ्गिन्छ।|White light splits into seven colours in a prism because each colour has a different speed in glass. Violet bends most and red least.
+D घामतिर पिठ्युँ फर्काई पानीको फोहोरा छर्केर इन्द्रेणी बनाउनुहोस्।|Stand with your back to the sun and spray water to make a rainbow.
+E उत्तल लेन्सले किरण जम्मा गर्छ, अवतलले फैलाउँछ। 1/f = 1/u + 1/v, म्याग्निफिकेसन = v ÷ u, शक्ति = 1 ÷ f (मिटरमा)। दुई किरणले चित्र बनाउन सिकाउनुहोस्।|A convex lens gathers rays; a concave lens spreads them. 1/f = 1/u + 1/v, magnification = v ÷ u, power = 1 ÷ f in metres. Teach drawing with two rays.
+D f = 10 cm, u = 30 cm: v = 15 cm, m = 0.5, वास्तविक र उल्टो।|f = 10 cm, u = 30 cm: v = 15 cm, m = 0.5, real and inverted.
+E आँखाको लेन्सले आकार बदलेर नजिक र टाढा दुवै हेर्न मिलाउँछ। रेटिनामा उल्टो आकृति बन्छ, दिमागले सुल्टो बुझ्छ। नानीले प्रकाशको मात्रा मिलाउँछ।|The eye lens changes shape to see near and far. An inverted image forms on the retina and the brain reads it upright. The pupil controls the light.
+D अँध्यारो र उज्यालोमा साथीको नानीको आकार हेर्नुहोस्।|Look at a friend's pupil in dim and bright light.
+E निकट दृष्टिमा टाढाको धमिलो देखिन्छ, आकृति रेटिनाअघि बन्छ, अवतल लेन्सले सच्याउँछ। दूर दृष्टिमा नजिकको धमिलो देखिन्छ, आकृति रेटिनापछि बन्छ, उत्तल लेन्सले सच्याउँछ।|In short sight far things blur, the image falls in front of the retina and a concave lens corrects it. In long sight near things blur, the image falls behind and a convex lens corrects it.
+D दुवै दोषको किरण चित्र छेउछाउमा बनाई लेन्स थप्नुहोस्।|Draw ray diagrams of both defects side by side and add the lens.
+[10 Science 11]
+E DC एकै दिशामा बग्छ (ब्याट्री), AC ले दिशा बदलिरहन्छ (घरको बिजुली, नेपालमा 50 Hz)। AC टाढा पठाउन सजिलो हुन्छ किनभने ट्रान्सफर्मरले भोल्टेज बदल्न सक्छ।|DC flows one way (battery); AC keeps changing direction (mains, 50 Hz in Nepal). AC is easier to send far because a transformer can change its voltage.
+D समयसँग दुवैको ग्राफ बनाउनुहोस्: सिधा रेखा र तरङ्ग।|Draw both against time: a flat line and a wave.
+E बिजुली बगेको तार वरिपरि चुम्बकीय क्षेत्र बन्छ। दायाँ हातको नियम: बुढी औँलो धारातिर, बाँकी औँला क्षेत्रको दिशामा। बढी फेरा, बढी धारा र फलामले बलियो बनाउँछ।|A current makes a magnetic field around a wire. Right-hand rule: the thumb shows current, the fingers the field. More turns, more current and an iron core make it stronger.
+D किलामा ढाकिएको तार बेरी ब्याट्री जोडेर पिन उचाल्नुहोस्। तात्ने भएकाले छिटो छुटाउनुहोस्।|Wind insulated wire on a nail, join a battery and lift pins. Disconnect soon because it gets hot.
+E चुम्बकीय क्षेत्रमा राखेको बिजुली बगेको तारमा बल लाग्छ। यसैले पङ्खा र मोटर घुम्छ: विद्युत् ऊर्जा → यान्त्रिक ऊर्जा। फ्लेमिङको बायाँ हातको नियम प्रयोग हुन्छ।|A wire with current in a magnetic field feels a force. This turns fans and motors: electrical → mechanical energy. Use Fleming's left-hand rule.
+D ब्याट्री, चुम्बक र तामाको तारले सरल मोटर बनाउनुहोस्।|Make a simple motor with a battery, a magnet and copper wire.
+E कुण्डलीमा चुम्बकीय फ्लक्स बदलिँदा विद्युत् पैदा हुन्छ। चुम्बक स्थिर राखे हुँदैन। जेनेरेटर वा डाइनामोमा यान्त्रिक ऊर्जा → विद्युत् ऊर्जा हुन्छ।|Current is induced when magnetic flux through a coil changes. A still magnet gives none. In a generator or dynamo: mechanical → electrical energy.
+D चुम्बक छिटो, बिस्तारै र बढी फेराको कुण्डलीमा चलाई ग्याल्भानोमिटर हेर्नुहोस्।|Move a magnet fast, slowly and in a coil with more turns and watch the galvanometer.
+E ट्रान्सफर्मरले AC भोल्टेज बढाउँछ वा घटाउँछ: Vs ÷ Vp = Ns ÷ Np। स्थिर DC मा काम गर्दैन किनभने फ्लक्स बदलिँदैन।|A transformer raises or lowers AC voltage: Vs ÷ Vp = Ns ÷ Np. It does not work on steady DC because the flux does not change.
+D Vp = 220 V, Np = 1100, Ns = 60: Vs = 12 V
+[10 Science 12]
+E गुरुत्वले ग्रहलाई सूर्य वरिपरि र चन्द्रमालाई पृथ्वी वरिपरि राख्छ। यही बलले तारा र आकाशगङ्गा बनाउँछ र समुद्रमा ज्वारभाटा ल्याउँछ।|Gravity keeps planets around the sun and the moon around the earth. The same force forms stars and galaxies and causes tides.
+D डोरीमा बाँधेको नरम बल घुमाई छोड्दा कता जान्छ हेर्नुहोस्। खुला ठाउँमा गर्नुहोस्।|Whirl a soft ball on a string and let go to see where it flies. Do it in an open place.
+E ब्रह्माण्ड धेरै घना र तातो अवस्थाबाट फैलिन थालेको हो। प्रमाण: आकाशगङ्गा टाढिनु (रातो सराइ) र सबैतिरबाट आउने पृष्ठभूमि विकिरण।|The universe began to expand from a very dense, hot state. Evidence: galaxies moving apart (red shift) and background radiation from all sides.
+D किसमिस भएको रोटी फुल्दा किसमिस एकअर्काबाट टाढिने उदाहरण दिनुहोस्।|Use rising raisin bread: every raisin moves away from the others.
+E भविष्य ब्रह्माण्डमा भएको पदार्थ र ऊर्जामा भर पर्छ: सधैँ फैलिने, फैलाइ रोकिने वा फेरि खुम्चने। अहिलेको प्रमाणले फैलाइ बढिरहेको देखाउँछ। यो अन्तिम उत्तर होइन, खोज जारी छ।|The future depends on the matter and energy in the universe: expand for ever, stop, or shrink again. Present evidence shows the expansion is speeding up. Research goes on.
+D तीन सम्भावनाको ग्राफ कोरेर तुलना गर्नुहोस्।|Sketch and compare graphs of the three possibilities.
+[10 Science 13]
+E एनालग सङ्केत लगातार बदलिन्छ, डिजिटल 0 र 1 मा हुन्छ। डिजिटलमा अनावश्यक आवाज हटाउन र नक्कल गर्न सजिलो हुन्छ।|An analogue signal changes continuously; a digital one uses 0 and 1. Digital signals are easier to clean and copy.
+D थपडी (1) र मौन (0) ले छोटो कोड पठाउने खेल खेलाउनुहोस्।|Play a game sending a code with a clap (1) and silence (0).
+E डिजिटल प्रविधिले शिक्षा, स्वास्थ्य र बैङ्किङ सजिलो बनाएको छ। तर रोजगारी परिवर्तन, गोपनीयता र पहुँचको असमानता पनि ल्याएको छ।|Digital technology has made learning, health care and banking easier. It has also changed jobs and raised problems of privacy and unequal access.
+D मोबाइल बैङ्किङका दुई फाइदा र दुई जोखिम लेख्नुहोस्।|Write two benefits and two risks of mobile banking.
+E स्क्रिन समय मिलाउने, सुत्नुअघि बन्द गर्ने र बिचबिचमा आँखालाई आराम दिने। आज राखेको पोस्टले भोलिको अवसरमा असर गर्न सक्छ: यही अनलाइन पहिचान हो।|Plan screen time, switch off before sleep and rest your eyes. A post today can affect a chance tomorrow: that is your online reputation.
+D एक दिनको स्क्रिन समय टिपेर कति घटाउने योजना बनाउनुहोस्।|Record one day of screen time and plan how much to cut.
+E पहिले योजना र लेखोट, अनि रेकर्ड, सम्पादन र प्रकाशन। अरूको सङ्गीत वा अनुहार प्रयोग गर्न अनुमति चाहिन्छ। प्रकाश र आवाज सफा हुनुपर्छ।|Plan and write a script first, then record, edit and publish. Permission is needed for others' music or faces. Light and sound must be clear.
+D समूहमा 'हात धुने तरिका' को एक मिनेटको भिडियो बनाउनुहोस्।|In groups make a one-minute video on washing hands.
+[10 Science 14]
+E आधुनिक तालिका परमाणु सङ्ख्याको क्रममा छ। 18 समूह र 7 पिरियड छन्। मेन्डेलिभको तालिका परमाणु भारमा थियो, त्यसैले केही स्थान मिलेनन्।|The modern table follows atomic number. It has 18 groups and 7 periods. Mendeleev used atomic weight, so some places did not fit.
+D आफ्नो कक्षाको सिट योजनालाई 'समूह' र 'पिरियड' मानी तत्त्व राख्नुहोस्।|Use the class seating plan as groups and periods and place elements.
+E उपकक्षको क्रम: 1s, 2s, 2p, 3s, 3p, 4s, 3d। s मा 2, p मा 6, d मा 10 इलेक्ट्रोन अट्छन्। अन्तिम कक्षबाट समूह र पिरियड थाहा हुन्छ।|Order of sub-shells: 1s, 2s, 2p, 3s, 3p, 4s, 3d. s holds 2, p 6 and d 10 electrons. The last shell tells the group and period.
+D K (19): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹, पिरियड 4, समूह 1।|K (19): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹, period 4, group 1.
+E समूहमा तल जाँदा कक्ष थपिन्छ, परमाणु ठूलो हुन्छ, धातु बढी सक्रिय हुन्छ। पिरियडमा दायाँ जाँदा परमाणु सानो हुन्छ र धातु गुण घट्छ।|Down a group shells are added, atoms get larger and metals more reactive. Across a period atoms get smaller and metallic nature falls.
+D Na भन्दा K किन बढी सक्रिय: बाहिरी इलेक्ट्रोन टाढा हुन्छ। भिडियो मात्र देखाउनुहोस्।|Why is K more reactive than Na? Its outer electron is farther away. Show only a video.
+[10 Science 15]
+E संयोजन (A + B → AB), विघटन (AB → A + B), एकल विस्थापन, दोहोरो विस्थापन र अम्ल–क्षार प्रतिक्रिया मुख्य हुन्। 'कति कुरा गए, कति निस्के?' सोध्दा चिन्न सजिलो हुन्छ।|Main types: combination (A + B → AB), decomposition (AB → A + B), single displacement, double displacement and acid–base. Ask: how many went in, how many came out?
+D नाचको जोडी साटेको उदाहरणले विस्थापन बुझाउनुहोस्।|Explain displacement with dancers changing partners.
+E कणहरू ठोक्किँदा प्रतिक्रिया हुन्छ। तापक्रम, सान्द्रता र सतह क्षेत्र बढे दर बढ्छ। उत्प्रेरकले दर बदल्छ, तर आफैँ खर्च हुँदैन।|Reactions happen when particles collide. Higher temperature, concentration and surface area raise the rate. A catalyst changes the rate but is not used up.
+D उत्रै चक सिङ्गो र धुलो पारी सिर्कामा हाल्नुहोस्, कुन छिटो सकिन्छ?|Drop equal chalk, whole and powdered, in vinegar. Which finishes first?
+[10 Science 16]
+E CO₂ चुनढुङ्गा र पातलो अम्लबाट बनाइन्छ। यो हावाभन्दा गह्रौँ हुन्छ, बल्न मद्दत गर्दैन, त्यसैले आगो निभाउन प्रयोग हुन्छ। चुनपानी दूधे बनाउनु परीक्षण हो।|CO₂ is made from limestone and dilute acid. It is heavier than air and does not support burning, so it puts out fire. It turns lime water milky.
+D पाइपले चुनपानीमा बिस्तारै सास फुक्नुहोस्। चस्मा लगाउनुहोस् र चुनपानी मुखमा नतान्नुहोस्।|Blow gently through a straw into lime water. Wear goggles and never suck it up.
+E एमोनिया हावाभन्दा हलुका, तीखो गन्धको क्षारीय ग्यास हो। हेबर विधि: N₂ + 3H₂ ⇌ 2NH₃। मुख्य प्रयोग मल बनाउन हुन्छ। धेरै सुँघ्नु हानिकारक छ।|Ammonia is a light, sharp-smelling alkaline gas. Haber process: N₂ + 3H₂ ⇌ 2NH₃. Its main use is fertiliser. Breathing much of it is harmful.
+D शिक्षकले भिजेको रातो लिटमस एमोनियामा निलो हुने देखाउने।|The teacher shows moist red litmus turning blue in ammonia.
+E CO₂, मिथेन जस्ता ग्यासले पृथ्वीबाट फर्कने ताप समात्छन्। यो प्रक्रिया नभए पृथ्वी धेरै चिसो हुन्थ्यो; समस्या बढी हुनु हो।|Gases such as CO₂ and methane trap heat leaving the earth. Without this the earth would be very cold; the problem is too much of it.
+D घाममा बन्द गाडीभित्र तातो हुने उदाहरण दिनुहोस्।|Use the example of a closed car getting hot in the sun.
+E SO₂ र NO₂ पानीमा मिसिई सल्फ्युरिक र नाइट्रिक अम्ल बन्छ। वर्षाको pH करिब 5.6 भन्दा कम भए अम्ल वर्षा भनिन्छ। कम सल्फर भएको इन्धन र फिल्टरले घटाउँछ।|SO₂ and NO₂ join water to form sulphuric and nitric acid. Rain with pH below about 5.6 is acid rain. Low-sulphur fuel and filters reduce it.
+D दुई बिरुवामध्ये एउटालाई पानी र अर्कोलाई हल्का सिर्कापानी एक हप्ता हाली तुलना गर्नुहोस्।|Water one plant with water and one with weak vinegar for a week and compare.
+[10 Science 17]
+E धातु भएको प्राकृतिक पदार्थ खनिज हो। सस्तोमा धातु निकाल्न सकिने खनिज अयस्क हो। त्यसैले सबै अयस्क खनिज हुन्, सबै खनिज अयस्क होइनन्।|A mineral is a natural substance with metal in it. An ore is a mineral from which metal can be taken cheaply. So all ores are minerals, but not all minerals are ores.
+D हेमाटाइट–फलाम, बक्साइट–आल्मुनियम, ग्यालेना–सिसा जोडा मिलाउनुहोस्।|Match haematite–iron, bauxite–aluminium, galena–lead.
+E चरण: धुलो पार्ने, सान्द्र बनाउने (ढुङ्गा हटाउने), अक्साइड बनाउने, धातु निकाल्ने र शुद्ध गर्ने। फलाम कार्बनले, आल्मुनियम विद्युत्‌ले निकालिन्छ।|Steps: crush, concentrate (remove rock), change to oxide, reduce to metal and purify. Iron is taken with carbon, aluminium with electricity.
+D बालुवामा मिसाएको फलामको धुलो चुम्बकले छुट्याई सान्द्रीकरण देखाउनुहोस्।|Separate iron filings from sand with a magnet to show concentration.
+[10 Science 18]
+E हाइड्रोजन र कार्बन मात्र भएको यौगिक हाइड्रोकार्बन हो। एकल बन्ड भए संतृप्त (अल्केन CₙH₂ₙ₊₂), दोहोरो वा तेहरो भए असंतृप्त (अल्किन CₙH₂ₙ, अल्काइन CₙH₂ₙ₋₂)।|Hydrocarbons have only hydrogen and carbon. Single bonds: saturated (alkane CₙH₂ₙ₊₂). Double or triple: unsaturated (alkene CₙH₂ₙ, alkyne CₙH₂ₙ₋₂).
+D n = 2 राखी C₂H₆, C₂H₄, C₂H₂ निकाल्नुहोस् र सिन्काले बनाउनुहोस्।|Put n = 2 to get C₂H₆, C₂H₄ and C₂H₂, and build them with sticks.
+E नामका दुई भाग: कार्बन सङ्ख्या (मेथ 1, एथ 2, प्रोप 3, ब्युट 4) र बन्ड (एन, इन, आइन)। सबैभन्दा लामो शृङ्खला छान्ने र बन्ड वा शाखा नजिक पर्ने छेउबाट गन्ने।|A name has two parts: number of carbons (meth 1, eth 2, prop 3, but 4) and bond (ane, ene, yne). Choose the longest chain and count from the end nearer the bond or branch.
+D CH₃–CH₂–CH₃ प्रोपेन, CH₂=CH₂ इथिन। पत्ती खेल बनाउनुहोस्।|CH₃–CH₂–CH₃ is propane, CH₂=CH₂ is ethene. Make a card game.
+E हाइड्रोकार्बनको H को ठाउँमा –OH आए अल्कोहल बन्छ। मेथानोल विषालु हुन्छ, आँखा वा ज्यान लिन सक्छ; इथानोल स्यानिटाइजर र घोलकमा प्रयोग हुन्छ।|An alcohol forms when –OH replaces an H of a hydrocarbon. Methanol is poisonous and can cause blindness or death; ethanol is used in sanitiser and as a solvent.
+D C₂H₆ → C₂H₅OH मा के बदलियो, रङले देखाउनुहोस्।|Use colour to show what changed from C₂H₆ to C₂H₅OH.
+[10 Science 19]
+E सूक्ष्मजीव बढ्न नदिने पदार्थ परिरक्षक हो। नुन, चिनी, सिर्का घरेलु हुन्; सोडियम बेन्जोएट कृत्रिम हो। तोकिएको मात्राभन्दा बढी हानिकारक हुन्छ।|A preservative stops microbes from growing. Salt, sugar and vinegar are household ones; sodium benzoate is artificial. More than the allowed amount is harmful.
+D खाना प्याकेटको लेबलमा परिरक्षक र म्याद खोज्नुहोस्।|Find preservatives and expiry dates on food labels.
+E साबुनको एक छेउ पानीसँग, अर्को चिल्लोसँग मिल्छ, त्यसैले मैला निकाल्छ। डिटर्जेन्ट कडा पानीमा पनि काम गर्छ, तर केही सजिलै नकुहिएर पानी प्रदूषित गर्छन्।|One end of soap joins water and the other grease, so it lifts dirt. Detergent works in hard water too, but some do not break down easily and pollute water.
+D तेल र पानी हल्लाई छुट्टिने, साबुन थप्दा मिसिने देखाउनुहोस्।|Shake oil and water, watch them separate, then add soap.
+E विषादी अन्तिम उपाय हो। पहिले हातले टिप्ने, पासो र जैविक विधि प्रयोग गर्ने। छर्दा सुरक्षा सामग्री लगाउने, बालबालिका टाढा राख्ने र पर्खने अवधि मान्ने।|Pesticide is the last choice. First pick by hand, use traps and natural methods. When spraying, wear protection, keep children away and follow the waiting period.
+D तरकारी पखाल्ने र बोक्रा ताछ्ने घरेलु उपाय छलफल गर्नुहोस्।|Discuss washing and peeling vegetables at home.
+E प्लास्टिक, रङ, मल र उद्योगका रसायनले हावा, पानी र माटो बिगार्छ। केही विष खाद्य शृङ्खलामा माथि जाँदै जम्मा हुन्छ। कम प्रयोग, पुनः प्रयोग र पुनः चक्रण समाधान हुन्।|Plastics, paint, fertiliser and factory chemicals spoil air, water and soil. Some poisons build up along the food chain. Reduce, reuse and recycle are the answers.
+D एक हप्ताको घरको फोहोर छुट्याई झोला गन्नुहोस्।|Sort a week of home waste and count the bags.
