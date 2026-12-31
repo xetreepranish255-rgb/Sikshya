@@ -778,7 +778,7 @@ const readyNotes = <String, ReadyNotes>{
         answer: ('Mother told him to wash his hands.', 'Mother told him to wash his hands.'),
       ),
       (
-        question: ("Report it: "Don't be late," the teacher said to us.", "Report it: "Don't be late," the teacher said to us."),
+        question: ('Report it: "Don\'t be late," the teacher said to us.', 'Report it: "Don\'t be late," the teacher said to us.'),
         answer: ('The teacher told us not to be late.', 'The teacher told us not to be late.'),
       ),
     ],
@@ -2900,7 +2900,7 @@ const readyNotes = <String, ReadyNotes>{
         answer: ('will become', 'will become'),
       ),
       (
-        question: ("Rewrite with "unless": If you don't hurry, you will be late.", "Rewrite with "unless": If you don't hurry, you will be late."),
+        question: ('Rewrite with "unless": If you don\'t hurry, you will be late.', 'Rewrite with "unless": If you don\'t hurry, you will be late.'),
         answer: ('Unless you hurry, you will be late.', 'Unless you hurry, you will be late.'),
       ),
     ],
@@ -3120,7 +3120,7 @@ const readyNotes = <String, ReadyNotes>{
     ],
     questions: [
       (
-        question: ("Report it: The doctor said to him, "Don't smoke."", "Report it: The doctor said to him, "Don't smoke.""),
+        question: ('Report it: The doctor said to him, "Don\'t smoke."', 'Report it: The doctor said to him, "Don\'t smoke."'),
         answer: ('The doctor advised him not to smoke.', 'The doctor advised him not to smoke.'),
       ),
       (

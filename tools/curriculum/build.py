@@ -51,7 +51,9 @@ check()
 
 def dart(text):
     assert '$' not in text and '\\' not in text
-    return f'"{text}"' if "'" in text else f"'{text}'"
+    if "'" in text and '"' not in text:
+        return f'"{text}"'
+    return "'" + text.replace("'", "\\'") + "'"
 
 
 def slug(subject):
