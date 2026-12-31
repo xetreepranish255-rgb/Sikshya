@@ -385,7 +385,7 @@ void main() {
     expect(find.text('शिक्षक बैठक'), findsNothing);
     expect(find.byKey(const Key('write-notice')), findsNothing);
     expect(find.text('हटाउनुहोस्'), findsNothing);
-    await tester.pageBack();
+    await tester.tap(find.byType(BackButton));
     await tester.pumpAndSettle();
 
     await tap(tester, 'role-schoolAdmin');
