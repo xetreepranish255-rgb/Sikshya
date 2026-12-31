@@ -232,6 +232,41 @@ class CurriculumTopic {
   final bool official;
 }
 
+/// Notes that come with the app, as (Nepali, English).
+class ReadyNotes {
+  const ReadyNotes({required this.points, required this.questions});
+
+  final List<(String, String)> points;
+  final List<({(String, String) question, (String, String) answer})> questions;
+}
+
+/// Something a teacher wrote for themselves about a unit.
+class OwnNote {
+  const OwnNote({
+    required this.id,
+    required this.teacherId,
+    required this.unitId,
+    required this.question,
+    required this.text,
+  });
+
+  final String id;
+  final String teacherId;
+  final String unitId;
+
+  /// Empty for a plain note. Otherwise [text] is the answer.
+  final String question;
+  final String text;
+}
+
+class UnitNotes {
+  const UnitNotes({required this.ready, required this.own});
+
+  /// Null for a unit nobody has written notes for yet.
+  final ReadyNotes? ready;
+  final List<OwnNote> own;
+}
+
 class PlanRequest {
   const PlanRequest({
     required this.taughtClass,

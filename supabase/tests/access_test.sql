@@ -170,6 +170,25 @@ select t.ok((select count(*) = 140 and count(distinct (grade, subject_name_en)) 
 select t.ok((select sum(teaching_hours) = 1538 from curriculum_units), 'official teaching hours add up');
 select t.denied('update curriculum_units set teaching_hours = 1 returning 1', 'school users cannot change the curriculum');
 
+-- Teaching notes: teachers only, and a teacher's own notes stay their own
+select id as unit from curriculum_units where grade = 9 and subject_name_en = 'Science' and unit_no = 7 \gset
+select t.login(11);
+select t.ok((select count(*) = 38 from ready_notes), 'teacher reads the notes of all 38 science units');
+insert into teaching_notes (id, school_id, teacher_id, curriculum_unit_id, question, body)
+values (t.u(700), :'a', t.u(11), :'unit', 'What is inertia?', 'My answer');
+update teaching_notes set body = 'Better answer' where id = t.u(700);
+select t.ok((select body from teaching_notes) = 'Better answer', 'teacher edits own note');
+select t.denied(format('insert into teaching_notes (school_id, teacher_id, curriculum_unit_id, body) values (%L, %L, %L, ''x'')', :'b', t.u(11), :'unit'), 'teacher cannot write notes in another school');
+select t.denied('update ready_notes set body = ''{}''', 'teacher cannot change the ready notes');
+select t.login(12);
+select t.ok((select count(*) from teaching_notes) = 0, 'another teacher cannot see them');
+select t.denied(format('insert into teaching_notes (school_id, teacher_id, curriculum_unit_id, body) values (%L, %L, %L, ''x'')', :'a', t.u(11), :'unit'), 'nobody writes notes as someone else');
+select t.login(13);
+select t.ok((select count(*) from ready_notes) + (select count(*) from teaching_notes) = 0, 'student cannot read notes or answers');
+select t.denied(format('insert into teaching_notes (school_id, teacher_id, curriculum_unit_id, body) values (%L, %L, %L, ''x'')', :'a', t.u(13), :'unit'), 'student cannot write notes');
+select t.login(10);
+select t.ok((select count(*) from ready_notes) + (select count(*) from teaching_notes) = 0, 'school administrator cannot read teacher notes');
+
 -- Teacher leaves the class: history stays, access ends
 select t.login(10);
 select t.denied(format('delete from teaching_assignments where teacher_id = %L', t.u(11)), 'assignment with past questions cannot be deleted');

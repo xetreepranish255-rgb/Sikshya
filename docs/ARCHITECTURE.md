@@ -167,6 +167,10 @@ attempts are limited on the server.
   database, put later corrections in a new migration. Suggested weeks are ours, not official.
   Ask the CDC for permission before storing textbook text.
 
+- Teaching notes with answers (`ready_notes`, `teaching_notes`) are readable by teachers only. Ready notes are our
+  own text in `tools/curriculum/notes_science.txt`, not official, until a named teacher verifies them. In the
+  prototype they are inside the app file, so the screens hide them but a real server is needed to keep them secret.
+
 ## 11. Steps
 
 | Step | Contents | Done when |

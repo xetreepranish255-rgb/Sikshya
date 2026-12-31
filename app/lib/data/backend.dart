@@ -46,6 +46,19 @@ abstract interface class Backend {
   Future<LessonPlan> approvePlan(String id);
   Future<void> deletePlan(String id);
 
+  // Teaching notes with answers. Teachers only: everyone else is refused, and
+  // nobody sees what another teacher wrote.
+  Future<UnitNotes> unitNotes(String unitId);
+
+  /// Adds a note, or changes the one with [id].
+  Future<void> saveNote({
+    String? id,
+    required String unitId,
+    required String question,
+    required String text,
+  });
+  Future<void> deleteNote(String id);
+
   // Homework, for the teacher who set it.
   Future<List<HomeworkProgress>> homeworkList();
   Future<HomeworkProgress> homeworkProgress(String id);

@@ -5,6 +5,7 @@ import 'mock_homework.dart';
 import 'mock_plans.dart';
 import 'mock_questions.dart';
 import 'models.dart';
+import 'notes_science.dart';
 
 class _Account {
   const _Account(this.schoolCode, this.loginId, this.password, this.session);
@@ -93,6 +94,7 @@ class MockBackend implements Backend {
   final Duration latency;
   final DateTime Function() _clock;
   final List<LessonPlan> _plans = [];
+  final List<OwnNote> _notes = [];
   late final HomeworkStore _homework;
   late final QuestionStore _questions;
 
@@ -428,6 +430,57 @@ class MockBackend implements Backend {
     await _wait();
     _require(AppRole.teacher);
     _plans.removeAt(_planIndex(id));
+  }
+
+  // ---------- Teaching notes ----------
+
+  int _ownNote(String id, Session session) {
+    final index =
+        _notes.indexWhere((n) => n.id == id && n.teacherId == session.userId);
+    if (index < 0) throw const BackendException(BackendError.notFound);
+    return index;
+  }
+
+  @override
+  Future<UnitNotes> unitNotes(String unitId) async {
+    await _wait();
+    final session = _require(AppRole.teacher);
+    return UnitNotes(
+      ready: scienceNotes[unitId],
+      own: _notes
+          .where((n) => n.unitId == unitId && n.teacherId == session.userId)
+          .toList(),
+    );
+  }
+
+  @override
+  Future<void> saveNote({
+    String? id,
+    required String unitId,
+    required String question,
+    required String text,
+  }) async {
+    await _wait();
+    final session = _require(AppRole.teacher);
+    if (text.trim().isEmpty) throw const BackendException(BackendError.notAllowed);
+    final note = OwnNote(
+      id: id ?? 'note-${_nextId++}',
+      teacherId: session.userId,
+      unitId: unitId,
+      question: question.trim(),
+      text: text.trim(),
+    );
+    if (id == null) {
+      _notes.add(note);
+    } else {
+      _notes[_ownNote(id, session)] = note;
+    }
+  }
+
+  @override
+  Future<void> deleteNote(String id) async {
+    await _wait();
+    _notes.removeAt(_ownNote(id, _require(AppRole.teacher)));
   }
 
   // ---------- Homework ----------

@@ -123,6 +123,31 @@ class S {
   String get exploreNote => _t('यी नमुना खाता हुन्। नाम र विवरण काल्पनिक हुन्।',
       'These are sample accounts. Names and details are made up.');
 
+  // Teaching notes
+  String get teachingNotes => _t('शैक्षिक नोट', 'Teaching notes');
+  String get teachersOnly => _t(
+      'यो पाना शिक्षकले मात्र देख्छन्। विद्यार्थीको एपमा देखिँदैन।',
+      'Only teachers see this page. It is not shown to students.');
+  String get checkNotes => _t(
+      'यी नोट सरकारी होइनन्। पढाउनुअघि पाठ्यपुस्तकसँग मिलाएर हेर्नुहोस्।',
+      'These notes are not official. Check them against the textbook before you teach.');
+  String get chooseUnit => _t('एकाइ छान्नुहोस्', 'Choose a unit');
+  String get mainPoints => _t('मुख्य बुँदा', 'Main points');
+  String get questionsAnswers => _t('प्रश्न र उत्तर', 'Questions and answers');
+  String get tapForAnswer => _t('उत्तर हेर्न प्रश्न छुनुहोस्।', 'Tap a question to see its answer.');
+  String get myNotes => _t('मेरा नोट', 'My notes');
+  String get noReadyNotes => _t(
+      'यो एकाइको तयार नोट अझै छैन। तपाईं आफ्नो नोट थप्न सक्नुहुन्छ।',
+      'There are no ready notes for this unit yet. You can add your own.');
+  String get addNote => _t('नोट थप्नुहोस्', 'Add a note');
+  String get addQuestion => _t('प्रश्न र उत्तर थप्नुहोस्', 'Add a question and answer');
+  String get editNote => _t('नोट सच्याउनुहोस्', 'Edit note');
+  String get noteText => _t('नोट', 'Note');
+  String get question => _t('प्रश्न', 'Question');
+  String get answer => _t('उत्तर', 'Answer');
+  String get deleteNoteQuestion => _t('यो नोट हटाउने? यसलाई फिर्ता ल्याउन सकिँदैन।',
+      'Delete this note? This cannot be undone.');
+
   // Home design
   String get menu => _t('मेनु', 'Menu');
   String get classes => _t('कक्षाहरू', 'Classes');

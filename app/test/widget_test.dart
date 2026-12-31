@@ -286,6 +286,33 @@ void main() {
     expect(find.byType(LinearProgressIndicator), findsWidgets);
   });
 
+  testWidgets('teacher reads notes, opens an answer and adds a question',
+      (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-notes');
+    await tap(tester, 'unit-g9-science-7');
+    expect(find.textContaining('3000 N'), findsNothing);
+    await tap(tester, 'question-1');
+    expect(find.textContaining('3000 N'), findsOneWidget);
+
+    await tap(tester, 'add-question');
+    await tap(tester, 'save-note');
+    expect(find.text('यो विवरण चाहिन्छ'), findsNWidgets(2));
+    await type(tester, 'note-question', 'मेरो प्रश्न');
+    await type(tester, 'note-text', 'मेरो उत्तर');
+    await tap(tester, 'save-note');
+    expect(find.text('मेरो प्रश्न'), findsOneWidget);
+    expect(find.text('मेरो उत्तर'), findsOneWidget);
+  });
+
+  testWidgets('students have no way to the teaching notes', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-student');
+    expect(find.textContaining('शैक्षिक नोट'), findsNothing);
+    expect(find.byKey(const Key('tile-notes')), findsNothing);
+  });
+
   testWidgets('the calendar starts at this month and stops at the known year',
       (tester) async {
     await open(tester);

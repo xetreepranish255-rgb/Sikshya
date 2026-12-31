@@ -9,6 +9,7 @@ import '../../shared/widgets.dart';
 import '../homework/teacher_homework_tab.dart';
 import '../lesson_plans/new_plan_screen.dart';
 import '../lesson_plans/plans_tab.dart';
+import '../notes/notes_screen.dart';
 import 'home_header.dart';
 
 enum TeacherTab { home, classes, messages, calendar, reports }
@@ -44,8 +45,9 @@ class TeacherHome extends StatelessWidget {
               () => tab(TeacherTab.classes)),
           _Tile('homework', Icons.assignment_turned_in_outlined, 'Homework', 'गृहकार्य',
               const Color(0xFFE98A0B), const Color(0xFFB9500D), homework),
-          const _Tile('notes', Icons.library_books_outlined, 'Teaching Notes',
-              'शैक्षिक नोटहरू', Color(0xFF078A47), Color(0xFF045F3C), null),
+          _Tile('notes', Icons.library_books_outlined, 'Teaching Notes',
+              'शैक्षिक नोटहरू', const Color(0xFF078A47), const Color(0xFF045F3C),
+              () => open(const NotesScreen())),
           _Tile('questions', Icons.question_answer_outlined, 'Q&A', 'विद्यार्थी प्रश्न-उत्तर',
               const Color(0xFFEA5686), const Color(0xFFC0245F),
               () => tab(TeacherTab.messages)),
