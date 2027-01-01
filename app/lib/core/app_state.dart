@@ -6,10 +6,17 @@ import 'bs_date.dart';
 
 /// App-wide state: language, the signed-in person and the data source.
 class AppState extends ChangeNotifier {
-  AppState(this.backend, {DateTime Function()? clock, this.isNepali = true})
-      : _clock = clock ?? DateTime.now;
+  AppState(this.real, {Backend? guest, DateTime Function()? clock, this.isNepali = true})
+      : guest = guest ?? real,
+        _clock = clock ?? DateTime.now;
 
-  final Backend backend;
+  /// Where people with an account sign in.
+  final Backend real;
+
+  /// Sample data for looking around. It never touches real data.
+  final Backend guest;
+
+  Backend get backend => exploring ? guest : real;
   final DateTime Function() _clock;
 
   bool isNepali;
@@ -37,7 +44,7 @@ class AppState extends ChangeNotifier {
   }
 
   Future<void> signIn(String schoolCode, String loginId, String password) async {
-    session = await backend.signIn(
+    session = await real.signIn(
       schoolCode: schoolCode,
       loginId: loginId,
       password: password,
@@ -46,9 +53,9 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Opens a sample account. Prototype only.
+  /// Opens a sample account.
   Future<void> explore(String schoolCode, String loginId, String password) async {
-    session = await backend.signIn(
+    session = await guest.signIn(
         schoolCode: schoolCode, loginId: loginId, password: password);
     exploring = true;
     notifyListeners();

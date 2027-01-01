@@ -372,6 +372,14 @@ class S {
   String get optionalMarks => _t('ऐच्छिक विषय: नपढ्ने विद्यार्थीको ठाउँ खाली छोड्नुहोस्।',
       'Optional subject: leave the box empty for students who do not take it.');
 
+  // Real accounts
+  String get connectedSoFar => _t(
+      'यो वास्तविक खाता हो। सूचना सुरक्षित हुन्छन्। अरू सुविधा अहिले जोडिँदै छन्, ती पाहुनाको रूपमा हेर्न सकिन्छ।',
+      'This is a real account. Notices are saved. The other features are still being connected, and you can see them with Explore as Guest.');
+  String get registrationSample => _t(
+      'यो फाराम अहिले नमुना मात्र हो। विवरण कतै पठाइँदैन, त्यसैले वास्तविक विवरण नलेख्नुहोस्।',
+      'This form is only a sample for now. Nothing is sent, so please do not enter real details.');
+
   // Textbooks
   String get textbooks => _t('पाठ्यपुस्तक', 'Textbooks');
   String get textbooksDetail => _t('कक्षा ८, ९ र १० का सरकारी किताब', 'Official books for Classes 8, 9 and 10');

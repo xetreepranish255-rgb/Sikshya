@@ -60,7 +60,7 @@ class _RegisterSchoolScreenState extends State<RegisterSchoolScreen> {
     });
     BackendError? error;
     try {
-      await AppScope.read(context).backend.registerSchool(RegistrationDraft(
+      await AppScope.read(context).guest.registerSchool(RegistrationDraft(
             kind: _kind,
             nameEn: _nameEn.text.trim(),
             nameNe: _nameNe.text.trim(),
@@ -133,6 +133,9 @@ class _RegisterSchoolScreenState extends State<RegisterSchoolScreen> {
   List<Widget> _schoolStep(S s) {
     String? needed(String v) => v.isEmpty ? s.needed : null;
     return [
+      // Registration still goes to the sample data.
+      Notice(s.registrationSample),
+      const SizedBox(height: 16),
       _heading(s.schoolDetails),
       Wrap(
         spacing: 8,

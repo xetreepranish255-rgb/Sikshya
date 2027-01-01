@@ -32,8 +32,7 @@ class WelcomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = S.of(context);
-    // Prototype only. The button disappears once a real backend is used.
-    final sample = AppScope.of(context).backend is MockBackend;
+    final sample = AppScope.of(context).guest is MockBackend;
     return Scaffold(
       body: SingleChildScrollView(
         child: Center(

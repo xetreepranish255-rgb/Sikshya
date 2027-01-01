@@ -190,6 +190,9 @@ attempts are limited on the server.
   removed. An optional subject does not hold back the GPA. Lesson plans and notes exist for the five official ones only.
 - Attendance (`attendance`) is one entry for each student and school day. Any teacher of the class takes it, and it can be
   corrected for 7 days. Below 75 percent the app warns, as the Letter Grading Directive asks for 75 before final exams.
+- Real accounts use `app/lib/data/supabase_backend.dart`: login and notices so far, and `ConnectedHome` shows only those.
+  The login address is `<id>@<school code>.example.com`. Explore as Guest keeps the sample data. The app holds only the
+  publishable key. Nobody stays signed in after a reload yet.
 - Textbooks (`app/lib/data/textbooks.dart`) are links to the Curriculum Development Centre's own files, never copies.
   When a new edition comes out, open the new file, check its class, subject and page count, then change the link.
 

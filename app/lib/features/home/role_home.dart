@@ -4,11 +4,13 @@ import '../../core/app_state.dart';
 import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
+import '../../data/supabase_backend.dart';
 import '../../shared/widgets.dart';
 import '../homework/student_homework_tab.dart';
 import '../questions/questions_tab.dart';
 import 'calendar_tab.dart';
 import 'classes_tab.dart';
+import 'connected_home.dart';
 import 'parent_home.dart';
 import 'reports_tab.dart';
 import 'school_admin_home.dart';
@@ -48,6 +50,9 @@ class _RoleHomeState extends State<RoleHome> {
     );
     _Destination home(Widget page) =>
         (id: 'home', icon: Icons.home_outlined, label: s.home, page: page);
+    if (AppScope.read(context).backend is SupabaseBackend) {
+      return [home(ConnectedHome(session: session)), calendar];
+    }
     return switch (session.role) {
       // In the order of TeacherTab.
       AppRole.teacher => [
