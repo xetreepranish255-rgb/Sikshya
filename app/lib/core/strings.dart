@@ -389,6 +389,8 @@ class S {
   String questionOf(int i, int all) => _t('${n(all)} मध्ये ${n(i)}', '$i of $all');
   String riddleScore(int solved, int villages) => _t(
       'मिलेको: ${n(solved)}   गाउँ दिएको: ${n(villages)}', 'Solved: $solved   Villages given: $villages');
+  String get oldRiddles => _t('पुराना कथा', 'Old riddles');
+  String get newRiddles => _t('नयाँ कथा', 'New riddles');
   String get seeAnswer => _t('उत्तर हेर्नुहोस्', 'See the answer');
   String get iKnewIt => _t('मैले मिलाएँ', 'I got it right');
   String get giveVillage => _t('मिलेन, गाउँ दिएँ', 'I did not, I give a village');

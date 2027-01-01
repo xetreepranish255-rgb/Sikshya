@@ -3,8 +3,12 @@ import 'package:flutter/material.dart';
 import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/riddles.dart';
+import '../../data/traditional_riddles.dart';
 import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
+
+/// Riddle, answer and, for the old ones, an explanation.
+typedef _Riddle = ((String, String), (String, String), (String, String)?);
 
 /// Gaukhane katha: one riddle at a time. Whoever cannot answer "gives a
 /// village", as in the traditional game, and then hears the answer.
@@ -16,7 +20,8 @@ class RiddlesScreen extends StatefulWidget {
 }
 
 class _RiddlesScreenState extends State<RiddlesScreen> {
-  late List<((String, String), (String, String))> _order = [...riddles]..shuffle();
+  bool _old = true;
+  late List<_Riddle> _order = _mixed();
   int _index = 0;
   bool _shown = false;
   int _solved = 0;
@@ -28,8 +33,14 @@ class _RiddlesScreenState extends State<RiddlesScreen> {
         _index++;
       });
 
-  void _again() => setState(() {
-        _order = [...riddles]..shuffle();
+  List<_Riddle> _mixed() => [
+        if (_old) ...traditionalRiddles else for (final (r, a) in riddles) (r, a, null),
+      ]..shuffle();
+
+  void _again({bool? old}) => setState(() {
+        _old = old ?? _old;
+        _order = _mixed();
+        _shown = false;
         _index = _solved = _villages = 0;
       });
 
@@ -46,6 +57,14 @@ class _RiddlesScreenState extends State<RiddlesScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              ChoiceWrap<bool>(
+                options: const [true, false],
+                selected: _old,
+                label: (old) => old ? s.oldRiddles : s.newRiddles,
+                id: (old) => old ? 'old-riddles' : 'new-riddles',
+                onPick: (old) => _again(old: old),
+              ),
+              const SizedBox(height: 14),
               Text(s.riddleScore(_solved, _villages),
                   key: const Key('riddle-score'),
                   style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700)),
@@ -54,7 +73,7 @@ class _RiddlesScreenState extends State<RiddlesScreen> {
                 Notice(s.riddlesDone, color: AppColors.tint),
                 const SizedBox(height: 14),
                 FilledButton(
-                    key: const Key('again'), onPressed: _again, child: Text(s.playAgain)),
+                    key: const Key('again'), onPressed: () => _again(), child: Text(s.playAgain)),
               ] else ...[
                 SoftCard(
                   padding: const EdgeInsets.all(20),
@@ -84,9 +103,20 @@ class _RiddlesScreenState extends State<RiddlesScreen> {
                     padding: const EdgeInsets.all(20),
                     decoration: BoxDecoration(
                         color: AppColors.tint, borderRadius: BorderRadius.circular(18)),
-                    child: Text(text(_order[_index].$2),
-                        textAlign: TextAlign.center,
-                        style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w800)),
+                    child: Column(
+                      children: [
+                        Text(text(_order[_index].$2),
+                            textAlign: TextAlign.center,
+                            style:
+                                const TextStyle(fontSize: 26, fontWeight: FontWeight.w800)),
+                        if (_order[_index].$3 case final why?) ...[
+                          const SizedBox(height: 8),
+                          Text(text(why),
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(fontSize: 16, height: 1.5)),
+                        ],
+                      ],
+                    ),
                   ),
                   const SizedBox(height: 16),
                   FilledButton(

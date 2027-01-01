@@ -6,6 +6,7 @@ import 'package:shiksha_setu/core/app_state.dart';
 import 'package:shiksha_setu/data/general_knowledge.dart';
 import 'package:shiksha_setu/data/mock_backend.dart';
 import 'package:shiksha_setu/data/riddles.dart';
+import 'package:shiksha_setu/data/traditional_riddles.dart';
 import 'package:shiksha_setu/features/textbooks/textbooks_screen.dart';
 
 void main() {
@@ -549,6 +550,12 @@ void main() {
     await open(tester);
     await demo(tester, 'demo-student');
     await tap(tester, 'open-riddles');
+    expect(find.text('१६ मध्ये १'), findsOneWidget);
+    final shown = tester.widget<Text>(find.byKey(const Key('riddle'))).data;
+    final old = traditionalRiddles.firstWhere((r) => r.$1.$1 == shown);
+    await tap(tester, 'show-answer');
+    expect(find.text(old.$3.$1), findsOneWidget);
+    await tap(tester, 'new-riddles');
     expect(find.byKey(const Key('riddle-answer')), findsNothing);
     await tap(tester, 'show-answer');
     expect(find.byKey(const Key('riddle-answer')), findsOneWidget);

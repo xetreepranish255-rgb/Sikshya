@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shiksha_setu/data/general_knowledge.dart';
 import 'package:shiksha_setu/data/riddles.dart';
+import 'package:shiksha_setu/data/traditional_riddles.dart';
 import 'package:shiksha_setu/features/fun/gk_screen.dart';
 
 void main() {
@@ -16,6 +17,17 @@ void main() {
         expect(nepali.hasMatch(en) || en.isEmpty, isFalse, reason: en);
       }
       expect(riddle.$1.contains(answer.$1), isFalse, reason: answer.$1);
+    }
+  });
+
+  test('old riddles have an answer and an explanation in both languages', () {
+    expect(traditionalRiddles, hasLength(16));
+    expect(traditionalRiddles.map((r) => r.$1.$1).toSet(), hasLength(16));
+    for (final (riddle, answer, why) in traditionalRiddles) {
+      for (final (ne, en) in [riddle, answer, why]) {
+        expect(nepali.hasMatch(ne), isTrue, reason: ne);
+        expect(nepali.hasMatch(en) || en.isEmpty, isFalse, reason: en);
+      }
     }
   });
 
