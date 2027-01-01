@@ -1,13 +1,14 @@
-/// A question with four answers. The first answer is the right one; the screen
+/// A question with its answers. The first answer is the right one; the screen
 /// mixes them. Texts are (Nepali, English).
 class GkQuestion {
-  const GkQuestion(this.question, this.answers, this.fact);
+  const GkQuestion(this.question, this.answers, [this.fact]);
 
   final (String, String) question;
   final List<(String, String)> answers;
 
-  /// One more thing to learn, shown with the answer.
-  final (String, String) fact;
+  /// One more thing to learn, shown with the answer. Only the written questions
+  /// have it.
+  final (String, String)? fact;
 
   (String, String) get right => answers.first;
 }

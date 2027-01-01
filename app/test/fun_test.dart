@@ -1,5 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shiksha_setu/data/all_riddles.dart';
 import 'package:shiksha_setu/data/general_knowledge.dart';
+import 'package:shiksha_setu/data/gk_bank.dart';
 import 'package:shiksha_setu/data/riddles.dart';
 import 'package:shiksha_setu/data/traditional_riddles.dart';
 import 'package:shiksha_setu/features/fun/gk_screen.dart';
@@ -41,10 +43,61 @@ void main() {
     for (final q in all) {
       expect(q.answers.map((a) => a.$1).toSet(), hasLength(4), reason: q.question.$2);
       expect(q.answers.map((a) => a.$2).toSet(), hasLength(4), reason: q.question.$2);
-      expect(nepali.hasMatch(q.question.$1) && nepali.hasMatch(q.fact.$1), isTrue);
-      for (final en in [q.question.$2, q.fact.$2, ...q.answers.map((a) => a.$2)]) {
+      expect(nepali.hasMatch(q.question.$1) && nepali.hasMatch(q.fact!.$1), isTrue);
+      for (final en in [q.question.$2, q.fact!.$2, ...q.answers.map((a) => a.$2)]) {
         expect(nepali.hasMatch(en) || en.isEmpty, isFalse, reason: en);
       }
     }
+  });
+
+  test('there are 500 riddles and none repeats or gives its answer away', () {
+    expect(newRiddles.length + traditionalRiddles.length, 500);
+    expect(newRiddles.map((r) => r.$1.$1).toSet(), hasLength(newRiddles.length));
+    for (final (riddle, answer) in newRiddles) {
+      expect(answer.$1.trim(), isNotEmpty);
+      expect(riddle.$1.contains(answer.$1), isFalse, reason: riddle.$1);
+    }
+  });
+
+  test('the quiz has over 1000 sound questions', () {
+    final all = [for (final t in gkBank) ...t.$2];
+    printOnFailure([for (final t in gkBank) '${t.$1.$2}: ${t.$2.length}'].join(', '));
+    expect(all.length, greaterThan(1000));
+    for (final t in gkBank.take(4)) {
+      expect(t.$2.length, greaterThan(120), reason: t.$1.$2);
+    }
+    expect(all.map((q) => q.question.$2).toSet(), hasLength(all.length));
+    expect(all.map((q) => q.question.$1).toSet(), hasLength(all.length));
+    for (final q in all) {
+      // Renewable or not has only two answers.
+      expect(q.answers.length, anyOf(2, 4), reason: q.question.$2);
+      expect(q.answers.map((a) => a.$1).toSet(), hasLength(q.answers.length),
+          reason: q.question.$2);
+      expect(q.answers.map((a) => a.$2).toSet(), hasLength(q.answers.length),
+          reason: q.question.$2);
+      for (final text in [q.question.$1, q.question.$2, ...q.answers.map((a) => a.$1)]) {
+        expect(text.contains('{') || text.contains('|') || text.trim().isEmpty, isFalse,
+            reason: text);
+      }
+      for (final en in [q.question.$2, ...q.answers.map((a) => a.$2)]) {
+        expect(nepali.hasMatch(en), isFalse, reason: en);
+      }
+      // The answer may not stand in the question.
+      expect(q.question.$2.contains(q.right.$2) && q.right.$2.length > 3, isFalse,
+          reason: q.question.$2);
+    }
+  });
+
+  test('the fact tables have the right shape', () {
+    Map<String, GkQuestion> by(int topic) =>
+        {for (final q in gkBank[topic].$2) q.question.$2: q};
+    final world = by(3);
+    expect(world['What is the capital of Nepal?']!.right.$2, 'Kathmandu');
+    expect(world['Which country has Thimphu as its capital?']!.right.$2, 'Bhutan');
+    expect(world['Which continent is Kenya in?']!.right.$2, 'Africa');
+    final nepal = gkBank[2].$2;
+    expect(nepal.where((q) => q.question.$2.startsWith('Which province is')), hasLength(77));
+    expect(by(1)['What is the chemical symbol of iron?']!.right.$2, 'Fe');
+    expect(by(0)['What causes cholera?']!.right.$2, 'Bacteria');
   });
 }

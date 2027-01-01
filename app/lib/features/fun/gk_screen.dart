@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/general_knowledge.dart';
+import '../../data/gk_bank.dart';
 import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
 
@@ -26,58 +27,73 @@ class _GkScreenState extends State<GkScreen> {
     final s = S.of(context);
     String text((String, String) t) => s.ne ? t.$1 : t.$2;
     final topic = _topic;
-    final questions = topic == null
-        ? [for (final t in generalKnowledge) ...t.$2]
-        : generalKnowledge[topic].$2;
+    final questions =
+        topic == null ? [for (final t in gkBank) ...t.$2] : gkBank[topic].$2;
     return Scaffold(
       appBar: appBar(s.generalKnowledge),
+      // Topics have hundreds of questions, so cards are built as they scroll in.
       body: SafeArea(
-        child: SingleChildScrollView(
+        child: ListView.builder(
+          primary: false,
           padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              SectionTitle(s.gkTopic),
-              ChoiceWrap<int?>(
-                options: [for (var i = 0; i < generalKnowledge.length; i++) i, null],
-                selected: topic,
-                label: (t) => t == null ? s.allTopics : text(generalKnowledge[t].$1),
-                id: (t) => 'gk-${t ?? 'all'}',
-                onPick: (t) => setState(() => _topic = t),
-              ),
-              const SizedBox(height: 16),
-              FilledButton(
-                key: const Key('start-quiz'),
-                onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
-                    builder: (_) => GkQuizScreen(questions: questions))),
-                child: Text(s.startQuiz(quizLength)),
-              ),
-              SectionTitle(s.learnFirst),
-              for (final q in questions)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 10),
-                  child: SoftCard(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        Text(text(q.question),
-                            style: const TextStyle(fontSize: 16, height: 1.45)),
-                        const SizedBox(height: 6),
-                        Text(text(q.right),
-                            style: const TextStyle(
-                                fontSize: 18,
-                                height: 1.4,
-                                fontWeight: FontWeight.w800,
-                                color: AppColors.green)),
-                        Text(text(q.fact),
-                            style: const TextStyle(
-                                fontSize: 14, height: 1.5, color: AppColors.muted)),
-                      ],
+          itemCount: questions.length + 1,
+          itemBuilder: (context, i) => i == 0
+              ? Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    SectionTitle(s.gkTopic),
+                    ChoiceWrap<int?>(
+                      options: [for (var i = 0; i < gkBank.length; i++) i, null],
+                      selected: topic,
+                      label: (t) => t == null ? s.allTopics : text(gkBank[t].$1),
+                      id: (t) => 'gk-${t ?? 'all'}',
+                      onPick: (t) => setState(() => _topic = t),
                     ),
-                  ),
-                ),
-            ],
-          ),
+                    const SizedBox(height: 16),
+                    FilledButton(
+                      key: const Key('start-quiz'),
+                      onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                          builder: (_) => GkQuizScreen(questions: questions))),
+                      child: Text(s.startQuiz(quizLength)),
+                    ),
+                    if (topic == 0) ...[const SizedBox(height: 12), Notice(s.healthNote)],
+                    SectionTitle(s.learnFirst(questions.length)),
+                  ],
+                )
+              : _LearnCard(questions[i - 1]),
+        ),
+      ),
+    );
+  }
+}
+
+class _LearnCard extends StatelessWidget {
+  const _LearnCard(this.question);
+
+  final GkQuestion question;
+
+  @override
+  Widget build(BuildContext context) {
+    final s = S.of(context);
+    String text((String, String) t) => s.ne ? t.$1 : t.$2;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: SoftCard(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(text(question.question), style: const TextStyle(fontSize: 16, height: 1.45)),
+            const SizedBox(height: 6),
+            Text(text(question.right),
+                style: const TextStyle(
+                    fontSize: 18,
+                    height: 1.4,
+                    fontWeight: FontWeight.w800,
+                    color: AppColors.green)),
+            if (question.fact case final fact?)
+              Text(text(fact),
+                  style: const TextStyle(fontSize: 14, height: 1.5, color: AppColors.muted)),
+          ],
         ),
       ),
     );
@@ -186,7 +202,7 @@ class _GkQuizScreenState extends State<GkQuizScreen> {
                       const SizedBox(height: 4),
                       Notice(
                           '${_picked == _quiz[_index].right ? s.correct : s.notQuite(text(_quiz[_index].right))} '
-                          '${text(_quiz[_index].fact)}',
+                          '${_quiz[_index].fact == null ? '' : text(_quiz[_index].fact!)}',
                           color: AppColors.tint),
                       const SizedBox(height: 14),
                       FilledButton(

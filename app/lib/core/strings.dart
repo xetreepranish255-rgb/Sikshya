@@ -391,10 +391,11 @@ class S {
       'मिलेको: ${n(solved)}   गाउँ दिएको: ${n(villages)}', 'Solved: $solved   Villages given: $villages');
   String get oldRiddles => _t('पुराना कथा', 'Old riddles');
   String get newRiddles => _t('नयाँ कथा', 'New riddles');
+  String get riddlesInNepali => 'Most of the new riddles are in Nepali only.';
   String get seeAnswer => _t('उत्तर हेर्नुहोस्', 'See the answer');
   String get iKnewIt => _t('मैले मिलाएँ', 'I got it right');
   String get giveVillage => _t('मिलेन, गाउँ दिएँ', 'I did not, I give a village');
-  String get riddlesDone => _t('वाह! सबै गाउँखाने कथा सकिए।', 'Well done! You have finished all the riddles.');
+  String get riddlesDone => _t('वाह! यो पटकका गाउँखाने कथा सकिए।', 'Well done! You have finished this round.');
   String get riddlesNote => _t(
       'साथी वा परिवारसँग खेल्नुहोस्: एक जनाले पढ्ने, अर्कोले उत्तर दिने। उत्तर नआए एउटा गाउँको नाम दिनुपर्छ।',
       'Play with friends or family: one reads, the other answers. If you cannot answer, you give the name of a village.');
@@ -402,7 +403,11 @@ class S {
   String get gkTopic => _t('विषय छान्नुहोस्', 'Choose a topic');
   String get allTopics => _t('सबै', 'All');
   String startQuiz(int count) => _t('${n(count)} प्रश्नको क्विज खेल्नुहोस्', 'Play a quiz of $count questions');
-  String get learnFirst => _t('पहिले पढ्नुहोस्', 'Learn first');
+  String learnFirst(int count) =>
+      _t('पहिले पढ्नुहोस् (${n(count)} प्रश्न)', 'Learn first ($count questions)');
+  String get healthNote => _t(
+      'यो विद्यालयको सिकाइका लागि हो। बिरामी हुँदा स्वास्थ्यकर्मीलाई भेट्नुहोस्।',
+      'This is for learning at school. If you are ill, see a health worker.');
   String get quiz => _t('क्विज', 'Quiz');
   String right(int c) => _t('मिलेको: ${n(c)}', 'Right: $c');
   String get correct => _t('ठिक!', 'Correct!');

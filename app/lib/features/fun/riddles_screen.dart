@@ -2,10 +2,13 @@ import 'package:flutter/material.dart';
 
 import '../../core/strings.dart';
 import '../../core/theme.dart';
-import '../../data/riddles.dart';
+import '../../data/all_riddles.dart';
 import '../../data/traditional_riddles.dart';
 import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
+
+/// Riddles in one round, so that a game has an end.
+const riddleRound = 20;
 
 /// Riddle, answer and, for the old ones, an explanation.
 typedef _Riddle = ((String, String), (String, String), (String, String)?);
@@ -33,9 +36,11 @@ class _RiddlesScreenState extends State<RiddlesScreen> {
         _index++;
       });
 
-  List<_Riddle> _mixed() => [
-        if (_old) ...traditionalRiddles else for (final (r, a) in riddles) (r, a, null),
-      ]..shuffle();
+  List<_Riddle> _mixed() => ([
+        if (_old) ...traditionalRiddles else for (final (r, a) in newRiddles) (r, a, null),
+      ]..shuffle())
+          .take(riddleRound)
+          .toList();
 
   void _again({bool? old}) => setState(() {
         _old = old ?? _old;
@@ -132,6 +137,7 @@ class _RiddlesScreenState extends State<RiddlesScreen> {
                   ),
                 ],
                 const SizedBox(height: 16),
+                if (!_old && !s.ne) ...[Notice(s.riddlesInNepali), const SizedBox(height: 10)],
                 Notice(s.riddlesNote),
               ],
             ],

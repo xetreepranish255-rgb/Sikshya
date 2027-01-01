@@ -3,10 +3,10 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shiksha_setu/app.dart';
 import 'package:shiksha_setu/core/app_state.dart';
-import 'package:shiksha_setu/data/general_knowledge.dart';
+import 'package:shiksha_setu/data/gk_bank.dart';
 import 'package:shiksha_setu/data/mock_backend.dart';
-import 'package:shiksha_setu/data/riddles.dart';
 import 'package:shiksha_setu/data/traditional_riddles.dart';
+import 'package:shiksha_setu/features/fun/riddles_screen.dart';
 import 'package:shiksha_setu/features/textbooks/textbooks_screen.dart';
 
 void main() {
@@ -563,11 +563,11 @@ void main() {
     await tap(tester, 'show-answer');
     await tap(tester, 'give-village');
     expect(find.text('मिलेको: १   गाउँ दिएको: १'), findsOneWidget);
-    for (var i = 2; i < riddles.length; i++) {
+    for (var i = 2; i < riddleRound; i++) {
       await tap(tester, 'show-answer');
       await tap(tester, 'solved');
     }
-    expect(find.textContaining('सबै गाउँखाने कथा सकिए'), findsOneWidget);
+    expect(find.textContaining('यो पटकका गाउँखाने कथा सकिए'), findsOneWidget);
     await tap(tester, 'again');
     expect(find.text('मिलेको: ०   गाउँ दिएको: ०'), findsOneWidget);
   });
@@ -576,10 +576,11 @@ void main() {
     await open(tester);
     await demo(tester, 'demo-student');
     await tap(tester, 'open-gk');
+    await tap(tester, 'gk-2');
     expect(find.text('सगरमाथा'), findsOneWidget);
-    await tap(tester, 'gk-3');
+    await tap(tester, 'gk-4');
     await tap(tester, 'start-quiz');
-    final questions = {for (final q in generalKnowledge[3].$2) q.question.$1: q};
+    final questions = {for (final q in gkBank[4].$2) q.question.$1: q};
     for (var i = 0; i < 10; i++) {
       final shown = tester.widget<Text>(find.byKey(const Key('quiz-question'))).data!;
       final q = questions[shown]!;
