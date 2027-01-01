@@ -380,6 +380,38 @@ class S {
       'यो फाराम अहिले नमुना मात्र हो। विवरण कतै पठाइँदैन, त्यसैले वास्तविक विवरण नलेख्नुहोस्।',
       'This form is only a sample for now. Nothing is sent, so please do not enter real details.');
 
+  // Riddles and general knowledge
+  String get funLearning => _t('रमाइलो सिकाइ', 'Fun learning');
+  String get riddles => _t('गाउँखाने कथा', 'Gaukhane Katha (riddles)');
+  String get riddlesDetail => _t('सोच्नुहोस्, उत्तर दिनुहोस्, नआए गाउँ दिनुहोस्', 'Think, answer, or give a village');
+  String get generalKnowledge => _t('सामान्य ज्ञान', 'General knowledge');
+  String get gkDetail => _t('पढ्नुहोस् र क्विज खेल्नुहोस्', 'Learn and play a quiz');
+  String questionOf(int i, int all) => _t('${n(all)} मध्ये ${n(i)}', '$i of $all');
+  String riddleScore(int solved, int villages) => _t(
+      'मिलेको: ${n(solved)}   गाउँ दिएको: ${n(villages)}', 'Solved: $solved   Villages given: $villages');
+  String get seeAnswer => _t('उत्तर हेर्नुहोस्', 'See the answer');
+  String get iKnewIt => _t('मैले मिलाएँ', 'I got it right');
+  String get giveVillage => _t('मिलेन, गाउँ दिएँ', 'I did not, I give a village');
+  String get riddlesDone => _t('वाह! सबै गाउँखाने कथा सकिए।', 'Well done! You have finished all the riddles.');
+  String get riddlesNote => _t(
+      'साथी वा परिवारसँग खेल्नुहोस्: एक जनाले पढ्ने, अर्कोले उत्तर दिने। उत्तर नआए एउटा गाउँको नाम दिनुपर्छ।',
+      'Play with friends or family: one reads, the other answers. If you cannot answer, you give the name of a village.');
+  String get playAgain => _t('फेरि खेल्नुहोस्', 'Play again');
+  String get gkTopic => _t('विषय छान्नुहोस्', 'Choose a topic');
+  String get allTopics => _t('सबै', 'All');
+  String startQuiz(int count) => _t('${n(count)} प्रश्नको क्विज खेल्नुहोस्', 'Play a quiz of $count questions');
+  String get learnFirst => _t('पहिले पढ्नुहोस्', 'Learn first');
+  String get quiz => _t('क्विज', 'Quiz');
+  String right(int c) => _t('मिलेको: ${n(c)}', 'Right: $c');
+  String get correct => _t('ठिक!', 'Correct!');
+  String notQuite(String answer) => _t('मिलेन। सही उत्तर: $answer।', 'Not quite. The answer is $answer.');
+  String quizPraise(int score, int all) => score * 10 >= all * 8
+      ? _t('धेरै राम्रो!', 'Very good!')
+      : score * 10 >= all * 5
+          ? _t('राम्रो! अझै अभ्यास गर्नुहोस्।', 'Good! Keep practising.')
+          : _t('एक पटक पढेर फेरि खेल्नुहोस्।', 'Read the cards once and try again.');
+  String get backToLearning => _t('पढ्न फर्कनुहोस्', 'Back to learning');
+
   // Textbooks
   String get textbooks => _t('पाठ्यपुस्तक', 'Textbooks');
   String get textbooksDetail => _t('कक्षा ८, ९ र १० का सरकारी किताब', 'Official books for Classes 8, 9 and 10');

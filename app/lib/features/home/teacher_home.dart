@@ -8,6 +8,7 @@ import '../../shared/brand.dart';
 import '../../shared/widgets.dart';
 import '../attendance/attendance_screen.dart';
 import '../exams/exam_screen.dart';
+import '../fun/fun_rows.dart';
 import '../homework/teacher_homework_tab.dart';
 import '../lesson_plans/new_plan_screen.dart';
 import '../lesson_plans/plans_tab.dart';
@@ -144,6 +145,7 @@ class TeacherHome extends StatelessWidget {
             ],
           ),
         ),
+        const FunRows(),
       ],
     );
   }

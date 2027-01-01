@@ -4,6 +4,7 @@ import '../../core/strings.dart';
 import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
+import '../fun/fun_rows.dart';
 import '../notices/new_notice_screen.dart';
 import '../notices/notices_screen.dart';
 import '../textbooks/textbooks_screen.dart';
@@ -39,6 +40,7 @@ class ConnectedHome extends StatelessWidget {
             child: Text(s.writeNotice),
           ),
         ],
+        const FunRows(),
         SectionTitle(s.textbooks),
         InfoRow(
           key: const Key('textbooks'),

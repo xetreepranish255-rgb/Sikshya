@@ -193,6 +193,8 @@ attempts are limited on the server.
 - Real accounts use `app/lib/data/supabase_backend.dart`: login and notices so far, and `ConnectedHome` shows only those.
   The login address is `<id>@<school code>.example.com`. Explore as Guest keeps the sample data. The app holds only the
   publishable key. Nobody stays signed in after a reload yet.
+- Fun learning (`app/lib/features/fun/`) has riddles and general knowledge for everyone, also in real accounts. The
+  content is in the app and was written for it. Scores are not saved.
 - Textbooks (`app/lib/data/textbooks.dart`) are links to the Curriculum Development Centre's own files, never copies.
   When a new edition comes out, open the new file, check its class, subject and page count, then change the link.
 

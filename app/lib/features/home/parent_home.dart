@@ -5,6 +5,7 @@ import '../../core/strings.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import '../attendance/attendance_card.dart';
+import '../fun/fun_rows.dart';
 import '../notices/notices_screen.dart';
 import '../results/results_list.dart';
 import 'home_header.dart';
@@ -70,6 +71,7 @@ class _ParentHomeState extends State<ParentHome> {
                   );
                 },
               ),
+              const FunRows(),
             ],
           ),
         ),

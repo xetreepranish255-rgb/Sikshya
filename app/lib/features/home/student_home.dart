@@ -6,6 +6,7 @@ import '../../core/theme.dart';
 import '../../data/models.dart';
 import '../../shared/widgets.dart';
 import '../homework/student_homework_tab.dart';
+import '../fun/fun_rows.dart';
 import '../notices/notices_screen.dart';
 import '../results/results_list.dart';
 import '../textbooks/textbooks_screen.dart';
@@ -62,6 +63,7 @@ class StudentHome extends StatelessWidget {
                   title: (p) => s.ne ? p.subjectNe : p.subject,
                   detail: (p) => s.room(p.room),
                 ),
+                const FunRows(),
                 SectionTitle(s.resources),
                 InfoRow(
                   key: const Key('textbooks'),

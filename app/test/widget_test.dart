@@ -3,7 +3,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shiksha_setu/app.dart';
 import 'package:shiksha_setu/core/app_state.dart';
+import 'package:shiksha_setu/data/general_knowledge.dart';
 import 'package:shiksha_setu/data/mock_backend.dart';
+import 'package:shiksha_setu/data/riddles.dart';
 import 'package:shiksha_setu/features/textbooks/textbooks_screen.dart';
 
 void main() {
@@ -541,6 +543,51 @@ void main() {
     expect(find.text('४५ / ५०'), findsOneWidget);
     // 78.8 before, and 4.0 for 4 more credit hours: 94.8 / 28.
     expect(find.text('GPA: ३.३९'), findsOneWidget);
+  });
+
+  testWidgets('a student plays the riddles', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-student');
+    await tap(tester, 'open-riddles');
+    expect(find.byKey(const Key('riddle-answer')), findsNothing);
+    await tap(tester, 'show-answer');
+    expect(find.byKey(const Key('riddle-answer')), findsOneWidget);
+    await tap(tester, 'solved');
+    await tap(tester, 'show-answer');
+    await tap(tester, 'give-village');
+    expect(find.text('मिलेको: १   गाउँ दिएको: १'), findsOneWidget);
+    for (var i = 2; i < riddles.length; i++) {
+      await tap(tester, 'show-answer');
+      await tap(tester, 'solved');
+    }
+    expect(find.textContaining('सबै गाउँखाने कथा सकिए'), findsOneWidget);
+    await tap(tester, 'again');
+    expect(find.text('मिलेको: ०   गाउँ दिएको: ०'), findsOneWidget);
+  });
+
+  testWidgets('a student plays a general knowledge quiz', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-student');
+    await tap(tester, 'open-gk');
+    expect(find.text('सगरमाथा'), findsOneWidget);
+    await tap(tester, 'gk-3');
+    await tap(tester, 'start-quiz');
+    final questions = {for (final q in generalKnowledge[3].$2) q.question.$1: q};
+    for (var i = 0; i < 10; i++) {
+      final shown = tester.widget<Text>(find.byKey(const Key('quiz-question'))).data!;
+      final q = questions[shown]!;
+      // One wrong answer, then only right ones.
+      await tester.tap(find.text(i == 0 ? q.answers[1].$1 : q.right.$1));
+      await tester.pumpAndSettle();
+      expect(find.textContaining(i == 0 ? 'मिलेन।' : 'ठिक!'), findsOneWidget);
+      // A second tap changes nothing.
+      await tester.tap(find.byKey(const Key('answer-0')));
+      await tester.pumpAndSettle();
+      await tap(tester, 'next');
+    }
+    expect(find.text('९ / १०'), findsOneWidget);
+    await tap(tester, 'again');
+    expect(find.byKey(const Key('quiz-question')), findsOneWidget);
   });
 
   testWidgets('teacher makes a test paper, changes a question and copies it', (tester) async {
