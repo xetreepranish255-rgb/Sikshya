@@ -102,9 +102,22 @@ void main() {
       'Nepali': (160, 162), 'English': (160, 160), 'Mathematics': (160, 160), //
       'Science': (160, 160), 'Social Studies': (128, 128),
     };
-    expect(officialUnits.length, 15);
+    // Classes 5-8 have Health too. Three totals differ from the 160 or 96 the book names,
+    // because its printed rows do.
+    const printed = {
+      (5, 'Nepali'): 162, (7, 'Mathematics'): 165, (5, 'Health and Creative Arts'): 92, //
+      (6, 'Health and Creative Arts'): 96, (7, 'Health and Creative Arts'): 96,
+      (8, 'Health and Creative Arts'): 96,
+    };
+    expect(officialUnits.length, 34);
+    for (final grade in curriculumGrades) {
+      for (final (_, subject) in subjectsOf(grade)) {
+        expect(curriculumFor(grade, subject), isNotEmpty, reason: '$grade $subject');
+      }
+    }
     officialUnits.forEach((key, units) {
-      final (nine, ten) = key.$1 == 8 ? (160, 160) : expected[key.$2]!;
+      final basic = printed[(key.$1, key.$2)] ?? 160;
+      final (nine, ten) = key.$1 <= 8 ? (basic, basic) : expected[key.$2]!;
       expect(units.fold(0, (sum, u) => sum + u.hours), key.$1 == 9 ? nine : ten, reason: '$key');
       expect(units.map((u) => u.number), [for (var i = 1; i <= units.length; i++) i]);
       expect(units.every((u) => u.parts.isNotEmpty), isTrue);
@@ -137,6 +150,56 @@ void main() {
         }
       }
     }
+  });
+
+  test('a teacher can plan any class and subject of the curriculum', () async {
+    for (final grade in curriculumGrades) {
+      for (final (ne, en) in subjectsOf(grade)) {
+        final c = TaughtClass(
+            sectionId: 'grade-$grade', grade: grade, section: '', subject: en, subjectNe: ne);
+        for (final u in curriculumFor(grade, en)) {
+          for (var i = 0; i < u.parts.length; i++) {
+            for (final nepali in [true, false]) {
+              final plan = await backend.draftPlan(PlanRequest(
+                taughtClass: c,
+                topicId: u.id,
+                part: i,
+                kind: PlanKind.daily,
+                startsOn: today,
+                minutes: 45,
+                nepali: nepali,
+              ));
+              expect(plan.steps, hasLength(4));
+              expect(plan.materials, isNotEmpty);
+            }
+          }
+        }
+      }
+    }
+  });
+
+  test('a plan teaches the facts of its topic', () async {
+    final plan = await backend.draftPlan(PlanRequest(
+      taughtClass: const TaughtClass(
+          sectionId: 'grade-6', grade: 6, section: '', subject: 'Science', subjectNe: 'विज्ञान'),
+      topicId: 'g6-science-5',
+      part: 1,
+      kind: PlanKind.daily,
+      startsOn: today,
+      minutes: 45,
+      nepali: false,
+    ));
+    expect(plan.title, 'Life processes: Photosynthesis');
+    expect(plan.steps[2].detail, contains('chlorophyll'));
+  });
+
+  test('nobody plans for a class and subject that does not exist', () async {
+    const c = TaughtClass(
+        sectionId: 'grade-9', grade: 9, section: '', subject: 'Health and Creative Arts', subjectNe: 'x');
+    expect(
+        backend.draftPlan(PlanRequest(
+          taughtClass: c, topicId: null, kind: PlanKind.annual, startsOn: today, minutes: 45, nepali: false)),
+        throwsA(isA<BackendException>()));
   });
 
   test('a practical always includes safety', () async {

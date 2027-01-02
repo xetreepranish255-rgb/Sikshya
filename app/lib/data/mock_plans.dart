@@ -2,10 +2,11 @@ import '../core/bs_date.dart';
 import '../core/strings.dart';
 import 'curriculum.dart';
 import 'models.dart';
+import 'topic_notes.dart';
 
 /// Hand-written sample lessons that stand in for the AI. They are ordinary
 /// school science, not text from an official curriculum. Every other part of a
-/// unit gets the general outline in [_outline].
+/// unit gets an outline from its topic note in [_outline].
 /// Each pair is (Nepali, English).
 typedef _Text = (String, String);
 
@@ -197,10 +198,166 @@ _Lesson _lessonFor(CurriculumTopic unit, int part) {
   return _outline(unit, unit.parts[part], id);
 }
 
-/// A plain outline the teacher completes. It names the part to teach but states
-/// no facts about it, because nobody has written or checked any yet.
+/// How a lesson of each subject usually runs. The topic note supplies the facts.
+class _Way {
+  const _Way({
+    required this.materials,
+    required this.activity,
+    required this.observe,
+    required this.safety,
+  });
+
+  final _Text materials;
+  final _Text activity;
+  final _Text observe;
+  final _Text safety;
+}
+
+const _classSafety = (
+  'समूह बनाउँदा बाटो खाली राख्नुहोस्। सबैलाई बोल्ने मौका दिनुहोस्, नजान्दा कसैलाई हाँस्न नदिनुहोस्।',
+  'Keep the way clear when groups form. Let everyone speak, and let nobody laugh at a wrong answer.'
+);
+
+const _ways = {
+  'science': _Way(
+    materials: (
+      'पाठ्यपुस्तक, पाटी, कापी र यो विषय देखाउने घर वा विद्यालयमै पाइने वस्तु वा चित्र।',
+      'Textbook, board, exercise books, and things or pictures from home or school that show this topic.'
+    ),
+    activity: (
+      'चार जनाको समूहमा वस्तु वा चित्र दिनुहोस्। पहिले अनुमान लेख्न, अनि हेरेर वा गरेर जाँच्न लगाउनुहोस्।',
+      'Give groups of four a thing or picture. They write a guess first, then check it by looking or doing.'
+    ),
+    observe: (
+      'के देखियो? अनुमान मिल्यो कि मिलेन? चित्रसहित कापीमा लेख्न लगाउनुहोस्।',
+      'What did you see? Was the guess right? Write it with a drawing.'
+    ),
+    safety: (
+      'शिक्षकले पहिले आफैँ गरेर हेर्नुहोस्। आगो, सिसा, बिजुली र रसायन विद्यार्थीलाई एक्लै चलाउन नदिनुहोस्।',
+      'Try it yourself first. Never let students handle fire, glass, mains electricity or chemicals alone.'
+    ),
+  ),
+  'mathematics': _Way(
+    materials: (
+      'पाठ्यपुस्तक, पाटी, कापी, रुलर। ज्यामितिका लागि ज्यामिति बाकस, गन्नका लागि सिन्का वा ढुङ्गा।',
+      'Textbook, board, exercise books, ruler. A geometry box for shapes, sticks or stones for counting.'
+    ),
+    activity: (
+      'पाटीमा एउटा उदाहरण चरण चरण गर्नुहोस्। दोस्रो उदाहरण सबैसँग सोधेर गर्नुहोस्। अनि जोडीमा तीन प्रश्न गराउनुहोस्।',
+      'Work one example step by step on the board. Do a second by asking the class. Then pairs solve three.'
+    ),
+    observe: (
+      'जोडीले एकअर्काको हिसाब जाँचून्। फरक उत्तर आए कुन चरणमा फरक पर्‍यो खोजून्।',
+      'Pairs check each other. If answers differ, find the step where they parted.'
+    ),
+    safety: (
+      'कम्पास र डिभाइडरको टुप्पो कसैतिर नफर्काउनुहोस्। काम सकिएपछि बाकसमा राख्नुहोस्।',
+      'Never point a compass or divider at anyone. Put them back in the box after use.'
+    ),
+  ),
+  'social': _Way(
+    materials: (
+      'पाठ्यपुस्तक, नक्सा वा चित्र, पुरानो पत्रिका, चार्ट पेपर र कलम।',
+      'Textbook, a map or pictures, old newspapers, chart paper and pens.'
+    ),
+    activity: (
+      'समूहमा आफ्नो गाउँ वा सहरको एउटा उदाहरण छान्न, छलफल गर्न र चार्टमा तीन बुँदा लेख्न लगाउनुहोस्।',
+      'Each group picks an example from its own village or town, discusses it and writes three points on a chart.'
+    ),
+    observe: (
+      'हरेक समूहले प्रस्तुत गरोस्। अरूले एउटा प्रश्न सोधून् र एउटा राम्रो कुरा भनून्।',
+      'Each group presents. The others ask one question and name one good thing.'
+    ),
+    safety: (
+      'जात, धर्म, परिवार वा आम्दानीका आधारमा कसैलाई होच्याउने कुरा हुन नदिनुहोस्। बाहिर जाँदा शिक्षक साथमा हुनुहोस्।',
+      'Allow nothing that shames anyone for caste, religion, family or income. A teacher goes along on visits.'
+    ),
+  ),
+  'health': _Way(
+    materials: (
+      'पाठ्यपुस्तक, चार्ट। खेलका लागि बल र चुना, कलाका लागि कागज र रङ, सङ्गीतका लागि मादल वा ताली।',
+      'Textbook and charts. Balls and line markers for games, paper and colours for art, a madal or clapping for music.'
+    ),
+    activity: (
+      'शिक्षकले पहिले गरेर देखाउनुहोस्। विद्यार्थीले बिस्तारै दोहोर्‍याऊन्, अनि जोडी वा समूहमा अभ्यास गरून्।',
+      'Show it first. Students copy it slowly, then practise in pairs or groups.'
+    ),
+    observe: (
+      'के सजिलो र के गाह्रो भयो? साथीको राम्रो सिप एउटा भन्न लगाउनुहोस्।',
+      'What was easy and what was hard? Each names one thing a friend did well.'
+    ),
+    safety: (
+      'खेल र योगअघि शरीर तताउनुहोस्, ठाउँ सफा र समथर राख्नुहोस्। बिरामी वा दुखेको विद्यार्थीलाई कर नगर्नुहोस्। निजी प्रश्न गोप्य राख्नुहोस्।',
+      'Warm up before games and yoga on clean, flat ground. Never force a student who is ill or hurt. Keep private questions private.'
+    ),
+  ),
+};
+
+const _reading = _Way(
+  materials: ('पाठ्यपुस्तक, पाटी, नयाँ शब्दका पत्ती।', 'Textbook, board, cards with the new words.'),
+  activity: (
+    'शीर्षक र चित्र हेरेर अनुमान गराउनुहोस्। शिक्षकले एक पटक पढ्ने, विद्यार्थीले मौन पढ्ने, अनि जोडीमा पालैपालो पढ्ने।',
+    'Guess from the title and picture. Read aloud once, then students read silently, then in turns in pairs.'
+  ),
+  observe: (
+    'पाँच नयाँ शब्दको अर्थ वाक्यबाट खोज्न र तीन प्रश्नको उत्तर दिन लगाउनुहोस्।',
+    'Find the meaning of five new words from the sentences and answer three questions.'
+  ),
+  safety: _classSafety,
+);
+const _language = _Way(
+  materials: ('पाठ्यपुस्तक, पाटी, वाक्य लेखिएका पत्ती।', 'Textbook, board, sentence cards.'),
+  activity: (
+    'पाठबाट तीन उदाहरण पाटीमा लेख्नुहोस्। नियम विद्यार्थीलाई नै खोज्न लगाउनुहोस्, अनि जोडीमा पाँच नयाँ उदाहरण बनाउन लगाउनुहोस्।',
+    'Write three examples from the lesson on the board. Let students find the rule, then pairs make five new examples.'
+  ),
+  observe: (
+    'साथीको कापी साटेर जाँचून्। धेरैले बिराएको एउटा उदाहरण पाटीमा सच्याउनुहोस्।',
+    'Swap books and check. Correct on the board one example that many got wrong.'
+  ),
+  safety: _classSafety,
+);
+const _speaking = _Way(
+  materials: ('संवाद लेखिएको चार्ट, भूमिका पत्ती।', 'A chart with a short dialogue, role cards.'),
+  activity: (
+    'छोटो संवाद दुई पटक सुनाउनुहोस्। सबैले दोहोर्‍याऊन्, अनि जोडीमा नाम र ठाउँ बदलेर बोलून्।',
+    'Say a short dialogue twice. All repeat, then pairs speak it with new names and places.'
+  ),
+  observe: (
+    'तीन जोडीले अगाडि आएर बोलून्। अरूले प्रयोग भएको मुख्य वाक्य टिपून्।',
+    'Three pairs perform. The others note the key sentence they heard.'
+  ),
+  safety: _classSafety,
+);
+const _writing = _Way(
+  materials: ('कापी, कलम, नमुना लेख।', 'Exercise books, pens, a model text.'),
+  activity: (
+    'नमुना हेरेर बुँदा टिप्ने, पहिलो मस्यौदा लेख्ने, साथीलाई पढ्न दिने र सच्याएर सार्ने चारै चरण गराउनुहोस्।',
+    'Use all four steps: note points from a model, write a first draft, let a friend read it, then correct and copy.'
+  ),
+  observe: (
+    'साथीको लेखमा एउटा राम्रो कुरा र एउटा सुझाव लेखून्। दुई जनाको लेख पढेर सुनाउनुहोस्।',
+    'Write one good thing and one suggestion on a friend\'s text. Read two texts aloud.'
+  ),
+  safety: _classSafety,
+);
+
+/// Unit ids look like g5-science-1.
+_Way _wayOf(CurriculumTopic unit, int part) => switch (unit.id.split('-')[1]) {
+      'nepali' => const [_reading, _language, _language, _writing][part],
+      'english' => const [_reading, _speaking, _language, _writing][part],
+      final subject => _ways[subject]!,
+    };
+
+/// An outline from the topic note, which says what to explain, and the usual way
+/// of teaching the subject. Parts of a language unit without a note leave the
+/// main idea to the textbook.
 _Lesson _outline(CurriculumTopic unit, _Text part, String id) {
   final (ne, en) = part;
+  final index = unit.parts.indexOf(part);
+  final way = _wayOf(unit, index);
+  final note = topicNotes[unit.id]?[index];
+  final own = note?.activity;
   return _Lesson(
     id: id,
     title: ('${unit.titleNe}: $ne', '${unit.title}: $en'),
@@ -212,26 +369,17 @@ _Lesson _outline(CurriculumTopic unit, _Text part, String id) {
       '"$ne" बारे विद्यार्थीलाई पहिले नै के थाहा छ? दुई तीन जवाफ पाटीमा लेख्नुहोस्।',
       'What do students already know about "$en"? Write two or three answers on the board.'
     ),
-    concept: (
-      'पाठ्यपुस्तकको सहायताले "$ne" का मुख्य कुरा बुझाउनुहोस्। यहाँ आफ्ना बुँदा लेख्नुहोस्।',
-      'Explain the main points of "$en" with the textbook. Write your own points here.'
-    ),
-    materials: (
-      'पाठ्यपुस्तक, पाटी, कापी। अरू चाहिने सामग्री थप्नुहोस्।',
-      'Textbook, board, exercise books. Add anything else you need.'
-    ),
-    activity: (
-      'तीन चार जनाको समूहमा "$ne" सम्बन्धी एउटा काम गराउनुहोस्। कुन काम हो, यहाँ लेख्नुहोस्।',
-      'Give groups of three or four one task on "$en". Write the task here.'
-    ),
-    observe: (
-      'हरेक समूहले देखेको वा भेटेको कुरा कापीमा लेखेर कक्षालाई सुनाओस्।',
-      'Each group writes down what it saw or found and tells the class.'
-    ),
-    safety: (
-      'शिक्षकले पहिले आफैँ गरेर हेर्नुहोस्। जोखिम हुने सामग्री विद्यार्थीलाई नदिनुहोस्।',
-      'Try the activity yourself first. Do not give students anything that could hurt them.'
-    ),
+    concept: note?.explain ??
+        (
+          'पाठ्यपुस्तकको पाठबाट "$ne" का उदाहरण देखाएर बुझाउनुहोस्। आफ्ना बुँदा यहाँ थप्नुहोस्।',
+          'Explain "$en" with examples from the lesson in the textbook. Add your own points here.'
+        ),
+    materials: way.materials,
+    activity: own == null
+        ? way.activity
+        : ('${own.$1}\n${way.activity.$1}', '${own.$2}\n${way.activity.$2}'),
+    observe: way.observe,
+    safety: way.safety,
     example: (
       'घर वा गाउँ-सहरबाट "$ne" को एउटा उदाहरण खोजेर छलफल गराउनुहोस्।',
       'Find one example of "$en" from home or the community and discuss it.'

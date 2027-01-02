@@ -50,7 +50,7 @@ class _TextbooksScreenState extends State<TextbooksScreen> {
             children: [
               SectionTitle(s.chooseClass),
               ChoiceWrap<int>(
-                options: curriculumGrades,
+                options: examGrades,
                 selected: _grade,
                 label: (g) => s.className(g, '').trim(),
                 id: (g) => 'books-$g',

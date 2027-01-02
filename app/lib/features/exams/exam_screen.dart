@@ -67,7 +67,7 @@ class _ExamScreenState extends State<ExamScreen> {
               Notice(_quiz ? s.quickQuizNote : s.testPaperNote),
               SectionTitle(s.chooseClass),
               ChoiceWrap<int>(
-                options: curriculumGrades,
+                options: examGrades,
                 selected: _grade,
                 label: (g) => s.className(g, '').trim(),
                 id: (g) => 'paper-$g',

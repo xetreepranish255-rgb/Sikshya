@@ -53,8 +53,26 @@ class _PlanForm extends StatefulWidget {
 class _PlanFormState extends State<_PlanForm> {
   late TaughtClass _class = widget.classes.firstWhere(
     (c) => c.sectionId == widget.sectionId,
-    orElse: () => widget.classes.first,
+    orElse: () => widget.classes.firstOrNull ?? _anyClass(5, curriculumSubjects.first),
   );
+
+  /// A class the teacher does not have in the timetable, for planning ahead or
+  /// covering for a colleague. It has no section.
+  static TaughtClass _anyClass(int grade, (String, String) subject) => TaughtClass(
+        sectionId: 'grade-$grade',
+        grade: grade,
+        section: '',
+        subject: subject.$2,
+        subjectNe: subject.$1,
+      );
+
+  void _pick(TaughtClass c) {
+    if (c.grade != _class.grade || c.subject != _class.subject) {
+      _topicId = null;
+      _part = 0;
+    }
+    _class = c;
+  }
   late final List<DateTime> _days;
   late DateTime _day;
   late PlanKind _kind = widget.kind;
@@ -130,25 +148,45 @@ class _PlanFormState extends State<_PlanForm> {
   Widget build(BuildContext context) {
     final s = S.of(context);
     final backend = AppScope.of(context).backend;
+    final other = _class.section.isEmpty;
+    final subject = (_class.subjectNe, _class.subject);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Notice(s.officialTopics(_class.grade == 8 ? 2077 : 2078)),
+        Notice(s.officialTopics(curriculumEdition(_class.grade))),
+        if (_class.subject == 'Social Studies') ...[
+          const SizedBox(height: 10),
+          Notice(s.newSocialCurriculum),
+        ],
         SectionTitle(s.chooseClass),
-        _choices<TaughtClass>(
-          options: widget.classes,
-          selected: _class,
-          label: (c) =>
-              '${s.className(c.grade, c.section)}, ${s.ne ? c.subjectNe : c.subject}',
-          id: (c) => 'class-${c.sectionId}',
-          onPick: (c) {
-            if (c.grade != _class.grade || c.subject != _class.subject) {
-              _topicId = null;
-              _part = 0;
-            }
-            _class = c;
-          },
+        _choices<TaughtClass?>(
+          options: [...widget.classes, null],
+          selected: other ? null : _class,
+          label: (c) => c == null
+              ? s.otherClass
+              : '${s.className(c.grade, c.section)}, ${s.ne ? c.subjectNe : c.subject}',
+          id: (c) => 'class-${c?.sectionId ?? 'other'}',
+          onPick: (c) => _pick(c ?? _anyClass(5, curriculumSubjects.first)),
         ),
+        if (other) ...[
+          const SizedBox(height: 14),
+          _choices<int>(
+            options: curriculumGrades,
+            selected: _class.grade,
+            label: (g) => s.className(g, ''),
+            id: (g) => 'plan-grade-$g',
+            onPick: (g) => _pick(_anyClass(
+                g, subjectsOf(g).contains(subject) ? subject : curriculumSubjects.first)),
+          ),
+          SectionTitle(s.chooseSubject),
+          _choices<(String, String)>(
+            options: subjectsOf(_class.grade),
+            selected: subject,
+            label: (t) => s.ne ? t.$1 : t.$2,
+            id: (t) => 'plan-${t.$2}',
+            onPick: (t) => _pick(_anyClass(_class.grade, t)),
+          ),
+        ],
         SectionTitle(s.choosePlanKind),
         _choices<PlanKind>(
           options: PlanKind.values,

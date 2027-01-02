@@ -42,7 +42,10 @@ void main() {
 
   test('credit hours follow the official hours', () {
     for (final (_, subject) in curriculumSubjects) {
-      expect(officialCreditHours(8, subject), 5);
+      for (final grade in [5, 6, 7, 8]) {
+        expect(officialCreditHours(grade, subject), 5);
+        expect(officialCreditHours(grade, healthSubject.$2), 3);
+      }
       for (final grade in [9, 10]) {
         expect(officialCreditHours(grade, subject), subject == 'Social Studies' ? 4 : 5);
       }

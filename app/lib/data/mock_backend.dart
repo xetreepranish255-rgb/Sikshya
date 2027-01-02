@@ -446,9 +446,12 @@ class MockBackend implements Backend {
   Future<LessonPlan> draftPlan(PlanRequest request) async {
     await _wait();
     final session = _require(AppRole.teacher);
-    final teaches =
-        _classes.any((c) => c.id == request.taughtClass.id);
-    if (!teaches) throw const BackendException(BackendError.notAllowed);
+    // A class without a section is any class of the curriculum, for planning ahead.
+    final c = request.taughtClass;
+    final allowed = c.section.isEmpty
+        ? curriculumFor(c.grade, c.subject).isNotEmpty
+        : _classes.any((own) => own.id == c.id);
+    if (!allowed) throw const BackendException(BackendError.notAllowed);
     final plan = _build(request, session.weeklyHolidays);
     _plans.add(plan);
     return plan;

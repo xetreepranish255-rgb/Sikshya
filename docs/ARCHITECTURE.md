@@ -167,7 +167,10 @@ attempts are limited on the server.
 - Curriculum units also need a source. Nepali, English, Mathematics, Science and Social Studies come from
   the 2077 curriculum for Grade 8 (`tools/curriculum/units_2077.txt`) and the 2078 one for Grades 9 and 10
   (`units_2078.txt`). A 2079 edition for Grades 6-8 is listed by the CDC and has not been compared yet.
-  `tools/curriculum/build.py` rebuilds the app's lists and migrations 0006 and 0008-0010 and checks the hours.
+  Grades 5-7 and the Health subject of Grades 5-8 are in `basic_*.txt`, with an explanation of each topic in our own
+  words. Language units of Grades 5-7 have none. The printed hours of three subjects miss the named total; we keep the
+  printed rows. **A new Social Studies curriculum (2082) starts in the school year 2084 for Grades 4-12.**
+  `tools/curriculum/build.py` rebuilds the app's lists and migrations 0006, 0008-0010, 0019 and 0020 and checks the hours.
   Once they have been applied to a real database, put corrections in a new migration. Suggested weeks are ours.
   Ask the CDC for permission before storing textbook text.
 

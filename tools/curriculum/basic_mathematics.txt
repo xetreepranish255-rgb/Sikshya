@@ -1,0 +1,155 @@
+# Units and hours: Basic Education Curriculum, Grades 4-5 (2078) and 6-8 (2077). Explanations: our own words.
+# The printed hours of Grade 7 add up to 165, not to the 160 the book names. We keep the printed rows.
+[5 Mathematics 160]
+19|रेखा र कोणहरू|Lines and angles
+- कोण नाप्ने र खिच्ने|Measuring and drawing angles|चाँदको केन्द्र शीर्षबिन्दुमा र शून्य रेखा एउटा भुजामा मिलाएर अर्को भुजाले देखाएको अङ्क पढिन्छ।|Put the centre of the protractor on the vertex and zero along one arm, then read the number at the other arm.
+- समकोण, न्यूनकोण र अधिककोण|Right, acute and obtuse angles|समकोण ठिक ९०° हुन्छ। ९०° भन्दा सानो न्यूनकोण र ९०° भन्दा ठुलो तर १८०° भन्दा सानो अधिककोण हो।|A right angle is exactly 90°. Less than 90° is acute; more than 90° but less than 180° is obtuse.
+- लम्ब र समानान्तर रेखा|Perpendicular and parallel lines|९०° मा काटिने रेखा लम्ब हुन्। कहिल्यै नभेटिने र बराबर दुरीमा रहने रेखा समानान्तर हुन्।|Lines that meet at 90° are perpendicular. Lines that never meet and stay the same distance apart are parallel.
+6|ठोस वस्तुका आकार|Solid shapes
+- शीर्षबिन्दु, किनारा र सतह|Corners, edges and faces|घन र षड्मुखा दुवैका ८ शीर्षबिन्दु, १२ किनारा र ६ सतह हुन्छन्। वस्तु हातमा लिएर गन्नुहोस्।|A cube and a cuboid both have 8 corners, 12 edges and 6 faces. Hold a box and count them.
+25|सङ्ख्याको ज्ञान|Understanding numbers
+- नौ अङ्कसम्मका सङ्ख्या|Numbers up to nine digits|राष्ट्रिय पद्धतिमा हजार, लाख, करोड र अन्तर्राष्ट्रिय पद्धतिमा थाउजेन्ड, मिलियन भनिन्छ। १० लाख = १ मिलियन।|The national system uses hajar, lakh and karod; the international one thousand and million. 10 lakh = 1 million.
+- शून्यान्त गर्ने|Rounding off|नजिकको सयमा शून्यान्त गर्न दशको अङ्क हेर्नुहोस्: ५ वा बढी भए सय बढाउने, कम भए उही राख्ने। ३६७ बाट ४०० हुन्छ।|To round to the nearest hundred look at the tens digit: 5 or more goes up, less stays. 367 becomes 400.
+- रूढ र संयुक्त सङ्ख्या|Prime and composite numbers|१ र आफूले मात्र भाग जाने सङ्ख्या रूढ हो, जस्तै ७। अरूले पनि भाग गए संयुक्त हो, जस्तै ९। १ दुवै होइन।|A number divided only by 1 and itself is prime, such as 7. If others divide it, it is composite, such as 9. 1 is neither.
+6|सरलीकरण|Simplification
+- तीन क्रिया भएका सरल|Sums with three operations|पहिले भाग र गुणन, त्यसपछि जोड र घटाउ गरिन्छ। १२ + ८ ÷ ४ × ३ = १२ + ६ = १८।|Do division and multiplication first, then addition and subtraction. 12 + 8 ÷ 4 × 3 = 12 + 6 = 18.
+15|भिन्न|Fractions
+- अनुपयुक्त भिन्न र मिश्रित सङ्ख्या|Improper fractions and mixed numbers|७/३ मा ७ लाई ३ ले भाग गर्दा भागफल २ र शेष १ हुन्छ, त्यसैले २ १/३ हुन्छ।|For 7/3, divide 7 by 3: the quotient is 2 and the remainder 1, so it is 2 1/3.
+- समान हर भएका भिन्नको जोड र घटाउ|Adding and subtracting like fractions|हर उस्तै भए अंश मात्र जोड्ने वा घटाउने, हर उही राख्ने। २/७ + ३/७ = ५/७ हुन्छ।|When denominators are the same, add or subtract only the tops and keep the bottom. 2/7 + 3/7 = 5/7.
+7|दशमलव|Decimals
+- भिन्न र दशमलवको रूपान्तरण|Changing fractions and decimals|दशांश र शतांशलाई दशमलवमा लेखिन्छ: ३/१० = ०.३ र २५/१०० = ०.२५ हुन्छ।|Tenths and hundredths are written as decimals: 3/10 = 0.3 and 25/100 = 0.25.
+- दशमलवको जोड र घटाउ|Adding and subtracting decimals|दशमलव बिन्दु एउटै सिधामा राखेर जोड वा घटाउ गर्नुहोस्। ३.५ + १.२५ = ४.७५ हुन्छ।|Keep the decimal points in one line, then add or subtract. 3.5 + 1.25 = 4.75.
+7|प्रतिशत|Percentage
+- भिन्न, दशमलव र प्रतिशत|Fractions, decimals and per cent|प्रतिशत भनेको सयमा कति हो। १/४ = २५/१०० = ०.२५ = २५% हुन्छ।|Per cent means out of one hundred. 1/4 = 25/100 = 0.25 = 25%.
+6|समय|Time
+- १२ घण्टे र २४ घण्टे पद्धति|12-hour and 24-hour time|दिउँसो १ बजेदेखि बेलुकाको समयमा १२ जोडिन्छ। बेलुका ७:३० लाई १९:३० लेखिन्छ।|From 1 o'clock in the afternoon add 12. 7:30 in the evening is written 19:30.
+- समयका एकाइको गुणन र भाग|Multiplying and dividing time|२ घण्टा ४० मिनेट × ३ = ६ घण्टा १२० मिनेट = ८ घण्टा। ६० मिनेट भएपछि १ घण्टा बनाइन्छ।|2 hours 40 minutes × 3 = 6 hours 120 minutes = 8 hours. Every 60 minutes become 1 hour.
+6|दुरी|Distance
+- लम्बाइका एकाइको गुणन र भाग|Multiplying and dividing lengths|१० मिमी = १ सेमी, १०० सेमी = १ मि, १००० मि = १ किमी। २ मि ५० सेमी × ४ = १० मि हुन्छ।|10 mm = 1 cm, 100 cm = 1 m, 1000 m = 1 km. 2 m 50 cm × 4 = 10 m.
+6|क्षमता|Capacity
+- लिटर र मिलिलिटर|Litres and millilitres|१००० मिलिलिटर = १ लिटर। ३ लिटर पानी ५ जगमा बराबर बाँड्दा हरेकमा ६०० मिलिलिटर पर्छ।|1000 millilitres = 1 litre. 3 litres shared equally into 5 jugs gives 600 millilitres each.
+6|तौल|Weight
+- ग्राम, किलोग्राम र क्विन्टल|Grams, kilograms and quintals|१००० ग्राम = १ किलोग्राम र १०० किलोग्राम = १ क्विन्टल। १ किलो २५० ग्राम × ४ = ५ किलो।|1000 grams = 1 kilogram and 100 kilograms = 1 quintal. 1 kg 250 g × 4 = 5 kg.
+11|परिमिति, क्षेत्रफल र आयतन|Perimeter, area and volume
+- आयतको परिमिति र क्षेत्रफल|Perimeter and area of rectangles|परिमिति = २ × (लम्बाइ + चौडाइ), क्षेत्रफल = लम्बाइ × चौडाइ। ५ र ३ सेमीको आयतमा १६ सेमी र १५ वर्ग सेमी।|Perimeter = 2 × (length + breadth); area = length × breadth. For 5 by 3 cm: 16 cm and 15 square cm.
+- षड्मुखाको आयतन|Volume of a cuboid|१ घन सेमीका टुक्रा गनेर आयतन निकालिन्छ। लम्बाइमा ४, चौडाइमा ३ र उचाइमा २ भए ४ × ३ × २ = २४।|Count cubes of 1 cubic cm. With 4 along, 3 across and 2 high there are 4 × 3 × 2 = 24.
+7|बिल र बजेट|Bills and budgets
+- बिल तयार गर्ने|Making a bill|बिलमा मिति, सामान, परिमाण, दर र जम्मा लेखिन्छ। परिमाण × दर गरेर हरेक लाइन निकालेर जोडिन्छ।|A bill has the date, item, quantity, rate and total. Multiply quantity by rate on each line, then add.
+- घरायसी बजेट|Family budget|आम्दानी र खर्च छुट्टै लेखिन्छ। आम्दानी − खर्च = बचत। पहिले खाना, शिक्षा र उपचारलाई राखिन्छ।|Write income and spending separately. Income − spending = saving. Food, education and health come first.
+8|तथ्याङ्क|Data
+- तालिका र स्तम्भचित्र|Tables and bar graphs|सबै स्तम्भको चौडाइ र बिचको दुरी बराबर राखिन्छ। स्तम्भको उचाइले सङ्ख्या देखाउँछ।|All bars have the same width and gap. The height of a bar shows the number.
+15|अभिव्यञ्जक|Algebraic expressions
+- पद र अभिव्यञ्जक|Terms and expressions|३x एक पद हो र ३x + ५ अभिव्यञ्जक हो। एउटा कलमको मूल्य x भए ३ कलमको मूल्य ३x हुन्छ।|3x is a term and 3x + 5 is an expression. If one pen costs x, three pens cost 3x.
+- सजातीय पदको जोड र घटाउ|Adding and subtracting like terms|उही अक्षर भएका पद मात्र जोड्न मिल्छ: ३x + २x = ५x। ३x + २y लाई अझ छोटो बनाउन मिल्दैन।|Only terms with the same letter can be added: 3x + 2x = 5x. 3x + 2y cannot be made shorter.
+10|समीकरण|Equations
+- एक चलयुक्त समीकरण|Equations with one unknown|तराजुजस्तै दुवैतिर एउटै काम गरिन्छ। x + ५ = १२ मा दुवैतिरबाट ५ घटाउँदा x = ७ हुन्छ।|Like a balance, do the same on both sides. In x + 5 = 12, take 5 from both sides: x = 7.
+[6 Mathematics 160]
+10|समूह|Sets
+- समूह निर्माण र सङ्केत|Forming and naming sets|स्पष्ट छुट्याउन सकिने वस्तुको सङ्कलन समूह हो। A = {२, ४, ६, ८} मा ४ सदस्य हो, ५ होइन।|A set is a collection whose members are clearly known. In A = {2, 4, 6, 8}, 4 is a member and 5 is not.
+- समूह जनाउने तरिका|Ways of writing a set|शब्दमा, सूची बनाएर र नियम लेखेर समूह जनाइन्छ। "१० भन्दा साना जोर सङ्ख्या" नै {२, ४, ६, ८} हो।|A set is shown in words, by a list or by a rule. "Even numbers less than 10" is {2, 4, 6, 8}.
+16|पूर्ण सङ्ख्या|Whole numbers
+- कोष्ठ भएका सरलीकरण|Simplifying with brackets|पहिले कोष्ठ, त्यसपछि भाग, गुणन, जोड र घटाउ गरिन्छ। २० − {८ + (६ ÷ २)} = २० − ११ = ९।|First brackets, then division, multiplication, addition and subtraction. 20 − {8 + (6 ÷ 2)} = 20 − 11 = 9.
+- भाज्यताको परीक्षण|Tests of divisibility|अङ्कहरूको योग ३ ले भाग गए सङ्ख्या पनि ३ ले भाग जान्छ। अन्त्यमा ० वा ५ भए ५ ले भाग जान्छ।|If the sum of digits divides by 3, so does the number. A number ending in 0 or 5 divides by 5.
+- वर्गसङ्ख्या र वर्गमूल|Squares and square roots|७ × ७ = ४९, त्यसैले ४९ वर्गसङ्ख्या हो र यसको वर्गमूल ७ हो।|7 × 7 = 49, so 49 is a square number and its square root is 7.
+- म.स. र ल.स.|HCF and LCM|१२ र १८ का साझा रूढ गुणनखण्ड २ र ३ हुन्, त्यसैले म.स. ६ र ल.स. ३६ हुन्छ।|12 and 18 share the prime factors 2 and 3, so the HCF is 6 and the LCM is 36.
+2|पूर्णाङ्क|Integers
+- पूर्णाङ्क र सङ्ख्या रेखा|Integers and the number line|शून्यको दायाँ धनात्मक र बायाँ ऋणात्मक सङ्ख्या हुन्छन्। −३ र +३ शून्यबाट बराबर टाढा छन्।|Positive numbers are right of zero and negative numbers left. −3 and +3 are equally far from zero.
+19|भिन्न, दशमलव र प्रतिशत|Fractions, decimals and per cent
+- असमान हर भएका भिन्न|Fractions with different denominators|हरको ल.स. लिएर हर बराबर बनाइन्छ। १/२ + १/३ = ३/६ + २/६ = ५/६ हुन्छ।|Use the LCM of the denominators to make them equal. 1/2 + 1/3 = 3/6 + 2/6 = 5/6.
+- भिन्नको गुणन र भाग|Multiplying and dividing fractions|गुणनमा अंशलाई अंशले र हरलाई हरले गुणिन्छ। भागमा दोस्रो भिन्न उल्ट्याएर गुणिन्छ: १/२ ÷ १/४ = २।|Multiply tops together and bottoms together. To divide, turn the second over and multiply: 1/2 ÷ 1/4 = 2.
+- दशमलवको गुणन, भाग र शून्यान्त|Multiplying, dividing and rounding decimals|०.४ × ०.३ = ०.१२: दुवैका दशमलव स्थान जोडेर बिन्दु राखिन्छ। २.३४७ दुई स्थानमा २.३५ हुन्छ।|0.4 × 0.3 = 0.12: add the decimal places of both. 2.347 to two places is 2.35.
+- प्रतिशतका समस्या|Problems with per cent|४० जनाको २५% निकाल्न ४० × २५/१०० = १० जना हुन्छ।|To find 25% of 40 students: 40 × 25/100 = 10 students.
+4|नाफा र नोक्सान|Profit and loss
+- नाफा र नोक्सान निकाल्ने|Finding profit and loss|बिक्री मूल्य बढी भए नाफा, क्रय मूल्य बढी भए नोक्सान। रु. ५० मा किनेर रु. ६५ मा बेच्दा रु. १५ नाफा।|Selling for more is profit; for less is loss. Bought for Rs 50 and sold for Rs 65 gives Rs 15 profit.
+4|ऐकिक नियम|Unitary method
+- एकाइ मूल्यबाट हिसाब|Working from the value of one|पहिले एउटाको मूल्य निकालिन्छ। ५ कापीको रु. २०० भए १ को रु. ४० र ८ को रु. ३२० पर्छ।|First find the value of one. If 5 exercise books cost Rs 200, one costs Rs 40 and eight cost Rs 320.
+15|दुरी, परिमिति, क्षेत्रफल र आयतन|Distance, perimeter, area and volume
+- दुरीका एकाइको सम्बन्ध|Relating units of length|१ इन्च = २.५४ सेमी र १२ इन्च = १ फुट। ३.२८ फुट करिब १ मिटर हुन्छ।|1 inch = 2.54 cm and 12 inches = 1 foot. About 3.28 feet make 1 metre.
+- आयत र वर्गको परिमिति र क्षेत्रफल|Perimeter and area of rectangles and squares|वर्गको परिमिति ४ × भुजा र क्षेत्रफल भुजा × भुजा हो। ६ सेमीको वर्गमा २४ सेमी र ३६ वर्ग सेमी।|A square has perimeter 4 × side and area side × side. For 6 cm: 24 cm and 36 square cm.
+- षड्मुखा र घनको आयतन|Volume of cuboids and cubes|आयतन = लम्बाइ × चौडाइ × उचाइ। ५, ४ र ३ सेमीको बाकसको आयतन ६० घन सेमी हुन्छ।|Volume = length × breadth × height. A box of 5, 4 and 3 cm has a volume of 60 cubic cm.
+20|घाताङ्क र अभिव्यञ्जक|Indices and expressions
+- घाताङ्कको अवधारणा|The idea of indices|उही सङ्ख्या दोहोर्‍याएर गुण्दा घाताङ्क लेखिन्छ: २ × २ × २ = २³ = ८। २ आधार र ३ घाताङ्क हो।|Repeated multiplication is written with an index: 2 × 2 × 2 = 2³ = 8. 2 is the base and 3 the index.
+- अभिव्यञ्जकको जोड र घटाउ|Adding and subtracting expressions|सजातीय पद छुट्टै जोडिन्छ: (२x + ३y) + (४x − y) = ६x + २y हुन्छ।|Add like terms separately: (2x + 3y) + (4x − y) = 6x + 2y.
+- एकपदीयले गुणन र भाग|Multiplying and dividing by one term|कोष्ठभित्रको हरेक पदलाई गुणिन्छ: ३x(x + २) = ३x² + ६x हुन्छ।|Multiply every term in the bracket: 3x(x + 2) = 3x² + 6x.
+- अभिव्यञ्जकको मान|Value of an expression|अक्षरको ठाउँमा सङ्ख्या राखिन्छ। x = ३ हुँदा २x + ५ = २ × ३ + ५ = ११।|Put the number in place of the letter. When x = 3, 2x + 5 = 2 × 3 + 5 = 11.
+10|समीकरण र असमानता|Equations and inequalities
+- एक चलयुक्त रेखीय समीकरण|Linear equations with one unknown|३x − ४ = ११ मा दुवैतिर ४ जोड्दा ३x = १५ र ३ ले भाग गर्दा x = ५ हुन्छ।|In 3x − 4 = 11, add 4 to both sides to get 3x = 15, then divide by 3: x = 5.
+- ट्रिकोटोमी नियम|Rule of trichotomy|दुई सङ्ख्यामा पहिलो ठुलो, सानो वा बराबर हुन्छ, तीनमध्ये एउटा मात्र। ५ > ३, २ < ७, ४ = ४।|Of two numbers the first is greater, less or equal, and only one of these. 5 > 3, 2 < 7, 4 = 4.
+19|रेखा र कोणहरू|Lines and angles
+- समानान्तर र लम्बरेखाको रचना|Drawing parallel and perpendicular lines|सेटस्क्वायरलाई रुलरमा अड्याएर सार्दै समानान्तर रेखा खिचिन्छ। सेटस्क्वायरको ९०° ले लम्ब खिचिन्छ।|Slide a set square along a ruler for parallel lines. Use its 90° corner for a perpendicular.
+- कोणको वर्गीकरण|Types of angles|न्यून, सम, अधिक, सरल (१८०°) र बृहत् (१८०° भन्दा ठुलो) कोण हुन्छन्।|Angles are acute, right, obtuse, straight (180°) and reflex (more than 180°).
+- कम्पासले कोणको रचना|Making angles with a compass|उही अर्धव्यासको चाप काट्दा ६०° बन्छ। त्यसलाई आधा गर्दा ३०° र फेरि काट्दा १२०° बन्छ।|Cutting an arc with the same radius gives 60°. Half of it is 30°, and cutting again gives 120°.
+9|समतलीय आकृतिहरू|Plane figures
+- त्रिभुजको वर्गीकरण|Types of triangles|भुजाले समबाहु, समद्विबाहु र विषमबाहु; कोणले न्यूनकोणी, समकोणी र अधिककोणी त्रिभुज हुन्छ।|By sides: equilateral, isosceles and scalene. By angles: acute, right and obtuse triangles.
+- चतुर्भुज र वृत्त|Quadrilaterals and circles|समानान्तर चतुर्भुजका विपरीत भुजा समानान्तर हुन्छन्। वृत्तको व्यास अर्धव्यासको दुई गुणा हुन्छ।|Opposite sides of a parallelogram are parallel. The diameter of a circle is twice its radius.
+10|ठोस वस्तुहरू|Solids
+- सतह, किनारा र कुनाको सम्बन्ध|Faces, edges and corners|सतह + कुना − किनारा = २ हुन्छ। घनमा ६ + ८ − १२ = २।|Faces + corners − edges = 2. For a cube, 6 + 8 − 12 = 2.
+- सोली, गोला र बेलना|Cones, spheres and cylinders|सोलीको एउटा गोलो आधार र टुप्पो, बेलनाका दुई गोला आधार हुन्छन्। गोलाको कुना र किनारा हुँदैन।|A cone has one round base and a point, a cylinder two round bases. A sphere has no corner or edge.
+7|निर्देशाङ्क|Coordinates
+- अक्ष र बिन्दु अङ्कन|Axes and plotting points|(३, २) मा पहिले दायाँ ३ र त्यसपछि माथि २ जानुहोस्। दुई अक्ष भेटिने बिन्दु (०, ०) उद्गमबिन्दु हो।|For (3, 2) go 3 right, then 2 up. The axes meet at the origin, (0, 0).
+5|सममिति र टेसेलेसन|Symmetry and tessellation
+- सममितीय चित्र|Symmetrical figures|बिचबाट पट्याउँदा दुवै आधा ठिक मिले त्यो रेखा सममिति अक्ष हो। वर्गमा यस्ता ४ अक्ष हुन्छन्।|If both halves match when folded, the fold is a line of symmetry. A square has 4 of them.
+- आयत र वर्गले टेसेलेसन|Tessellating with rectangles and squares|खाली ठाउँ नराखी र नखप्टाई एउटै आकृतिले सतह ढाक्नु टेसेलेसन हो, जस्तै भुइँको टायल।|Covering a surface with one shape without gaps or overlaps is a tessellation, like floor tiles.
+10|तथ्याङ्कशास्त्र|Statistics
+- मिलान चिह्न र बारम्बारता तालिका|Tally marks and frequency tables|हरेक पाँचौँ चिह्न तेर्सो काटेर पाँचको मुठा बनाइन्छ। गनेको सङ्ख्या बारम्बारता हो।|Every fifth tally crosses the other four to make a bundle. The count is the frequency.
+- साधारण स्तम्भचित्र|Simple bar graph|सङ्ख्या हेरेर स्केल छानिन्छ, जस्तै १ कोठा = ५ जना। शीर्षक र अक्षको नाम लेख्न नबिर्सनुहोस्।|Choose a scale to suit the numbers, such as 1 square = 5 students. Write the title and name the axes.
+[7 Mathematics 165]
+10|समूह|Sets
+- समूहका प्रकार|Types of sets|सदस्य नभएको खाली समूह हो। सदस्य सङ्ख्या मात्र मिले समतुल्य, सदस्य नै उही भए बराबर समूह हुन्।|A set with no members is empty. Same number of members means equivalent; the very same members means equal.
+- सर्वव्यापक समूह र उपसमूह|Universal sets and subsets|A का सबै सदस्य B मा भए A, B को उपसमूह हो। विचार गरिएका सबै सदस्यको समूह सर्वव्यापक समूह U हो।|If all members of A are in B, A is a subset of B. The universal set U holds every member we are considering.
+14|पूर्ण सङ्ख्या|Whole numbers
+- वर्गमूल|Square roots|१४४ = २ × २ × २ × २ × ३ × ३, जोडाबाट एक एक लिँदा २ × २ × ३ = १२। ठुलो सङ्ख्यामा भाग विधि सजिलो हुन्छ।|144 = 2 × 2 × 2 × 2 × 3 × 3; take one of each pair: 2 × 2 × 3 = 12. For big numbers use the division method.
+- घनसङ्ख्या र घनमूल|Cubes and cube roots|४ × ४ × ४ = ६४, त्यसैले ६४ को घनमूल ४ हो। रूढ गुणनखण्डका तीन तीनका समूह बनाइन्छ।|4 × 4 × 4 = 64, so the cube root of 64 is 4. Group the prime factors in threes.
+- म.स. र ल.स.|HCF and LCM|बराबर बाँड्ने प्रश्नमा म.स. र सँगै दोहोरिने प्रश्नमा ल.स. प्रयोग हुन्छ।|Use the HCF for sharing equally into the largest groups and the LCM for things that happen together again.
+4|पूर्णाङ्क|Integers
+- पूर्णाङ्कको सरलीकरण|Simplifying integers|उही चिह्नको गुणनफल धनात्मक र फरक चिह्नको ऋणात्मक हुन्छ: (−३) × (−४) = १२, (−३) × ४ = −१२।|Same signs multiply to a positive and different signs to a negative: (−3) × (−4) = 12, (−3) × 4 = −12.
+4|आनुपातिक सङ्ख्या|Rational numbers
+- आनुपातिक सङ्ख्या र दशमलव|Rational numbers and decimals|p/q रूपमा लेख्न सकिने सङ्ख्या आनुपातिक हुन्, q शून्य हुँदैन। १/४ = ०.२५ अन्त्य हुन्छ, १/३ = ०.३३३… दोहोरिन्छ।|Numbers that can be written p/q, with q not zero, are rational. 1/4 = 0.25 ends; 1/3 = 0.333… repeats.
+8|भिन्न र दशमलव|Fractions and decimals
+- भिन्नको सरलीकरण|Simplifying fractions|पहिले कोष्ठ, अनि भाग र गुणन, अन्त्यमा जोड र घटाउ। मिश्रित सङ्ख्यालाई सुरुमै अनुपयुक्त भिन्न बनाइन्छ।|Brackets first, then division and multiplication, then addition and subtraction. Change mixed numbers to improper fractions first.
+- दशमलवको सरलीकरण|Simplifying decimals|क्रियाको क्रम उस्तै हुन्छ। ०.५ × ०.४ + १.२ = ०.२ + १.२ = १.४ हुन्छ।|The order of operations is the same. 0.5 × 0.4 + 1.2 = 0.2 + 1.2 = 1.4.
+3|अनुपात र समानुपात|Ratio and proportion
+- अनुपात|Ratio|उही एकाइका दुई परिमाणको तुलना अनुपात हो। १२ केटा र १८ केटीको अनुपात १२:१८ = २:३ हुन्छ।|A ratio compares two amounts in the same unit. 12 boys to 18 girls is 12:18 = 2:3.
+- समानुपात|Proportion|दुई अनुपात बराबर भए समानुपात हुन्छ। २:३ = ८:१२ मा २ × १२ = ३ × ८ हुन्छ।|Two equal ratios make a proportion. In 2:3 = 8:12, 2 × 12 = 3 × 8.
+6|नाफा र नोक्सान|Profit and loss
+- नाफा र नोक्सान प्रतिशत|Profit and loss per cent|नाफा % = नाफा ÷ क्रय मूल्य × १००। रु. २०० को वस्तु रु. २३० मा बेच्दा ३०/२०० × १०० = १५% नाफा।|Profit % = profit ÷ cost × 100. An item costing Rs 200 sold for Rs 230 gives 30/200 × 100 = 15%.
+6|ऐकिक नियम|Unitary method
+- प्रत्यक्ष विचरण|Direct variation|एउटा बढ्दा अर्को पनि बढ्छ: धेरै कलम, धेरै मूल्य। एउटाको मान निकालेर गुणिन्छ।|As one grows, so does the other: more pens, more cost. Find the value of one and multiply.
+- अप्रत्यक्ष विचरण|Indirect variation|एउटा बढ्दा अर्को घट्छ। ६ जनाले १० दिनमा गर्ने काम १ जनाले ६० दिन र १२ जनाले ५ दिनमा गर्छन्।|As one grows, the other falls. Work done by 6 people in 10 days takes 1 person 60 days and 12 people 5 days.
+20|परिमिति, क्षेत्रफल र आयतन|Perimeter, area and volume
+- त्रिभुजको परिमिति र वृत्तको परिधि|Perimeter of triangles and circumference|त्रिभुजको परिमिति तीन भुजाको योग हो। वृत्तको परिधि = π × व्यास, π करिब २२/७ हुन्छ।|The perimeter of a triangle is the sum of its sides. Circumference = π × diameter, with π about 22/7.
+- षड्मुखा र घनको सतह र आयतन|Surface area and volume of cuboids and cubes|षड्मुखाको सतह = २(लचौ + चौउ + लउ)। घनको सतह ६ × भुजा² र आयतन भुजा³ हो।|The surface of a cuboid is 2(lb + bh + lh). For a cube the surface is 6 × side² and the volume side³.
+5|घाताङ्क|Indices
+- घाताङ्कका नियम|Laws of indices|उही आधारको गुणनमा घाताङ्क जोडिन्छ, भागमा घटाइन्छ: a³ × a² = a⁵, a⁵ ÷ a² = a³। a⁰ = १, a शून्य नभए।|With the same base add indices to multiply and subtract to divide: a³ × a² = a⁵, a⁵ ÷ a² = a³. a⁰ = 1 when a is not 0.
+10|बीजीय अभिव्यञ्जक|Algebraic expressions
+- अभिव्यञ्जकको गुणन र भाग|Multiplying and dividing expressions|पहिलोको हरेक पदले दोस्रोको हरेक पदलाई गुणिन्छ: (x + २)(x + ३) = x² + ५x + ६।|Multiply each term of the first by each term of the second: (x + 2)(x + 3) = x² + 5x + 6.
+- (a ± b)² को सूत्र|The formula for (a ± b)²|(a + b)² = a² + २ab + b² र (a − b)² = a² − २ab + b²। वर्ग कागज काटेर पनि देखाउन सकिन्छ।|(a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b². It can be shown by cutting a paper square.
+15|समीकरण, असमानता र ग्राफ|Equations, inequalities and graphs
+- दुई चलयुक्त समीकरणको लेखाचित्र|Graph of an equation with two unknowns|x का तीन मान राखेर y निकालिन्छ, बिन्दु अङ्कन गरी जोडिन्छ। y = x + २ को लेखाचित्र सिधा रेखा हुन्छ।|Choose three values of x, find y, plot and join. The graph of y = x + 2 is a straight line.
+- असमानताको हल|Solving inequalities|x + ३ < ७ बाट x < ४ हुन्छ। ऋणात्मक सङ्ख्याले गुणन वा भाग गर्दा चिह्न उल्टिन्छ।|x + 3 < 7 gives x < 4. Multiplying or dividing by a negative number turns the sign round.
+13|रेखा र कोणहरू|Lines and angles
+- कम्पासले कोणको रचना|Making angles with a compass|९०° को आधाबाट ४५° र ६०° तथा ९०° को बिचबाट ७५° बनाइन्छ। चाप स्पष्ट राख्नुहोस्।|Half of 90° gives 45°, and halfway between 60° and 90° is 75°. Keep the arcs clear.
+- जोडा कोणहरू|Pairs of angles|समपूरक कोणको योग ९०° र परिपूरक कोणको योग १८०° हुन्छ। आसन्न कोणको एउटा भुजा साझा हुन्छ।|Complementary angles add to 90° and supplementary angles to 180°. Adjacent angles share one arm.
+- कोणका तथ्यको परीक्षण|Testing facts about angles|शीर्षाभिमुख कोण बराबर हुन्छन्। एउटा बिन्दु वरिपरिका कोणको योग ३६०° हुन्छ। नापेर जाँच्नुहोस्।|Vertically opposite angles are equal. Angles round a point add to 360°. Measure to check.
+10|समतलीय आकृतिहरू|Plane figures
+- त्रिभुजको रचना|Constructing triangles|तीन भुजा; दुई भुजा र बिचको कोण; वा एक भुजा र त्यसका दुई कोण थाहा भए त्रिभुज खिच्न सकिन्छ।|A triangle can be drawn from three sides, two sides and the angle between, or one side and its two angles.
+- चतुर्भुजका गुण|Properties of quadrilaterals|समानान्तर चतुर्भुजका विपरीत भुजा र कोण बराबर हुन्छन्। आयतका विकर्ण बराबर हुन्छन्।|Opposite sides and angles of a parallelogram are equal. The diagonals of a rectangle are equal.
+- पाइथागोरस साध्य|Pythagoras theorem|समकोणी त्रिभुजमा कर्ण² = लम्ब² + आधार²। ३, ४ र ५ मा ९ + १६ = २५ हुन्छ।|In a right triangle, hypotenuse² = height² + base². For 3, 4 and 5: 9 + 16 = 25.
+2|अनुरूपता|Congruence
+- अनुरूप आकृति|Congruent figures|आकार र साइज दुवै उस्तै भए आकृति अनुरूप हुन्छन्। एउटालाई अर्कोमाथि राख्दा ठिक ढाक्छ।|Figures of the same shape and size are congruent. One placed on the other covers it exactly.
+6|ठोस वस्तुहरू|Solids
+- नियमित ठोस र सूत्र|Regular solids and their rule|टेट्राहेड्रनका ४ सतह, ४ कुना र ६ किनारा हुन्छन्: ४ + ४ − ६ = २। अक्टाहेड्रनका ८ सतह हुन्छन्।|A tetrahedron has 4 faces, 4 corners and 6 edges: 4 + 4 − 6 = 2. An octahedron has 8 faces.
+5|निर्देशाङ्क|Coordinates
+- बिन्दुको निर्देशाङ्क र दुरी|Coordinates and distance|(२, ३) र (७, ३) अक्षसँग समानान्तर रेखामा छन्, त्यसैले दुरी ७ − २ = ५ एकाइ हुन्छ।|(2, 3) and (7, 3) lie on a line parallel to the axis, so the distance is 7 − 2 = 5 units.
+4|सममिति र टेसेलेसन|Symmetry and tessellation
+- रेखीय र बिन्दु सममिति|Line and point symmetry|पट्याएर मिल्ने रेखीय सममिति र १८०° घुमाउँदा उस्तै देखिने बिन्दु सममिति हो। अक्षर S मा बिन्दु सममिति छ।|Matching when folded is line symmetry; looking the same after a 180° turn is point symmetry. The letter S has point symmetry.
+- त्रिभुजले टेसेलेसन|Tessellating with triangles|कुनै पनि त्रिभुजका दुई प्रतिले समानान्तर चतुर्भुज बन्छ, त्यसैले त्रिभुजले सतह ढाक्न सकिन्छ।|Two copies of any triangle make a parallelogram, so triangles can cover a surface.
+5|स्थानान्तरण|Transformation
+- परावर्तन|Reflection|x-अक्षमा परावर्तन गर्दा (३, २) बाट (३, −२) हुन्छ। y-अक्षमा (−३, २) हुन्छ।|Reflected in the x-axis, (3, 2) becomes (3, −2). In the y-axis it becomes (−3, 2).
+- विस्थापन|Translation|(२, १) लाई ३ एकाइ दायाँ सार्दा (५, १) र ३ एकाइ माथि सार्दा (२, ४) हुन्छ।|(2, 1) moved 3 units right becomes (5, 1); moved 3 units up it becomes (2, 4).
+5|दिशास्थिति र स्केल ड्रइङ|Bearing and scale drawing
+- दिशास्थिति|Bearing|उत्तरबाट घडीको दिशामा नापेको तीन अङ्कको कोण दिशास्थिति हो। पूर्व ०९०°, दक्षिण १८०°, पश्चिम २७०°।|A bearing is a three-figure angle measured clockwise from north. East is 090°, south 180°, west 270°.
+- स्केल ड्रइङ|Scale drawing|नक्सामा १ सेमी = ५ किमी भए ४ सेमीले २० किमी जनाउँछ।|If 1 cm on the map is 5 km, then 4 cm stands for 20 km.
+10|तथ्याङ्कशास्त्र|Statistics
+- रेखाचित्र|Line graphs|समयसँगै बदलिने कुरा देखाउन बिन्दु जोडेर रेखाचित्र बनाइन्छ, जस्तै एक हप्ताको तापक्रम।|To show change over time, plot points and join them, such as the temperature of one week.
+- बहुस्तम्भचित्र|Multiple bar graphs|दुई वा तीन तथ्यका स्तम्भ सँगै राखेर तुलना गरिन्छ। कुन रङले के जनाउँछ भनी सङ्केत लेखिन्छ।|Bars of two or three sets stand side by side to compare. A key tells what each colour means.

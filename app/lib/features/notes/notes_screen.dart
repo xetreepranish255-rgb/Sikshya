@@ -41,11 +41,14 @@ class _NotesScreenState extends State<NotesScreen> {
                 selected: _grade,
                 label: (g) => s.className(g, '').trim(),
                 id: (g) => 'notes-$g',
-                onPick: (g) => setState(() => _grade = g),
+                onPick: (g) => setState(() {
+                  _grade = g;
+                  if (!subjectsOf(g).contains(_subject)) _subject = curriculumSubjects.first;
+                }),
               ),
               SectionTitle(s.chooseSubject),
               ChoiceWrap<(String, String)>(
-                options: curriculumSubjects,
+                options: subjectsOf(_grade),
                 selected: _subject,
                 label: (t) => s.ne ? t.$1 : t.$2,
                 id: (t) => 'notes-${t.$2}',

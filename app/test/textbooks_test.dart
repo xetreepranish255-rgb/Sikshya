@@ -4,7 +4,7 @@ import 'package:shiksha_setu/data/textbooks.dart';
 
 void main() {
   test('every class and subject has an official textbook', () {
-    for (final grade in curriculumGrades) {
+    for (final grade in examGrades) {
       for (final (_, subject) in curriculumSubjects) {
         final books = textbooksFor(grade, subject);
         // Science and Mathematics come in both languages.

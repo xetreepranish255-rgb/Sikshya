@@ -66,7 +66,8 @@ class PlansTab extends StatelessWidget {
   Widget _row(BuildContext context, S s, LessonPlan p) => InfoRow(
         key: Key(p.id),
         title: p.title,
-        detail: '${s.className(p.taughtClass.grade, p.taughtClass.section)}, ${s.planDates(p)}',
+        detail: '${s.className(p.taughtClass.grade, p.taughtClass.section)}, '
+            '${s.ne ? p.taughtClass.subjectNe : p.taughtClass.subject}, ${s.planDates(p)}',
         trailing: Tag(
           s.planKind(p.kind),
           color: p.approved ? AppColors.mint : AppColors.marigold,

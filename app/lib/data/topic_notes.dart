@@ -5,6 +5,1680 @@ import 'models.dart';
 /// How to explain each topic, in the order of CurriculumTopic.parts. Written for
 /// this app, not official. For teachers only.
 const topicNotes = <String, List<TopicNote>>{
+  'g5-health-1': [
+    TopicNote(
+      explain: ('आँखामा फोहोर हात नलगाउने, कानमा सिन्का नहाल्ने, छाला र जिब्रो सफा राख्ने गर्नुपर्छ।', 'Keep dirty hands off the eyes, put no sticks in the ears, and keep the skin and tongue clean.'),
+    ),
+    TopicNote(
+      explain: ('सफा लुगाले छालाको रोगबाट जोगाउँछ। बढ्दो उमेरका बालबालिकालाई हरेक रात पर्याप्त निद्रा चाहिन्छ।', 'Clean clothes protect against skin disease. Growing children need enough sleep every night.'),
+    ),
+    TopicNote(
+      explain: ('महिनावारी स्वाभाविक प्रक्रिया हो। सफा प्याड समयमा फेर्ने र हात धुने। परिवार र साथीले सहयोग गर्नुपर्छ, जिस्क्याउनु हुँदैन।', 'Menstruation is natural. Change clean pads on time and wash hands. Family and friends should help, never tease.'),
+    ),
+  ],
+  'g5-health-2': [
+    TopicNote(
+      explain: ('पानी उमालेर, छानेर, क्लोरिन राखेर वा घाममा राखेर शुद्ध गरिन्छ। उमाल्ने तरिका भरपर्दो हो।', 'Water is made safe by boiling, filtering, chlorine or sunlight. Boiling is a reliable way.'),
+    ),
+    TopicNote(
+      explain: ('धुवाँले खोकी र दम, फोहोर पानीले झाडापखाला गराउँछ। धुलोमा मास्क लगाउने र फोहोर नबाल्ने।', 'Smoke causes coughs and asthma; dirty water causes diarrhoea. Wear a mask in dust and do not burn rubbish.'),
+    ),
+    TopicNote(
+      explain: ('तरकारीका बोक्रा मल बनाउने, प्लास्टिक र सिसा छुट्टै राख्ने। मिसाएपछि छुट्याउन गाह्रो हुन्छ।', 'Make compost from peelings and keep plastic and glass apart. Once mixed, waste is hard to sort.'),
+    ),
+  ],
+  'g5-health-3': [
+    TopicNote(
+      explain: ('कार्बोहाइड्रेट र चिल्लोले शक्ति दिन्छ, प्रोटिनले शरीर बढाउँछ, भिटामिन र खनिजले रोगबाट जोगाउँछ।', 'Carbohydrate and fat give energy, protein builds the body, and vitamins and minerals protect it.'),
+    ),
+    TopicNote(
+      explain: ('सुकाउने, नुन वा चिनी राख्ने र चिसोमा राख्ने तरिकाले खाना धेरै दिन जोगिन्छ। गुन्द्रुक र मस्यौरा उदाहरण हुन्।', 'Drying, salting, sugaring and cooling keep food longer. Gundruk and masyaura are examples.'),
+    ),
+    TopicNote(
+      explain: ('कोदो, मकै, दाल र सागमा धेरै पोषण हुन्छ। चाउचाउ र चिसो पेयमा नुन वा चिनी बढी र पोषण कम हुन्छ।', 'Millet, maize, lentils and greens are rich in nutrients. Instant noodles and soft drinks have much salt or sugar and little goodness.'),
+    ),
+  ],
+  'g5-health-4': [
+    TopicNote(
+      explain: ('लुतो छोएर, मलेरिया र डेङ्गु लामखुट्टेले र रेबिज कुकुरको टोकाइले सर्छ। झुल, सरसफाइ र खोपले जोगाउँछ।', 'Scabies spreads by touch, malaria and dengue by mosquitoes and rabies by dog bites. Nets, cleanliness and vaccines protect.'),
+    ),
+    TopicNote(
+      explain: ('मुटुरोग, मधुमेह र क्यान्सर एकबाट अर्कोमा सर्दैनन्। सन्तुलित खाना र व्यायामले जोखिम घटाउँछ।', 'Heart disease, diabetes and cancer do not pass from person to person. Balanced food and exercise lower the risk.'),
+    ),
+    TopicNote(
+      explain: ('धूमपानले फोक्सो र मद्यपानले कलेजो बिगार्छ। साथीले कर गरे स्पष्ट "हुन्न" भन्ने अभ्यास गराउनुहोस्।', 'Smoking harms the lungs and alcohol the liver. Practise saying a clear no when friends press you.'),
+    ),
+  ],
+  'g5-health-5': [
+    TopicNote(
+      explain: ('सडकमा खेल्नु हुँदैन, पोखरीमा ठुलो मान्छेबिना जानु हुँदैन, खाइरहेको कुकुरलाई छुनु हुँदैन।', 'Do not play on the road, never go to a pond without an adult, and do not touch a dog that is eating.'),
+    ),
+    TopicNote(
+      explain: ('अस्पताल पुग्नुअघि गरिने तुरुन्त सहयोग प्राथमिक उपचार हो। बाकसमा पट्टी, कपास, कैँची र साबुन राखिन्छ।', 'First aid is quick help before reaching hospital. The box has bandage, cotton, scissors and soap.'),
+    ),
+  ],
+  'g5-health-6': [
+    TopicNote(
+      explain: ('सतर्क, आराम, दायाँ नजर र सिधा नजरको आदेश सँगै मान्ने अभ्यासले अनुशासन र तालमेल बढाउँछ।', 'Following commands such as attention, at ease, eyes right and eyes front together builds discipline and timing.'),
+    ),
+    TopicNote(
+      explain: ('पहिले शरीर तताउने, अनि गन्तीमा हात, कम्मर र खुट्टाको कसरत गर्ने, अन्त्यमा बिस्तारै सेलाउने।', 'Warm up first, then exercise arms, waist and legs to a count, and cool down slowly at the end.'),
+    ),
+  ],
+  'g5-health-7': [
+    TopicNote(
+      explain: ('क्राउच स्टार्टमा दुवै हात रेखापछाडि राखिन्छ। ७५ देखि १०० मिटर दौडमा सिधा हेरेर आफ्नै लेनमा दौडिन्छ।', 'In a crouch start both hands are behind the line. In a 75 to 100 metre race look ahead and stay in your lane.'),
+    ),
+    TopicNote(
+      explain: ('लामो उफ्राइमा दौडेर एउटा खुट्टाले टेकेर उफ्रिने र घुँडा खुम्च्याएर झर्ने। बालुवा वा म्याटमा मात्र अभ्यास गराउनुहोस्।', 'For the long jump run, push off one foot and land with bent knees. Practise only on sand or a mat.'),
+    ),
+    TopicNote(
+      explain: ('चिउँडो छातीमा टाँसेर म्याटमा अगाडि पल्टिने। शिक्षक छेउमा बसेर हरेक विद्यार्थीलाई सघाउनुपर्छ।', 'Tuck the chin to the chest and roll forward on a mat. The teacher stays beside each student to help.'),
+    ),
+  ],
+  'g5-health-8': [
+    TopicNote(
+      explain: ('डन्डीबियो, कपर्दी र रुमाल लुकाइजस्ता खेलले दौड, फुर्ती र साथीपन सिकाउँछ। नियम पहिले नै बताउनुहोस्।', 'Games such as dandi biyo, kapardi and hiding the handkerchief teach running, quickness and friendship. Explain the rules first.'),
+    ),
+    TopicNote(
+      explain: ('ड्रिबल गर्दा बल खुट्टानजिक राख्ने, नजिकको पास खुट्टाको भित्री भागले दिने।', 'Keep the ball close when dribbling and use the inside of the foot for a short pass.'),
+    ),
+    TopicNote(
+      explain: ('बास्केटबल औँलाले उफार्ने, हत्केलाले होइन। डजबलमा नरम बल र कम्मरमुनि मात्र हान्ने।', 'Bounce a basketball with the fingers, not the palm. In dodgeball use a soft ball and aim below the waist.'),
+    ),
+  ],
+  'g5-health-9': [
+    TopicNote(
+      explain: ('ढाड सिधा राखेर शान्त बस्ने र नाकबाट बिस्तारै सास लिने र छोड्ने। सास धेरै बेर रोक्नु हुँदैन।', 'Sit quietly with a straight back and breathe slowly in and out through the nose. Do not hold the breath long.'),
+    ),
+    TopicNote(
+      explain: ('ताडासनमा सिधा उभिएर हात माथि तन्काइन्छ। दुख्ने गरी तन्काउनु हुँदैन, आफ्नो क्षमताअनुसार गर्ने।', 'In tadasana stand straight and stretch the arms up. Never stretch until it hurts; do what you can.'),
+    ),
+  ],
+  'g5-health-10': [
+    TopicNote(
+      explain: ('पहिले हल्का रेखाले ठुलो आकार कोर्ने, त्यसपछि सानो विवरण थप्ने। वस्तु हेरेर कोर्ने अभ्यास गराउनुहोस्।', 'Draw the large shape with light lines first, then add details. Practise drawing from a real object.'),
+    ),
+    TopicNote(
+      explain: ('रातो, पहेँलो र निलो मुख्य रङ हुन्। निलो र पहेँलो मिसाउँदा हरियो बन्छ। एउटै आकृति दोहोर्‍याएर बुट्टा बन्छ।', 'Red, yellow and blue are the primary colours. Blue and yellow make green. Repeating a shape makes a pattern.'),
+    ),
+  ],
+  'g5-health-11': [
+    TopicNote(
+      explain: ('पात वा काठको सतहमा रङ लगाएर कागजमा थिच्दा त्यसका रेसा देखिन्छन्।', 'Put colour on a leaf or piece of wood and press it on paper to print its grain.'),
+    ),
+    TopicNote(
+      explain: ('माटो थपेर वा झिकेर वस्तु बनाइन्छ। पुराना कागज, कपडा र पात टाँसेर कोलाज बनाउन सकिन्छ।', 'Shape clay by adding or taking away. Old paper, cloth and leaves can be pasted into a collage.'),
+    ),
+  ],
+  'g5-health-12': [
+    TopicNote(
+      explain: ('राष्ट्रिय गान सिधा उभिएर गाइन्छ। गीतको लयमा ताली बजाएर ताल महसुस गराउनुहोस्।', 'We stand straight for the national anthem. Clap to the tune of a song to feel the beat.'),
+    ),
+    TopicNote(
+      explain: ('सा रे ग म प ध नि सात स्वर हुन्। मादल, सारङ्गी र बाँसुरीजस्ता बाजा चिनाउनुहोस्।', 'Sa re ga ma pa dha ni are the seven notes. Show instruments such as the madal, sarangi and flute.'),
+    ),
+  ],
+  'g5-health-13': [
+    TopicNote(
+      explain: ('गीतको ताल गनेर हात र खुट्टाको चाल मिलाइन्छ। अनुहारको भावले गीतको अर्थ बताउँछ।', 'Count the beat and match hand and foot steps. The face shows the meaning of the song.'),
+    ),
+    TopicNote(
+      explain: ('पाठको एउटा पात्र छानेर उसको आवाज, हिँडाइ र भाव देखाउने अभ्यास गराउनुहोस्।', 'Choose a character from a lesson and practise the voice, walk and feelings.'),
+    ),
+  ],
+  'g6-health-1': [
+    TopicNote(
+      explain: ('आँखाले हेर्ने, कानले सुन्ने, नाकले सुँघ्ने, जिब्रोले स्वाद लिने र छालाले छोएको थाहा पाउने काम गर्छ।', 'Eyes see, ears hear, the nose smells, the tongue tastes and the skin feels touch.'),
+    ),
+    TopicNote(
+      explain: ('हड्डीले शरीरलाई आकार दिन्छ र भित्री अङ्ग जोगाउँछ। मांसपेशी खुम्चिँदा हड्डी तानिन्छ र शरीर चल्छ।', 'Bones give shape and protect the organs. When muscles shorten they pull the bones and the body moves.'),
+    ),
+  ],
+  'g6-health-2': [
+    TopicNote(
+      explain: ('स्वास्थ्य चौकीमा खोप, सामान्य उपचार र सल्लाह पाइन्छ। गम्भीर बिरामीलाई अस्पताल पठाइन्छ।', 'A health post gives vaccines, basic treatment and advice. Serious cases are sent to a hospital.'),
+    ),
+    TopicNote(
+      explain: ('विज्ञापनले बेच्न खोज्छ, त्यसैले भनेका सबै कुरा साँचो नहुन सक्छ। कसले र किन भनेको हो सोच्नुहोस्।', 'An advertisement wants to sell, so not all it says may be true. Ask who says it and why.'),
+    ),
+    TopicNote(
+      explain: ('मन स्वस्थ हुँदा भावना सम्हाल्न, पढ्न र साथी बनाउन सजिलो हुन्छ। दुःख लाग्दा विश्वासिलो मान्छेसँग कुरा गर्नुपर्छ।', 'A healthy mind helps us handle feelings, learn and make friends. When sad, talk to someone you trust.'),
+    ),
+  ],
+  'g6-health-3': [
+    TopicNote(
+      explain: ('शक्ति दिने, शरीर बनाउने र रोगबाट जोगाउने तीनै थरी खाना मिलेको भोजन सन्तुलित हुन्छ: भात, दाल र तरकारी।', 'A balanced meal has food for energy, growth and protection, such as rice, lentils and vegetables.'),
+    ),
+    TopicNote(
+      explain: ('सिजनका स्थानीय फलफूल र अन्न सस्ता र पोषिला हुन्छन्। पट्यापुटुक खाना कहिलेकाहीँ मात्र खाने।', 'Local fruit and grain in season are cheap and nourishing. Packet snacks are only for now and then.'),
+    ),
+  ],
+  'g6-health-4': [
+    TopicNote(
+      explain: ('कीटाणु स्रोतबाट पानी, हावा, कीरा वा छुवाइ हुँदै अर्को मानिसमा पुग्छ। यो चक्र बिचमै तोड्नु रोकथाम हो।', 'Germs go from a source through water, air, insects or touch to another person. Breaking this chain is prevention.'),
+    ),
+    TopicNote(
+      explain: ('झाडापखाला, हैजा र टाइफाइड यसरी सर्छन्। साबुनपानीले हात धुने, चर्पी प्रयोग गर्ने र उमालेको पानी खाने।', 'Diarrhoea, cholera and typhoid spread this way. Wash hands with soap, use a toilet and drink boiled water.'),
+    ),
+    TopicNote(
+      explain: ('रगत बगे सफा कपडाले थिच्ने, पोल्दा चिसो पानीले सेलाउने, कुकुरले टोके साबुनपानीले १५ मिनेट धोएर तुरुन्त अस्पताल जाने।', 'Press bleeding with clean cloth, cool a burn with cool water, and wash a dog bite with soap for 15 minutes, then go to hospital at once.'),
+    ),
+  ],
+  'g6-health-5': [
+    TopicNote(
+      explain: ('किशोरावस्थामा शरीर छिटो बढ्छ, स्वर र भावना बदलिन्छ। हरेकको समय फरक हुन्छ र यो स्वाभाविक हो।', 'In adolescence the body grows fast, and the voice and feelings change. The timing differs for each and is natural.'),
+    ),
+    TopicNote(
+      explain: ('दुवै बढ्ने क्रमका स्वाभाविक परिवर्तन हुन्, रोग होइनन्। प्रश्न भए अभिभावक वा स्वास्थ्यकर्मीलाई सोध्नुपर्छ।', 'Both are natural parts of growing up, not illness. Ask a parent or health worker if you have questions.'),
+    ),
+    TopicNote(
+      explain: ('सफा प्याड नियमित फेर्ने, हात धुने र प्रयोग गरेको प्याड ठिक ठाउँमा फाल्ने। विद्यालय आउन रोक्नु हुँदैन।', 'Change clean pads regularly, wash hands and dispose of used pads properly. It is no reason to miss school.'),
+    ),
+  ],
+  'g6-health-6': [
+    TopicNote(
+      explain: ('पाखुरा, छाती, ढाड र कम्मरको कसरत पालैपालो गन्तीमा गराउनुहोस्। सुरुमा तताउने, अन्त्यमा सेलाउने।', 'Exercise arms, chest, back and waist in turn to a count. Warm up first and cool down last.'),
+    ),
+    TopicNote(
+      explain: ('सतर्क, गोडाफाट, दायाँ फर्क, बायाँ फर्क र पूरा फर्कको आदेश स्पष्ट स्वरमा दिएर अभ्यास गराउनुहोस्।', 'Give clear commands for attention, stand at ease, right turn, left turn and about turn.'),
+    ),
+  ],
+  'g6-health-7': [
+    TopicNote(
+      explain: ('१००, २०० र ४०० मिटर छोटो दुरीका दौड हुन्। रिलेमा ब्याटन दिँदा दुवै दौडिरहेका हुन्छन्।', '100, 200 and 400 metres are sprints. In a relay both runners are moving as the baton passes.'),
+    ),
+    TopicNote(
+      explain: ('दौड, टेकाइ, उडान र झराइ उफ्राइका चार चरण हुन्। झर्ने ठाउँ नरम हुनुपर्छ।', 'Run-up, take-off, flight and landing are the four parts of a jump. The landing place must be soft.'),
+    ),
+    TopicNote(
+      explain: ('पदयात्रा र साइक्लिङ जमिनमा गरिने साहसिक क्रियाकलाप हुन्। समूहमा जाने, पानी र प्राथमिक उपचार बाकस बोक्ने।', 'Hiking and cycling are adventures on land. Go in a group and carry water and a first-aid box.'),
+    ),
+  ],
+  'g6-health-8': [
+    TopicNote(
+      explain: ('भलिबलमा दुवै हात जोडेर अन्डरह्यान्ड पास दिइन्छ। फुटबलमा ट्र्यापिङले आएको बल रोकिन्छ।', 'In volleyball join both arms for an underhand pass. In football, trapping stops a ball that comes to you.'),
+    ),
+    TopicNote(
+      explain: ('छातीको पासमा दुवै हातले छातीबाट सिधा साथीको छातीतिर बल पठाइन्छ।', "For a chest pass push the ball with both hands from your chest straight to your partner's chest."),
+    ),
+    TopicNote(
+      explain: ('कबड्डीमा रेडरले एकै सासमा "कबड्डी" भन्दै छोएर फर्किन्छ। खोखोमा बसेको साथीलाई "खो" दिएर पालो दिइन्छ।', 'A kabaddi raider says "kabaddi" in one breath, touches and returns. In kho-kho you tap a sitting friend and say "kho".'),
+    ),
+  ],
+  'g6-health-9': [
+    TopicNote(
+      explain: ('यम अरूप्रतिको राम्रो व्यवहार र नियम आफ्नो बानीसँग सम्बन्धित छ। सूक्ष्म योगले जोर्नी खुकुलो बनाउँछ।', 'Yama is good conduct towards others and niyama our own habits. Light yoga loosens the joints.'),
+    ),
+    TopicNote(
+      explain: ('अनुलोम विलोममा एउटा नाकबाट सास लिई अर्कोबाट छोडिन्छ। भुजङ्गासनमा घोप्टो सुतेर छाती उठाइन्छ।', 'In alternate breathing, breathe in through one nostril and out through the other. In the cobra pose lie face down and raise the chest.'),
+    ),
+  ],
+  'g6-health-10': [
+    TopicNote(
+      explain: ('कागजको चित्र लम्बाइ र चौडाइ भएको दुई आयामिक, मूर्ति उचाइसमेत भएको तीन आयामिक हुन्छ।', 'A picture on paper has length and width, two dimensions. A statue also has depth, three dimensions.'),
+    ),
+    TopicNote(
+      explain: ('प्रकाश परेको भाग उज्यालो, बिचको भाग मध्यम र अर्को भाग गाढा बनाउँदा चित्र उठेको देखिन्छ।', 'Make the lit part light, the middle grey and the far part dark, and the drawing looks solid.'),
+    ),
+    TopicNote(
+      explain: ('उभिएको वयस्कको उचाइ टाउकोको करिब सात गुणा हुन्छ। पहिले अनुपात मिलाएर रेखा, पछि रङ भर्ने।', 'A standing adult is about seven heads tall. Get the proportions right first, then colour.'),
+    ),
+  ],
+  'g6-health-11': [
+    TopicNote(
+      explain: ('आलु वा रबरमा बुट्टा कुँदेर उठेको भागमा रङ लगाई छापिन्छ। कुँद्दा चक्कु होसियारीले प्रयोग गर्ने।', 'Carve a design in a potato or rubber, colour the raised part and print. Use the knife with care.'),
+    ),
+    TopicNote(
+      explain: ('गिर्खा नभएको नरम माटो मुछेर स्याउ वा केरा बनाउनुहोस् र छायाँमा सुकाउनुहोस्।', 'Knead soft clay without lumps, make an apple or banana, and dry it in the shade.'),
+    ),
+  ],
+  'g6-health-12': [
+    TopicNote(
+      explain: ('सात स्वरको समूह सप्तक हो। लय भनेको गीतको चाल हो, ढिलो, मध्यम वा छिटो।', 'A group of seven notes is an octave. Tempo is the speed of a song: slow, medium or fast.'),
+    ),
+    TopicNote(
+      explain: ('शब्द पढ्ने, लय सुन्ने, सँगै गाउने र एक्लै गाउने क्रमले गीत सिकाउनुहोस्।', 'Teach a song in order: read the words, hear the tune, sing together, then alone.'),
+    ),
+    TopicNote(
+      explain: ('ख्याली चार मात्राको र झ्याउरे छ मात्राको ताल हो। हातले ताली दिँदै मात्रा गन्नुहोस्।', 'Khyali has four beats and jhyaure has six. Count the beats while clapping.'),
+    ),
+  ],
+  'g6-health-13': [
+    TopicNote(
+      explain: ('नृत्य कुन समुदायको हो र कहिले नाचिन्छ भनी बताउनुहोस्। चार र छ मात्रामा खुट्टाको चाल मिलाउने अभ्यास गर्ने।', 'Say which community the dance belongs to and when it is danced. Practise steps in four and six beats.'),
+    ),
+    TopicNote(
+      explain: ('अभिनयमा शरीर, आवाज र भाव तीनै चाहिन्छ। सानो कथालाई समूहमा बाँडेर अभिनय गराउनुहोस्।', 'Acting needs body, voice and feeling. Share out a short story in groups and act it.'),
+    ),
+  ],
+  'g7-health-1': [
+    TopicNote(
+      explain: ('पाचन प्रणालीले खानाबाट पोषक तत्त्व निकाल्छ। फोक्सोले अक्सिजन लिन्छ र कार्बन डाइअक्साइड फाल्छ।', 'The digestive system takes nutrients from food. The lungs take in oxygen and give out carbon dioxide.'),
+    ),
+    TopicNote(
+      explain: ('मुटुले रगत पम्प गर्छ। धमनीले मुटुबाट रगत लैजान्छ र शिराले मुटुतिर ल्याउँछ।', 'The heart pumps blood. Arteries carry blood away from the heart and veins bring it back.'),
+    ),
+    TopicNote(
+      explain: ('मृगौलाले रगत छानेर पिसाब बनाउँछ र पिसाब थैलीमा जम्मा हुन्छ। पर्याप्त पानी पिउनु राम्रो हो।', 'The kidneys filter blood to make urine, which collects in the bladder. Drinking enough water is good.'),
+    ),
+  ],
+  'g7-health-2': [
+    TopicNote(
+      explain: ('खोप, मातृशिशु सेवा र सरसफाइ सामुदायिक स्वास्थ्यका पक्ष हुन्। महिला स्वास्थ्य स्वयंसेविकाले घरघरमा सल्लाह दिन्छन्।', 'Vaccines, care of mother and child, and sanitation are parts of it. Female health volunteers advise from house to house.'),
+    ),
+    TopicNote(
+      explain: ('आयुर्वेद, योग र प्राकृतिक चिकित्सा पनि प्रयोग हुन्छ। गम्भीर लक्षणमा ढिलो नगरी स्वास्थ्य संस्था जानुपर्छ।', 'Ayurveda, yoga and naturopathy are also used. For serious signs go to a health facility without delay.'),
+    ),
+    TopicNote(
+      explain: ('राम्रो साथीले जोखिम काममा कर गर्दैन। आफूलाई मूल्यवान् ठान्ने मानिसले सजिलै "हुन्न" भन्न सक्छ।', 'A good friend does not push you into risk. People who value themselves find it easier to say no.'),
+    ),
+    TopicNote(
+      explain: ('लागुपदार्थले मस्तिष्क बिगार्छ र लत बसाल्छ। खेल, सङ्गीत र राम्रा साथीले टाढा राख्न मद्दत गर्छ।', 'Drugs harm the brain and cause addiction. Sport, music and good friends help us keep away.'),
+    ),
+  ],
+  'g7-health-3': [
+    TopicNote(
+      explain: ('भातमा कार्बोहाइड्रेट, दाल र अन्डामा प्रोटिन, गाजरमा भिटामिन ए, अमलामा भिटामिन सी र सागमा फलाम पाइन्छ।', 'Rice has carbohydrate, lentils and eggs protein, carrots vitamin A, amla vitamin C and greens iron.'),
+    ),
+    TopicNote(
+      explain: ('तरकारी राम्ररी धोएर खाने। अस्वाभाविक चम्किलो रङ र म्याद नाघेका वस्तु नकिन्ने।', 'Wash vegetables well. Do not buy food with an unnaturally bright colour or past its date.'),
+    ),
+    TopicNote(
+      explain: ('भुटेको मकै, चना, फलफूल र अन्डा राम्रा खाजा हुन्। एक हप्ताको खाजा तालिका बनाउनुहोस्।', 'Roasted maize, gram, fruit and eggs are good snacks. Make a snack plan for one week.'),
+    ),
+  ],
+  'g7-health-4': [
+    TopicNote(
+      explain: ('रुघाखोकी, क्षयरोग र दादुरा खोक्दा र हाछ्युँ गर्दा सर्छन्। मुख छोप्ने, झ्याल खोल्ने र खोप लगाउने।', 'Flu, tuberculosis and measles spread by coughs and sneezes. Cover the mouth, open windows and get vaccinated.'),
+    ),
+    TopicNote(
+      explain: ('एचआईभी र हेपाटाइटिस बी यसरी सर्न सक्छन्। सँगै बस्दा वा हात मिलाउँदा एचआईभी सर्दैन।', 'HIV and hepatitis B can spread this way. HIV does not spread by sitting together or shaking hands.'),
+    ),
+    TopicNote(
+      explain: ('भाँचिएको हाड नहल्लाई अड्याउने। सर्पले टोके नबाँध्ने, नचुस्ने, शान्त राखेर छिटो अस्पताल लैजाने। करेन्ट लागेमा पहिले लाइन काट्ने।', 'Keep a broken bone still. For snake bite do not tie or suck; keep calm and go fast to hospital. For electric shock cut the power first.'),
+    ),
+    TopicNote(
+      explain: ('हेल्मेट र सिट पेटी लगाउने, ओभरलोड गाडी नचढ्ने र राति उज्यालो लुगा लगाउने।', 'Wear a helmet and seat belt, avoid overloaded vehicles and wear bright clothes at night.'),
+    ),
+  ],
+  'g7-health-5': [
+    TopicNote(
+      explain: ('मानिसको लैङ्गिक पहिचान फरक हुन सक्छ। कसैलाई पनि पहिचानका कारण होच्याउनु वा हेला गर्नु हुँदैन।', 'People can have different gender identities. Nobody should be mocked or looked down on for who they are.'),
+    ),
+    TopicNote(
+      explain: ('महिनावारी अशुद्ध होइन। छाउपडी चलनले ज्यानसमेत लिएको छ र कानुनले दण्डनीय बनाएको छ।', 'Menstruation is not impure. The chhaupadi custom has cost lives and is punishable by law.'),
+    ),
+    TopicNote(
+      explain: ('मन नपर्ने छुवाइमा "हुन्न" भन्ने, त्यहाँबाट हट्ने र विश्वासिलो ठुलो मान्छेलाई भन्ने। दोष पीडितको हुँदैन। हेल्पलाइन १०९८।', "If touched in a way you dislike, say no, get away and tell a trusted adult. It is never the victim's fault. Helpline 1098."),
+    ),
+    TopicNote(
+      explain: ('किशोरकिशोरीले स्वास्थ्य संस्थामा सम्मानपूर्वक र गोप्य सल्लाह पाउनुपर्छ। नजिक कहाँ पाइन्छ पत्ता लगाउनुहोस्।', 'Adolescents should get respectful, private advice at health facilities. Find out where this is available nearby.'),
+    ),
+  ],
+  'g7-health-6': [
+    TopicNote(
+      explain: ('गोडा, घुँडा, तिघ्रा, ढाड र पेटको कसरत गराउनुहोस्। दुखेमा तुरुन्त रोक्न लगाउनुहोस्।', 'Exercise feet, knees, thighs, back and stomach. Stop at once if there is pain.'),
+    ),
+    TopicNote(
+      explain: ('मादल वा ड्रमको तालमा बायाँ दायाँ गोडा मिलाएर हिँड्ने अभ्यास गर्नुहोस्।', 'March left and right in time with a madal or drum.'),
+    ),
+  ],
+  'g7-health-7': [
+    TopicNote(
+      explain: ('८०० र १५०० मिटरमा सुरुमै धेरै छिटो नदौडी गति मिलाउने र अन्त्यमा बढाउने।', 'In 800 and 1500 metres do not start too fast; keep an even pace and speed up at the end.'),
+    ),
+    TopicNote(
+      explain: ('सटपुट फ्याँकिँदैन, घाँटीनजिक राखेर धकेलिन्छ। अगाडि कोही नभएको पक्का गर्ने।', 'A shot is pushed from beside the neck, not thrown. Make sure nobody is in front.'),
+    ),
+    TopicNote(
+      explain: ('र्‍याफ्टिङ र पौडीमा लाइफ ज्याकेट र प्रशिक्षक अनिवार्य हुन्छ। नेपालका नदी र्‍याफ्टिङका लागि प्रसिद्ध छन्।', "Rafting and swimming need a life jacket and an instructor. Nepal's rivers are famous for rafting."),
+    ),
+  ],
+  'g7-health-8': [
+    TopicNote(
+      explain: ('भलिबलमा सेटिङले बल माथि उठाइन्छ र स्पाइकले हानिन्छ। फुटबलमा थ्रोइन दुवै हातले टाउकोमाथिबाट गरिन्छ।', 'In volleyball a set lifts the ball and a spike hits it. A football throw-in uses both hands from over the head.'),
+    ),
+    TopicNote(
+      explain: ('पिभटमा एउटा खुट्टा अड्याएर घुमिन्छ। क्रिकेटमा ब्याट सिधा र आँखा बलमा राखिन्छ।', 'To pivot, keep one foot fixed and turn. In cricket keep the bat straight and your eyes on the ball.'),
+    ),
+    TopicNote(
+      explain: ('झुक्याउने, लखेट्ने र भाग्ने सिप छोटो समयको अभ्यासले बढाउनुहोस्। चोट नलाग्ने गरी समात्ने।', 'Build dodging, chasing and escaping with short drills. Hold others without hurting them.'),
+    ),
+  ],
+  'g7-health-9': [
+    TopicNote(
+      explain: ('कपालभातिमा पेट भित्र तान्दै सास छोडिन्छ। खाना खाएपछि नगर्ने र रिँगटा लागे रोक्ने।', 'In kapalabhati breathe out while pulling the stomach in. Not after meals, and stop if dizzy.'),
+    ),
+    TopicNote(
+      explain: ('पवनमुक्तासन, मत्स्यासन र उष्ट्रासन म्याटमा बिस्तारै गराउनुहोस्। घाँटी र ढाडको समस्या भएकाले नगर्ने।', 'Do the wind-release, fish and camel poses slowly on a mat. Not for those with neck or back trouble.'),
+    ),
+  ],
+  'g7-health-10': [
+    TopicNote(
+      explain: ('मिल्दा रङले सामञ्जस्य र कालो सेतोजस्ता उल्टा रङले भिन्नता देखाउँछ।', 'Similar colours give harmony; opposites such as black and white give contrast.'),
+    ),
+    TopicNote(
+      explain: ('रातो र पहेँलो तातो, निलो र हरियो चिसो रङ हुन्। क्रस ह्याचिङमा काटिने रेखाले छाया बनाइन्छ।', 'Red and yellow are warm; blue and green are cool. Cross-hatching makes shade with crossing lines.'),
+    ),
+    TopicNote(
+      explain: ('पहिले गोलो र अण्डाकार आकारले शरीर मिलाउने, पछि खुट्टा, चुच्चो र रङ थप्ने।', 'Build the body from circles and ovals first, then add legs, beak and colour.'),
+    ),
+  ],
+  'g7-health-11': [
+    TopicNote(
+      explain: ('पात, कपडा वा सिक्काको सतहबाट बुट्टा छापेर शुभकामना कार्ड बनाउन सकिन्छ।', 'Print patterns from leaves, cloth or coins and make greeting cards.'),
+    ),
+    TopicNote(
+      explain: ('माटाको डोरी बेर्दै भाँडो बनाउन सकिन्छ। कागज, कपडा, बिउ र पात मिसाएर कोलाज बनाउनुहोस्।', 'Build a pot from coils of clay. Mix paper, cloth, seeds and leaves in a collage.'),
+    ),
+  ],
+  'g7-health-12': [
+    TopicNote(
+      explain: ('मात्रा ताल नाप्ने एकाइ हो। सम तालको पहिलो मात्रा हो। ताली र खालीले ताल छुट्याउँछ।', 'A matra is the unit of rhythm. Sam is its first beat. Clap and open hand mark the parts.'),
+    ),
+    TopicNote(
+      explain: ('सीधा बसेर, पेटसम्म सास भरेर गाउने। स्थानीय गीत र एक देशभक्ति गीत अभ्यास गर्ने।', 'Sit straight and breathe deep into the stomach to sing. Practise local songs and a patriotic song.'),
+    ),
+    TopicNote(
+      explain: ('दादरा छ मात्राको र कहरवा आठ मात्राको ताल हो। सरगम बिस्तारै सुरु गरी गति बढाउने।', 'Dadra has six beats and kaharwa eight. Start the scale slowly and build speed.'),
+    ),
+  ],
+  'g7-health-13': [
+    TopicNote(
+      explain: ('टाउको, हात र कम्मर अङ्ग हुन्; आँखा र आँखीभौँ उपाङ्ग हुन्। सबै मिलेर भाव आउँछ।', 'Head, hands and waist are main parts; eyes and eyebrows are minor ones. Together they show feeling.'),
+    ),
+    TopicNote(
+      explain: ('पोसाक र शृङ्गारले चरित्र चिनाउँछ। घरमै भएका सामानले पनि पोसाक बनाउन सकिन्छ।', 'Costume and make-up show who the character is. Things from home are enough.'),
+    ),
+  ],
+  'g8-health-1': [
+    TopicNote(
+      explain: ('मस्तिष्क, मेरुदण्डीय स्नायु र स्नायु मिलेर सूचना लैजान्छन् र ल्याउँछन्। तातो छुँदा हात झट्ट तानिन्छ।', 'Brain, spinal cord and nerves carry messages. When you touch something hot the hand pulls back at once.'),
+    ),
+    TopicNote(
+      explain: ('ग्रन्थीले रगतमा हर्मोन छोड्छ। पिट्युटरीले वृद्धि र थाइराइडले शरीरको शक्ति प्रयोग नियन्त्रण गर्छ।', 'Glands release hormones into the blood. The pituitary controls growth and the thyroid how the body uses energy.'),
+    ),
+    TopicNote(
+      explain: ('डिम्बाशयमा डिम्ब र अण्डकोषमा शुक्रकीट बन्छ। दुवै मिलेपछि पाठेघरमा भ्रूण बढ्छ। चित्रबाट भाग चिनाउनुहोस्।', 'Ovaries make eggs and testes make sperm. When they join, a baby grows in the womb. Show the parts on a chart.'),
+    ),
+  ],
+  'g8-health-2': [
+    TopicNote(
+      explain: ('फोहोर पानी, कुपोषण र सर्ने रोग सामुदायिक समस्या हुन्। सबै मिलेर मात्र समाधान हुन्छ।', 'Unsafe water, poor nutrition and spreading diseases are community problems. Only joint action solves them.'),
+    ),
+    TopicNote(
+      explain: ('वाटरसिल चर्पीमा पानीले गन्ध र झिँगा रोक्छ। इकोसान चर्पीले मलमूत्रलाई मल बनाउँछ।', 'In a water-seal toilet water blocks smell and flies. An ecosan toilet turns waste into fertiliser.'),
+    ),
+    TopicNote(
+      explain: ('आँखा, कान, दाँत, तौल र उचाइ जाँच गर्दा समस्या छिटो थाहा हुन्छ र उपचार सजिलो हुन्छ।', 'Checking eyes, ears, teeth, weight and height finds problems early, when treatment is easier.'),
+    ),
+    TopicNote(
+      explain: ('कुरा गर्ने, खेल्ने, पर्याप्त सुत्ने र काम बाँडेर गर्ने बानीले मद्दत गर्छ। धेरै दिन रहे शिक्षक, अभिभावक वा स्वास्थ्यकर्मीलाई भन्ने।', 'Talking, playing, sleeping enough and splitting up work help. If it lasts many days tell a teacher, parent or health worker.'),
+    ),
+    TopicNote(
+      explain: ('कन्भर्सन डिसअर्डर मनको दबाब शरीरमा देखिने अवस्था हो, भूत लागेको होइन। लागुपदार्थ राख्नु र बेच्नु कानुनले दण्डनीय छ।', 'In conversion disorder stress shows in the body; it is not a spirit. Keeping or selling drugs is punishable by law.'),
+    ),
+  ],
+  'g8-health-3': [
+    TopicNote(
+      explain: ('कम खाना मात्र होइन, चाहिनेभन्दा बढी खाना पनि कुपोषण हो। भिटामिन ए कम भए रतन्धो, फलाम कम भए रक्तअल्पता हुन्छ।', 'Too little and too much food are both malnutrition. Lack of vitamin A causes night blindness and lack of iron anaemia.'),
+    ),
+    TopicNote(
+      explain: ('सबैले सधैँ पुग्दो, सुरक्षित र पोषिलो खाना पाउनु खाद्य सुरक्षा हो। किन्दा म्याद र प्याकेट हेर्नुपर्छ।', 'Food security means everyone always has enough safe, nourishing food. Check the date and the packet when buying.'),
+    ),
+  ],
+  'g8-health-4': [
+    TopicNote(
+      explain: ('यी रोग प्रायः असुरक्षित यौन सम्पर्कबाट सर्छन्। लक्षण नदेखिन पनि सक्छ। स्वास्थ्य संस्थामा गोप्य जाँच र उपचार पाइन्छ।', 'These infections mostly spread by unprotected sex. There may be no signs. Health facilities offer private tests and treatment.'),
+    ),
+    TopicNote(
+      explain: ('मुटुरोग, मधुमेह, दम र क्यान्सरको जोखिम धूमपान नगर्ने, व्यायाम गर्ने र कम नुन चिनी खाने बानीले घट्छ।', 'Not smoking, exercise and less salt and sugar lower the risk of heart disease, diabetes, asthma and cancer.'),
+    ),
+    TopicNote(
+      explain: ('ए बी सी: एयरवे (सास जाने बाटो), ब्रिदिङ (सास) र सर्कुलेसन (रक्तसञ्चार) जाँचिन्छ। तालिम पाएको मानिसबाट सिक्नुपर्छ।', 'ABC stands for airway, breathing and circulation. Learn it from a trained person.'),
+    ),
+    TopicNote(
+      explain: ('विद्यालयको जोखिम र सुरक्षित ठाउँको नक्सा बनाउने। भूकम्पमा घुँडा टेक्ने, ओत लाग्ने, समात्ने; बाढीमा अग्लो ठाउँ जाने।', 'Map the dangerous and safe places of the school. In an earthquake drop, cover and hold; in a flood go to high ground.'),
+    ),
+  ],
+  'g8-health-5': [
+    TopicNote(
+      explain: ('किशोरावस्थामा जिज्ञासा हुनु स्वाभाविक हो। सही जानकारी शिक्षक, अभिभावक र स्वास्थ्यकर्मीबाट लिने, इन्टरनेटका सबै कुरा नपत्याउने।', 'Curiosity in adolescence is natural. Get correct information from teachers, parents and health workers, not from everything online.'),
+    ),
+    TopicNote(
+      explain: ('बिस वर्षअघिको विवाह र गर्भधारणले स्वास्थ्य र पढाइमा जोखिम ल्याउँछ। परिवार योजनाका साधन अस्थायी र स्थायी गरी दुई किसिमका हुन्छन्।', 'Marriage and pregnancy before twenty put health and schooling at risk. Family planning methods are temporary or permanent.'),
+    ),
+    TopicNote(
+      explain: ('चक्र प्रायः २१ देखि ३५ दिनको हुन्छ। सफा सुती कपडाको प्याड धोएर घाममा सुकाई फेरि प्रयोग गर्न सकिन्छ।', 'A cycle is usually 21 to 35 days. Clean cotton pads can be washed, dried in the sun and used again.'),
+    ),
+  ],
+  'g8-health-6': [
+    TopicNote(
+      explain: ('हात, कुम, छाती, ढाड र पेटको कसरत तालिका विद्यार्थी आफैँले बनाउन र साथीलाई गराउन लगाउनुहोस्।', 'Let students make an exercise plan for hands, shoulders, chest, back and stomach and lead their friends.'),
+    ),
+    TopicNote(
+      explain: ('समूहनेता छानेर पालैपालो आदेश दिन लगाउनुहोस्। पङ्क्ति सिधा र गोडा सँगै हुनुपर्छ।', 'Choose leaders who give commands in turn. Lines must be straight and steps together.'),
+    ),
+  ],
+  'g8-health-7': [
+    TopicNote(
+      explain: ('३००० मिटरमा सास र गति मिलाउने। रिलेमा ब्याटन तोकिएको क्षेत्रभित्रै दिनुपर्छ।', 'In 3000 metres match breathing and pace. In a relay the baton must pass inside the marked zone.'),
+    ),
+    TopicNote(
+      explain: ('हरेक खेललाई दौड वा तयारी, टेकाइ वा धकेलाइ र अन्त्य गरी चरणमा छुट्याएर अभ्यास गराउनुहोस्।', 'Break each event into steps: run-up or stance, take-off or push, and finish. Practise each step.'),
+    ),
+    TopicNote(
+      explain: ('पोखरामा प्याराग्लाइडिङ र हिमालमा पर्वतारोहण हुन्छ। तालिम, उपकरण र मौसम जाँच अनिवार्य छ।', 'There is paragliding in Pokhara and climbing in the Himalaya. Training, equipment and weather checks are a must.'),
+    ),
+  ],
+  'g8-health-8': [
+    TopicNote(
+      explain: ('भलिबलमा हरेक टोलीका ६ जना र फुटबलमा ११ जना खेल्छन्। ब्लकिङ र गोलकिपिङ अभ्यास गराउनुहोस्।', 'A volleyball team has 6 players and a football team 11. Practise blocking and goalkeeping.'),
+    ),
+    TopicNote(
+      explain: ('बास्केटबलमा हरेक टोलीका ५ जना र क्रिकेटमा ११ जना खेल्छन्। सुटिङमा घुँडा खुम्च्याएर नाडी चलाउने।', 'A basketball team has 5 players and a cricket team 11. To shoot, bend the knees and snap the wrist.'),
+    ),
+    TopicNote(
+      explain: ('कबड्डीमा मैदानमा ७ जना खेल्छन्। नियम पढेर विद्यार्थीलाई रेफ्री पनि बनाउनुहोस्।', 'Kabaddi has 7 players on court. Read the rules and let students act as referees too.'),
+    ),
+  ],
+  'g8-health-9': [
+    TopicNote(
+      explain: ('एउटै कुरामा मन राख्नु धारणा र त्यो लामो समय टिक्नु ध्यान हो। पाँच मिनेटबाट सुरु गर्नुहोस्।', 'Holding the mind on one thing is concentration; staying with it is meditation. Start with five minutes.'),
+    ),
+    TopicNote(
+      explain: ('भ्रामरीमा मौरीजस्तो गुन्जन निकाल्दै सास छोडिन्छ। सेतुबन्धासन, मकरासन र हलासन शिक्षकको निगरानीमा मात्र गर्ने।', 'In bhramari breathe out with a humming sound like a bee. Do the bridge, crocodile and plough poses only with the teacher watching.'),
+    ),
+  ],
+  'g8-health-10': [
+    TopicNote(
+      explain: ('पौभा, थाङ्का, मिथिला चित्र र काठ तथा ढुङ्गाका मूर्ति नेपाली कलाका पहिचान हुन्।', 'Paubha, thangka, Mithila painting and carving in wood and stone are marks of Nepali art.'),
+    ),
+    TopicNote(
+      explain: ('वस्तुलाई कागजमा यसरी मिलाउने कि एकातिर गह्रुँगो नदेखियोस् र आकार एकअर्कासँग मिलोस्।', 'Arrange things on the paper so that no side looks heavy and sizes fit each other.'),
+    ),
+    TopicNote(
+      explain: ('कपडा र भाँडा सजाएर हेर्दै कोर्ने। आँखीभौँ र मुखको रेखाले हाँसो, रिस र दुःख देखाउँछ।', 'Set out cloth and pots and draw what you see. Lines of eyebrows and mouth show joy, anger and sorrow.'),
+    ),
+  ],
+  'g8-health-11': [
+    TopicNote(
+      explain: ('साबुन वा नरम काठबाट सुरु गर्ने। औजार सधैँ आफूबाट टाढातिर चलाउने।', 'Begin with soap or soft wood. Always move the tool away from yourself.'),
+    ),
+    TopicNote(
+      explain: ('माटाको मूर्ति छायाँमा बिस्तारै सुकाउने। बोतल, कार्टुन र बट्टाबाट उपयोगी वस्तु बनाउने।', 'Dry clay statues slowly in the shade. Make useful things from bottles, cartons and tins.'),
+    ),
+  ],
+  'g8-health-12': [
+    TopicNote(
+      explain: ('सङ्गीतले मन हल्का बनाउँछ र संस्कृति जोगाउँछ। स्थायी गीतको दोहोरिने भाग र अन्तरा अर्को भाग हो।', 'Music lightens the mind and keeps culture alive. The sthayi is the part that repeats and the antara the next part.'),
+    ),
+    TopicNote(
+      explain: ('शास्त्रीय सङ्गीत रागमा, लोकगीत समुदायमा र आधुनिक गीत गीतकार र सङ्गीतकारको रचनामा आधारित हुन्छ।', 'Classical music rests on raga, folk songs come from the community, and modern songs from a writer and composer.'),
+    ),
+    TopicNote(
+      explain: ('रूपक सात र झपताल दस मात्राको हुन्छ। मुखले बोल भन्दै हातले ताल दिने अभ्यास गर्नुहोस्।', 'Rupak has seven beats and jhaptal ten. Say the syllables aloud while marking the beat by hand.'),
+    ),
+  ],
+  'g8-health-13': [
+    TopicNote(
+      explain: ('चर्या शास्त्रीय नृत्य हो; सोरठी र झ्याउरे लोकनृत्य हुन्। हस्त मुद्राले शब्दबिनै अर्थ दिन्छ।', 'Charya is a classical dance; sorathi and jhyaure are folk dances. Hand gestures give meaning without words.'),
+    ),
+    TopicNote(
+      explain: ('अङ्ग, आवाज, पोसाक र भावबाट अभिनय हुन्छ। एउटै चरित्रलाई चारै तरिकाले देखाउने अभ्यास गर्नुहोस्।', 'Acting uses the body, voice, costume and feeling. Practise showing one character in all four ways.'),
+    ),
+  ],
+  'g5-mathematics-1': [
+    TopicNote(
+      explain: ('चाँदको केन्द्र शीर्षबिन्दुमा र शून्य रेखा एउटा भुजामा मिलाएर अर्को भुजाले देखाएको अङ्क पढिन्छ।', 'Put the centre of the protractor on the vertex and zero along one arm, then read the number at the other arm.'),
+    ),
+    TopicNote(
+      explain: ('समकोण ठिक ९०° हुन्छ। ९०° भन्दा सानो न्यूनकोण र ९०° भन्दा ठुलो तर १८०° भन्दा सानो अधिककोण हो।', 'A right angle is exactly 90°. Less than 90° is acute; more than 90° but less than 180° is obtuse.'),
+    ),
+    TopicNote(
+      explain: ('९०° मा काटिने रेखा लम्ब हुन्। कहिल्यै नभेटिने र बराबर दुरीमा रहने रेखा समानान्तर हुन्।', 'Lines that meet at 90° are perpendicular. Lines that never meet and stay the same distance apart are parallel.'),
+    ),
+  ],
+  'g5-mathematics-2': [
+    TopicNote(
+      explain: ('घन र षड्मुखा दुवैका ८ शीर्षबिन्दु, १२ किनारा र ६ सतह हुन्छन्। वस्तु हातमा लिएर गन्नुहोस्।', 'A cube and a cuboid both have 8 corners, 12 edges and 6 faces. Hold a box and count them.'),
+    ),
+  ],
+  'g5-mathematics-3': [
+    TopicNote(
+      explain: ('राष्ट्रिय पद्धतिमा हजार, लाख, करोड र अन्तर्राष्ट्रिय पद्धतिमा थाउजेन्ड, मिलियन भनिन्छ। १० लाख = १ मिलियन।', 'The national system uses hajar, lakh and karod; the international one thousand and million. 10 lakh = 1 million.'),
+    ),
+    TopicNote(
+      explain: ('नजिकको सयमा शून्यान्त गर्न दशको अङ्क हेर्नुहोस्: ५ वा बढी भए सय बढाउने, कम भए उही राख्ने। ३६७ बाट ४०० हुन्छ।', 'To round to the nearest hundred look at the tens digit: 5 or more goes up, less stays. 367 becomes 400.'),
+    ),
+    TopicNote(
+      explain: ('१ र आफूले मात्र भाग जाने सङ्ख्या रूढ हो, जस्तै ७। अरूले पनि भाग गए संयुक्त हो, जस्तै ९। १ दुवै होइन।', 'A number divided only by 1 and itself is prime, such as 7. If others divide it, it is composite, such as 9. 1 is neither.'),
+    ),
+  ],
+  'g5-mathematics-4': [
+    TopicNote(
+      explain: ('पहिले भाग र गुणन, त्यसपछि जोड र घटाउ गरिन्छ। १२ + ८ ÷ ४ × ३ = १२ + ६ = १८।', 'Do division and multiplication first, then addition and subtraction. 12 + 8 ÷ 4 × 3 = 12 + 6 = 18.'),
+    ),
+  ],
+  'g5-mathematics-5': [
+    TopicNote(
+      explain: ('७/३ मा ७ लाई ३ ले भाग गर्दा भागफल २ र शेष १ हुन्छ, त्यसैले २ १/३ हुन्छ।', 'For 7/3, divide 7 by 3: the quotient is 2 and the remainder 1, so it is 2 1/3.'),
+    ),
+    TopicNote(
+      explain: ('हर उस्तै भए अंश मात्र जोड्ने वा घटाउने, हर उही राख्ने। २/७ + ३/७ = ५/७ हुन्छ।', 'When denominators are the same, add or subtract only the tops and keep the bottom. 2/7 + 3/7 = 5/7.'),
+    ),
+  ],
+  'g5-mathematics-6': [
+    TopicNote(
+      explain: ('दशांश र शतांशलाई दशमलवमा लेखिन्छ: ३/१० = ०.३ र २५/१०० = ०.२५ हुन्छ।', 'Tenths and hundredths are written as decimals: 3/10 = 0.3 and 25/100 = 0.25.'),
+    ),
+    TopicNote(
+      explain: ('दशमलव बिन्दु एउटै सिधामा राखेर जोड वा घटाउ गर्नुहोस्। ३.५ + १.२५ = ४.७५ हुन्छ।', 'Keep the decimal points in one line, then add or subtract. 3.5 + 1.25 = 4.75.'),
+    ),
+  ],
+  'g5-mathematics-7': [
+    TopicNote(
+      explain: ('प्रतिशत भनेको सयमा कति हो। १/४ = २५/१०० = ०.२५ = २५% हुन्छ।', 'Per cent means out of one hundred. 1/4 = 25/100 = 0.25 = 25%.'),
+    ),
+  ],
+  'g5-mathematics-8': [
+    TopicNote(
+      explain: ('दिउँसो १ बजेदेखि बेलुकाको समयमा १२ जोडिन्छ। बेलुका ७:३० लाई १९:३० लेखिन्छ।', "From 1 o'clock in the afternoon add 12. 7:30 in the evening is written 19:30."),
+    ),
+    TopicNote(
+      explain: ('२ घण्टा ४० मिनेट × ३ = ६ घण्टा १२० मिनेट = ८ घण्टा। ६० मिनेट भएपछि १ घण्टा बनाइन्छ।', '2 hours 40 minutes × 3 = 6 hours 120 minutes = 8 hours. Every 60 minutes become 1 hour.'),
+    ),
+  ],
+  'g5-mathematics-9': [
+    TopicNote(
+      explain: ('१० मिमी = १ सेमी, १०० सेमी = १ मि, १००० मि = १ किमी। २ मि ५० सेमी × ४ = १० मि हुन्छ।', '10 mm = 1 cm, 100 cm = 1 m, 1000 m = 1 km. 2 m 50 cm × 4 = 10 m.'),
+    ),
+  ],
+  'g5-mathematics-10': [
+    TopicNote(
+      explain: ('१००० मिलिलिटर = १ लिटर। ३ लिटर पानी ५ जगमा बराबर बाँड्दा हरेकमा ६०० मिलिलिटर पर्छ।', '1000 millilitres = 1 litre. 3 litres shared equally into 5 jugs gives 600 millilitres each.'),
+    ),
+  ],
+  'g5-mathematics-11': [
+    TopicNote(
+      explain: ('१००० ग्राम = १ किलोग्राम र १०० किलोग्राम = १ क्विन्टल। १ किलो २५० ग्राम × ४ = ५ किलो।', '1000 grams = 1 kilogram and 100 kilograms = 1 quintal. 1 kg 250 g × 4 = 5 kg.'),
+    ),
+  ],
+  'g5-mathematics-12': [
+    TopicNote(
+      explain: ('परिमिति = २ × (लम्बाइ + चौडाइ), क्षेत्रफल = लम्बाइ × चौडाइ। ५ र ३ सेमीको आयतमा १६ सेमी र १५ वर्ग सेमी।', 'Perimeter = 2 × (length + breadth); area = length × breadth. For 5 by 3 cm: 16 cm and 15 square cm.'),
+    ),
+    TopicNote(
+      explain: ('१ घन सेमीका टुक्रा गनेर आयतन निकालिन्छ। लम्बाइमा ४, चौडाइमा ३ र उचाइमा २ भए ४ × ३ × २ = २४।', 'Count cubes of 1 cubic cm. With 4 along, 3 across and 2 high there are 4 × 3 × 2 = 24.'),
+    ),
+  ],
+  'g5-mathematics-13': [
+    TopicNote(
+      explain: ('बिलमा मिति, सामान, परिमाण, दर र जम्मा लेखिन्छ। परिमाण × दर गरेर हरेक लाइन निकालेर जोडिन्छ।', 'A bill has the date, item, quantity, rate and total. Multiply quantity by rate on each line, then add.'),
+    ),
+    TopicNote(
+      explain: ('आम्दानी र खर्च छुट्टै लेखिन्छ। आम्दानी − खर्च = बचत। पहिले खाना, शिक्षा र उपचारलाई राखिन्छ।', 'Write income and spending separately. Income − spending = saving. Food, education and health come first.'),
+    ),
+  ],
+  'g5-mathematics-14': [
+    TopicNote(
+      explain: ('सबै स्तम्भको चौडाइ र बिचको दुरी बराबर राखिन्छ। स्तम्भको उचाइले सङ्ख्या देखाउँछ।', 'All bars have the same width and gap. The height of a bar shows the number.'),
+    ),
+  ],
+  'g5-mathematics-15': [
+    TopicNote(
+      explain: ('३x एक पद हो र ३x + ५ अभिव्यञ्जक हो। एउटा कलमको मूल्य x भए ३ कलमको मूल्य ३x हुन्छ।', '3x is a term and 3x + 5 is an expression. If one pen costs x, three pens cost 3x.'),
+    ),
+    TopicNote(
+      explain: ('उही अक्षर भएका पद मात्र जोड्न मिल्छ: ३x + २x = ५x। ३x + २y लाई अझ छोटो बनाउन मिल्दैन।', 'Only terms with the same letter can be added: 3x + 2x = 5x. 3x + 2y cannot be made shorter.'),
+    ),
+  ],
+  'g5-mathematics-16': [
+    TopicNote(
+      explain: ('तराजुजस्तै दुवैतिर एउटै काम गरिन्छ। x + ५ = १२ मा दुवैतिरबाट ५ घटाउँदा x = ७ हुन्छ।', 'Like a balance, do the same on both sides. In x + 5 = 12, take 5 from both sides: x = 7.'),
+    ),
+  ],
+  'g6-mathematics-1': [
+    TopicNote(
+      explain: ('स्पष्ट छुट्याउन सकिने वस्तुको सङ्कलन समूह हो। A = {२, ४, ६, ८} मा ४ सदस्य हो, ५ होइन।', 'A set is a collection whose members are clearly known. In A = {2, 4, 6, 8}, 4 is a member and 5 is not.'),
+    ),
+    TopicNote(
+      explain: ('शब्दमा, सूची बनाएर र नियम लेखेर समूह जनाइन्छ। "१० भन्दा साना जोर सङ्ख्या" नै {२, ४, ६, ८} हो।', 'A set is shown in words, by a list or by a rule. "Even numbers less than 10" is {2, 4, 6, 8}.'),
+    ),
+  ],
+  'g6-mathematics-2': [
+    TopicNote(
+      explain: ('पहिले कोष्ठ, त्यसपछि भाग, गुणन, जोड र घटाउ गरिन्छ। २० − {८ + (६ ÷ २)} = २० − ११ = ९।', 'First brackets, then division, multiplication, addition and subtraction. 20 − {8 + (6 ÷ 2)} = 20 − 11 = 9.'),
+    ),
+    TopicNote(
+      explain: ('अङ्कहरूको योग ३ ले भाग गए सङ्ख्या पनि ३ ले भाग जान्छ। अन्त्यमा ० वा ५ भए ५ ले भाग जान्छ।', 'If the sum of digits divides by 3, so does the number. A number ending in 0 or 5 divides by 5.'),
+    ),
+    TopicNote(
+      explain: ('७ × ७ = ४९, त्यसैले ४९ वर्गसङ्ख्या हो र यसको वर्गमूल ७ हो।', '7 × 7 = 49, so 49 is a square number and its square root is 7.'),
+    ),
+    TopicNote(
+      explain: ('१२ र १८ का साझा रूढ गुणनखण्ड २ र ३ हुन्, त्यसैले म.स. ६ र ल.स. ३६ हुन्छ।', '12 and 18 share the prime factors 2 and 3, so the HCF is 6 and the LCM is 36.'),
+    ),
+  ],
+  'g6-mathematics-3': [
+    TopicNote(
+      explain: ('शून्यको दायाँ धनात्मक र बायाँ ऋणात्मक सङ्ख्या हुन्छन्। −३ र +३ शून्यबाट बराबर टाढा छन्।', 'Positive numbers are right of zero and negative numbers left. −3 and +3 are equally far from zero.'),
+    ),
+  ],
+  'g6-mathematics-4': [
+    TopicNote(
+      explain: ('हरको ल.स. लिएर हर बराबर बनाइन्छ। १/२ + १/३ = ३/६ + २/६ = ५/६ हुन्छ।', 'Use the LCM of the denominators to make them equal. 1/2 + 1/3 = 3/6 + 2/6 = 5/6.'),
+    ),
+    TopicNote(
+      explain: ('गुणनमा अंशलाई अंशले र हरलाई हरले गुणिन्छ। भागमा दोस्रो भिन्न उल्ट्याएर गुणिन्छ: १/२ ÷ १/४ = २।', 'Multiply tops together and bottoms together. To divide, turn the second over and multiply: 1/2 ÷ 1/4 = 2.'),
+    ),
+    TopicNote(
+      explain: ('०.४ × ०.३ = ०.१२: दुवैका दशमलव स्थान जोडेर बिन्दु राखिन्छ। २.३४७ दुई स्थानमा २.३५ हुन्छ।', '0.4 × 0.3 = 0.12: add the decimal places of both. 2.347 to two places is 2.35.'),
+    ),
+    TopicNote(
+      explain: ('४० जनाको २५% निकाल्न ४० × २५/१०० = १० जना हुन्छ।', 'To find 25% of 40 students: 40 × 25/100 = 10 students.'),
+    ),
+  ],
+  'g6-mathematics-5': [
+    TopicNote(
+      explain: ('बिक्री मूल्य बढी भए नाफा, क्रय मूल्य बढी भए नोक्सान। रु. ५० मा किनेर रु. ६५ मा बेच्दा रु. १५ नाफा।', 'Selling for more is profit; for less is loss. Bought for Rs 50 and sold for Rs 65 gives Rs 15 profit.'),
+    ),
+  ],
+  'g6-mathematics-6': [
+    TopicNote(
+      explain: ('पहिले एउटाको मूल्य निकालिन्छ। ५ कापीको रु. २०० भए १ को रु. ४० र ८ को रु. ३२० पर्छ।', 'First find the value of one. If 5 exercise books cost Rs 200, one costs Rs 40 and eight cost Rs 320.'),
+    ),
+  ],
+  'g6-mathematics-7': [
+    TopicNote(
+      explain: ('१ इन्च = २.५४ सेमी र १२ इन्च = १ फुट। ३.२८ फुट करिब १ मिटर हुन्छ।', '1 inch = 2.54 cm and 12 inches = 1 foot. About 3.28 feet make 1 metre.'),
+    ),
+    TopicNote(
+      explain: ('वर्गको परिमिति ४ × भुजा र क्षेत्रफल भुजा × भुजा हो। ६ सेमीको वर्गमा २४ सेमी र ३६ वर्ग सेमी।', 'A square has perimeter 4 × side and area side × side. For 6 cm: 24 cm and 36 square cm.'),
+    ),
+    TopicNote(
+      explain: ('आयतन = लम्बाइ × चौडाइ × उचाइ। ५, ४ र ३ सेमीको बाकसको आयतन ६० घन सेमी हुन्छ।', 'Volume = length × breadth × height. A box of 5, 4 and 3 cm has a volume of 60 cubic cm.'),
+    ),
+  ],
+  'g6-mathematics-8': [
+    TopicNote(
+      explain: ('उही सङ्ख्या दोहोर्‍याएर गुण्दा घाताङ्क लेखिन्छ: २ × २ × २ = २³ = ८। २ आधार र ३ घाताङ्क हो।', 'Repeated multiplication is written with an index: 2 × 2 × 2 = 2³ = 8. 2 is the base and 3 the index.'),
+    ),
+    TopicNote(
+      explain: ('सजातीय पद छुट्टै जोडिन्छ: (२x + ३y) + (४x − y) = ६x + २y हुन्छ।', 'Add like terms separately: (2x + 3y) + (4x − y) = 6x + 2y.'),
+    ),
+    TopicNote(
+      explain: ('कोष्ठभित्रको हरेक पदलाई गुणिन्छ: ३x(x + २) = ३x² + ६x हुन्छ।', 'Multiply every term in the bracket: 3x(x + 2) = 3x² + 6x.'),
+    ),
+    TopicNote(
+      explain: ('अक्षरको ठाउँमा सङ्ख्या राखिन्छ। x = ३ हुँदा २x + ५ = २ × ३ + ५ = ११।', 'Put the number in place of the letter. When x = 3, 2x + 5 = 2 × 3 + 5 = 11.'),
+    ),
+  ],
+  'g6-mathematics-9': [
+    TopicNote(
+      explain: ('३x − ४ = ११ मा दुवैतिर ४ जोड्दा ३x = १५ र ३ ले भाग गर्दा x = ५ हुन्छ।', 'In 3x − 4 = 11, add 4 to both sides to get 3x = 15, then divide by 3: x = 5.'),
+    ),
+    TopicNote(
+      explain: ('दुई सङ्ख्यामा पहिलो ठुलो, सानो वा बराबर हुन्छ, तीनमध्ये एउटा मात्र। ५ > ३, २ < ७, ४ = ४।', 'Of two numbers the first is greater, less or equal, and only one of these. 5 > 3, 2 < 7, 4 = 4.'),
+    ),
+  ],
+  'g6-mathematics-10': [
+    TopicNote(
+      explain: ('सेटस्क्वायरलाई रुलरमा अड्याएर सार्दै समानान्तर रेखा खिचिन्छ। सेटस्क्वायरको ९०° ले लम्ब खिचिन्छ।', 'Slide a set square along a ruler for parallel lines. Use its 90° corner for a perpendicular.'),
+    ),
+    TopicNote(
+      explain: ('न्यून, सम, अधिक, सरल (१८०°) र बृहत् (१८०° भन्दा ठुलो) कोण हुन्छन्।', 'Angles are acute, right, obtuse, straight (180°) and reflex (more than 180°).'),
+    ),
+    TopicNote(
+      explain: ('उही अर्धव्यासको चाप काट्दा ६०° बन्छ। त्यसलाई आधा गर्दा ३०° र फेरि काट्दा १२०° बन्छ।', 'Cutting an arc with the same radius gives 60°. Half of it is 30°, and cutting again gives 120°.'),
+    ),
+  ],
+  'g6-mathematics-11': [
+    TopicNote(
+      explain: ('भुजाले समबाहु, समद्विबाहु र विषमबाहु; कोणले न्यूनकोणी, समकोणी र अधिककोणी त्रिभुज हुन्छ।', 'By sides: equilateral, isosceles and scalene. By angles: acute, right and obtuse triangles.'),
+    ),
+    TopicNote(
+      explain: ('समानान्तर चतुर्भुजका विपरीत भुजा समानान्तर हुन्छन्। वृत्तको व्यास अर्धव्यासको दुई गुणा हुन्छ।', 'Opposite sides of a parallelogram are parallel. The diameter of a circle is twice its radius.'),
+    ),
+  ],
+  'g6-mathematics-12': [
+    TopicNote(
+      explain: ('सतह + कुना − किनारा = २ हुन्छ। घनमा ६ + ८ − १२ = २।', 'Faces + corners − edges = 2. For a cube, 6 + 8 − 12 = 2.'),
+    ),
+    TopicNote(
+      explain: ('सोलीको एउटा गोलो आधार र टुप्पो, बेलनाका दुई गोला आधार हुन्छन्। गोलाको कुना र किनारा हुँदैन।', 'A cone has one round base and a point, a cylinder two round bases. A sphere has no corner or edge.'),
+    ),
+  ],
+  'g6-mathematics-13': [
+    TopicNote(
+      explain: ('(३, २) मा पहिले दायाँ ३ र त्यसपछि माथि २ जानुहोस्। दुई अक्ष भेटिने बिन्दु (०, ०) उद्गमबिन्दु हो।', 'For (3, 2) go 3 right, then 2 up. The axes meet at the origin, (0, 0).'),
+    ),
+  ],
+  'g6-mathematics-14': [
+    TopicNote(
+      explain: ('बिचबाट पट्याउँदा दुवै आधा ठिक मिले त्यो रेखा सममिति अक्ष हो। वर्गमा यस्ता ४ अक्ष हुन्छन्।', 'If both halves match when folded, the fold is a line of symmetry. A square has 4 of them.'),
+    ),
+    TopicNote(
+      explain: ('खाली ठाउँ नराखी र नखप्टाई एउटै आकृतिले सतह ढाक्नु टेसेलेसन हो, जस्तै भुइँको टायल।', 'Covering a surface with one shape without gaps or overlaps is a tessellation, like floor tiles.'),
+    ),
+  ],
+  'g6-mathematics-15': [
+    TopicNote(
+      explain: ('हरेक पाँचौँ चिह्न तेर्सो काटेर पाँचको मुठा बनाइन्छ। गनेको सङ्ख्या बारम्बारता हो।', 'Every fifth tally crosses the other four to make a bundle. The count is the frequency.'),
+    ),
+    TopicNote(
+      explain: ('सङ्ख्या हेरेर स्केल छानिन्छ, जस्तै १ कोठा = ५ जना। शीर्षक र अक्षको नाम लेख्न नबिर्सनुहोस्।', 'Choose a scale to suit the numbers, such as 1 square = 5 students. Write the title and name the axes.'),
+    ),
+  ],
+  'g7-mathematics-1': [
+    TopicNote(
+      explain: ('सदस्य नभएको खाली समूह हो। सदस्य सङ्ख्या मात्र मिले समतुल्य, सदस्य नै उही भए बराबर समूह हुन्।', 'A set with no members is empty. Same number of members means equivalent; the very same members means equal.'),
+    ),
+    TopicNote(
+      explain: ('A का सबै सदस्य B मा भए A, B को उपसमूह हो। विचार गरिएका सबै सदस्यको समूह सर्वव्यापक समूह U हो।', 'If all members of A are in B, A is a subset of B. The universal set U holds every member we are considering.'),
+    ),
+  ],
+  'g7-mathematics-2': [
+    TopicNote(
+      explain: ('१४४ = २ × २ × २ × २ × ३ × ३, जोडाबाट एक एक लिँदा २ × २ × ३ = १२। ठुलो सङ्ख्यामा भाग विधि सजिलो हुन्छ।', '144 = 2 × 2 × 2 × 2 × 3 × 3; take one of each pair: 2 × 2 × 3 = 12. For big numbers use the division method.'),
+    ),
+    TopicNote(
+      explain: ('४ × ४ × ४ = ६४, त्यसैले ६४ को घनमूल ४ हो। रूढ गुणनखण्डका तीन तीनका समूह बनाइन्छ।', '4 × 4 × 4 = 64, so the cube root of 64 is 4. Group the prime factors in threes.'),
+    ),
+    TopicNote(
+      explain: ('बराबर बाँड्ने प्रश्नमा म.स. र सँगै दोहोरिने प्रश्नमा ल.स. प्रयोग हुन्छ।', 'Use the HCF for sharing equally into the largest groups and the LCM for things that happen together again.'),
+    ),
+  ],
+  'g7-mathematics-3': [
+    TopicNote(
+      explain: ('उही चिह्नको गुणनफल धनात्मक र फरक चिह्नको ऋणात्मक हुन्छ: (−३) × (−४) = १२, (−३) × ४ = −१२।', 'Same signs multiply to a positive and different signs to a negative: (−3) × (−4) = 12, (−3) × 4 = −12.'),
+    ),
+  ],
+  'g7-mathematics-4': [
+    TopicNote(
+      explain: ('p/q रूपमा लेख्न सकिने सङ्ख्या आनुपातिक हुन्, q शून्य हुँदैन। १/४ = ०.२५ अन्त्य हुन्छ, १/३ = ०.३३३… दोहोरिन्छ।', 'Numbers that can be written p/q, with q not zero, are rational. 1/4 = 0.25 ends; 1/3 = 0.333… repeats.'),
+    ),
+  ],
+  'g7-mathematics-5': [
+    TopicNote(
+      explain: ('पहिले कोष्ठ, अनि भाग र गुणन, अन्त्यमा जोड र घटाउ। मिश्रित सङ्ख्यालाई सुरुमै अनुपयुक्त भिन्न बनाइन्छ।', 'Brackets first, then division and multiplication, then addition and subtraction. Change mixed numbers to improper fractions first.'),
+    ),
+    TopicNote(
+      explain: ('क्रियाको क्रम उस्तै हुन्छ। ०.५ × ०.४ + १.२ = ०.२ + १.२ = १.४ हुन्छ।', 'The order of operations is the same. 0.5 × 0.4 + 1.2 = 0.2 + 1.2 = 1.4.'),
+    ),
+  ],
+  'g7-mathematics-6': [
+    TopicNote(
+      explain: ('उही एकाइका दुई परिमाणको तुलना अनुपात हो। १२ केटा र १८ केटीको अनुपात १२:१८ = २:३ हुन्छ।', 'A ratio compares two amounts in the same unit. 12 boys to 18 girls is 12:18 = 2:3.'),
+    ),
+    TopicNote(
+      explain: ('दुई अनुपात बराबर भए समानुपात हुन्छ। २:३ = ८:१२ मा २ × १२ = ३ × ८ हुन्छ।', 'Two equal ratios make a proportion. In 2:3 = 8:12, 2 × 12 = 3 × 8.'),
+    ),
+  ],
+  'g7-mathematics-7': [
+    TopicNote(
+      explain: ('नाफा % = नाफा ÷ क्रय मूल्य × १००। रु. २०० को वस्तु रु. २३० मा बेच्दा ३०/२०० × १०० = १५% नाफा।', 'Profit % = profit ÷ cost × 100. An item costing Rs 200 sold for Rs 230 gives 30/200 × 100 = 15%.'),
+    ),
+  ],
+  'g7-mathematics-8': [
+    TopicNote(
+      explain: ('एउटा बढ्दा अर्को पनि बढ्छ: धेरै कलम, धेरै मूल्य। एउटाको मान निकालेर गुणिन्छ।', 'As one grows, so does the other: more pens, more cost. Find the value of one and multiply.'),
+    ),
+    TopicNote(
+      explain: ('एउटा बढ्दा अर्को घट्छ। ६ जनाले १० दिनमा गर्ने काम १ जनाले ६० दिन र १२ जनाले ५ दिनमा गर्छन्।', 'As one grows, the other falls. Work done by 6 people in 10 days takes 1 person 60 days and 12 people 5 days.'),
+    ),
+  ],
+  'g7-mathematics-9': [
+    TopicNote(
+      explain: ('त्रिभुजको परिमिति तीन भुजाको योग हो। वृत्तको परिधि = π × व्यास, π करिब २२/७ हुन्छ।', 'The perimeter of a triangle is the sum of its sides. Circumference = π × diameter, with π about 22/7.'),
+    ),
+    TopicNote(
+      explain: ('षड्मुखाको सतह = २(लचौ + चौउ + लउ)। घनको सतह ६ × भुजा² र आयतन भुजा³ हो।', 'The surface of a cuboid is 2(lb + bh + lh). For a cube the surface is 6 × side² and the volume side³.'),
+    ),
+  ],
+  'g7-mathematics-10': [
+    TopicNote(
+      explain: ('उही आधारको गुणनमा घाताङ्क जोडिन्छ, भागमा घटाइन्छ: a³ × a² = a⁵, a⁵ ÷ a² = a³। a⁰ = १, a शून्य नभए।', 'With the same base add indices to multiply and subtract to divide: a³ × a² = a⁵, a⁵ ÷ a² = a³. a⁰ = 1 when a is not 0.'),
+    ),
+  ],
+  'g7-mathematics-11': [
+    TopicNote(
+      explain: ('पहिलोको हरेक पदले दोस्रोको हरेक पदलाई गुणिन्छ: (x + २)(x + ३) = x² + ५x + ६।', 'Multiply each term of the first by each term of the second: (x + 2)(x + 3) = x² + 5x + 6.'),
+    ),
+    TopicNote(
+      explain: ('(a + b)² = a² + २ab + b² र (a − b)² = a² − २ab + b²। वर्ग कागज काटेर पनि देखाउन सकिन्छ।', '(a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b². It can be shown by cutting a paper square.'),
+    ),
+  ],
+  'g7-mathematics-12': [
+    TopicNote(
+      explain: ('x का तीन मान राखेर y निकालिन्छ, बिन्दु अङ्कन गरी जोडिन्छ। y = x + २ को लेखाचित्र सिधा रेखा हुन्छ।', 'Choose three values of x, find y, plot and join. The graph of y = x + 2 is a straight line.'),
+    ),
+    TopicNote(
+      explain: ('x + ३ < ७ बाट x < ४ हुन्छ। ऋणात्मक सङ्ख्याले गुणन वा भाग गर्दा चिह्न उल्टिन्छ।', 'x + 3 < 7 gives x < 4. Multiplying or dividing by a negative number turns the sign round.'),
+    ),
+  ],
+  'g7-mathematics-13': [
+    TopicNote(
+      explain: ('९०° को आधाबाट ४५° र ६०° तथा ९०° को बिचबाट ७५° बनाइन्छ। चाप स्पष्ट राख्नुहोस्।', 'Half of 90° gives 45°, and halfway between 60° and 90° is 75°. Keep the arcs clear.'),
+    ),
+    TopicNote(
+      explain: ('समपूरक कोणको योग ९०° र परिपूरक कोणको योग १८०° हुन्छ। आसन्न कोणको एउटा भुजा साझा हुन्छ।', 'Complementary angles add to 90° and supplementary angles to 180°. Adjacent angles share one arm.'),
+    ),
+    TopicNote(
+      explain: ('शीर्षाभिमुख कोण बराबर हुन्छन्। एउटा बिन्दु वरिपरिका कोणको योग ३६०° हुन्छ। नापेर जाँच्नुहोस्।', 'Vertically opposite angles are equal. Angles round a point add to 360°. Measure to check.'),
+    ),
+  ],
+  'g7-mathematics-14': [
+    TopicNote(
+      explain: ('तीन भुजा; दुई भुजा र बिचको कोण; वा एक भुजा र त्यसका दुई कोण थाहा भए त्रिभुज खिच्न सकिन्छ।', 'A triangle can be drawn from three sides, two sides and the angle between, or one side and its two angles.'),
+    ),
+    TopicNote(
+      explain: ('समानान्तर चतुर्भुजका विपरीत भुजा र कोण बराबर हुन्छन्। आयतका विकर्ण बराबर हुन्छन्।', 'Opposite sides and angles of a parallelogram are equal. The diagonals of a rectangle are equal.'),
+    ),
+    TopicNote(
+      explain: ('समकोणी त्रिभुजमा कर्ण² = लम्ब² + आधार²। ३, ४ र ५ मा ९ + १६ = २५ हुन्छ।', 'In a right triangle, hypotenuse² = height² + base². For 3, 4 and 5: 9 + 16 = 25.'),
+    ),
+  ],
+  'g7-mathematics-15': [
+    TopicNote(
+      explain: ('आकार र साइज दुवै उस्तै भए आकृति अनुरूप हुन्छन्। एउटालाई अर्कोमाथि राख्दा ठिक ढाक्छ।', 'Figures of the same shape and size are congruent. One placed on the other covers it exactly.'),
+    ),
+  ],
+  'g7-mathematics-16': [
+    TopicNote(
+      explain: ('टेट्राहेड्रनका ४ सतह, ४ कुना र ६ किनारा हुन्छन्: ४ + ४ − ६ = २। अक्टाहेड्रनका ८ सतह हुन्छन्।', 'A tetrahedron has 4 faces, 4 corners and 6 edges: 4 + 4 − 6 = 2. An octahedron has 8 faces.'),
+    ),
+  ],
+  'g7-mathematics-17': [
+    TopicNote(
+      explain: ('(२, ३) र (७, ३) अक्षसँग समानान्तर रेखामा छन्, त्यसैले दुरी ७ − २ = ५ एकाइ हुन्छ।', '(2, 3) and (7, 3) lie on a line parallel to the axis, so the distance is 7 − 2 = 5 units.'),
+    ),
+  ],
+  'g7-mathematics-18': [
+    TopicNote(
+      explain: ('पट्याएर मिल्ने रेखीय सममिति र १८०° घुमाउँदा उस्तै देखिने बिन्दु सममिति हो। अक्षर S मा बिन्दु सममिति छ।', 'Matching when folded is line symmetry; looking the same after a 180° turn is point symmetry. The letter S has point symmetry.'),
+    ),
+    TopicNote(
+      explain: ('कुनै पनि त्रिभुजका दुई प्रतिले समानान्तर चतुर्भुज बन्छ, त्यसैले त्रिभुजले सतह ढाक्न सकिन्छ।', 'Two copies of any triangle make a parallelogram, so triangles can cover a surface.'),
+    ),
+  ],
+  'g7-mathematics-19': [
+    TopicNote(
+      explain: ('x-अक्षमा परावर्तन गर्दा (३, २) बाट (३, −२) हुन्छ। y-अक्षमा (−३, २) हुन्छ।', 'Reflected in the x-axis, (3, 2) becomes (3, −2). In the y-axis it becomes (−3, 2).'),
+    ),
+    TopicNote(
+      explain: ('(२, १) लाई ३ एकाइ दायाँ सार्दा (५, १) र ३ एकाइ माथि सार्दा (२, ४) हुन्छ।', '(2, 1) moved 3 units right becomes (5, 1); moved 3 units up it becomes (2, 4).'),
+    ),
+  ],
+  'g7-mathematics-20': [
+    TopicNote(
+      explain: ('उत्तरबाट घडीको दिशामा नापेको तीन अङ्कको कोण दिशास्थिति हो। पूर्व ०९०°, दक्षिण १८०°, पश्चिम २७०°।', 'A bearing is a three-figure angle measured clockwise from north. East is 090°, south 180°, west 270°.'),
+    ),
+    TopicNote(
+      explain: ('नक्सामा १ सेमी = ५ किमी भए ४ सेमीले २० किमी जनाउँछ।', 'If 1 cm on the map is 5 km, then 4 cm stands for 20 km.'),
+    ),
+  ],
+  'g7-mathematics-21': [
+    TopicNote(
+      explain: ('समयसँगै बदलिने कुरा देखाउन बिन्दु जोडेर रेखाचित्र बनाइन्छ, जस्तै एक हप्ताको तापक्रम।', 'To show change over time, plot points and join them, such as the temperature of one week.'),
+    ),
+    TopicNote(
+      explain: ('दुई वा तीन तथ्यका स्तम्भ सँगै राखेर तुलना गरिन्छ। कुन रङले के जनाउँछ भनी सङ्केत लेखिन्छ।', 'Bars of two or three sets stand side by side to compare. A key tells what each colour means.'),
+    ),
+  ],
+  'g5-science-1': [
+    TopicNote(
+      explain: ('वैज्ञानिकले पहिले ध्यान दिएर हेर्छन्, प्रश्न गर्छन्, प्रयोग गर्छन् र अन्त्यमा निष्कर्ष निकाल्छन्।', 'Scientists first look carefully, ask a question, do an experiment and then draw a conclusion.'),
+    ),
+    TopicNote(
+      explain: ('मेजरिङ सिलिन्डरले तरलको आयतन, थर्मोमिटरले तापक्रम र तराजुले पिण्ड नाप्छ। बन्सेन बर्नरले तताउँछ।', 'A measuring cylinder measures liquid volume, a thermometer temperature and a balance mass. A Bunsen burner heats.'),
+    ),
+    TopicNote(
+      explain: ('लम्बाइ मिटरमा, पिण्ड किलोग्राममा, समय सेकेन्डमा र तरलको आयतन लिटर वा मिलिलिटरमा नापिन्छ।', 'Length is measured in metres, mass in kilograms, time in seconds and liquid volume in litres or millilitres.'),
+    ),
+  ],
+  'g5-science-2': [
+    TopicNote(
+      explain: ('किताब, पत्रिका, रेडियो, टेलिभिजन, इन्टरनेट र जानकार मानिस सूचनाका स्रोत हुन्। एउटै कुरा दुई ठाउँबाट जाँच्नुपर्छ।', 'Books, newspapers, radio, television, the internet and people who know are sources. Check the same fact in two places.'),
+    ),
+    TopicNote(
+      explain: ('आफैँसँग सोच्नु वैयक्तिक, दुई वा थोरै जनाबिच कुरा गर्नु अन्तरवैयक्तिक र रेडियोजस्तो धेरैलाई पुग्ने आम सञ्चार हो।', 'Thinking to yourself is personal, talking between a few people is interpersonal, and radio that reaches many is mass communication.'),
+    ),
+    TopicNote(
+      explain: ('कम्प्युटर छिटो र नथाकी हिसाब गर्छ तर मानिसजस्तो भावना हुँदैन। के गर्ने भनेर मानिसले नै निर्देशन दिन्छ।', 'A computer calculates fast without getting tired but has no feelings as people do. People tell it what to do.'),
+    ),
+    TopicNote(
+      explain: ('वर्ड प्रोसेसरमा अक्षर टाइप गर्ने, सच्याउने, रङ र आकार बदल्ने र फाइल सेभ गर्ने काम गरिन्छ।', 'In a word processor we type, correct, change the colour and size of letters, and save the file.'),
+    ),
+    TopicNote(
+      explain: ('पेन्टमा माउसले चित्र कोरिन्छ। टाइपिङ अभ्यासमा हरेक औँलाको आफ्नै ठाउँ हुन्छ र बिस्तारै गति बढ्छ।', 'In Paint we draw with the mouse. In typing practice each finger has its own keys and speed grows slowly.'),
+    ),
+  ],
+  'g5-science-3': [
+    TopicNote(
+      explain: ('सबै जीवलाई बाँच्न ऊर्जा चाहिन्छ। बिरुवाले सूर्यको प्रकाशबाट र जनावरले खानाबाट ऊर्जा पाउँछन्।', 'Every living thing needs energy to live. Plants get it from sunlight and animals get it from food.'),
+    ),
+    TopicNote(
+      explain: ('सूर्य, पानी, हावा, दाउरा र खनिज तेल ऊर्जाका स्रोत हुन्। धेरै दाउरा र तेल बाल्दा वन घट्छ र हावा दूषित हुन्छ।', 'The sun, water, wind, firewood and oil are energy sources. Burning much wood and oil shrinks forests and dirties the air.'),
+    ),
+  ],
+  'g5-science-4': [
+    TopicNote(
+      explain: ('माछा, उभयचर, सरीसृप, चरा र स्तनधारी मेरुदण्ड भएका जनावरका पाँच समूह हुन्।', 'Fish, amphibians, reptiles, birds and mammals are the five groups of animals with a backbone.'),
+    ),
+    TopicNote(
+      explain: ('मकै र धान एकदलीय हुन्: बिउ एक दल, जरा गुच्छे। केराउ र सिमी दुईदलीय हुन्: बिउ दुई दल, मूल जरा।', 'Maize and rice are monocots: one seed leaf and fibrous roots. Peas and beans are dicots: two seed leaves and a tap root.'),
+    ),
+    TopicNote(
+      explain: ('जराले पानी सोस्छ र बिरुवा अड्याउँछ, डाँठले पानी पुर्‍याउँछ, पातले खाना बनाउँछ, फूलबाट फल र बिउ बन्छ।', 'Roots take in water and hold the plant, the stem carries water, leaves make food, and flowers form fruit and seeds.'),
+    ),
+  ],
+  'g5-science-5': [
+    TopicNote(
+      explain: ('पोषण, श्वासप्रश्वास, परिवहन, निष्कासन र प्रजनन जीवन प्रक्रिया हुन्। यी सबै जीवमा हुन्छन्।', 'Nutrition, respiration, transport, excretion and reproduction are life processes. All living things have them.'),
+    ),
+    TopicNote(
+      explain: ('हरियो बिरुवाले आफ्नो खाना आफैँ बनाउँछ र एकै ठाउँमा रहन्छ। जनावर खानाका लागि अरूमा भर पर्छन् र प्रायः हिँडडुल गर्छन्।', 'Green plants make their own food and stay in one place. Animals depend on others for food and mostly move about.'),
+    ),
+  ],
+  'g5-science-6': [
+    TopicNote(
+      explain: ('ठाउँ ओगट्ने र पिण्ड हुने सबै कुरा पदार्थ हुन्। ढुङ्गा, पानी र हावा सबै पदार्थ हुन्।', 'Everything that takes up space and has mass is matter. Stone, water and air are all matter.'),
+    ),
+    TopicNote(
+      explain: ('ठोसको आकार र आयतन निश्चित हुन्छ। तरलको आयतन मात्र निश्चित हुन्छ। ग्याँसको दुवै निश्चित हुँदैन।', 'A solid has a fixed shape and volume. A liquid has only a fixed volume. A gas has neither.'),
+    ),
+    TopicNote(
+      explain: ('तताउँदा धेरैजसो पदार्थ फैलिन्छन् र अवस्था बदल्छन्: बरफ पानी बन्छ, पानी बाफ बन्छ।', 'When heated, most things expand and may change state: ice becomes water and water becomes steam.'),
+    ),
+    TopicNote(
+      explain: ('दुई वा बढी पदार्थ मिसिएर मिश्रण बन्छ। नुनपानी समान मिश्रण हो, बालुवा र फलामको धुलो असमान मिश्रण हो।', 'Two or more substances together make a mixture. Salt water is uniform; sand with iron filings is not.'),
+    ),
+    TopicNote(
+      explain: ('टिप्ने, निफन्ने, चाल्ने, थिग्र्याएर निथार्ने र छान्ने तरिकाले मिश्रण छुट्याइन्छ। कणको साइज हेरेर तरिका छानिन्छ।', 'Mixtures are separated by picking, winnowing, sieving, settling and pouring off, or filtering. The size of the pieces decides.'),
+    ),
+  ],
+  'g5-science-7': [
+    TopicNote(
+      explain: ('सूर्य, बत्ती र मैनबत्तीजस्ता आफैँ बल्ने वस्तु दीप्त हुन्। चन्द्रमा अदीप्त हो, सूर्यको प्रकाश फर्काउँछ।', 'The sun, a lamp and a candle give their own light and are luminous. The moon is not; it reflects sunlight.'),
+    ),
+    TopicNote(
+      explain: ('सिसाबाट सबै देखिन्छ, तेल लगाएको कागजबाट धमिलो र काठबाट देखिँदैन। सेतो प्रकाशमा सात रङ हुन्छन्।', 'We see clearly through glass, dimly through oiled paper and not through wood. White light holds seven colours.'),
+    ),
+    TopicNote(
+      explain: ('वस्तु काँप्दा ध्वनि निस्कन्छ। जोडले हान्दा ठुलो र छोटो वा तन्किएको तारले तीक्ष्ण ध्वनि दिन्छ। चर्को ध्वनिले कान बिगार्छ।', 'Sound comes from things that shake. A harder hit is louder and a short, tight string is sharper. Loud sound harms the ears.'),
+    ),
+    TopicNote(
+      explain: ('सेल, तार, स्विच र चिम जोडेर परिपथ पूरा भएपछि मात्र बत्ती बल्छ। भिजेको हातले स्विच वा तार छुनु हुँदैन।', 'A bulb lights only when cell, wires, switch and bulb make a complete circuit. Never touch switches or wires with wet hands.'),
+    ),
+  ],
+  'g5-science-8': [
+    TopicNote(
+      explain: ('सूर्य तारा हो, पृथ्वी ग्रह हो र चन्द्रमा पृथ्वीको उपग्रह हो। सूर्य पृथ्वीभन्दा धेरै ठुलो छ।', "The sun is a star, the earth is a planet and the moon is the earth's satellite. The sun is far bigger than the earth."),
+    ),
+    TopicNote(
+      explain: ('पृथ्वी आफ्नै अक्षमा करिब २४ घण्टामा एक पटक घुम्छ। सूर्यतिर फर्केको भागमा दिन र अर्को भागमा रात हुन्छ।', 'The earth spins once on its axis in about 24 hours. It is day on the side facing the sun and night on the other.'),
+    ),
+    TopicNote(
+      explain: ('पृथ्वीले करिब ३६५ दिनमा सूर्यको एक फन्को लगाउँछ। अक्ष ढल्केकाले वर्षभरि प्रकाश पर्ने तरिका फेरिन्छ र ऋतु बदलिन्छ।', 'The earth goes round the sun in about 365 days. Its axis is tilted, so sunlight falls differently and seasons change.'),
+    ),
+    TopicNote(
+      explain: ('चन्द्रमाको प्रकाशित भाग हामीले फरक फरक मात्रामा देख्छौँ। त्यसैले औँसीमा देखिँदैन र पूर्णिमामा पूरा देखिन्छ।', "We see different amounts of the moon's lit side. So it is unseen at new moon and full at full moon."),
+    ),
+  ],
+  'g6-science-1': [
+    TopicNote(
+      explain: ('समस्या पहिचान, अनुमान, परीक्षण, तथ्याङ्क विश्लेषण र निष्कर्ष वैज्ञानिक सिकाइका चरण हुन्। अन्त्यमा अरूलाई सुनाइन्छ।', 'The steps are finding a problem, guessing, testing, studying the data and concluding. Then the result is shared.'),
+    ),
+    TopicNote(
+      explain: ('हात र माना जस्ता स्थानीय एकाइ ठाउँअनुसार फरक हुन्छन्। एसआई एकाइ संसारभरि एउटै हुन्छ, त्यसैले सबैले बुझ्छन्।', 'Local units such as the hand and the mana differ from place to place. SI units are the same everywhere, so all understand them.'),
+    ),
+  ],
+  'g6-science-2': [
+    TopicNote(
+      explain: ('ढिकी, जाँतो र कोदालो स्थानीय प्रविधि हुन्। मिल, ट्रयाक्टर र कम्प्युटर आधुनिक प्रविधि हुन्। दुवैले काम सजिलो बनाउँछन्।', 'The dhiki, hand mill and spade are local technology. The mill, tractor and computer are modern. Both make work easier.'),
+    ),
+    TopicNote(
+      explain: ('किबोर्ड र माउस इनपुट, मनिटर र प्रिन्टर आउटपुट, सिपियू प्रोसेसिङ र हार्डडिस्क भण्डारण साधन हुन्।', 'Keyboard and mouse are input, monitor and printer output, the CPU is for processing and the hard disk for storage.'),
+    ),
+    TopicNote(
+      explain: ('वर्ड प्रोसेसरमा लेख र तालिका बनाइन्छ। स्प्रेडसिटमा पङ्क्ति र स्तम्भका कोठामा तथ्याङ्क राखेर क्रम मिलाइन्छ।', 'Text and tables are made in a word processor. A spreadsheet keeps data in cells of rows and columns and sorts it.'),
+    ),
+    TopicNote(
+      explain: ('स्लाइडमा छोटा बुँदा र चित्र राखिन्छ, लामो अनुच्छेद होइन। बोल्ने मानिसले बाँकी कुरा बुझाउँछ।', 'Slides carry short points and pictures, not long paragraphs. The speaker explains the rest.'),
+    ),
+  ],
+  'g6-science-3': [
+    TopicNote(
+      explain: ('माछाको पखेटा र दुवैतिर चुच्चो शरीर पानीका लागि मिल्छ। सिउँडीको काँडा र रसिलो डाँठले सुक्खामा पानी जोगाउँछ।', 'Fins and a streamlined body suit a fish to water. The spines and juicy stem of a cactus save water in dry places.'),
+    ),
+    TopicNote(
+      explain: ('गाई शाकाहारी, बाघ मांसाहारी र काग सर्वाहारी हो। दाँत र चुच्चो हेरेर खाना अनुमान गर्न सकिन्छ।', 'A cow is a herbivore, a tiger a carnivore and a crow an omnivore. Teeth and beaks give a clue to the food.'),
+    ),
+    TopicNote(
+      explain: ('माछा गलफडले सास फेर्छ, भ्यागुता उभयचर हो, सर्प सरीसृप हो, चराका प्वाँख हुन्छन्, स्तनधारीले बच्चालाई दुध खुवाउँछन्।', 'Fish breathe by gills, frogs are amphibians, snakes are reptiles, birds have feathers and mammals feed milk to their young.'),
+    ),
+    TopicNote(
+      explain: ('तोरी र आँप फूल फुल्ने बिरुवा हुन् र बिउबाट बढ्छन्। उन्यू र लेउ फूल नफुल्ने हुन्; उन्यू बीजाणुबाट बढ्छ।', 'Mustard and mango flower and grow from seeds. Ferns and algae have no flowers; ferns grow from spores.'),
+    ),
+  ],
+  'g6-science-4': [
+    TopicNote(
+      explain: ('फोहोर छुट्याउने, बिरुवा रोप्ने र पानी खेर नफाल्ने बानी वातावरणमैत्री व्यवहार हुन्।', 'Sorting waste, planting trees and not wasting water are habits that care for the environment.'),
+    ),
+    TopicNote(
+      explain: ('बिरुवा उत्पादक, जनावर उपभोक्ता र ढुसी तथा जीवाणु विच्छेदक हुन्। तीनै मिलेर पदार्थ घुमिरहन्छ।', 'Plants are producers, animals consumers, and fungi and bacteria decomposers. Together they keep materials moving round.'),
+    ),
+    TopicNote(
+      explain: ('वनमा रुख, जनावर र ढुसी जैविक अवयव हुन्। माटो, पानी, हावा र प्रकाश अजैविक अवयव हुन्।', 'In a forest the trees, animals and fungi are living parts. Soil, water, air and light are non-living parts.'),
+    ),
+  ],
+  'g6-science-5': [
+    TopicNote(
+      explain: ('हरियो बिरुवा स्वपोषक हुन्। परपोषक जीव अरूबाट खाना लिन्छन्: जनावर, मरेको वस्तुमा बाँच्ने च्याउ र शरीरमा बस्ने जुका।', 'Green plants feed themselves. Others take food: animals, mushrooms living on dead matter and worms living in a body.'),
+    ),
+    TopicNote(
+      explain: ('हरितकण भएको पातले प्रकाश, पानी र कार्बन डाइअक्साइड प्रयोग गरी खाना बनाउँछ र अक्सिजन निकाल्छ।', 'Leaves with chlorophyll use light, water and carbon dioxide to make food and give out oxygen.'),
+    ),
+    TopicNote(
+      explain: ('खाना मुख, खाद्यनली, आमाशय, सानो आन्द्रा र ठुलो आन्द्रा हुँदै जान्छ। पोषक तत्त्व मुख्यतः सानो आन्द्रामा सोसिन्छ।', 'Food passes the mouth, food pipe, stomach, small intestine and large intestine. Nutrients are taken in mainly in the small intestine.'),
+    ),
+  ],
+  'g6-science-6': [
+    TopicNote(
+      explain: ('वरपरका वस्तुको तुलनामा ठाउँ बदले चाल र नबदले विश्राम हुन्छ। चाल सिधा वा वक्र बाटोमा हुन सक्छ।', 'A thing that changes place compared with its surroundings is in motion; if not, at rest. Motion may be straight or curved.'),
+    ),
+    TopicNote(
+      explain: ('बल भनेको धकेल्नु वा तान्नु हो। यसले चाल, दिशा, आकार र साइज बदल्न सक्छ। एकाइ न्युटन हो।', 'A force is a push or a pull. It can change motion, direction, shape and size. Its unit is the newton.'),
+    ),
+    TopicNote(
+      explain: ('ढक, कैँची, घिर्नी र भिरालो सतह सरल यन्त्र हुन्। यिनले काम सजिलो बनाउँछन् वा बलको दिशा बदल्छन्।', 'Levers, scissors, pulleys and slopes are simple machines. They make work easier or change the direction of force.'),
+    ),
+  ],
+  'g6-science-7': [
+    TopicNote(
+      explain: ('माथि राखिएको ढुङ्गामा स्थिति शक्ति हुन्छ। खस्दा त्यो गति शक्तिमा बदलिन्छ। धेरै पिण्ड र वेगले गति शक्ति बढाउँछ।', 'A raised stone has potential energy. As it falls this becomes kinetic energy. More mass and speed mean more kinetic energy.'),
+    ),
+    TopicNote(
+      explain: ('चिमले विद्युत् शक्तिलाई प्रकाश र तापमा, पङ्खाले गतिमा र सोलारले प्रकाशलाई विद्युत्‌मा बदल्छ।', 'A bulb turns electricity into light and heat, a fan into motion, and a solar panel turns light into electricity.'),
+    ),
+    TopicNote(
+      explain: ('ताप शक्तिको एक रूप हो। कालो र ठुलो सतहले ताप छिटो सोस्छ, त्यसैले गर्मीमा हल्का रङको लुगा राम्रो हुन्छ।', 'Heat is a form of energy. Dark and large surfaces take in heat faster, so light-coloured clothes are good in summer.'),
+    ),
+    TopicNote(
+      explain: ('प्रकाश सिधा बाटोमा जान्छ। अपारदर्शी वस्तुले छेक्दा छाया बन्छ। पिनहोल क्यामेरामा उल्टो चित्र देखिन्छ।', 'Light travels in straight lines. A shadow forms when an opaque object blocks it. A pinhole camera shows an upside-down picture.'),
+    ),
+    TopicNote(
+      explain: ('काँपेको वस्तुले वरपरको हावा कँपाउँछ र तरङ्ग कानसम्म पुग्छ। ध्वनिलाई माध्यम चाहिन्छ, शून्यमा जाँदैन।', 'A shaking object shakes the air and the wave reaches the ear. Sound needs a medium and cannot pass through empty space.'),
+    ),
+  ],
+  'g6-science-8': [
+    TopicNote(
+      explain: ('चुम्बकको असर पर्ने वरपरको भाग चुम्बकीय क्षेत्र हो। फलामलाई एकै दिशामा रगडेर वा तारमा विद्युत् बगाएर चुम्बक बनाइन्छ।', 'The area where a magnet acts is its field. Iron becomes a magnet by rubbing one way or by current in a coil around it.'),
+    ),
+    TopicNote(
+      explain: ('तारका फन्का वा विद्युत् बढाउँदा विद्युत् चुम्बक बलियो हुन्छ। घण्टी र क्रेनमा यसको प्रयोग हुन्छ।', 'More turns of wire or more current makes an electromagnet stronger. It is used in bells and cranes.'),
+    ),
+    TopicNote(
+      explain: ('तामा र जस्ताका पाता अम्लीय घोलमा राख्दा विद्युत् निस्कन्छ। परिपथ चित्रमा सेल, स्विच र चिमका सङ्केत कोरिन्छ।', 'Copper and zinc plates in an acidic solution give electricity. Circuit diagrams use symbols for cell, switch and bulb.'),
+    ),
+    TopicNote(
+      explain: ('धेरै विद्युत् बग्दा तार तात्छ। फ्युज पग्लेर वा एमसिबी झरेर परिपथ काट्छ र आगलागीबाट जोगाउँछ।', 'Too much current heats wires. A fuse melts or an MCB trips to cut the circuit and prevent fire.'),
+    ),
+  ],
+  'g6-science-9': [
+    TopicNote(
+      explain: ('नुनपानी घोल हो, धमिलो पानी सस्पेन्सन हो र दुध कोलोइड हो। सस्पेन्सनका कण राखेपछि थिग्रिन्छन्।', 'Salt water is a solution, muddy water a suspension and milk a colloid. The particles of a suspension settle when left.'),
+    ),
+    TopicNote(
+      explain: ('वाष्पीकरणले नुन, आसवनले शुद्ध पानी, क्रोमाटोग्राफीले मसीका रङ र सेन्ट्रिफ्यूजले नौनी छुट्याउँछ।', 'Evaporation gives salt, distillation pure water, chromatography the colours of ink, and spinning separates cream.'),
+    ),
+  ],
+  'g6-science-10': [
+    TopicNote(
+      explain: ('नुन र बेकिङ सोडा खानामा, साबुन र डिटर्जेन्ट सफाइमा प्रयोग हुन्छ। फिनोलजस्ता सफाइका झोल बच्चाबाट टाढा राख्नुपर्छ।', 'Salt and baking soda are for food, soap and detergent for cleaning. Keep cleaning liquids such as phenol away from children.'),
+    ),
+    TopicNote(
+      explain: ('धातु टल्कन्छ, पिटेर पाता बन्छ र ताप तथा विद्युत् राम्ररी बोक्छ। कोइला र गन्धकजस्ता अधातुमा यी गुण प्रायः हुँदैनन्।', 'Metals shine, can be beaten into sheets and carry heat and electricity well. Non-metals such as coal and sulphur mostly do not.'),
+    ),
+  ],
+  'g6-science-11': [
+    TopicNote(
+      explain: ('चट्टान टुक्रिएर र कुहिएका वस्तु मिसिएर हजारौँ वर्षमा माटो बन्छ। रुख र गह्राले माटो बग्न दिँदैनन्।', 'Broken rock and rotted matter form soil over thousands of years. Trees and terraces stop it being washed away.'),
+    ),
+    TopicNote(
+      explain: ('प्लास्टिक, धेरै रासायनिक मल र विषादीले माटो बिगार्छन्। कम्पोस्ट मल र फोहोर छुट्याउने बानीले जोगाउँछ।', 'Plastic and too much chemical fertiliser and pesticide harm soil. Compost and sorting waste protect it.'),
+    ),
+    TopicNote(
+      explain: ('पृथ्वीका तह क्रस्ट, म्यान्टल र कोर हुन्। अक्ष ढल्केको पृथ्वीले सूर्यको परिक्रमा गर्दा ऋतु बदलिन्छ।', 'The layers of the earth are crust, mantle and core. Seasons change as the tilted earth goes round the sun.'),
+    ),
+    TopicNote(
+      explain: ('सूर्य, आठ ग्रह, उपग्रह, शिशुग्रह, पुच्छ्रेतारा र उल्का मिलेर सौर्यमण्डल बन्छ। सूर्यले ताप र प्रकाश दिन्छ।', 'The sun, eight planets, moons, asteroids, comets and meteors form the solar system. The sun gives heat and light.'),
+    ),
+  ],
+  'g7-science-1': [
+    TopicNote(
+      explain: ('प्रतिवेदनमा शीर्षक, उद्देश्य, अनुमान, सामग्री, चित्र, विधि, नतिजा र निष्कर्ष क्रमैले लेखिन्छ।', 'A report gives title, aim, guess, materials, diagram, method, result and conclusion in order.'),
+    ),
+    TopicNote(
+      explain: ('मोडेलले धेरै ठुलो, सानो वा लुकेको कुरा सजिलै देखाउँछ। पहिले उद्देश्य र नक्सा, त्यसपछि सामग्री र निर्माण हुन्छ।', 'A model shows something too big, small or hidden. First decide the aim and sketch, then collect materials and build.'),
+    ),
+  ],
+  'g7-science-2': [
+    TopicNote(
+      explain: ('मोबाइल, कम्प्युटर, प्रिन्टर र प्रोजेक्टर आइसिटीका साधन हुन्। यिनले सूचना लिन, राख्न र पठाउन मद्दत गर्छन्।', 'Mobile phones, computers, printers and projectors are ICT devices. They help take in, keep and send information.'),
+    ),
+    TopicNote(
+      explain: ('ब्राउजरले वेबपेज खोल्छ। इमेल पठाउन ठेगाना, विषय र सन्देश चाहिन्छ। पासवर्ड अरूलाई दिनु हुँदैन।', 'A browser opens web pages. An email needs an address, a subject and a message. Never share a password.'),
+    ),
+    TopicNote(
+      explain: ('तथ्याङ्क छानेर चार्टको प्रकार रोजेपछि ग्राफ बन्छ। तुलना गर्न स्तम्भचित्र र परिवर्तन देखाउन रेखाचित्र राम्रो हुन्छ।', 'Select the data and choose a chart type. Bars are good for comparing and lines for showing change.'),
+    ),
+    TopicNote(
+      explain: ('काट्ने, उज्यालो मिलाउने र घुमाउने साधारण सम्पादन हुन्। अरूको फोटो खिच्न र राख्न पहिले सोध्नुपर्छ।', 'Cropping, brightening and turning are simple edits. Ask people before taking or sharing their photo.'),
+    ),
+    TopicNote(
+      explain: ('भाइरसले फाइल बिगार्न वा चोर्न सक्छ। एन्टिभाइरस राख्ने, अपडेट गर्ने र नचिनेको लिङ्क नखोल्ने गर्नुपर्छ।', 'A virus can damage or steal files. Use antivirus, keep updates on and do not open unknown links.'),
+    ),
+    TopicNote(
+      explain: ('अपरेटिङ सिस्टमले कम्प्युटर चलाउँछ, एप्लिकेसनले काम गर्छ। अरूलाई सम्मान गर्ने र अरूको काम नचोर्ने नियम पालना गर्नुपर्छ।', 'The operating system runs the computer and applications do tasks. Respect others online and do not copy their work.'),
+    ),
+  ],
+  'g7-science-3': [
+    TopicNote(
+      explain: ('मुला रूपान्तरित जरा, आलु रूपान्तरित काण्ड र सिउँडीका काँडा रूपान्तरित पात हुन्।', 'A radish is a changed root, a potato a changed stem, and the spines of a cactus are changed leaves.'),
+    ),
+    TopicNote(
+      explain: ('गँड्यौलाको शरीर खण्ड खण्ड, कीराका खुट्टा खण्ड भएका र शङ्खेकीराको शरीर नरम हुन्छ। तारा माछामा काँडा हुन्छन्।', 'Earthworms have ringed bodies, insects jointed legs, snails soft bodies, and starfish have spiny skin.'),
+    ),
+    TopicNote(
+      explain: ('दुवै कोषमा झिल्ली, न्युक्लियस र साइटोप्लाज्म हुन्छ। वनस्पति कोषमा कोषभित्ता र हरितलवक पनि हुन्छ।', 'Both cells have a membrane, nucleus and cytoplasm. Plant cells also have a cell wall, and green ones have chloroplasts.'),
+    ),
+  ],
+  'g7-science-4': [
+    TopicNote(
+      explain: ('घाम, हावा र पानी नवीकरणीय स्रोत हुन्। कोइला र खनिज तेल अनवीकरणीय हुन्, सकिएपछि छिट्टै बन्दैनन्।', 'Sunlight, wind and water are renewable. Coal and oil are non-renewable; once used they do not form again soon.'),
+    ),
+    TopicNote(
+      explain: ('जलाधार भनेको एउटै नदीमा पानी बग्ने क्षेत्र हो। सिमसारले पानी जम्मा गर्छ, सफा गर्छ र चराचुरुङ्गीलाई बास दिन्छ।', 'A watershed is the land that drains to one river. Wetlands store and clean water and give birds a home.'),
+    ),
+    TopicNote(
+      explain: ('वन फँडानी, जथाभाबी निर्माण र धेरै प्रयोगले स्रोत घट्छ। यसले पहिरो, पानीको अभाव र जीव लोप ल्याउँछ।', 'Cutting forests, careless building and overuse reduce resources. This brings landslides, water shortage and loss of species.'),
+    ),
+    TopicNote(
+      explain: ('कम गर्ने, फेरि प्रयोग गर्ने र नयाँ बनाउने तीन राम्रा उपाय हुन्। कुहिने फोहोरबाट मल बनाउन सकिन्छ।', 'Reduce, reuse and recycle are three good ways. Waste that rots can be made into compost.'),
+    ),
+  ],
+  'g7-science-5': [
+    TopicNote(
+      explain: ('बिरुवामा जराले सोसेको पानी जाइलमबाट माथि जान्छ। जनावरमा रगतले खाना र अक्सिजन पुर्‍याउँछ।', 'In plants, water taken in by roots rises through the xylem. In animals, blood carries food and oxygen.'),
+    ),
+    TopicNote(
+      explain: ('शरीरमा बनेका नचाहिने वस्तु बाहिर फाल्नु निष्कासन हो। मृगौलाले पिसाब, छालाले पसिना र फोक्सोले कार्बन डाइअक्साइड फाल्छ।', 'Excretion removes waste made in the body. Kidneys make urine, skin sweat, and lungs breathe out carbon dioxide.'),
+    ),
+    TopicNote(
+      explain: ('कोषले अक्सिजन प्रयोग गरी खानाबाट शक्ति निकाल्छ र कार्बन डाइअक्साइड बन्छ। बिरुवाले पनि दिनरात सास फेर्छ।', 'Cells use oxygen to release energy from food and form carbon dioxide. Plants also respire day and night.'),
+    ),
+  ],
+  'g7-science-6': [
+    TopicNote(
+      explain: ('दुरी हिँडेको पूरा बाटो हो, स्थानान्तरण सुरुदेखि अन्त्यसम्मको सिधा दुरी र दिशा हो। औसत गति = दुरी ÷ समय।', 'Distance is the whole path; displacement is the straight line from start to end with direction. Average speed = distance ÷ time.'),
+    ),
+    TopicNote(
+      explain: ('पृथ्वीले वस्तुलाई आफूतिर तान्ने बल गुरुत्व बल हो। पिण्ड जहाँ पनि उही रहन्छ, तर तौल चन्द्रमामा कम हुन्छ।', 'Gravity is the pull of the earth on things. Mass stays the same everywhere, but weight is less on the moon.'),
+    ),
+    TopicNote(
+      explain: ('घर्षणले हिँड्न र ब्रेक लगाउन मद्दत गर्छ तर मेसिन खियाउँछ। तेल, बेयरिङ र चिल्लो सतहले घर्षण घटाउँछ।', 'Friction helps us walk and brake but wears machines. Oil, bearings and smooth surfaces reduce it.'),
+    ),
+    TopicNote(
+      explain: ('बलले वस्तु सर्दा कार्य हुन्छ: कार्य = बल × दुरी, एकाइ जुल। सामर्थ्य = कार्य ÷ समय, एकाइ वाट।', 'Work is done when a force moves a thing: work = force × distance, in joules. Power = work ÷ time, in watts.'),
+    ),
+  ],
+  'g7-science-7': [
+    TopicNote(
+      explain: ('सोलार र जलविद्युत् नवीकरणीय, कोइला र पेट्रोल जीवावशेष इन्धन हुन्। नचाहिँदा बत्ती निभाउनु पनि बचत हो।', 'Solar and hydropower are renewable; coal and petrol are fossil fuels. Switching off unused lights also saves energy.'),
+    ),
+    TopicNote(
+      explain: ('तापक्रमले कति तातो छ भन्ने देखाउँछ। पानी ०° सेल्सियसमा जम्छ र १००° मा उम्लन्छ। केल्भिन = सेल्सियस + २७३।', 'Temperature shows how hot a thing is. Water freezes at 0 °C and boils at 100 °C. Kelvin = Celsius + 273.'),
+    ),
+    TopicNote(
+      explain: ('एक सेकेन्डमा हुने कम्पन आवृत्ति हो, एकाइ हर्ज। एम्प्लिट्युड बढे ध्वनि ठुलो हुन्छ। वेग = आवृत्ति × तरङ्ग लम्बाइ।', 'Frequency is vibrations in one second, in hertz. Greater amplitude is louder. Speed = frequency × wavelength.'),
+    ),
+    TopicNote(
+      explain: ('ऐनामा पर्ने र फर्किने कोण बराबर हुन्छ। समतल ऐनाले उत्रै साइजको आकृति बनाउँछ। पेरिस्कोपमा दुई ऐना हुन्छन्।', 'The angles of light going to and from a mirror are equal. A plane mirror gives a same-size image. A periscope has two mirrors.'),
+    ),
+  ],
+  'g7-science-8': [
+    TopicNote(
+      explain: ('रगड्दा वस्तुमा चार्ज जम्मा हुन्छ। बादलको ठुलो चार्ज बग्दा चट्याङ पर्छ। त्यतिबेला घरभित्र बस्ने र रुखमुनि नबस्ने।', 'Rubbing gathers charge on things. A large charge flowing from a cloud is lightning. Stay indoors then, never under a tree.'),
+    ),
+    TopicNote(
+      explain: ('चार्जको बहाव धारा हो। सेल श्रेणीक्रममा जोड्दा भोल्टेज थपिन्छ, समानान्तरमा भोल्टेज उही रहन्छ र धेरै बेर चल्छ।', 'Current is a flow of charge. Cells in series add their voltage; in parallel the voltage stays and they last longer.'),
+    ),
+  ],
+  'g7-science-9': [
+    TopicNote(
+      explain: ('घनत्व = पिण्ड ÷ आयतन। पानीको घनत्व १ ग्राम प्रति घन सेन्टिमिटर हुन्छ। योभन्दा कम घनत्वको वस्तु पानीमा तैरिन्छ।', 'Density = mass ÷ volume. Water has a density of 1 g per cubic cm. Things less dense than this float in it.'),
+    ),
+    TopicNote(
+      explain: ('एकै किसिमका परमाणु मिलेर तत्त्व बन्छ। परमाणुमा प्रोटोन, न्युट्रोन र इलेक्ट्रोन हुन्छन्। पानी हाइड्रोजन र अक्सिजनको यौगिक हो।', 'An element has one kind of atom. Atoms have protons, neutrons and electrons. Water is a compound of hydrogen and oxygen.'),
+    ),
+    TopicNote(
+      explain: ('बरफ पग्लनु भौतिक परिवर्तन हो, नयाँ पदार्थ बन्दैन। कागज जल्नु र फलाममा खिया लाग्नु रासायनिक परिवर्तन हुन्।', 'Melting ice is a physical change; nothing new forms. Burning paper and rusting iron are chemical changes.'),
+    ),
+  ],
+  'g7-science-10': [
+    TopicNote(
+      explain: ('कागती अमिलो अम्ल हो, साबुनपानी क्षारीय हुन्छ। अम्लले निलो लिटमस रातो र क्षारले रातो लिटमस निलो बनाउँछ।', 'Lemon is acidic and soapy water is basic. Acids turn blue litmus red and bases turn red litmus blue.'),
+    ),
+    TopicNote(
+      explain: ('सूचकले रङ बदलेर अम्ल र क्षार चिनाउँछ। लालीगुराँस वा बन्दाको रसमा कागज डुबाएर सूचक कागज बनाउन सकिन्छ।', 'An indicator shows acid and base by its colour. Paper dipped in red cabbage or rhododendron juice can serve as one.'),
+    ),
+    TopicNote(
+      explain: ('तामा तारमा, एलुमिनियम भाँडामा, जस्ता फलाम जोगाउन र सुन गहनामा प्रयोग हुन्छ। गन्धक र आयोडिन अधातु हुन्।', 'Copper is used for wires, aluminium for pots, zinc to protect iron and gold for jewellery. Sulphur and iodine are non-metals.'),
+    ),
+  ],
+  'g7-science-11': [
+    TopicNote(
+      explain: ('पग्लिएको म्याग्मा सेलाएर आग्नेय, थुप्रिएर पत्रे र ताप तथा चापले बदलिएर परिवर्तित चट्टान बन्छ।', 'Cooled magma makes igneous rock, settled layers sedimentary rock, and heat with pressure makes metamorphic rock.'),
+    ),
+    TopicNote(
+      explain: ('बुध सबैभन्दा सानो र सूर्यको नजिक छ। बृहस्पति सबैभन्दा ठुलो छ। टाढाका ग्रहलाई सूर्य घुम्न धेरै समय लाग्छ।', 'Mercury is the smallest and nearest the sun. Jupiter is the largest. Far planets take longer to go round the sun.'),
+    ),
+    TopicNote(
+      explain: ('औँसीपछि बढ्दै जाने शुक्ल पक्ष र पूर्णिमापछि घट्दै जाने कृष्ण पक्ष हो। एक चक्र करिब २९ दिन १२ घण्टाको हुन्छ।', 'The moon grows after new moon and shrinks after full moon. One cycle takes about 29 and a half days.'),
+    ),
+    TopicNote(
+      explain: ('चन्द्रमा बिचमा पर्दा सूर्यग्रहण र पृथ्वी बिचमा पर्दा चन्द्रग्रहण लाग्छ। सूर्यग्रहण नाङ्गो आँखाले हेर्नु हुँदैन।', 'The moon in between gives a solar eclipse; the earth in between gives a lunar one. Never look at a solar eclipse with bare eyes.'),
+    ),
+  ],
+  'g5-social-1': [
+    TopicNote(
+      explain: ('एउटै ठाउँमा मिलेर बस्ने परिवारहरू समुदाय हुन्। बाटो, धारा र विद्यालय सबैको सहभागिताले बन्छ र जोगिन्छ।', 'Families living together in one place are a community. Roads, taps and schools are built and kept by everyone.'),
+    ),
+    TopicNote(
+      explain: ('विद्यार्थीले सरसफाइ, वृक्षरोपण र जात्रा वा पर्वको तयारीमा सघाउन सक्छन्।', 'Students can help with cleaning, planting trees and preparing for local festivals.'),
+    ),
+    TopicNote(
+      explain: ('सहयोग, समझदारी र मेलमिलापले समुदाय बलियो बनाउँछ। दुःख पर्दा छिमेकी नै पहिले आउँछन्।', 'Help, understanding and harmony make a community strong. In trouble, neighbours come first.'),
+    ),
+    TopicNote(
+      explain: ('खेती, सिलाइ, पसल र निर्माण सबै काम चाहिन्छ। कुनै पनि काम सानो वा ठुलो हुँदैन।', 'Farming, sewing, shops and building are all needed. No work is small or great.'),
+    ),
+  ],
+  'g5-social-2': [
+    TopicNote(
+      explain: ('पर्म, गुठी र सामूहिक पर्वले मानिसलाई जोड्छ। राम्रो चलन अपनाउने र हानि गर्ने चलन छोड्ने गर्नुपर्छ।', 'Shared farm work, guthi and festivals bring people together. Keep good customs and give up harmful ones.'),
+    ),
+    TopicNote(
+      explain: ('नेपालमा धेरै भाषा, पोसाक र पर्व छन्। अरूको भाषा र पर्वको सम्मान गर्दा सबैको पहिचान जोगिन्छ।', "Nepal has many languages, dresses and festivals. Respecting those of others protects everyone's identity."),
+    ),
+    TopicNote(
+      explain: ('समुदायका लागि राम्रो काम गर्ने शिक्षक, स्वास्थ्यकर्मी वा किसान पनि प्रेरणाका स्रोत हुन्।', 'A teacher, health worker or farmer who does good for the community is also an inspiration.'),
+    ),
+    TopicNote(
+      explain: ('समयमा आउने, मान्यजनको आदर गर्ने, अरूको दुःख बुझ्ने र सहयोग गर्ने असल आचरण हुन्।', "Being on time, respecting elders, understanding others' troubles and helping are good conduct."),
+    ),
+    TopicNote(
+      explain: ('भानुभक्तले रामायण नेपालीमा लेखे। पासाङ ल्हामु शेर्पा सगरमाथा चढ्ने पहिलो नेपाली महिला हुन्। बलभद्र कुँवरले नालापानीमा लडे।', 'Bhanubhakta wrote the Ramayana in Nepali. Pasang Lhamu Sherpa was the first Nepali woman on Everest. Balbhadra Kunwar fought at Nalapani.'),
+    ),
+  ],
+  'g5-social-3': [
+    TopicNote(
+      explain: ('मन्दिर, पोखरी र सामुदायिक वन हाम्रा सम्पदा हुन्। सफा राख्ने, नबिगार्ने र अरूलाई सम्झाउने हाम्रो काम हो।', 'Temples, ponds and community forests are our heritage. We keep them clean, do no damage and remind others.'),
+    ),
+    TopicNote(
+      explain: ('पालो पर्खने र पर्ममा सघाउनेजस्ता नियमले सबैलाई सजिलो बनाउँछ। नियम सबैका लागि बराबर हुन्छ।', 'Rules such as waiting your turn and helping in shared work make life easier. Rules are equal for all.'),
+    ),
+    TopicNote(
+      explain: ('दुवैको कुरा सुन्ने, रिस सेलाउन दिने र मिल्ने उपाय खोज्ने गरे साथीहरूको विवाद मिल्छ।', 'Friends settle a dispute by hearing both sides, letting anger cool and looking for a fair answer.'),
+    ),
+    TopicNote(
+      explain: ('रातोमा रोकिने, हरियोमा जाने। जेब्राक्रसिङबाट दायाँबायाँ हेरेर काट्ने र पेटीमा हिँड्ने गर्नुपर्छ।', 'Stop on red, go on green. Cross at the zebra crossing after looking both ways, and walk on the pavement.'),
+    ),
+    TopicNote(
+      explain: ('प्रहरी १००, दमकल १०१ र एम्बुलेन्स १०२ मा खबर गर्न सकिन्छ। नम्बर घरमा टाँसेर राख्नुहोस्।', 'Call 100 for police, 101 for the fire service and 102 for an ambulance. Keep the numbers on a wall at home.'),
+    ),
+  ],
+  'g5-social-4': [
+    TopicNote(
+      explain: ('भेदभाव नगर्ने, गलत कुरामा बोल्ने र सहयोग गर्ने मानिसले असल समाज बनाउँछन्।', 'People who do not discriminate, who speak against wrong and who help others build a good society.'),
+    ),
+    TopicNote(
+      explain: ('लागुपदार्थले शरीर, मन र परिवारलाई हानि गर्छ। कसैले दिए "हुन्न" भन्ने र विश्वासिलो ठुलो मान्छेलाई सुनाउने।', 'Drugs harm the body, the mind and the family. If offered, say no and tell an adult you trust.'),
+    ),
+    TopicNote(
+      explain: ('ढोका थुन्ने, सामान जथाभाबी नछोड्ने र चोरी भए प्रहरीलाई खबर गर्ने। आफैँ पछ्याउनु हुँदैन।', 'Lock doors, do not leave things about, and report theft to the police. Never chase a thief yourself.'),
+    ),
+    TopicNote(
+      explain: ('विद्यालय, टोल सुधार समिति, क्लब, गुठी र प्रहरी चौकीले सामाजिक समस्या घटाउन मद्दत गर्छन्।', 'Schools, neighbourhood committees, clubs, guthi and police posts help reduce social problems.'),
+    ),
+  ],
+  'g5-social-5': [
+    TopicNote(
+      explain: ('पहिलेको घर, खाना, बाटो र शिक्षा अहिलेभन्दा फरक थियो। हजुरबुबा हजुरआमासँग सोधेर तुलना गर्न सकिन्छ।', 'Houses, food, roads and schooling were different before. Ask grandparents and compare.'),
+    ),
+    TopicNote(
+      explain: ('मन्दिर, दरबार, गढी र पाटीपौवाले पुर्खाको सिप र जीवन देखाउँछन्। त्यसैले यिनलाई जोगाउनुपर्छ।', 'Temples, palaces, forts and rest houses show the skill and life of our ancestors, so we protect them.'),
+    ),
+    TopicNote(
+      explain: ("'ने' नामका ऋषिले पालेको ठाउँ भएकाले नेपाल भनिएको भन्ने एउटा किंवदन्ती छ। किंवदन्ती सुनिँदै आएको कथा हो, प्रमाण होइन।", 'One legend says a sage called Ne looked after the land, so it became Nepal. A legend is a told story, not proof.'),
+    ),
+  ],
+  'g5-social-6': [
+    TopicNote(
+      explain: ('किसान, सिलाइ गर्ने, फलामको काम गर्ने र शिक्षक सबैको श्रमले समाज चल्छ। सबै कामको सम्मान गर्नुपर्छ।', 'Society runs on the work of farmers, tailors, metal workers and teachers. All work deserves respect.'),
+    ),
+    TopicNote(
+      explain: ('आम्दानी हुने खेती, पसल, होटल र घरेलु उद्योग आर्थिक क्रियाकलाप हुन्।', 'Farming, shops, hotels and small industries that earn income are economic activities.'),
+    ),
+    TopicNote(
+      explain: ('आफ्नो ठाउँमा के उत्पादन हुन्छ र कहाँ बिक्री हुन्छ भनी सूची बनाउनुहोस्। स्थानीय वस्तु किन्दा पैसा गाउँमै रहन्छ।', 'List what your area produces and where it is sold. Buying local keeps money in the village.'),
+    ),
+    TopicNote(
+      explain: ('तराईमा अन्न खेती र उद्योग, पहाडमा फलफूल र तरकारी, हिमालमा पशुपालन, पर्यटन र जडीबुटी प्रमुख छन्।', 'Grain and industry lead in the Terai, fruit and vegetables in the hills, and herding, tourism and herbs in the mountains.'),
+    ),
+    TopicNote(
+      explain: ('नेपाली कपडा, जुत्ता र खाद्यवस्तु किन्दा यहीँको रोजगारी बढ्छ। किन्दा गुणस्तर र म्याद पनि हेर्नुपर्छ।', 'Buying Nepali cloth, shoes and food creates jobs here. Check the quality and expiry date too.'),
+    ),
+  ],
+  'g5-social-7': [
+    TopicNote(
+      explain: ('सूर्य वरिपरि आठ ग्रह घुम्छन्। पृथ्वी सूर्यबाट तेस्रो ग्रह हो र चन्द्रमा यसको उपग्रह हो।', 'Eight planets go round the sun. The earth is the third planet from the sun and the moon is its satellite.'),
+    ),
+    TopicNote(
+      explain: ('पृथ्वीको करिब ७१ प्रतिशत भाग पानीले र बाँकी जमिनले ढाकेको छ। वरिपरि हावाको तह वायुमण्डल छ।', 'Water covers about 71 per cent of the earth and land the rest. The layer of air around it is the atmosphere.'),
+    ),
+    TopicNote(
+      explain: ('हिमाली प्रदेश चिसो, पहाडी न्यानो र तराई गर्मी हुन्छ। यसैले खाना, लुगा र घर पनि फरक छन्।', 'The mountains are cold, the hills mild and the Terai hot. So food, clothes and houses differ too.'),
+    ),
+    TopicNote(
+      explain: ('हुरीमा घरभित्र बस्ने र झ्यालबाट टाढा रहने। आगलागीमा निहुरिएर बाहिर निस्कने र १०१ मा खबर गर्ने।', 'In a storm stay inside, away from windows. In a fire keep low, get out and call 101.'),
+    ),
+    TopicNote(
+      explain: ('नक्साको माथि प्रायः उत्तर हुन्छ। सङ्केत हेरेर सिमाना, नदी, सडक र प्रदेश चिन्न सकिन्छ। नेपालमा सात प्रदेश छन्।', 'North is usually at the top. The key shows borders, rivers, roads and provinces. Nepal has seven provinces.'),
+    ),
+  ],
+  'g6-social-1': [
+    TopicNote(
+      explain: ('समुदाय एउटै ठाउँ वा चासो भएका मानिसको समूह हो। समाज त्योभन्दा ठुलो हो र नियम, संस्कार र सम्बन्धले बाँधिन्छ।', 'A community shares a place or interest. Society is larger and is held together by rules, customs and relations.'),
+    ),
+    TopicNote(
+      explain: ('अध्यक्ष वा प्रमुख, उपाध्यक्ष वा उपप्रमुख र वडाका सदस्य निर्वाचनबाट आउँछन्। यी नजिकको सरकार हुन्।', 'The chair or mayor, the deputy and the ward members are elected. This is the government nearest to us.'),
+    ),
+    TopicNote(
+      explain: ('सडक, खानेपानी, विद्यालय र वातावरण संरक्षण स्थानीय तहका प्रमुख विकास कार्य हुन्।', 'Roads, drinking water, schools and care for the environment are the main local development works.'),
+    ),
+    TopicNote(
+      explain: ('शिक्षा, स्वास्थ्य, यातायात, सञ्चार र बिजुली भए अरू विकास सजिलो हुन्छ। त्यसैले यिनलाई पूर्वाधार भनिन्छ।', 'With education, health, transport, communication and electricity other development is easier, so they are its foundations.'),
+    ),
+  ],
+  'g6-social-2': [
+    TopicNote(
+      explain: ('कसैले नहेर्दा पनि ठिक काम गर्नु आत्मअनुशासन हो। साँचो बोल्दा अरूको विश्वास बढ्छ।', 'Doing right when nobody is watching is self-discipline. Telling the truth builds trust.'),
+    ),
+    TopicNote(
+      explain: ('दसैँ, तिहार, छठ, इद, ल्होसार र क्रिसमस फरक समुदायका पर्व हुन्। एकअर्काको पर्वमा शुभकामना दिँदा सद्भाव बढ्छ।', 'Dashain, Tihar, Chhath, Eid, Lhosar and Christmas belong to different communities. Greeting each other builds harmony.'),
+    ),
+    TopicNote(
+      explain: ('विविध संस्कृति, सगरमाथा, लुम्बिनी र विश्व सम्पदा सूचीका ठाउँ हाम्रो पहिचान हुन्।', 'Our many cultures, Everest, Lumbini and the places on the world heritage list are our identity.'),
+    ),
+    TopicNote(
+      explain: ('जयपृथ्वीबहादुर सिंहले शिक्षा र मानवताका लागि काम गरे। खगेन्द्र बस्नेतले अपाङ्गता भएका मानिसका लागि केन्द्र खोले।', 'Jaya Prithvi Bahadur Singh worked for education and humanity. Khagendra Basnet founded a centre for people with disabilities.'),
+    ),
+    TopicNote(
+      explain: ('बालक्लबमा बालबालिका आफैँ छलफल गर्छन् र निर्णय लिन्छन्। स्काउटले सेवा, अनुशासन र सहकार्य सिकाउँछ।', 'In a child club children discuss and decide themselves. Scouting teaches service, discipline and teamwork.'),
+    ),
+  ],
+  'g6-social-3': [
+    TopicNote(
+      explain: ('अधिकार पाउने कुरा हो र कर्तव्य गर्नुपर्ने काम हो। शिक्षा पाउनु अधिकार, कानुन मान्नु कर्तव्य हो।', 'A right is what we receive and a duty what we must do. Education is a right; obeying the law is a duty.'),
+    ),
+    TopicNote(
+      explain: ('सबैको कुरा सुन्ने, धेरैको मतले निर्णय गर्ने र थोरैको मतको पनि सम्मान गर्ने लोकतान्त्रिक बानी हुन्।', 'Hearing everyone, deciding by majority and respecting the minority are democratic habits.'),
+    ),
+    TopicNote(
+      explain: ('नाम, शिक्षा, स्वास्थ्य, संरक्षण र सहभागिता बालबालिकाका अधिकार हुन्। नेपालमा १८ वर्ष नपुगेकालाई बालबालिका भनिन्छ।', 'Name, education, health, protection and taking part are child rights. In Nepal a child is anyone under 18.'),
+    ),
+    TopicNote(
+      explain: ('सामाजिक नियम चलनले र कानुन राज्यले बनाउँछ। कानुन तोड्दा सजाय हुन्छ।', 'Social rules come from custom and laws from the state. Breaking a law brings punishment.'),
+    ),
+    TopicNote(
+      explain: ('नचिनेको मान्छेसँग एक्लै नजाने, डर लागे चिच्याउने र विश्वासिलो ठुलो मान्छेलाई भन्ने। बाल हेल्पलाइन १०९८ हो।', 'Do not go alone with strangers, shout if afraid and tell a trusted adult. The child helpline is 1098.'),
+    ),
+    TopicNote(
+      explain: ('सङ्केत बत्ती, जेब्राक्रसिङ र हेल्मेटको नियमले ज्यान जोगाउँछ। सडकमा मोबाइल चलाउँदै हिँड्नु हुँदैन।', 'Traffic lights, zebra crossings and helmets save lives. Do not use a phone while walking on the road.'),
+    ),
+  ],
+  'g6-social-4': [
+    TopicNote(
+      explain: ('बोक्सीको आरोप, छुवाछुत, घरेलु हिंसा र बालश्रम समाजका समस्या हुन्। यी कानुनविपरीत पनि छन्।', 'Witchcraft accusations, untouchability, domestic violence and child labour are social problems. They are also against the law.'),
+    ),
+    TopicNote(
+      explain: ('पहिले आफूले भेदभाव नगर्ने, परिवारमा छलफल गर्ने र संस्थाले सचेतना फैलाउने काम गर्छन्।', 'First we ourselves do not discriminate, families talk about it, and organisations spread awareness.'),
+    ),
+    TopicNote(
+      explain: ('"तिमीले" को सट्टा "मलाई यस्तो लाग्यो" भनेर कुरा गर्दा विवाद घट्छ। ध्यान दिएर सुन्नु आधा समाधान हो।', 'Saying "I felt this" and not "you did this" cools a dispute. Listening well is half the solution.'),
+    ),
+  ],
+  'g6-social-5': [
+    TopicNote(
+      explain: ('पृथ्वीनारायण शाहले गोरखाबाट एकीकरण सुरु गरे। नुवाकोटपछि काठमाडौँ उपत्यका गोरखामा मिल्यो।', 'Prithvi Narayan Shah began unification from Gorkha. After Nuwakot, the Kathmandu Valley joined Gorkha.'),
+    ),
+    TopicNote(
+      explain: ('सन् १८१४ देखि १८१६ सम्म युद्ध भयो। सन् १८१६ को सुगौली सन्धिपछि नेपालले ठुलो भूभाग गुमायो।', 'The war lasted from 1814 to 1816. After the Sugauli treaty of 1816 Nepal lost much land.'),
+    ),
+    TopicNote(
+      explain: ('सन् १८४६ देखि १९५१ सम्म १०४ वर्ष राणा शासन रह्यो। सर्वसाधारणलाई शिक्षा र बोल्ने स्वतन्त्रता थिएन।', 'The Ranas ruled for 104 years, from 1846 to 1951. Common people had little schooling and no freedom to speak.'),
+    ),
+    TopicNote(
+      explain: ('२००७ मा राणा शासन अन्त्य भयो, २०४६ मा बहुदल फर्कियो, २०६५ मा गणतन्त्र आयो र २०७२ मा संविधान बन्यो।', 'Rana rule ended in 2007 BS, parties returned in 2046, the republic came in 2065 and the constitution in 2072.'),
+    ),
+    TopicNote(
+      explain: ('मिथिलाको केन्द्र जनकपुर हो। मैथिली भाषा, मिथिला चित्र र छठ पर्व यसका पहिचान हुन्।', 'Janakpur is the centre of Mithila. The Maithili language, Mithila painting and Chhath mark its identity.'),
+    ),
+  ],
+  'g6-social-6': [
+    TopicNote(
+      explain: ('कृषिले कच्चा पदार्थ दिन्छ, उद्योगले वस्तु बनाउँछ, व्यापारले बेच्छ, सेवाले शिक्षा र उपचारजस्ता काम गर्छ।', 'Farming gives raw materials, industry makes goods, trade sells them, and services do work such as teaching and care.'),
+    ),
+    TopicNote(
+      explain: ('भूमि, जल, वन, खनिज र दक्ष मानिस हाम्रा स्रोत हुन्। सही प्रयोग गरे आम्दानी र रोजगारी बढ्छ।', 'Land, water, forests, minerals and skilled people are our resources. Used well, they bring income and jobs.'),
+    ),
+  ],
+  'g6-social-7': [
+    TopicNote(
+      explain: ('भूमध्यरेखा ०° अक्षांश र ग्रिनविच ०° देशान्तर हो। यी रेखाले ठाउँको ठेगाना दिन्छन्।', 'The equator is 0° latitude and Greenwich 0° longitude. These lines give the address of a place.'),
+    ),
+    TopicNote(
+      explain: ('पृथ्वीमा सात महादेश र पाँच महासागर छन्। वायुमण्डलले हानिकारक किरण छेक्छ र न्यानो राख्छ।', 'The earth has seven continents and five oceans. The atmosphere blocks harmful rays and keeps us warm.'),
+    ),
+    TopicNote(
+      explain: ('कोसी, गण्डकी र कर्णाली ठुला नदी प्रणाली हुन्। उचाइ बढ्दा चिसो बढ्छ र वनस्पति पनि बदलिन्छ।', 'The Koshi, Gandaki and Karnali are the large river systems. Higher up it is colder and the plants change.'),
+    ),
+    TopicNote(
+      explain: ('पानी र मलिलो माटो भएको ठाउँमा बस्ती बाक्लो हुन्छ। स्रोतअनुसार मानिसको काम पनि फरक हुन्छ।', "Settlements are dense where there is water and good soil. People's work differs with the resources."),
+    ),
+    TopicNote(
+      explain: ('पहिले दिशा र सिमाना, त्यसपछि सडक, नदी, विद्यालय र स्वास्थ्य चौकीका सङ्केत राख्नुहोस्।', 'First draw direction and border, then symbols for roads, rivers, schools and the health post.'),
+    ),
+    TopicNote(
+      explain: ('बाढीपहिरोको सङ्केत देखे अग्लो सुरक्षित ठाउँमा जाने। डढेलोबाट बच्न सुक्खामा वनमा आगो नलगाउने।', 'At signs of flood or landslide go to safe higher ground. Never light fires in the forest in the dry season.'),
+    ),
+  ],
+  'g6-social-8': [
+    TopicNote(
+      explain: ('जन्म, मृत्यु र बसाइँसराइले जनसङ्ख्या बदल्छ। जनगणना र घटना दर्ता यसका स्रोत हुन्।', 'Birth, death and migration change population. The census and registration of events are the sources.'),
+    ),
+    TopicNote(
+      explain: ('नेपालमा प्रायः दश दश वर्षमा जनगणना हुन्छ। पछिल्लो जनगणना वि.सं. २०७८ मा भएको हो।', 'Nepal counts its people about every ten years. The latest census was in 2078 BS.'),
+    ),
+    TopicNote(
+      explain: ('वि.सं. २०७८ को जनगणनामा नेपालको जनसङ्ख्या करिब २ करोड ९२ लाख थियो। बढीजसो मानिस तराईमा बस्छन्।', 'The census of 2078 BS counted about 2 crore 92 lakh (29.2 million) people. More than half live in the Terai.'),
+    ),
+  ],
+  'g6-social-9': [
+    TopicNote(
+      explain: ('नेपालका छिमेकी भारत र चीन हुन्। व्यापार, यातायात र विपद्को सहयोगका लागि राम्रो सम्बन्ध चाहिन्छ।', "Nepal's neighbours are India and China. Good relations are needed for trade, transport and help in disasters."),
+    ),
+    TopicNote(
+      explain: ('इन्टरनेटमा सबै कुरा साँचो हुँदैन। पासवर्ड र घरको ठेगाना कसैलाई नदिने र नराम्रो सन्देश आए ठुलालाई देखाउने।', 'Not everything online is true. Never share passwords or your address, and show bad messages to an adult.'),
+    ),
+    TopicNote(
+      explain: ('समाचारबाट के, कहाँ, कहिले र किन भयो भन्ने टिप्नुहोस् र आफ्नो जीवनमा पर्ने असर सोच्नुहोस्।', 'From the news note what, where, when and why, and think how it affects our lives.'),
+    ),
+  ],
+  'g7-social-1': [
+    TopicNote(
+      explain: ('सुरुमा मानिस सिकार र कन्दमूलमा बाँच्थे। खेती सुरु भएपछि गाउँ बने र पछि सहर, लिपि र राज्य आए।', 'At first people lived by hunting and gathering. Farming brought villages, and later towns, writing and states.'),
+    ),
+    TopicNote(
+      explain: ('परिवार, साथी, विद्यालय र सञ्चारबाट समाजमा बस्ने तरिका सिक्नु सामाजिकीकरण हो।', 'Learning how to live in society from family, friends, school and media is socialisation.'),
+    ),
+    TopicNote(
+      explain: ('यसले जिल्लाभित्रका स्थानीय तहबिच समन्वय गर्छ र विकास निर्माणको अनुगमन गर्छ।', 'It coordinates the local governments of a district and watches over development work.'),
+    ),
+    TopicNote(
+      explain: ('शिक्षा, स्वास्थ्य, यातायात र सञ्चार बढेका छन् तर दुर्गम ठाउँमा अझै कम छन्। आफ्नो ठाउँको अवस्था तुलना गर्नुहोस्।', 'Education, health, transport and communication have grown but are still weak in remote places. Compare your area.'),
+    ),
+    TopicNote(
+      explain: ('जिल्लाको माटो, नदी, वन, पर्यटन स्थल र मानिसको सिप हेरेर कुन विकास सम्भव छ भनी छलफल गर्नुहोस्।', 'Look at the soil, rivers, forests, tourist sites and skills of the district and discuss what could grow.'),
+    ),
+  ],
+  'g7-social-2': [
+    TopicNote(
+      explain: ('इमानदारिता, सहिष्णुता, निष्पक्षता र सेवा सबै धर्म र संस्कृतिले मान्ने मूल्य हुन्।', 'Honesty, tolerance, fairness and service are values shared by all religions and cultures.'),
+    ),
+    TopicNote(
+      explain: ('जन्म, विवाह र मृत्युका संस्कार समुदायअनुसार फरक हुन्छन्। फरकलाई गलत नभनी बुझ्ने प्रयास गर्नुपर्छ।', 'Rites of birth, marriage and death differ between communities. Try to understand a difference, not call it wrong.'),
+    ),
+    TopicNote(
+      explain: ('झ्याउरे, सेलो, देउडा र सोहरजस्ता गीतले ठाउँको जीवन, सुखदुःख र इतिहास बताउँछन्।', 'Songs such as jhyaure, selo, deuda and sohar tell of the life, joys, sorrows and history of a place.'),
+    ),
+    TopicNote(
+      explain: ('झन्डा र राष्ट्रिय गानको सम्मान, कानुनको पालना र सार्वजनिक सम्पत्तिको रक्षा राष्ट्रप्रेम हो।', 'Respecting the flag and anthem, obeying laws and protecting public property is love of country.'),
+    ),
+    TopicNote(
+      explain: ('योगमाया न्यौपानेले अन्यायविरुद्ध बोलिन्। विद्यापति मैथिलीका कवि हुन्। शङ्खधर साख्वासँग नेपाल संवत् जोडिएको छ।', 'Yogmaya Neupane spoke against injustice. Vidyapati was a Maithili poet. Shankhadhar Sakhwa is linked with the Nepal Era.'),
+    ),
+    TopicNote(
+      explain: ('बालक्लबले बालअधिकार, सरसफाइ र बालविवाह रोक्ने अभियान चलाउन सक्छ। पदाधिकारी बालबालिकाले नै छान्छन्।', 'A child club can campaign for child rights, cleanliness and ending child marriage. Children choose its leaders.'),
+    ),
+  ],
+  'g7-social-3': [
+    TopicNote(
+      explain: ('भूमि, जनसङ्ख्या, सरकार र सार्वभौमसत्ता राज्यका मुख्य तत्त्व हुन्। एउटा मात्र नभए पनि राज्य पूरा हुँदैन।', 'Land, people, government and sovereignty are the main parts. Without any one, a state is not complete.'),
+    ),
+    TopicNote(
+      explain: ('अर्काको विचार सुन्ने, सहमति खोज्ने र हार स्वीकार गर्ने बानी घर र कक्षाबाटै सुरु हुन्छ।', 'Listening to others, seeking agreement and accepting defeat begin at home and in class.'),
+    ),
+    TopicNote(
+      explain: ('संविधान देशको मूल कानुन हो। वि.सं. २०७२ को संविधानले नेपाललाई सङ्घीय लोकतान्त्रिक गणतन्त्र मानेको छ।', 'The constitution is the main law. The constitution of 2072 BS makes Nepal a federal democratic republic.'),
+    ),
+    TopicNote(
+      explain: ('मानव अधिकार संसारका सबै मानिसका हुन्। मौलिक हक देशको संविधानमा लेखिन्छ र अदालतले रक्षा गर्छ।', "Human rights belong to everyone in the world. Fundamental rights are in a country's constitution and courts protect them."),
+    ),
+    TopicNote(
+      explain: ('शिक्षा, सम्पत्ति, काम र राजनीतिमा महिलालाई बराबर अधिकार छ। घरमा काम बाँड्नु पनि समानता हो।', 'Women have equal rights to education, property, work and politics. Sharing housework is equality too.'),
+    ),
+    TopicNote(
+      explain: ('प्रदेश सभाले प्रदेशको कानुन बनाउँछ र मुख्यमन्त्री तथा मन्त्रीले लागु गर्छन्।', 'The province assembly makes the laws of the province; the chief minister and ministers carry them out.'),
+    ),
+    TopicNote(
+      explain: ('सेनाले देशको रक्षा, प्रहरीले शान्ति र अपराध अनुसन्धान, सशस्त्र प्रहरीले सिमाना र विपद्मा काम गर्छ।', 'The army defends the country, the police keep peace and investigate crime, and the armed police guard borders and help in disasters.'),
+    ),
+  ],
+  'g7-social-4': [
+    TopicNote(
+      explain: ('असमानता, निरक्षरता, विभेद र शोषणले केही मानिसलाई पछाडि पार्छ र पूरै समाजलाई कमजोर बनाउँछ।', 'Inequality, illiteracy, discrimination and exploitation hold some people back and weaken the whole society.'),
+    ),
+    TopicNote(
+      explain: ('विवाह र भोजमा देखासिखी खर्चले ऋण बढाउँछ। त्यही पैसा शिक्षा र उपचारमा लगाउन सकिन्छ।', 'Spending to show off at weddings and feasts brings debt. The same money could go to education and health.'),
+    ),
+    TopicNote(
+      explain: ('देखासिखी नगर्ने, सबैलाई समान व्यवहार गर्ने र राम्रो संस्कृति जोगाउने गर्नुपर्छ।', 'Do not copy others for show, treat everyone equally and keep what is good in our culture.'),
+    ),
+    TopicNote(
+      explain: ('विद्यालयले सचेतना फैलाउँछ। सरकारी र गैरसरकारी संस्थाले कानुनी सहायता, आश्रय र सिप दिन्छन्।', 'Schools spread awareness. Government and other organisations give legal help, shelter and skills.'),
+    ),
+    TopicNote(
+      explain: ('पहिले तथ्य जान्ने, दुवै पक्ष सुन्ने र दुवैले जित्ने उपाय खोज्ने। कुटपिटले द्वन्द्व झन् बढाउँछ।', 'First learn the facts, hear both sides and seek an answer where both win. Hitting makes conflict worse.'),
+    ),
+    TopicNote(
+      explain: ('शान्ति भनेको लडाइँ नहुनु मात्र होइन, न्याय र सम्मान हुनु पनि हो। माफी माग्ने र दिने बानीले मद्दत गर्छ।', 'Peace is not only the absence of fighting but also justice and respect. Saying sorry and forgiving help.'),
+    ),
+  ],
+  'g7-social-5': [
+    TopicNote(
+      explain: ('मल्लकालमा उपत्यकामा मन्दिर, मूर्ति र सहर फस्टाए। पश्चिममा बाइसी चौबिसी र पूर्वमा सेन राज्यहरू थिए।', 'Under the Mallas temples, sculpture and towns flourished in the valley. The west had the Baisi and Chaubisi states, and the Sen states ruled Palpa and the east.'),
+    ),
+    TopicNote(
+      explain: ('गौतम बुद्ध लुम्बिनीमा जन्मे र शान्तिको सन्देश दिए। अरनिकोले चीनमा नेपाली कला पुर्‍याए।', 'Gautama Buddha was born in Lumbini and taught peace. Araniko took Nepali art to China.'),
+    ),
+    TopicNote(
+      explain: ('जुम्लाको सिँजा उपत्यका खस राज्यको केन्द्र थियो। नेपाली भाषाको पुरानो रूप यहीँसँग जोडिन्छ।', 'The Sinja valley in Jumla was the centre of the Khas kingdom. The old form of the Nepali language is linked with it.'),
+    ),
+  ],
+  'g7-social-6': [
+    TopicNote(
+      explain: ('कृषिमा सिँचाइ, उद्योगमा पुँजी र बिजुली, पर्यटनमा बाटो र प्रचार चाहिन्छ। समस्यासँगै समाधान सोच्नुहोस्।', 'Farming needs irrigation, industry capital and power, and tourism roads and publicity. Think of solutions with the problems.'),
+    ),
+    TopicNote(
+      explain: ('किसानको उखु चिनी कारखानामा जान्छ र व्यापारीले चिनी बेच्छ। एउटा रोकिए अरू पनि रोकिन्छन्।', "A farmer's sugar cane goes to the mill and a trader sells the sugar. If one stops, the others stop."),
+    ),
+    TopicNote(
+      explain: ('किन्दा म्याद, मूल्य र गुणस्तर चिह्न हेर्ने र बिल लिने। ठगिए उजुरी गर्ने अधिकार हुन्छ।', 'Check the expiry date, price and quality mark, and take a bill. If cheated you have the right to complain.'),
+    ),
+  ],
+  'g7-social-7': [
+    TopicNote(
+      explain: ('दैनिक गतिले दिन र रात, वार्षिक गति र ढल्केको अक्षले ऋतु बनाउँछ।', 'The daily spin makes day and night. The yearly journey with the tilted axis makes seasons.'),
+    ),
+    TopicNote(
+      explain: ('पृथ्वीभित्रको बलले पहाड उठाउँछ। नदी, हावा र हिमनदीले खियाएर उपत्यका र मैदान बनाउँछन्।', 'Forces inside the earth raise mountains. Rivers, wind and glaciers wear them into valleys and plains.'),
+    ),
+    TopicNote(
+      explain: ('हिमाल अग्लो र चिसो, पहाड भिरालो र न्यानो, तराई समथर र गर्मी छ। खेती र बसोबास यसैअनुसार फरक छ।', 'The mountains are high and cold, the hills steep and mild, the Terai flat and hot. Farming and homes differ with them.'),
+    ),
+    TopicNote(
+      explain: ('कोसी, मधेश, बागमती, गण्डकी, लुम्बिनी, कर्णाली र सुदूरपश्चिम नेपालका सात प्रदेश हुन्।', 'Koshi, Madhesh, Bagmati, Gandaki, Lumbini, Karnali and Sudurpashchim are the seven provinces of Nepal.'),
+    ),
+    TopicNote(
+      explain: ('कोइला, तेल र वन डढेलोको धुवाँले पृथ्वी तात्दै छ। हिउँ पग्लिने र वर्षा अनियमित हुने असर देखिँदै छ।', 'Smoke from coal, oil and forest fires is warming the earth. Snow melts and rain becomes irregular.'),
+    ),
+    TopicNote(
+      explain: ('भूकम्पमा घुँडा टेक्ने, ओत लाग्ने र समात्ने। विपद्अघि झोला तयार राख्ने, पछि अफवाह नफैलाउने।', 'In an earthquake drop, cover and hold on. Before, keep a bag ready; after, do not spread rumours.'),
+    ),
+    TopicNote(
+      explain: ('नक्सामा स्केल, दिशा र सङ्केत अनिवार्य हुन्छन्। प्रदेशको नक्सामा सदरमुकाम, नदी र राजमार्ग भर्नुहोस्।', 'Every map needs a scale, direction and key. Mark the capital, rivers and highways on the map of your province.'),
+    ),
+  ],
+  'g7-social-8': [
+    TopicNote(
+      explain: ('उमेर र लिङ्गअनुसार जनसङ्ख्या छुट्याइन्छ। काम गर्ने उमेरका धेरै भए देशलाई अवसर हुन्छ।', 'Population is grouped by age and sex. Many people of working age are a chance for the country.'),
+    ),
+    TopicNote(
+      explain: ('जन्म र आउनेले बढाउँछ, मृत्यु र जानेले घटाउँछ। गाउँबाट सहर र विदेश जाँदा गाउँ रित्तिँदै छन्।', 'Births and people arriving add; deaths and people leaving reduce. Villages empty as people move to towns and abroad.'),
+    ),
+    TopicNote(
+      explain: ('मानिसको सङ्ख्या, स्रोत र सेवाबिच सन्तुलन भए शिक्षा, स्वास्थ्य र आवास राम्रो हुन्छ। यही व्यवस्थापन हो।', 'When people, resources and services are in balance, education, health and housing improve. This is management.'),
+    ),
+  ],
+  'g7-social-9': [
+    TopicNote(
+      explain: ('समुद्रसँग नछोएको देश भूपरिवेष्ठित हो। नेपाल, भुटान र अफगानिस्तान एसियाका उदाहरण हुन्।', 'A country that does not touch the sea is landlocked. Nepal, Bhutan and Afghanistan are examples in Asia.'),
+    ),
+    TopicNote(
+      explain: ('सार्क सन् १९८५ मा स्थापना भयो। यसमा आठ दक्षिण एसियाली देश छन् र सचिवालय काठमाडौँमा छ।', 'SAARC was founded in 1985. It has eight South Asian countries and its office is in Kathmandu.'),
+    ),
+    TopicNote(
+      explain: ('सेयर गर्नुअघि साँचो हो कि जाँच्ने। अरूलाई होच्याउने सन्देश वा फोटो पठाउनु अपराध हुन सक्छ।', 'Check whether it is true before sharing. Sending messages or photos that humiliate others can be a crime.'),
+    ),
+    TopicNote(
+      explain: ('एउटै घटनाको समाचार दुई स्रोतमा पढेर तुलना गर्नुहोस्। तथ्य र विचार छुट्याउनुहोस्।', 'Read about the same event in two sources and compare. Separate fact from opinion.'),
+    ),
+  ],
   'g8-science-1': [
     TopicNote(
       explain: ('प्रयोग गर्नु भनेको आफैँ गरेर जाँच्नु हो। प्रयोगशालामा काँच, आगो र रसायन हुने भएकाले पहिले नियम, अनि काम। चस्मा, पन्जा र शिक्षकको अनुमतिको महत्त्व कारणसहित बताउनुहोस्।', "Practical work means testing by doing. A laboratory has glass, fire and chemicals, so rules come before work. Give the reason for each rule: goggles, gloves and the teacher's permission."),

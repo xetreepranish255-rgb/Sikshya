@@ -83,7 +83,7 @@ class S {
       'No classes today. Weekly holiday.');
   String hello(String name) => _t('नमस्ते, $name', 'Namaste, $name');
   String className(int grade, String section) =>
-      _t('कक्षा ${n(grade)} $section', 'Grade $grade $section');
+      _t('कक्षा ${n(grade)} $section', 'Grade $grade $section').trim();
   String role(AppRole r) => switch (r) {
         AppRole.superAdmin => _t('सुपर प्रशासक', 'Super administrator'),
         AppRole.schoolAdmin => _t('विद्यालय प्रशासक', 'School administrator'),
@@ -506,6 +506,10 @@ class S {
   String officialTopics(int edition) => _t(
       'एकाइ र घण्टा सरकारी पाठ्यक्रम ${n(edition)} बाट लिइएका हुन्। मस्यौदा साधारण ढाँचा हो, आफ्नो कक्षाअनुसार मिलाउनुहोस्।',
       'Units and hours come from the official $edition curriculum. Drafts are simple outlines to adjust for your class.');
+  String get otherClass => _t('अर्को कक्षा वा विषय', 'Another class or subject');
+  String get newSocialCurriculum => _t(
+      'सामाजिक अध्ययनको नयाँ पाठ्यक्रम शैक्षिक सत्र २०८४ देखि लागू हुन्छ। यो योजना अहिलेको पाठ्यक्रमअनुसार हो।',
+      'A new Social Studies curriculum starts in the school year 2084. This plan follows the present one.');
   String get createDraft => _t('मस्यौदा बनाउनुहोस्', 'Create draft');
   String planKind(PlanKind k) => switch (k) {
         PlanKind.daily => _t('दैनिक', 'Daily'),

@@ -2,7 +2,7 @@ import 'backend.dart';
 import 'curriculum.dart';
 import 'models.dart';
 
-/// Subjects of each school for the prototype. A school starts with the five
+/// Subjects of each school for the prototype. A school starts with the
 /// official ones and adds its own.
 class SubjectStore {
   final _schools = <String, List<SchoolSubject>>{};
@@ -22,7 +22,7 @@ class SubjectStore {
 
   List<SchoolSubject> _of(String schoolId) => _schools[schoolId] ??= [
         for (final grade in curriculumGrades)
-          for (final (ne, en) in curriculumSubjects)
+          for (final (ne, en) in subjectsOf(grade))
             SchoolSubject(
               id: 'core-$grade-$en',
               grade: grade,

@@ -4,6 +4,9 @@ import 'package:shiksha_setu/data/mock_backend.dart';
 import 'package:shiksha_setu/data/models.dart';
 import 'package:shiksha_setu/data/official_units.dart';
 
+/// Classes 8-10 in the five main subjects have notes with answers and exam practice.
+bool _hasReadyNotes(String unitId) => !RegExp('^g[567]-|^g8-health').hasMatch(unitId);
+
 void main() {
   late MockBackend backend;
   const unit = 'g9-science-7';
@@ -26,6 +29,7 @@ void main() {
     var count = 0;
     for (final units in officialUnits.values) {
       for (final u in units) {
+        if (!_hasReadyNotes(u.id)) continue;
         final ready = (await backend.unitNotes(u.id)).ready;
         expect(ready, isNotNull, reason: u.id);
         expect(ready!.points.length, greaterThanOrEqualTo(2), reason: u.id);
@@ -40,6 +44,8 @@ void main() {
     var count = 0;
     for (final units in officialUnits.values) {
       for (final u in units) {
+        // Language units of Classes 5-7 are taught from the textbook and have none.
+        if (RegExp('^g[567]-(nepali|english)').hasMatch(u.id)) continue;
         final topics = (await backend.unitNotes(u.id)).topics;
         expect(topics.length, u.parts.length, reason: u.id);
         expect(topics.every((t) => t.explain.$1.length > 40 && t.explain.$2.length > 40), isTrue,
@@ -47,13 +53,14 @@ void main() {
         count += topics.length;
       }
     }
-    expect(count, 830);
+    expect(count, 830 + 452);
   });
 
   test('every unit of every subject has exam practice', () async {
     var count = 0;
     for (final MapEntry(:key, value: units) in officialUnits.entries) {
       for (final u in units) {
+        if (!_hasReadyNotes(u.id)) continue;
         final exam = (await backend.unitNotes(u.id)).exam;
         expect(exam, isNotEmpty, reason: u.id);
         count += exam.length;

@@ -23,7 +23,7 @@ void main() {
   }
 
   test('a paper is as close to the marks asked for as it can be, without repeats', () {
-    for (final grade in curriculumGrades) {
+    for (final grade in examGrades) {
       for (final (_, subject) in curriculumSubjects) {
         final all = bank(grade, subject);
         for (final target in [10, 20, 30, 50, 75]) {

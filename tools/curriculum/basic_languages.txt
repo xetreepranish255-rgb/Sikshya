@@ -1,0 +1,111 @@
+# Units and hours: Basic Education Curriculum, Grades 4-5 (2078) and 6-8 (2077).
+# Nepali: hours|ne|en|spelling|grammar. English: hours|title|title|speaking|grammar.
+# The printed rows of Grade 5 Nepali add up to 162 hours, not to 160. We keep the printed rows.
+[5 Nepali 162]
+11|कविता (गीति, देशप्रेम)|Poem: song, love of country|ह्रस्व इकार|नाम र सर्वनाम
+12|कथा (सामाजिक)|Story: social|दीर्घ ईकार|विशेषण
+12|निबन्ध (सञ्चार)|Essay: communication|ह्रस्व उकार|क्रिया
+9|व्यावहारिक लेखन (निवेदन)|Practical writing: application|दीर्घ ऊकार|नामयोगी र क्रियाविशेषण
+13|जीवनी (राष्ट्रिय)|Biography: national|ब/व|निपात, संयोजक र विस्मयादिबोधक
+12|कथा (ऐतिहासिक)|Story: historical|य/ए|शब्द निर्माण
+9|संवाद (कला, संस्कृति)|Dialogue: art and culture|श, ष, स|चिह्न प्रयोग र पदवर्गको पुनरावृत्ति
+10|कविता (सामाजिक)|Poem: social|छ्य/क्ष|पदक्रम
+11|निबन्ध (स्वास्थ्य)|Essay: health|चन्द्रबिन्दु र शिरबिन्दु|वर्तमान काल
+12|कथा (बालमनोविज्ञान)|Story: child psychology|पञ्चम वर्ण|भूत काल
+9|निबन्ध (वन, पर्यावरण)|Essay: forest and environment|हलन्त र अजन्त|भविष्यत् काल
+11|संस्मरण|Memoir|'र' का विभिन्न रूप|अपूर्ण र पूर्ण पक्ष
+10|दैनिकी|Diary|पदयोग र पदवियोग|विभक्ति
+10|कविता (प्रकृतिपरक)|Poem: nature|ह्रस्व इकार र दीर्घ ईकार (पुनरावृत्ति)|लिङ्ग र वचनको सङ्गति
+11|कथा (सामाजिक) - २|Story: social (2)|ह्रस्व उकार र दीर्घ ऊकार (पुनरावृत्ति)|पुरुष र आदरको सङ्गति
+[6 Nepali 160]
+10|कविता (देशभक्ति, नीतिपरक)|Poem: love of country, morals|ह्रस्व इकार|पुरुषवाचक र दर्शक सर्वनाम
+10|कथा (पौराणिक)|Story: mythological|दीर्घ ईकार|सम्बन्धवाचक, प्रश्नवाचक र निजवाचक सर्वनाम
+10|निबन्ध (कला संस्कृति)|Essay: art and culture|ह्रस्व उकार|गुणबोधक र सङ्ख्याबोधक विशेषण
+10|व्यावहारिक लेखन (घरायसी चिठी)|Practical writing: family letter|दीर्घ ऊकार|परिमाणबोधक, सार्वनामिक र भेदक विशेषण
+10|जीवनी (राष्ट्रिय)|Biography: national|ब/व|लेख्य चिह्न
+10|कथा (सामाजिक)|Story: social|य/ए|सामान्य धातु र क्रियापद
+10|वादविवाद|Debate|ऋ/रि|वर्तमान, भूत र भविष्यत् काल
+10|निबन्ध (निजात्मक)|Personal essay|छ/क्ष|अपूर्ण पक्ष र समस्त शब्द
+10|कविता (सामाजिक)|Poem: social|श, ष, स|पूर्ण पक्ष र द्वित्व शब्द
+10|कथा (बालमनोविज्ञान)|Story: child psychology|ग्यँ/ज्ञ|विभक्ति, कर्ता र कर्म कारक
+10|व्यावहारिक लेखन (निवेदन)|Practical writing: application|हलन्त र अजन्त|क्रियायोगी र नामयोगी
+10|जीवनी (अन्तर्राष्ट्रिय)|Biography: international|चन्द्रबिन्दु|संयोजक, विस्मयादिबोधक, निपात र उपसर्ग
+10|कविता (प्रकृतिपरक)|Poem: nature|शिरबिन्दु|लिङ्ग, वचन, आदर र पुरुषको सङ्गति, प्रत्यय
+10|संवाद|Dialogue|पञ्चम वर्ण|लिङ्ग, वचन र आदरका आधारमा वाक्य परिवर्तन
+10|प्रबन्ध (प्रकृति वर्णन)|Article: describing nature|पदयोग र पदवियोग|पुरुषका आधारमा वाक्य परिवर्तन, करण र अकरण
+10|कथा (सामाजिक) - २|Story: social (2)|'र' का विभिन्न रूप|सामान्यार्थ, आज्ञार्थ र सम्भावनार्थ
+[7 Nepali 160]
+10|गीति कविता (देशभक्ति, नीतिपरक)|Song-poem: love of country, morals|ह्रस्व इकार|नाम, सर्वनाम र सङ्गति
+10|कथा (लोक)|Folk tale|दीर्घ ईकार|विशेषण, प्रेरणार्थक धातु र असमापक क्रिया
+9|संवाद|Dialogue|ह्रस्व उकार|लेख्य चिह्न
+9|जीवनी (राष्ट्रिय)|Biography: national|दीर्घ ऊकार|लिङ्ग, वचन, आदर र पुरुषको सङ्गति
+9|प्रबन्ध (योग र स्वास्थ्य)|Article: yoga and health|ब/व|वर्तमान, भूत र भविष्यत् काल
+9|व्यावहारिक लेखन (घरायसी चिठी)|Practical writing: family letter|य/ए|अपूर्ण पक्ष र द्वित्व शब्द
+10|कथा (सामाजिक)|Story: social|ऋ/रि|पूर्ण पक्ष
+9|निबन्ध (निजात्मक)|Personal essay|छ/क्ष|कारक र विभक्ति
+10|कविता (सामाजिक)|Poem: social|श, ष, स|क्रियायोगी र नामयोगी
+9|दैनिकी|Diary|ग्यँ/ज्ञ|संयोजक, विस्मयादिबोधक र निपात
+10|कथा (बालमनोविज्ञान)|Story: child psychology|हलन्त र अजन्त|लिङ्ग र वचनका आधारमा वाक्य परिवर्तन
+9|जीवनी (अन्तर्राष्ट्रिय)|Biography: international|चन्द्रबिन्दु|पुरुष र आदरका आधारमा वाक्य परिवर्तन, उपसर्ग
+9|वक्तृता|Speech|शिरबिन्दु|करण र अकरण, प्रत्यय
+9|नियात्रा|Travel writing|पञ्चम वर्ण|शब्दवर्ग, काल र पक्ष
+10|गद्य कविता (प्रकृतिपरक)|Prose poem: nature|पदयोग|वाक्य संश्लेषण र विश्लेषण, समस्त शब्द
+9|व्यावहारिक लेखन (सम्मान पत्र)|Practical writing: letter of honour|पदवियोग|सामान्यार्थ, आज्ञार्थ, सम्भावनार्थ, इच्छार्थ र सङ्केतार्थ
+10|कथा (सामाजिक) - २|Story: social (2)|'र' का विभिन्न रूप|कर्तृवाच्य, कर्मवाच्य र भाववाच्य
+[5 English 160]
+9|Introducing and leave-taking|Introducing and leave-taking|Meeting people and saying goodbye|Present simple, prepositions of time
+9|Expressing possession|Expressing possession|Saying whose it is|Possessive adjectives and pronouns
+9|Asking for information|Asking for information|Asking where, when and who|Questions, past of "be", adverbs of frequency
+9|Requesting and apologizing|Requesting and apologizing|Asking politely and saying sorry|Questions and negatives
+9|Congratulating and thanking|Congratulating and thanking|Congratulating and thanking|Adverbs, exclamation mark
+9|Expressing quantity|Expressing quantity|Talking about how much and how many|Much, many, a lot of, a and an
+9|Making comparison|Making comparison|Comparing people and things|Comparatives and superlatives
+9|Describing location|Describing location|Saying where things are|Prepositions of place
+9|Stating facts and truths|Stating facts and truths|Telling facts|Present simple with negatives
+9|Giving instructions and directions|Giving instructions and directions|Giving directions|Imperatives, prepositions of direction
+10|Narrating past events|Narrating past events|Telling what happened|Past simple and past continuous
+10|Asking for and giving reasons|Asking for and giving reasons|Asking why and answering|Past simple, and, but, because
+10|Describing people, places and things|Describing people, places and things|Describing|Adjectives, present continuous, there is and there are
+10|Expressing likes and dislikes|Expressing likes and dislikes|Saying what you like|Like, hate, enjoy, love with verb + ing
+10|Expressing ability|Expressing ability|Saying what you can do|Can, could and their negatives
+10|Agreeing and disagreeing|Agreeing and disagreeing|Agreeing and disagreeing politely|Questions and words such as completely
+10|Talking about future plans|Talking about future plans|Talking about plans|Going to and will
+[6 English 160]
+6|Introducing others|Introducing others|Introducing other people|Present simple of "be"
+10|Asking for, giving and denying permission|Asking for, giving and denying permission|Asking for and giving permission|Can, could and may
+10|Requesting and responding|Requesting and responding|Asking politely and answering|Will, would, can and could
+8|Expressing good wishes|Expressing good wishes|Wishing people well|Exclamations and punctuation
+10|Making suggestions|Making suggestions|Giving and answering suggestions|Should, conditional type 2
+8|Expressing intention with reasons|Expressing intention with reasons|Saying what you will do and why|Connectives of reason
+9|Predicting|Predicting|Saying what may happen|Will and going to
+10|Describing past habit|Describing past habit|Talking about old habits|Used to, past simple
+10|Comparing|Comparing|Comparing two or more things|Comparatives and superlatives
+9|Expressing obligations and prohibitions|Expressing obligations and prohibitions|Talking about rules|Should, must, have to, be allowed to
+10|Describing people, places and objects|Describing people, places and objects|Describing|A, an and the, present continuous
+8|Apologizing|Apologizing|Saying sorry and answering|Negatives
+9|Expressing ability|Expressing ability|Saying what you can do and why|Because, since, as, because of
+9|Stating units and quantities|Stating units and quantities|Talking about amounts|Countable and uncountable nouns
+9|Expressing degrees of probability|Expressing degrees of probability|Saying how likely something is|May, might and must
+9|Narrating a sequence of events|Narrating a sequence of events|Telling events in order|Past simple, continuous and perfect
+8|Expressing surprise and dismay|Expressing surprise and dismay|Showing surprise|Past tenses
+8|Asking for information and reason|Asking for information and reason|Asking for facts and reasons|Wh-questions
+[7 English 160]
+6|Introducing others in formal situations|Introducing others in formal situations|Introducing people formally|Present simple of "be", a, an and the
+8|Asking for, giving and denying permission|Asking for, giving and denying permission|Asking for and giving permission|Countable and uncountable nouns
+8|Requesting and responding|Requesting and responding|Asking politely and answering|Will, would and could
+10|Expressing wishes|Expressing wishes|Wishing people well|I wish with the past simple
+10|Making suggestions|Making suggestions|Giving and answering suggestions|Should, conditional type 2
+9|Expressing wants and needs|Expressing wants and needs|Saying what you want and need|Present simple, conditional type 1
+10|Expressing opinions and feelings|Expressing opinions and feelings|Giving opinions and feelings|Present continuous, to + verb
+8|Talking about the past|Talking about the past|Talking about the past|Used to, and, but, although, however
+9|Making comparison and contrast|Making comparison and contrast|Comparing and contrasting|Comparatives and superlatives
+9|Expressing obligations and prohibitions|Expressing obligations and prohibitions|Talking about rules|Can, be allowed to, must, have to
+9|Describing people, places and objects|Describing people, places and objects|Describing|Wh-questions, relative clauses
+8|Describing appearances|Describing appearances|Saying how people look|Look and look like
+8|Expressing ability with reasons|Expressing ability with reasons|Saying what you can do and why|Because, since, as, because of
+8|Describing height, weight and distance|Describing height, weight and distance|Asking how tall, how far, how much|How questions, subject-verb agreement
+8|Expressing degrees of probability|Expressing degrees of probability|Saying how likely something is|May, might, must, future perfect
+8|Narrating a sequence of events|Narrating a sequence of events|Telling events in order|Past simple, continuous and perfect
+6|Expressing surprise and dismay|Expressing surprise and dismay|Showing surprise|Past tenses
+8|Seeking confirmation|Seeking confirmation|Checking that something is true|Question tags
+10|Reporting facts and truths|Reporting facts and truths|Telling what others said|Reported statements

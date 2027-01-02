@@ -61,7 +61,9 @@ class UnitNotesScreen extends StatelessWidget {
               return Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Notice(ready == null ? s.noReadyNotes : '${s.teachersOnly} ${s.checkNotes}'),
+                  Notice(ready == null && notes.topics.isEmpty
+                      ? s.noReadyNotes
+                      : '${s.teachersOnly} ${s.checkNotes}'),
                   if (ready != null) ...[
                     SectionTitle(s.mainPoints),
                     SoftCard(
@@ -70,19 +72,21 @@ class UnitNotesScreen extends StatelessWidget {
                         children: [for (final p in ready.points) _Point(pick(p))],
                       ),
                     ),
-                    if (notes.topics.length == unit.parts.length) ...[
-                      SectionTitle(s.topicByTopic),
-                      Text(s.tapTopic,
-                          style: const TextStyle(fontSize: 14, color: AppColors.muted)),
-                      const SizedBox(height: 8),
-                      for (final (i, t) in notes.topics.indexed)
-                        _TopicCard(
-                          key: Key('topic-$i'),
-                          title: '${s.n(i + 1)}. ${pick(unit.parts[i])}',
-                          explain: pick(t.explain),
-                          activity: t.activity == null ? null : pick(t.activity!),
-                        ),
-                    ],
+                  ],
+                  if (notes.topics.length == unit.parts.length) ...[
+                    SectionTitle(s.topicByTopic),
+                    Text(s.tapTopic,
+                        style: const TextStyle(fontSize: 14, color: AppColors.muted)),
+                    const SizedBox(height: 8),
+                    for (final (i, t) in notes.topics.indexed)
+                      _TopicCard(
+                        key: Key('topic-$i'),
+                        title: '${s.n(i + 1)}. ${pick(unit.parts[i])}',
+                        explain: pick(t.explain),
+                        activity: t.activity == null ? null : pick(t.activity!),
+                      ),
+                  ],
+                  if (ready != null) ...[
                     SectionTitle(s.questionsAnswers),
                     Text(s.tapForAnswer,
                         style: const TextStyle(fontSize: 14, color: AppColors.muted)),

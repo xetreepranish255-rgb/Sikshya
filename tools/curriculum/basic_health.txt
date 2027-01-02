@@ -1,0 +1,198 @@
+# Units and hours: Basic Education Curriculum, Grades 4-5 (2078) and 6-8 (2077). Explanations: our own words.
+# The printed rows of Grade 5 add up to 92 hours, not to the 96 the book names. We keep the printed rows.
+[5 Health and Creative Arts 92]
+5|व्यक्तिगत स्वच्छता|Personal hygiene
+- ज्ञानेन्द्रियको हेरचाह|Caring for the sense organs|आँखामा फोहोर हात नलगाउने, कानमा सिन्का नहाल्ने, छाला र जिब्रो सफा राख्ने गर्नुपर्छ।|Keep dirty hands off the eyes, put no sticks in the ears, and keep the skin and tongue clean.
+- सफा पहिरन, आराम र निद्रा|Clean clothes, rest and sleep|सफा लुगाले छालाको रोगबाट जोगाउँछ। बढ्दो उमेरका बालबालिकालाई हरेक रात पर्याप्त निद्रा चाहिन्छ।|Clean clothes protect against skin disease. Growing children need enough sleep every night.
+- महिनावारी स्वच्छता|Menstrual hygiene|महिनावारी स्वाभाविक प्रक्रिया हो। सफा प्याड समयमा फेर्ने र हात धुने। परिवार र साथीले सहयोग गर्नुपर्छ, जिस्क्याउनु हुँदैन।|Menstruation is natural. Change clean pads on time and wash hands. Family and friends should help, never tease.
+6|वातावरणीय सरसफाइ|Environmental cleanliness
+- पानी शुद्धीकरण|Making water safe|पानी उमालेर, छानेर, क्लोरिन राखेर वा घाममा राखेर शुद्ध गरिन्छ। उमाल्ने तरिका भरपर्दो हो।|Water is made safe by boiling, filtering, chlorine or sunlight. Boiling is a reliable way.
+- प्रदूषणका असर र बच्ने उपाय|Effects of pollution and staying safe|धुवाँले खोकी र दम, फोहोर पानीले झाडापखाला गराउँछ। धुलोमा मास्क लगाउने र फोहोर नबाल्ने।|Smoke causes coughs and asthma; dirty water causes diarrhoea. Wear a mask in dust and do not burn rubbish.
+- फोहोरको व्यवस्थापन|Managing waste|तरकारीका बोक्रा मल बनाउने, प्लास्टिक र सिसा छुट्टै राख्ने। मिसाएपछि छुट्याउन गाह्रो हुन्छ।|Make compost from peelings and keep plastic and glass apart. Once mixed, waste is hard to sort.
+6|खाना र पोषण|Food and nutrition
+- पोषक तत्त्व र कार्य|Nutrients and their work|कार्बोहाइड्रेट र चिल्लोले शक्ति दिन्छ, प्रोटिनले शरीर बढाउँछ, भिटामिन र खनिजले रोगबाट जोगाउँछ।|Carbohydrate and fat give energy, protein builds the body, and vitamins and minerals protect it.
+- खानेकुराको संरक्षण|Keeping food|सुकाउने, नुन वा चिनी राख्ने र चिसोमा राख्ने तरिकाले खाना धेरै दिन जोगिन्छ। गुन्द्रुक र मस्यौरा उदाहरण हुन्।|Drying, salting, sugaring and cooling keep food longer. Gundruk and masyaura are examples.
+- स्थानीय र अल्पपोषक खाना|Local food and junk food|कोदो, मकै, दाल र सागमा धेरै पोषण हुन्छ। चाउचाउ र चिसो पेयमा नुन वा चिनी बढी र पोषण कम हुन्छ।|Millet, maize, lentils and greens are rich in nutrients. Instant noodles and soft drinks have much salt or sugar and little goodness.
+10|रोगहरू, धूमपान र मद्यपान|Diseases, smoking and alcohol
+- सर्ने रोग|Diseases that spread|लुतो छोएर, मलेरिया र डेङ्गु लामखुट्टेले र रेबिज कुकुरको टोकाइले सर्छ। झुल, सरसफाइ र खोपले जोगाउँछ।|Scabies spreads by touch, malaria and dengue by mosquitoes and rabies by dog bites. Nets, cleanliness and vaccines protect.
+- नसर्ने रोग|Diseases that do not spread|मुटुरोग, मधुमेह र क्यान्सर एकबाट अर्कोमा सर्दैनन्। सन्तुलित खाना र व्यायामले जोखिम घटाउँछ।|Heart disease, diabetes and cancer do not pass from person to person. Balanced food and exercise lower the risk.
+- धूमपान र मद्यपानबाट बच्ने|Staying away from smoking and alcohol|धूमपानले फोक्सो र मद्यपानले कलेजो बिगार्छ। साथीले कर गरे स्पष्ट "हुन्न" भन्ने अभ्यास गराउनुहोस्।|Smoking harms the lungs and alcohol the liver. Practise saying a clear no when friends press you.
+5|सुरक्षा र प्राथमिक उपचार|Safety and first aid
+- दुर्घटनाबाट सुरक्षा|Safety from accidents|सडकमा खेल्नु हुँदैन, पोखरीमा ठुलो मान्छेबिना जानु हुँदैन, खाइरहेको कुकुरलाई छुनु हुँदैन।|Do not play on the road, never go to a pond without an adult, and do not touch a dog that is eating.
+- प्राथमिक उपचार र बाकस|First aid and the first-aid box|अस्पताल पुग्नुअघि गरिने तुरुन्त सहयोग प्राथमिक उपचार हो। बाकसमा पट्टी, कपास, कैँची र साबुन राखिन्छ।|First aid is quick help before reaching hospital. The box has bandage, cotton, scissors and soap.
+4|कवाज र शारीरिक कसरत|Drill and exercise
+- कवाज|Drill|सतर्क, आराम, दायाँ नजर र सिधा नजरको आदेश सँगै मान्ने अभ्यासले अनुशासन र तालमेल बढाउँछ।|Following commands such as attention, at ease, eyes right and eyes front together builds discipline and timing.
+- शारीरिक कसरत|Physical exercise|पहिले शरीर तताउने, अनि गन्तीमा हात, कम्मर र खुट्टाको कसरत गर्ने, अन्त्यमा बिस्तारै सेलाउने।|Warm up first, then exercise arms, waist and legs to a count, and cool down slowly at the end.
+10|एथ्लेटिक्स र जिम्नास्टिक|Athletics and gymnastics
+- दौड|Running|क्राउच स्टार्टमा दुवै हात रेखापछाडि राखिन्छ। ७५ देखि १०० मिटर दौडमा सिधा हेरेर आफ्नै लेनमा दौडिन्छ।|In a crouch start both hands are behind the line. In a 75 to 100 metre race look ahead and stay in your lane.
+- उफ्राइ|Jumping|लामो उफ्राइमा दौडेर एउटा खुट्टाले टेकेर उफ्रिने र घुँडा खुम्च्याएर झर्ने। बालुवा वा म्याटमा मात्र अभ्यास गराउनुहोस्।|For the long jump run, push off one foot and land with bent knees. Practise only on sand or a mat.
+- पल्टनबाजी र सन्तुलन|Rolls and balance|चिउँडो छातीमा टाँसेर म्याटमा अगाडि पल्टिने। शिक्षक छेउमा बसेर हरेक विद्यार्थीलाई सघाउनुपर्छ।|Tuck the chin to the chest and roll forward on a mat. The teacher stays beside each student to help.
+12|साधारण, स्थानीय र बल खेलहरू|Simple, local and ball games
+- साधारण र स्थानीय खेल|Simple and local games|डन्डीबियो, कपर्दी र रुमाल लुकाइजस्ता खेलले दौड, फुर्ती र साथीपन सिकाउँछ। नियम पहिले नै बताउनुहोस्।|Games such as dandi biyo, kapardi and hiding the handkerchief teach running, quickness and friendship. Explain the rules first.
+- फुटबल|Football|ड्रिबल गर्दा बल खुट्टानजिक राख्ने, नजिकको पास खुट्टाको भित्री भागले दिने।|Keep the ball close when dribbling and use the inside of the foot for a short pass.
+- बास्केटबल र डजबल|Basketball and dodgeball|बास्केटबल औँलाले उफार्ने, हत्केलाले होइन। डजबलमा नरम बल र कम्मरमुनि मात्र हान्ने।|Bounce a basketball with the fingers, not the palm. In dodgeball use a soft ball and aim below the waist.
+6|योग|Yoga
+- ध्यान र प्राणायाम|Meditation and breathing|ढाड सिधा राखेर शान्त बस्ने र नाकबाट बिस्तारै सास लिने र छोड्ने। सास धेरै बेर रोक्नु हुँदैन।|Sit quietly with a straight back and breathe slowly in and out through the nose. Do not hold the breath long.
+- ताडासन, पर्वतासन र त्रिकोणासन|Mountain, peak and triangle poses|ताडासनमा सिधा उभिएर हात माथि तन्काइन्छ। दुख्ने गरी तन्काउनु हुँदैन, आफ्नो क्षमताअनुसार गर्ने।|In tadasana stand straight and stretch the arms up. Never stretch until it hurts; do what you can.
+6|रेखाचित्र र रङ|Drawing and colour
+- रेखाचित्र|Line drawing|पहिले हल्का रेखाले ठुलो आकार कोर्ने, त्यसपछि सानो विवरण थप्ने। वस्तु हेरेर कोर्ने अभ्यास गराउनुहोस्।|Draw the large shape with light lines first, then add details. Practise drawing from a real object.
+- बुट्टा र रङ|Patterns and colour|रातो, पहेँलो र निलो मुख्य रङ हुन्। निलो र पहेँलो मिसाउँदा हरियो बन्छ। एउटै आकृति दोहोर्‍याएर बुट्टा बन्छ।|Red, yellow and blue are the primary colours. Blue and yellow make green. Repeating a shape makes a pattern.
+6|छपाइ कार्य र माटाको काम|Printing and clay work
+- छपाइ|Printing|पात वा काठको सतहमा रङ लगाएर कागजमा थिच्दा त्यसका रेसा देखिन्छन्।|Put colour on a leaf or piece of wood and press it on paper to print its grain.
+- माटाको काम र कोलाज|Clay work and collage|माटो थपेर वा झिकेर वस्तु बनाइन्छ। पुराना कागज, कपडा र पात टाँसेर कोलाज बनाउन सकिन्छ।|Shape clay by adding or taking away. Old paper, cloth and leaves can be pasted into a collage.
+10|गायन र वादन|Singing and playing music
+- राष्ट्रिय गान र बालगीत|National anthem and children's songs|राष्ट्रिय गान सिधा उभिएर गाइन्छ। गीतको लयमा ताली बजाएर ताल महसुस गराउनुहोस्।|We stand straight for the national anthem. Clap to the tune of a song to feel the beat.
+- स्वर र स्थानीय बाजा|Notes and local instruments|सा रे ग म प ध नि सात स्वर हुन्। मादल, सारङ्गी र बाँसुरीजस्ता बाजा चिनाउनुहोस्।|Sa re ga ma pa dha ni are the seven notes. Show instruments such as the madal, sarangi and flute.
+6|नृत्य र अभिनय|Dance and acting
+- नृत्य|Dance|गीतको ताल गनेर हात र खुट्टाको चाल मिलाइन्छ। अनुहारको भावले गीतको अर्थ बताउँछ।|Count the beat and match hand and foot steps. The face shows the meaning of the song.
+- अभिनय|Acting|पाठको एउटा पात्र छानेर उसको आवाज, हिँडाइ र भाव देखाउने अभ्यास गराउनुहोस्।|Choose a character from a lesson and practise the voice, walk and feelings.
+[6 Health and Creative Arts 96]
+5|मानव शरीर|The human body
+- ज्ञानेन्द्रिय|Sense organs|आँखाले हेर्ने, कानले सुन्ने, नाकले सुँघ्ने, जिब्रोले स्वाद लिने र छालाले छोएको थाहा पाउने काम गर्छ।|Eyes see, ears hear, the nose smells, the tongue tastes and the skin feels touch.
+- अस्थिपञ्जर र मांसपेशी|Skeleton and muscles|हड्डीले शरीरलाई आकार दिन्छ र भित्री अङ्ग जोगाउँछ। मांसपेशी खुम्चिँदा हड्डी तानिन्छ र शरीर चल्छ।|Bones give shape and protect the organs. When muscles shorten they pull the bones and the body moves.
+8|सामुदायिक र मानसिक स्वास्थ्य|Community and mental health
+- स्वास्थ्य सेवा दिने संस्था|Places that give health care|स्वास्थ्य चौकीमा खोप, सामान्य उपचार र सल्लाह पाइन्छ। गम्भीर बिरामीलाई अस्पताल पठाइन्छ।|A health post gives vaccines, basic treatment and advice. Serious cases are sent to a hospital.
+- स्वास्थ्य सन्देश र विज्ञापन|Health messages and advertisements|विज्ञापनले बेच्न खोज्छ, त्यसैले भनेका सबै कुरा साँचो नहुन सक्छ। कसले र किन भनेको हो सोच्नुहोस्।|An advertisement wants to sell, so not all it says may be true. Ask who says it and why.
+- मानसिक स्वास्थ्य|Mental health|मन स्वस्थ हुँदा भावना सम्हाल्न, पढ्न र साथी बनाउन सजिलो हुन्छ। दुःख लाग्दा विश्वासिलो मान्छेसँग कुरा गर्नुपर्छ।|A healthy mind helps us handle feelings, learn and make friends. When sad, talk to someone you trust.
+5|पोषण र खाद्य सुरक्षा|Nutrition and food safety
+- सन्तुलित भोजन|A balanced diet|शक्ति दिने, शरीर बनाउने र रोगबाट जोगाउने तीनै थरी खाना मिलेको भोजन सन्तुलित हुन्छ: भात, दाल र तरकारी।|A balanced meal has food for energy, growth and protection, such as rice, lentils and vegetables.
+- स्थानीय खाना र अल्पपोषक खाना|Local food and junk food|सिजनका स्थानीय फलफूल र अन्न सस्ता र पोषिला हुन्छन्। पट्यापुटुक खाना कहिलेकाहीँ मात्र खाने।|Local fruit and grain in season are cheap and nourishing. Packet snacks are only for now and then.
+8|रोग, सुरक्षा र प्राथमिक उपचार|Disease, safety and first aid
+- रोग सर्ने प्रक्रिया|How diseases spread|कीटाणु स्रोतबाट पानी, हावा, कीरा वा छुवाइ हुँदै अर्को मानिसमा पुग्छ। यो चक्र बिचमै तोड्नु रोकथाम हो।|Germs go from a source through water, air, insects or touch to another person. Breaking this chain is prevention.
+- दूषित खाना र पानीबाट सर्ने रोग|Diseases from unsafe food and water|झाडापखाला, हैजा र टाइफाइड यसरी सर्छन्। साबुनपानीले हात धुने, चर्पी प्रयोग गर्ने र उमालेको पानी खाने।|Diarrhoea, cholera and typhoid spread this way. Wash hands with soap, use a toilet and drink boiled water.
+- दुर्घटना र प्राथमिक उपचार|Accidents and first aid|रगत बगे सफा कपडाले थिच्ने, पोल्दा चिसो पानीले सेलाउने, कुकुरले टोके साबुनपानीले १५ मिनेट धोएर तुरुन्त अस्पताल जाने।|Press bleeding with clean cloth, cool a burn with cool water, and wash a dog bite with soap for 15 minutes, then go to hospital at once.
+6|यौनिक तथा प्रजनन स्वास्थ्य|Sexual and reproductive health
+- किशोरावस्थाका परिवर्तन|Changes of adolescence|किशोरावस्थामा शरीर छिटो बढ्छ, स्वर र भावना बदलिन्छ। हरेकको समय फरक हुन्छ र यो स्वाभाविक हो।|In adolescence the body grows fast, and the voice and feelings change. The timing differs for each and is natural.
+- महिनावारी र स्वप्नदोष|Menstruation and wet dreams|दुवै बढ्ने क्रमका स्वाभाविक परिवर्तन हुन्, रोग होइनन्। प्रश्न भए अभिभावक वा स्वास्थ्यकर्मीलाई सोध्नुपर्छ।|Both are natural parts of growing up, not illness. Ask a parent or health worker if you have questions.
+- महिनावारी स्वच्छता|Menstrual hygiene|सफा प्याड नियमित फेर्ने, हात धुने र प्रयोग गरेको प्याड ठिक ठाउँमा फाल्ने। विद्यालय आउन रोक्नु हुँदैन।|Change clean pads regularly, wash hands and dispose of used pads properly. It is no reason to miss school.
+6|शारीरिक कसरत र कवाज|Exercise and drill
+- शारीरिक कसरत|Physical exercise|पाखुरा, छाती, ढाड र कम्मरको कसरत पालैपालो गन्तीमा गराउनुहोस्। सुरुमा तताउने, अन्त्यमा सेलाउने।|Exercise arms, chest, back and waist in turn to a count. Warm up first and cool down last.
+- कवाज|Drill|सतर्क, गोडाफाट, दायाँ फर्क, बायाँ फर्क र पूरा फर्कको आदेश स्पष्ट स्वरमा दिएर अभ्यास गराउनुहोस्।|Give clear commands for attention, stand at ease, right turn, left turn and about turn.
+6|एथ्लेटिक्स र साहसिक क्रियाकलाप|Athletics and adventure activities
+- छोटो दुरीको र रिले दौड|Sprints and relay|१००, २०० र ४०० मिटर छोटो दुरीका दौड हुन्। रिलेमा ब्याटन दिँदा दुवै दौडिरहेका हुन्छन्।|100, 200 and 400 metres are sprints. In a relay both runners are moving as the baton passes.
+- लङजम्प र हाइजम्प|Long jump and high jump|दौड, टेकाइ, उडान र झराइ उफ्राइका चार चरण हुन्। झर्ने ठाउँ नरम हुनुपर्छ।|Run-up, take-off, flight and landing are the four parts of a jump. The landing place must be soft.
+- साहसिक क्रियाकलाप|Adventure activities|पदयात्रा र साइक्लिङ जमिनमा गरिने साहसिक क्रियाकलाप हुन्। समूहमा जाने, पानी र प्राथमिक उपचार बाकस बोक्ने।|Hiking and cycling are adventures on land. Go in a group and carry water and a first-aid box.
+14|खेलहरू|Games
+- भलिबल र फुटबल|Volleyball and football|भलिबलमा दुवै हात जोडेर अन्डरह्यान्ड पास दिइन्छ। फुटबलमा ट्र्यापिङले आएको बल रोकिन्छ।|In volleyball join both arms for an underhand pass. In football, trapping stops a ball that comes to you.
+- बास्केटबल|Basketball|छातीको पासमा दुवै हातले छातीबाट सिधा साथीको छातीतिर बल पठाइन्छ।|For a chest pass push the ball with both hands from your chest straight to your partner's chest.
+- कबड्डी र खोखो|Kabaddi and kho-kho|कबड्डीमा रेडरले एकै सासमा "कबड्डी" भन्दै छोएर फर्किन्छ। खोखोमा बसेको साथीलाई "खो" दिएर पालो दिइन्छ।|A kabaddi raider says "kabaddi" in one breath, touches and returns. In kho-kho you tap a sitting friend and say "kho".
+6|योग|Yoga
+- यम, नियम र सूक्ष्म योग|Yama, niyama and light yoga|यम अरूप्रतिको राम्रो व्यवहार र नियम आफ्नो बानीसँग सम्बन्धित छ। सूक्ष्म योगले जोर्नी खुकुलो बनाउँछ।|Yama is good conduct towards others and niyama our own habits. Light yoga loosens the joints.
+- प्राणायाम र आसन|Breathing and poses|अनुलोम विलोममा एउटा नाकबाट सास लिई अर्कोबाट छोडिन्छ। भुजङ्गासनमा घोप्टो सुतेर छाती उठाइन्छ।|In alternate breathing, breathe in through one nostril and out through the other. In the cobra pose lie face down and raise the chest.
+10|कलाको परिचय, रेखाचित्र र रङ|Art, drawing and colour
+- कला र आयाम|Art and dimensions|कागजको चित्र लम्बाइ र चौडाइ भएको दुई आयामिक, मूर्ति उचाइसमेत भएको तीन आयामिक हुन्छ।|A picture on paper has length and width, two dimensions. A statue also has depth, three dimensions.
+- आकार, रेखा र छाया|Shape, line and shade|प्रकाश परेको भाग उज्यालो, बिचको भाग मध्यम र अर्को भाग गाढा बनाउँदा चित्र उठेको देखिन्छ।|Make the lit part light, the middle grey and the far part dark, and the drawing looks solid.
+- मानव आकृति र रङ|Human figure and colour|उभिएको वयस्कको उचाइ टाउकोको करिब सात गुणा हुन्छ। पहिले अनुपात मिलाएर रेखा, पछि रङ भर्ने।|A standing adult is about seven heads tall. Get the proportions right first, then colour.
+6|छपाइ, माटाको काम र कोलाज|Printing, clay and collage
+- रिलिफ छपाइ|Relief printing|आलु वा रबरमा बुट्टा कुँदेर उठेको भागमा रङ लगाई छापिन्छ। कुँद्दा चक्कु होसियारीले प्रयोग गर्ने।|Carve a design in a potato or rubber, colour the raised part and print. Use the knife with care.
+- माटाका नमुना र कोलाज|Clay models and collage|गिर्खा नभएको नरम माटो मुछेर स्याउ वा केरा बनाउनुहोस् र छायाँमा सुकाउनुहोस्।|Knead soft clay without lumps, make an apple or banana, and dry it in the shade.
+10|गायन र वादन|Singing and playing music
+- स्वर, सप्तक र लय|Notes, octave and tempo|सात स्वरको समूह सप्तक हो। लय भनेको गीतको चाल हो, ढिलो, मध्यम वा छिटो।|A group of seven notes is an octave. Tempo is the speed of a song: slow, medium or fast.
+- लोकगीत|Folk songs|शब्द पढ्ने, लय सुन्ने, सँगै गाउने र एक्लै गाउने क्रमले गीत सिकाउनुहोस्।|Teach a song in order: read the words, hear the tune, sing together, then alone.
+- ताल र बाजा|Rhythm and instruments|ख्याली चार मात्राको र झ्याउरे छ मात्राको ताल हो। हातले ताली दिँदै मात्रा गन्नुहोस्।|Khyali has four beats and jhyaure has six. Count the beats while clapping.
+6|नृत्य र अभिनय|Dance and acting
+- लोकनृत्य|Folk dance|नृत्य कुन समुदायको हो र कहिले नाचिन्छ भनी बताउनुहोस्। चार र छ मात्रामा खुट्टाको चाल मिलाउने अभ्यास गर्ने।|Say which community the dance belongs to and when it is danced. Practise steps in four and six beats.
+- अभिनय|Acting|अभिनयमा शरीर, आवाज र भाव तीनै चाहिन्छ। सानो कथालाई समूहमा बाँडेर अभिनय गराउनुहोस्।|Acting needs body, voice and feeling. Share out a short story in groups and act it.
+[7 Health and Creative Arts 96]
+5|मानव शरीर|The human body
+- पाचन र श्वासप्रश्वास प्रणाली|Digestive and breathing systems|पाचन प्रणालीले खानाबाट पोषक तत्त्व निकाल्छ। फोक्सोले अक्सिजन लिन्छ र कार्बन डाइअक्साइड फाल्छ।|The digestive system takes nutrients from food. The lungs take in oxygen and give out carbon dioxide.
+- रक्तसञ्चार प्रणाली|Circulatory system|मुटुले रगत पम्प गर्छ। धमनीले मुटुबाट रगत लैजान्छ र शिराले मुटुतिर ल्याउँछ।|The heart pumps blood. Arteries carry blood away from the heart and veins bring it back.
+- मूत्र प्रणाली|Urinary system|मृगौलाले रगत छानेर पिसाब बनाउँछ र पिसाब थैलीमा जम्मा हुन्छ। पर्याप्त पानी पिउनु राम्रो हो।|The kidneys filter blood to make urine, which collects in the bladder. Drinking enough water is good.
+8|सामुदायिक र मानसिक स्वास्थ्य|Community and mental health
+- सामुदायिक स्वास्थ्यका पक्ष|Parts of community health|खोप, मातृशिशु सेवा र सरसफाइ सामुदायिक स्वास्थ्यका पक्ष हुन्। महिला स्वास्थ्य स्वयंसेविकाले घरघरमा सल्लाह दिन्छन्।|Vaccines, care of mother and child, and sanitation are parts of it. Female health volunteers advise from house to house.
+- परम्परागत र वैकल्पिक सेवा|Traditional and alternative care|आयुर्वेद, योग र प्राकृतिक चिकित्सा पनि प्रयोग हुन्छ। गम्भीर लक्षणमा ढिलो नगरी स्वास्थ्य संस्था जानुपर्छ।|Ayurveda, yoga and naturopathy are also used. For serious signs go to a health facility without delay.
+- साथीसँग व्यवहार र आत्मसम्मान|Friends and self-respect|राम्रो साथीले जोखिम काममा कर गर्दैन। आफूलाई मूल्यवान् ठान्ने मानिसले सजिलै "हुन्न" भन्न सक्छ।|A good friend does not push you into risk. People who value themselves find it easier to say no.
+- लागुपदार्थबाट बच्ने|Staying away from drugs|लागुपदार्थले मस्तिष्क बिगार्छ र लत बसाल्छ। खेल, सङ्गीत र राम्रा साथीले टाढा राख्न मद्दत गर्छ।|Drugs harm the brain and cause addiction. Sport, music and good friends help us keep away.
+5|पोषण र खाद्य सुरक्षा|Nutrition and food safety
+- पोषक तत्त्वका स्रोत|Sources of nutrients|भातमा कार्बोहाइड्रेट, दाल र अन्डामा प्रोटिन, गाजरमा भिटामिन ए, अमलामा भिटामिन सी र सागमा फलाम पाइन्छ।|Rice has carbohydrate, lentils and eggs protein, carrots vitamin A, amla vitamin C and greens iron.
+- विषादी र खाद्य मिसावट|Pesticides and adulterated food|तरकारी राम्ररी धोएर खाने। अस्वाभाविक चम्किलो रङ र म्याद नाघेका वस्तु नकिन्ने।|Wash vegetables well. Do not buy food with an unnaturally bright colour or past its date.
+- स्वस्थ विद्यालय खाजा|Healthy school snacks|भुटेको मकै, चना, फलफूल र अन्डा राम्रा खाजा हुन्। एक हप्ताको खाजा तालिका बनाउनुहोस्।|Roasted maize, gram, fruit and eggs are good snacks. Make a snack plan for one week.
+8|रोग, सुरक्षा र प्राथमिक उपचार|Disease, safety and first aid
+- हावाबाट सर्ने रोग|Diseases spread by air|रुघाखोकी, क्षयरोग र दादुरा खोक्दा र हाछ्युँ गर्दा सर्छन्। मुख छोप्ने, झ्याल खोल्ने र खोप लगाउने।|Flu, tuberculosis and measles spread by coughs and sneezes. Cover the mouth, open windows and get vaccinated.
+- सङ्क्रमित रगत र सुईबाट सर्ने रोग|Diseases spread by infected blood and needles|एचआईभी र हेपाटाइटिस बी यसरी सर्न सक्छन्। सँगै बस्दा वा हात मिलाउँदा एचआईभी सर्दैन।|HIV and hepatitis B can spread this way. HIV does not spread by sitting together or shaking hands.
+- प्राथमिक उपचार|First aid|भाँचिएको हाड नहल्लाई अड्याउने। सर्पले टोके नबाँध्ने, नचुस्ने, शान्त राखेर छिटो अस्पताल लैजाने। करेन्ट लागेमा पहिले लाइन काट्ने।|Keep a broken bone still. For snake bite do not tie or suck; keep calm and go fast to hospital. For electric shock cut the power first.
+- सडक दुर्घटनाबाट सुरक्षा|Safety on the road|हेल्मेट र सिट पेटी लगाउने, ओभरलोड गाडी नचढ्ने र राति उज्यालो लुगा लगाउने।|Wear a helmet and seat belt, avoid overloaded vehicles and wear bright clothes at night.
+6|यौनिक तथा प्रजनन स्वास्थ्य|Sexual and reproductive health
+- पहिचानको सम्मान|Respecting identity|मानिसको लैङ्गिक पहिचान फरक हुन सक्छ। कसैलाई पनि पहिचानका कारण होच्याउनु वा हेला गर्नु हुँदैन।|People can have different gender identities. Nobody should be mocked or looked down on for who they are.
+- महिनावारीका भ्रम र अन्धविश्वास|Wrong beliefs about menstruation|महिनावारी अशुद्ध होइन। छाउपडी चलनले ज्यानसमेत लिएको छ र कानुनले दण्डनीय बनाएको छ।|Menstruation is not impure. The chhaupadi custom has cost lives and is punishable by law.
+- यौन दुर्व्यवहारबाट सुरक्षा|Safety from abuse|मन नपर्ने छुवाइमा "हुन्न" भन्ने, त्यहाँबाट हट्ने र विश्वासिलो ठुलो मान्छेलाई भन्ने। दोष पीडितको हुँदैन। हेल्पलाइन १०९८।|If touched in a way you dislike, say no, get away and tell a trusted adult. It is never the victim's fault. Helpline 1098.
+- किशोरमैत्री स्वास्थ्य सेवा|Health care for adolescents|किशोरकिशोरीले स्वास्थ्य संस्थामा सम्मानपूर्वक र गोप्य सल्लाह पाउनुपर्छ। नजिक कहाँ पाइन्छ पत्ता लगाउनुहोस्।|Adolescents should get respectful, private advice at health facilities. Find out where this is available nearby.
+6|शारीरिक कसरत र कवाज|Exercise and drill
+- शारीरिक कसरत|Physical exercise|गोडा, घुँडा, तिघ्रा, ढाड र पेटको कसरत गराउनुहोस्। दुखेमा तुरुन्त रोक्न लगाउनुहोस्।|Exercise feet, knees, thighs, back and stomach. Stop at once if there is pain.
+- तालमा कवाज|Drill to a beat|मादल वा ड्रमको तालमा बायाँ दायाँ गोडा मिलाएर हिँड्ने अभ्यास गर्नुहोस्।|March left and right in time with a madal or drum.
+6|एथ्लेटिक्स र साहसिक क्रियाकलाप|Athletics and adventure activities
+- मध्यम दुरीको दौड|Middle-distance running|८०० र १५०० मिटरमा सुरुमै धेरै छिटो नदौडी गति मिलाउने र अन्त्यमा बढाउने।|In 800 and 1500 metres do not start too fast; keep an even pace and speed up at the end.
+- हाइजम्प र सटपुट|High jump and shot put|सटपुट फ्याँकिँदैन, घाँटीनजिक राखेर धकेलिन्छ। अगाडि कोही नभएको पक्का गर्ने।|A shot is pushed from beside the neck, not thrown. Make sure nobody is in front.
+- पानी र जङ्गलका साहसिक क्रियाकलाप|Adventure on water and in forests|र्‍याफ्टिङ र पौडीमा लाइफ ज्याकेट र प्रशिक्षक अनिवार्य हुन्छ। नेपालका नदी र्‍याफ्टिङका लागि प्रसिद्ध छन्।|Rafting and swimming need a life jacket and an instructor. Nepal's rivers are famous for rafting.
+14|खेलहरू|Games
+- भलिबल र फुटबल|Volleyball and football|भलिबलमा सेटिङले बल माथि उठाइन्छ र स्पाइकले हानिन्छ। फुटबलमा थ्रोइन दुवै हातले टाउकोमाथिबाट गरिन्छ।|In volleyball a set lifts the ball and a spike hits it. A football throw-in uses both hands from over the head.
+- बास्केटबल र क्रिकेट|Basketball and cricket|पिभटमा एउटा खुट्टा अड्याएर घुमिन्छ। क्रिकेटमा ब्याट सिधा र आँखा बलमा राखिन्छ।|To pivot, keep one foot fixed and turn. In cricket keep the bat straight and your eyes on the ball.
+- कबड्डी र खोखो|Kabaddi and kho-kho|झुक्याउने, लखेट्ने र भाग्ने सिप छोटो समयको अभ्यासले बढाउनुहोस्। चोट नलाग्ने गरी समात्ने।|Build dodging, chasing and escaping with short drills. Hold others without hurting them.
+6|योग|Yoga
+- आहार, प्रत्याहार र कपालभाति|Diet, control of senses and kapalabhati|कपालभातिमा पेट भित्र तान्दै सास छोडिन्छ। खाना खाएपछि नगर्ने र रिँगटा लागे रोक्ने।|In kapalabhati breathe out while pulling the stomach in. Not after meals, and stop if dizzy.
+- योगासन|Yoga poses|पवनमुक्तासन, मत्स्यासन र उष्ट्रासन म्याटमा बिस्तारै गराउनुहोस्। घाँटी र ढाडको समस्या भएकाले नगर्ने।|Do the wind-release, fish and camel poses slowly on a mat. Not for those with neck or back trouble.
+10|कलाको परिचय, रेखाचित्र र रङ|Art, drawing and colour
+- ढाँचा, सामञ्जस्य र भिन्नता|Pattern, harmony and contrast|मिल्दा रङले सामञ्जस्य र कालो सेतोजस्ता उल्टा रङले भिन्नता देखाउँछ।|Similar colours give harmony; opposites such as black and white give contrast.
+- तातो र चिसो रङ, छाया|Warm and cool colours, shading|रातो र पहेँलो तातो, निलो र हरियो चिसो रङ हुन्। क्रस ह्याचिङमा काटिने रेखाले छाया बनाइन्छ।|Red and yellow are warm; blue and green are cool. Cross-hatching makes shade with crossing lines.
+- जनावर र चराको चित्र|Drawing animals and birds|पहिले गोलो र अण्डाकार आकारले शरीर मिलाउने, पछि खुट्टा, चुच्चो र रङ थप्ने।|Build the body from circles and ovals first, then add legs, beak and colour.
+6|छपाइ, माटाको काम र कोलाज|Printing, clay and collage
+- सतह छपाइ|Surface printing|पात, कपडा वा सिक्काको सतहबाट बुट्टा छापेर शुभकामना कार्ड बनाउन सकिन्छ।|Print patterns from leaves, cloth or coins and make greeting cards.
+- माटाका भाँडा र मिक्स मिडिया कोलाज|Clay pots and mixed-media collage|माटाको डोरी बेर्दै भाँडो बनाउन सकिन्छ। कागज, कपडा, बिउ र पात मिसाएर कोलाज बनाउनुहोस्।|Build a pot from coils of clay. Mix paper, cloth, seeds and leaves in a collage.
+10|गायन र वादन|Singing and playing music
+- सङ्गीतका शब्दावली|Words of music|मात्रा ताल नाप्ने एकाइ हो। सम तालको पहिलो मात्रा हो। ताली र खालीले ताल छुट्याउँछ।|A matra is the unit of rhythm. Sam is its first beat. Clap and open hand mark the parts.
+- गायन|Singing|सीधा बसेर, पेटसम्म सास भरेर गाउने। स्थानीय गीत र एक देशभक्ति गीत अभ्यास गर्ने।|Sit straight and breathe deep into the stomach to sing. Practise local songs and a patriotic song.
+- वादन र ताल|Playing and rhythm|दादरा छ मात्राको र कहरवा आठ मात्राको ताल हो। सरगम बिस्तारै सुरु गरी गति बढाउने।|Dadra has six beats and kaharwa eight. Start the scale slowly and build speed.
+6|नृत्य र अभिनय|Dance and acting
+- नृत्यका प्रकार र मुद्रा|Types of dance and gestures|टाउको, हात र कम्मर अङ्ग हुन्; आँखा र आँखीभौँ उपाङ्ग हुन्। सबै मिलेर भाव आउँछ।|Head, hands and waist are main parts; eyes and eyebrows are minor ones. Together they show feeling.
+- पोसाक र चरित्र अभिनय|Costume and character|पोसाक र शृङ्गारले चरित्र चिनाउँछ। घरमै भएका सामानले पनि पोसाक बनाउन सकिन्छ।|Costume and make-up show who the character is. Things from home are enough.
+[8 Health and Creative Arts 96]
+5|मानव शरीर|The human body
+- स्नायु प्रणाली|Nervous system|मस्तिष्क, मेरुदण्डीय स्नायु र स्नायु मिलेर सूचना लैजान्छन् र ल्याउँछन्। तातो छुँदा हात झट्ट तानिन्छ।|Brain, spinal cord and nerves carry messages. When you touch something hot the hand pulls back at once.
+- हर्मोन र ग्रन्थी|Hormones and glands|ग्रन्थीले रगतमा हर्मोन छोड्छ। पिट्युटरीले वृद्धि र थाइराइडले शरीरको शक्ति प्रयोग नियन्त्रण गर्छ।|Glands release hormones into the blood. The pituitary controls growth and the thyroid how the body uses energy.
+- प्रजनन प्रणाली|Reproductive system|डिम्बाशयमा डिम्ब र अण्डकोषमा शुक्रकीट बन्छ। दुवै मिलेपछि पाठेघरमा भ्रूण बढ्छ। चित्रबाट भाग चिनाउनुहोस्।|Ovaries make eggs and testes make sperm. When they join, a baby grows in the womb. Show the parts on a chart.
+8|सामुदायिक र मानसिक स्वास्थ्य|Community and mental health
+- सामुदायिक स्वास्थ्य समस्या|Community health problems|फोहोर पानी, कुपोषण र सर्ने रोग सामुदायिक समस्या हुन्। सबै मिलेर मात्र समाधान हुन्छ।|Unsafe water, poor nutrition and spreading diseases are community problems. Only joint action solves them.
+- पूर्ण सरसफाइ र चर्पी|Total sanitation and toilets|वाटरसिल चर्पीमा पानीले गन्ध र झिँगा रोक्छ। इकोसान चर्पीले मलमूत्रलाई मल बनाउँछ।|In a water-seal toilet water blocks smell and flies. An ecosan toilet turns waste into fertiliser.
+- विद्यालय स्वास्थ्य परीक्षण|School health checks|आँखा, कान, दाँत, तौल र उचाइ जाँच गर्दा समस्या छिटो थाहा हुन्छ र उपचार सजिलो हुन्छ।|Checking eyes, ears, teeth, weight and height finds problems early, when treatment is easier.
+- तनाव र चिन्ता व्यवस्थापन|Managing stress and worry|कुरा गर्ने, खेल्ने, पर्याप्त सुत्ने र काम बाँडेर गर्ने बानीले मद्दत गर्छ। धेरै दिन रहे शिक्षक, अभिभावक वा स्वास्थ्यकर्मीलाई भन्ने।|Talking, playing, sleeping enough and splitting up work help. If it lasts many days tell a teacher, parent or health worker.
+- कन्भर्सन डिसअर्डर र लागुपदार्थ कानुन|Conversion disorder and drug law|कन्भर्सन डिसअर्डर मनको दबाब शरीरमा देखिने अवस्था हो, भूत लागेको होइन। लागुपदार्थ राख्नु र बेच्नु कानुनले दण्डनीय छ।|In conversion disorder stress shows in the body; it is not a spirit. Keeping or selling drugs is punishable by law.
+5|पोषण र खाद्य सुरक्षा|Nutrition and food safety
+- कुपोषण|Malnutrition|कम खाना मात्र होइन, चाहिनेभन्दा बढी खाना पनि कुपोषण हो। भिटामिन ए कम भए रतन्धो, फलाम कम भए रक्तअल्पता हुन्छ।|Too little and too much food are both malnutrition. Lack of vitamin A causes night blindness and lack of iron anaemia.
+- खाद्य सुरक्षा र उपभोक्ता|Food security and consumers|सबैले सधैँ पुग्दो, सुरक्षित र पोषिलो खाना पाउनु खाद्य सुरक्षा हो। किन्दा म्याद र प्याकेट हेर्नुपर्छ।|Food security means everyone always has enough safe, nourishing food. Check the date and the packet when buying.
+8|रोग, सुरक्षा र प्राथमिक उपचार|Disease, safety and first aid
+- यौनरोग|Sexually transmitted infections|यी रोग प्रायः असुरक्षित यौन सम्पर्कबाट सर्छन्। लक्षण नदेखिन पनि सक्छ। स्वास्थ्य संस्थामा गोप्य जाँच र उपचार पाइन्छ।|These infections mostly spread by unprotected sex. There may be no signs. Health facilities offer private tests and treatment.
+- नसर्ने रोग|Diseases that do not spread|मुटुरोग, मधुमेह, दम र क्यान्सरको जोखिम धूमपान नगर्ने, व्यायाम गर्ने र कम नुन चिनी खाने बानीले घट्छ।|Not smoking, exercise and less salt and sugar lower the risk of heart disease, diabetes, asthma and cancer.
+- प्राथमिक उपचारका विधि|Methods of first aid|ए बी सी: एयरवे (सास जाने बाटो), ब्रिदिङ (सास) र सर्कुलेसन (रक्तसञ्चार) जाँचिन्छ। तालिम पाएको मानिसबाट सिक्नुपर्छ।|ABC stands for airway, breathing and circulation. Learn it from a trained person.
+- विपद्मा सुरक्षा|Safety in disasters|विद्यालयको जोखिम र सुरक्षित ठाउँको नक्सा बनाउने। भूकम्पमा घुँडा टेक्ने, ओत लाग्ने, समात्ने; बाढीमा अग्लो ठाउँ जाने।|Map the dangerous and safe places of the school. In an earthquake drop, cover and hold; in a flood go to high ground.
+6|यौनिक तथा प्रजनन स्वास्थ्य|Sexual and reproductive health
+- जिज्ञासा र संयमता|Curiosity and self-control|किशोरावस्थामा जिज्ञासा हुनु स्वाभाविक हो। सही जानकारी शिक्षक, अभिभावक र स्वास्थ्यकर्मीबाट लिने, इन्टरनेटका सबै कुरा नपत्याउने।|Curiosity in adolescence is natural. Get correct information from teachers, parents and health workers, not from everything online.
+- गर्भधारण र परिवार योजना|Pregnancy and family planning|बिस वर्षअघिको विवाह र गर्भधारणले स्वास्थ्य र पढाइमा जोखिम ल्याउँछ। परिवार योजनाका साधन अस्थायी र स्थायी गरी दुई किसिमका हुन्छन्।|Marriage and pregnancy before twenty put health and schooling at risk. Family planning methods are temporary or permanent.
+- रजस्वला चक्र र सरसफाइ|The menstrual cycle and hygiene|चक्र प्रायः २१ देखि ३५ दिनको हुन्छ। सफा सुती कपडाको प्याड धोएर घाममा सुकाई फेरि प्रयोग गर्न सकिन्छ।|A cycle is usually 21 to 35 days. Clean cotton pads can be washed, dried in the sun and used again.
+6|शारीरिक कसरत र कवाज|Exercise and drill
+- शारीरिक कसरत|Physical exercise|हात, कुम, छाती, ढाड र पेटको कसरत तालिका विद्यार्थी आफैँले बनाउन र साथीलाई गराउन लगाउनुहोस्।|Let students make an exercise plan for hands, shoulders, chest, back and stomach and lead their friends.
+- ड्रमको तालमा कवाज|Drill to the drum|समूहनेता छानेर पालैपालो आदेश दिन लगाउनुहोस्। पङ्क्ति सिधा र गोडा सँगै हुनुपर्छ।|Choose leaders who give commands in turn. Lines must be straight and steps together.
+6|एथ्लेटिक्स र साहसिक क्रियाकलाप|Athletics and adventure activities
+- लामो दौड र रिले|Long run and relay|३००० मिटरमा सास र गति मिलाउने। रिलेमा ब्याटन तोकिएको क्षेत्रभित्रै दिनुपर्छ।|In 3000 metres match breathing and pace. In a relay the baton must pass inside the marked zone.
+- लङजम्प, हाइजम्प र सटपुट|Jumps and shot put|हरेक खेललाई दौड वा तयारी, टेकाइ वा धकेलाइ र अन्त्य गरी चरणमा छुट्याएर अभ्यास गराउनुहोस्।|Break each event into steps: run-up or stance, take-off or push, and finish. Practise each step.
+- हावा र हिउँका साहसिक क्रियाकलाप|Adventure in air and snow|पोखरामा प्याराग्लाइडिङ र हिमालमा पर्वतारोहण हुन्छ। तालिम, उपकरण र मौसम जाँच अनिवार्य छ।|There is paragliding in Pokhara and climbing in the Himalaya. Training, equipment and weather checks are a must.
+14|खेलहरू|Games
+- भलिबल र फुटबल|Volleyball and football|भलिबलमा हरेक टोलीका ६ जना र फुटबलमा ११ जना खेल्छन्। ब्लकिङ र गोलकिपिङ अभ्यास गराउनुहोस्।|A volleyball team has 6 players and a football team 11. Practise blocking and goalkeeping.
+- बास्केटबल र क्रिकेट|Basketball and cricket|बास्केटबलमा हरेक टोलीका ५ जना र क्रिकेटमा ११ जना खेल्छन्। सुटिङमा घुँडा खुम्च्याएर नाडी चलाउने।|A basketball team has 5 players and a cricket team 11. To shoot, bend the knees and snap the wrist.
+- कबड्डी र खोखो|Kabaddi and kho-kho|कबड्डीमा मैदानमा ७ जना खेल्छन्। नियम पढेर विद्यार्थीलाई रेफ्री पनि बनाउनुहोस्।|Kabaddi has 7 players on court. Read the rules and let students act as referees too.
+6|योग|Yoga
+- ध्यान र धारणा|Meditation and concentration|एउटै कुरामा मन राख्नु धारणा र त्यो लामो समय टिक्नु ध्यान हो। पाँच मिनेटबाट सुरु गर्नुहोस्।|Holding the mind on one thing is concentration; staying with it is meditation. Start with five minutes.
+- प्राणायाम र आसन|Breathing and poses|भ्रामरीमा मौरीजस्तो गुन्जन निकाल्दै सास छोडिन्छ। सेतुबन्धासन, मकरासन र हलासन शिक्षकको निगरानीमा मात्र गर्ने।|In bhramari breathe out with a humming sound like a bee. Do the bridge, crocodile and plough poses only with the teacher watching.
+10|कलाको परिचय, रेखाचित्र र रङ|Art, drawing and colour
+- नेपाली कला|Nepali art|पौभा, थाङ्का, मिथिला चित्र र काठ तथा ढुङ्गाका मूर्ति नेपाली कलाका पहिचान हुन्।|Paubha, thangka, Mithila painting and carving in wood and stone are marks of Nepali art.
+- सन्तुलन, संयोजन र अनुपात|Balance, composition and proportion|वस्तुलाई कागजमा यसरी मिलाउने कि एकातिर गह्रुँगो नदेखियोस् र आकार एकअर्कासँग मिलोस्।|Arrange things on the paper so that no side looks heavy and sizes fit each other.
+- स्थिर वस्तु र भाव चित्र|Still life and expressions|कपडा र भाँडा सजाएर हेर्दै कोर्ने। आँखीभौँ र मुखको रेखाले हाँसो, रिस र दुःख देखाउँछ।|Set out cloth and pots and draw what you see. Lines of eyebrows and mouth show joy, anger and sorrow.
+6|छपाइ, माटाको काम र निर्माण|Printing, clay and construction
+- कुँदेर नमुना बनाउने|Carving|साबुन वा नरम काठबाट सुरु गर्ने। औजार सधैँ आफूबाट टाढातिर चलाउने।|Begin with soap or soft wood. Always move the tool away from yourself.
+- साधारण मूर्ति र पुन:प्रयोग निर्माण|Simple statues and making from scrap|माटाको मूर्ति छायाँमा बिस्तारै सुकाउने। बोतल, कार्टुन र बट्टाबाट उपयोगी वस्तु बनाउने।|Dry clay statues slowly in the shade. Make useful things from bottles, cartons and tins.
+10|गायन र वादन|Singing and playing music
+- सङ्गीत र जीवन|Music and life|सङ्गीतले मन हल्का बनाउँछ र संस्कृति जोगाउँछ। स्थायी गीतको दोहोरिने भाग र अन्तरा अर्को भाग हो।|Music lightens the mind and keeps culture alive. The sthayi is the part that repeats and the antara the next part.
+- शास्त्रीय, लोक र आधुनिक गीत|Classical, folk and modern songs|शास्त्रीय सङ्गीत रागमा, लोकगीत समुदायमा र आधुनिक गीत गीतकार र सङ्गीतकारको रचनामा आधारित हुन्छ।|Classical music rests on raga, folk songs come from the community, and modern songs from a writer and composer.
+- ताल र बाजाको अभ्यास|Practice with rhythm and instruments|रूपक सात र झपताल दस मात्राको हुन्छ। मुखले बोल भन्दै हातले ताल दिने अभ्यास गर्नुहोस्।|Rupak has seven beats and jhaptal ten. Say the syllables aloud while marking the beat by hand.
+6|नृत्य र अभिनय|Dance and acting
+- शास्त्रीय, लोक र आधुनिक नृत्य|Classical, folk and modern dance|चर्या शास्त्रीय नृत्य हो; सोरठी र झ्याउरे लोकनृत्य हुन्। हस्त मुद्राले शब्दबिनै अर्थ दिन्छ।|Charya is a classical dance; sorathi and jhyaure are folk dances. Hand gestures give meaning without words.
+- अभिनयका प्रकार|Types of acting|अङ्ग, आवाज, पोसाक र भावबाट अभिनय हुन्छ। एउटै चरित्रलाई चारै तरिकाले देखाउने अभ्यास गर्नुहोस्।|Acting uses the body, voice, costume and feeling. Practise showing one character in all four ways.
