@@ -1,4 +1,5 @@
 import 'backend.dart';
+import 'curriculum.dart';
 import 'mock_homework.dart';
 import 'models.dart';
 
@@ -45,6 +46,7 @@ class ResultStore {
     add('teacher-09', inClass8('English', 'अंग्रेजी'), terminal, 50, 38, [41, 25, 44]);
     add('teacher-11', inClass8('Nepali', 'नेपाली'), terminal, 50, 37, [37, 31, 42]);
     add('teacher-05', inClass8(social, socialNe), terminal, 50, 36, [33, 28, 46]);
+    add('teacher-05', inClass8(healthSubject.$2, healthSubject.$1), terminal, 50, 35, [41, 34, 43]);
   }
 
   /// Which children each parent account may see. A real school sets this after

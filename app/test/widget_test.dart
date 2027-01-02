@@ -150,6 +150,33 @@ void main() {
     expect(find.text('पाठ योजना तयार छैन'), findsNothing);
   });
 
+  testWidgets('a teacher plans a lesson for any class and subject', (tester) async {
+    await open(tester);
+    tester.view.physicalSize = const Size(320, 2400);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-lesson-plan');
+    await tap(tester, 'new-plan');
+    await tap(tester, 'class-other');
+    await tap(tester, 'plan-grade-6');
+    await tap(tester, 'plan-Health and Creative Arts');
+    expect(find.textContaining('२०७७'), findsOneWidget);
+    await tap(tester, 'topic-g6-health-3');
+    await tap(tester, 'create-draft');
+    expect(tester.takeException(), isNull);
+    expect(find.textContaining('कक्षा ६'), findsOneWidget);
+    expect(find.textContaining('भात, दाल र तरकारी'), findsOneWidget);
+  });
+
+  testWidgets('Social Studies says when its new curriculum starts', (tester) async {
+    await open(tester);
+    await demo(tester, 'demo-teacher');
+    await tap(tester, 'tile-lesson-plan');
+    await tap(tester, 'new-plan');
+    await tap(tester, 'class-other');
+    await tap(tester, 'plan-Social Studies');
+    expect(find.textContaining('२०८४'), findsOneWidget);
+  });
+
   testWidgets('leaving the editor with changes asks first', (tester) async {
     await open(tester);
     await demo(tester, 'demo-teacher');
